@@ -1,0 +1,359 @@
+{
+    "chapter": "88",
+    "chapter_name": "Aerospace Vehicles and Their Components",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-88-aerospace-vehicles-and-their-components/",
+    "hsn_tree": [
+        {
+            "hsn_code": "8801",
+            "description": "BALLOONS AND DIRIGIBLES, GLIDERS, HAND GLIDERS AND OTHER NON-POWERED AIRCRAFT",
+            "children": [
+                {
+                    "hsn_code": "880100",
+                    "description": "Balloons and dirigibles; gliders, hang gliders and other non-powered aircraft",
+                    "children": [
+                        {
+                            "hsn_code": "88010010",
+                            "description": "BALLOONS AND DIRIGIBLES; GLIDERS, HANG GLIDERS AND OTHER NON-POWERED AIRCRAFT -BALLOONS AND DIRIGIBLES; GLIDERS, HANG GLIDERS AND OTHER NON-POWERED AIRCRAFT:— GLIDERS AND HANG GLIDERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "88010020",
+                            "description": "BALLOONS AND DIRIGIBLES; GLIDERS, HANG GLIDERS AND OTHER NON-POWERED AIRCRAFT-BALLOONS AND DIRIGIBLES; GLIDERS, HANG GLIDERS AND OTHER NON-POWERED AIRCRAFT: –BALLOONS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "88010090",
+                            "description": "BALLOONS AND DIRIGIBLES; GLIDERS, HANG GLIDERS AND OTHER NON-POWERED AIRCRAFT-BALLOONS AND DIRIGIBLES; GLIDERS, HANG GLIDERS AND OTHER NON-POWERED AIRCRAFT:—OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8802",
+            "description": "OTHER AIRCRAFT, EXCEPT UNMANNED AIRCRAFT OF HEADING 88.06 (FOR EXAMPLE, HELICOPTERS, AEROPLANES), SPACECRAFT (INCLUDING SATELLITES) AND SUBORBITAL AND SPACECRAFT LAUNCH VEHICLES",
+            "children": [
+                {
+                    "hsn_code": "880211",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Other aircraft (for example, helicopters, aeroplanes), except unmanned aircraft of heading 88.06~Of an unladen weight not exceeding 2,000 kg.",
+                    "children": [
+                        {
+                            "hsn_code": "88021100",
+                            "description": "OTHER AIRCRAFT (FOR EXAMPLE, HELICOPTERS, AEROPLANES); SPACECRAFT (INCLUDING SATELLITES) AND SUBORBITAL AND SPACECRAFT LAUNCH VEHICLES – HELICOPTERS: OF AN UNLADEN WEIGHT NOT EXCEEDING 2,000 KG",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880212",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Other aircraft (for example, helicopters, aeroplanes), except unmanned aircraft of heading 88.06~Of an unladen weight exceeding 2,000 kg.",
+                    "children": [
+                        {
+                            "hsn_code": "88021200",
+                            "description": "OTHER AIRCRAFT (FOR EXAMPLE, HELICOPTERS, AEROPLANES); SPACECRAFT (INCLUDING SATELLITES) AND SUBORBITAL AND SPACECRAFT LAUNCH VEHICLES – HELICOPTERS: OF AN UNLADEN WEIGHT EXCEEDING 2,000 KG",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880220",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Other aircraft (for example, helicopters, aeroplanes), except unmanned aircraft of heading 88.06~Aeroplanes and other aircraft, of an unladen weight not exceeding 2,000 kg.",
+                    "children": [
+                        {
+                            "hsn_code": "88022000",
+                            "description": "OTHER AIRCRAFT (FOR EXAMPLE, HELICOPTERS, AEROPLANES); SPACECRAFT (INCLUDING SATELLITES) AND SUBORBITAL AND SPACECRAFT LAUNCH VEHICLES AEROPLANES AND OTHER AIRCRAFT, OF AN UNLADEN WEIGHT NOT EXCEEDING 2,000 KG",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880230",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Other aircraft (for example, helicopters, aeroplanes), except unmanned aircraft of heading 88.06~Aeroplanes and other aircraft, of an unladen weight exceeding 2,000 kg. but not exceeding 15,000 kg.",
+                    "children": [
+                        {
+                            "hsn_code": "88023000",
+                            "description": "OTHER AIRCRAFT (FOR EXAMPLE, HELICOPTERS, AEROPLANES); SPACECRAFT (INCLUDING SATELLITES) AND SUBORBITAL AND SPACECRAFT LAUNCH VEHICLES AEROPLANES AND OTHER AIRCRAFT, OF AN UNLADEN WEIGHT EXCEEDING 2,000 KG BUT NOT EXCEEDING 15,000 KG",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880240",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Other aircraft (for example, helicopters, aeroplanes), except unmanned aircraft of heading 88.06~Aeroplanes and other aircraft, of an unladen weight exceeding 15,000 kg.",
+                    "children": [
+                        {
+                            "hsn_code": "88024000",
+                            "description": "OTHER AIRCRAFT (FOR EXAMPLE, HELICOPTERS, AEROPLANES); SPACECRAFT (INCLUDING SATELLITES) AND SUBORBITAL AND SPACECRAFT LAUNCH VEHICLES AEROPLANES AND OTHER AIRCRAFT, OF AN UNLADEN WEIGHT EXCEEDING 15,000 KG",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880260",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Other aircraft (for example, helicopters, aeroplanes), except unmanned aircraft of heading 88.06~Spacecraft (including satellites) and suborbital and spacecraft launch vehicles",
+                    "children": [
+                        {
+                            "hsn_code": "88026000",
+                            "description": "OTHER AIRCRAFT (FOR EXAMPLE, HELICOPTERS, AEROPLANES); SPACECRAFT (INCLUDING SATELLITES) AND SUBORBITAL AND SPACECRAFT LAUNCH VEHICLES SPACECRAFT (INCLUDING SATELLITES) AND SUBORBITAL AND SPACECRAFT LAUNCH VEHICLES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8803",
+            "description": "PARTS OF GOODS OF HEADING 8801 OR 8802",
+            "children": []
+        },
+        {
+            "hsn_code": "8804",
+            "description": "PARACHUTES (INCLUDING DIRIGIBLE PARACHUTES AND PARAGLIDERS) AND ROTOCHUTES; PARTS THEREOF AND ACCESSORIES THERETO",
+            "children": [
+                {
+                    "hsn_code": "880400",
+                    "description": "Parachutes (including dirigible parachutes and paragliders) and rotochutes; parts thereof and accessories thereto",
+                    "children": [
+                        {
+                            "hsn_code": "88040010",
+                            "description": "PARACHUTES (INCLUDING DIRIGIBLE PARACHUTES AND PARAGLIDERS) AND ROTOCHUTES; PARTS THEREOF AND ACCESSORIES THERETO – PARACHUTES (INCLUDING DIRIGIBLE PARACHUTES AND PARAGLIDERS) AND ROTOCHUTES; PARTS THEREOF AND ACCESSORIES THERETO: PARACHUTES (INCLUDING D…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "88040020",
+                            "description": "PARACHUTES (INCLUDING DIRIGIBLE PARACHUTES AND PARAGLIDERS) AND ROTOCHUTES; PARTS THEREOF AND ACCESSORIES THERETO – PARACHUTES (INCLUDING DIRIGIBLE PARACHUTES AND PARAGLIDERS) AND ROTOCHUTES; PARTS THEREOF AND ACCESSORIES THERETO: ROTOCHUTES; PARTS AND A…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8805",
+            "description": "AIRCRAFT LAUNCHING GEAR; DECK-ARRESTOR OR SIMILAR GEAR; GROUND FLYING TRAINERS; PARTS OF THE FOREGOING ARTICLES",
+            "children": [
+                {
+                    "hsn_code": "880510",
+                    "description": "Aircraft launching gear and parts thereof; deck arrestor or similar gear and parts thereof",
+                    "children": [
+                        {
+                            "hsn_code": "88051010",
+                            "description": "AIRCRAFT LAUNCHING GEAR; DECK-ARRESTOR OR SIMILAR GEAR; GROUND FLYING TRAINERS; PARTS OF THE FOREGOING ARTICLES – AIRCRAFT LAUNCHING GEAR AND PARTS THEREOF; DECK ARRESTOR OR SIMILAR GEAR AND PARTS THEREOF: AIRCRAFT LAUNCHING GEAR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "88051020",
+                            "description": "AIRCRAFT LAUNCHING GEAR; DECK-ARRESTOR OR SIMILAR GEAR; GROUND FLYING TRAINERS; PARTS OF THE FOREGOING ARTICLES – AIRCRAFT LAUNCHING GEAR AND PARTS THEREOF; DECK ARRESTOR OR SIMILAR GEAR AND PARTS THEREOF: DECK ARRESTOR OR SIMILAR GEAR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "88051030",
+                            "description": "AIRCRAFT LAUNCHING GEAR; DECK-ARRESTOR OR SIMILAR GEAR; GROUND FLYING TRAINERS; PARTS OF THE FOREGOING ARTICLES – AIRCRAFT LAUNCHING GEAR AND PARTS THEREOF; DECK ARRESTOR OR SIMILAR GEAR AND PARTS THEREOF: PART OF AIRCRAFT LAUNCHING GEAR AND DECK-ARRESTO…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880521",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Aircraft launching gear; deck-arrestor or similar gear; ground flying trainers; parts of the foregoing articles~Air combat simulators and parts thereof",
+                    "children": [
+                        {
+                            "hsn_code": "88052100",
+                            "description": "AIRCRAFT LAUNCHING GEAR; DECK-ARRESTOR OR SIMILAR GEAR; GROUND FLYING TRAINERS; PARTS OF THE FOREGOING ARTICLES – GROUND FLYING TRAINERS AND PARTS THEREOF: AIR COMBAT SIMULATORS AND PARTS THEREOF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880529",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Aircraft launching gear; deck-arrestor or similar gear; ground flying trainers; parts of the foregoing articles~Other",
+                    "children": [
+                        {
+                            "hsn_code": "88052900",
+                            "description": "AIRCRAFT LAUNCHING GEAR; DECK-ARRESTOR OR SIMILAR GEAR; GROUND FLYING TRAINERS; PARTS OF THE FOREGOING ARTICLES – GROUND FLYING TRAINERS AND PARTS THEREOF: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8806",
+            "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft",
+            "children": [
+                {
+                    "hsn_code": "880610",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~Designed for the carriage of PASSENGERS’",
+                    "children": [
+                        {
+                            "hsn_code": "88061000",
+                            "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~Designed for the carriage of passengers~Designed for the carriage of PASSENGERS’",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880621",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~With maximum take-off weight not more than 250 g",
+                    "children": [
+                        {
+                            "hsn_code": "88062100",
+                            "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~With maximum take-off weight not more than 250 g ~With maximum take-off weight not more than 250 g",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880622",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~With maximum take-off weight more than 250 g but not more than 7 kg",
+                    "children": [
+                        {
+                            "hsn_code": "88062200",
+                            "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~With maximum take-off weight more than 250 g but not more than 7 kg~With maximum take-off weight more than 250 g but not more than 7 kg",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880623",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~ With maximum take-off weight more than 7 kg but  not more than 25 kg",
+                    "children": [
+                        {
+                            "hsn_code": "88062300",
+                            "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~ With maximum take-off weight more than 7 kg but  not more than 25 kg~ With maximum take-off weight more than 7 kg but  not more than 25 kg",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880624",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~ With maximum take-off weight more than 25 kg but  not more than 150 kg",
+                    "children": [
+                        {
+                            "hsn_code": "88062400",
+                            "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~ With maximum take-off weight more than 25 kg but  not more than 150 kg~ With maximum take-off weight more than 25 kg but  not more than 150 kg",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880629",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~ Other",
+                    "children": [
+                        {
+                            "hsn_code": "88062900",
+                            "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~ Other~ Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880691",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~With maximum take-off weight not more than 250 g",
+                    "children": [
+                        {
+                            "hsn_code": "88069100",
+                            "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~With maximum take-off weight not more than 250 g~With maximum take-off weight not more than 250 g",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880692",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~With maximum take-off weight more than 250 g but  not more than 7 kg",
+                    "children": [
+                        {
+                            "hsn_code": "88069200",
+                            "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~With maximum take-off weight more than 250 g but  not more than 7 kg~With maximum take-off weight more than 250 g but  not more than 7 kg",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880693",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~With maximum take-off weight more than 7 kg but not more than 25 kg",
+                    "children": [
+                        {
+                            "hsn_code": "88069300",
+                            "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~With maximum take-off weight more than 7 kg but not more than 25 kg~With maximum take-off weight more than 7 kg but not more than 25 kg",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880694",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~With maximum take-off weight more than 25 kg but not more than 150 kg",
+                    "children": [
+                        {
+                            "hsn_code": "88069400",
+                            "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~With maximum take-off weight more than 25 kg but not more than 150 kg~With maximum take-off weight more than 25 kg but not more than 150 kg",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880699",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~Other",
+                    "children": [
+                        {
+                            "hsn_code": "88069900",
+                            "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Unmanned Aircraft~Other~Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8807",
+            "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Parts of goods of heading 8801, 8802 or   8806",
+            "children": [
+                {
+                    "hsn_code": "880710",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Parts of goods of heading 8801, 8802 or   8806~Propellers and rotors and parts thereof",
+                    "children": [
+                        {
+                            "hsn_code": "88071000",
+                            "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Parts of goods of heading 8801, 8802 or   8806~Propellers and rotors and parts thereof~Propellers and rotors and parts thereof",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880720",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Parts of goods of heading 8801, 8802 or   8806~Under-carriages and parts thereof",
+                    "children": [
+                        {
+                            "hsn_code": "88072000",
+                            "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Parts of goods of heading 8801, 8802 or   8806~Under-carriages and parts thereof~Under-carriages and parts thereof",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880730",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Parts of goods of heading 8801, 8802 or   8806~Other parts of aeroplanes, helicopters or unmanned  aircraft",
+                    "children": [
+                        {
+                            "hsn_code": "88073000",
+                            "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Parts of goods of heading 8801, 8802 or   8806~Other parts of aeroplanes, helicopters or unmanned  aircraft~Other parts of aeroplanes, helicopters or unmanned  aircraft",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "880790",
+                    "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Parts of goods of heading 8801, 8802 or   8806~Other",
+                    "children": [
+                        {
+                            "hsn_code": "88079000",
+                            "description": "AIRCRAFT, SPACECRAFT, AND PARTS THEREOF~Parts of goods of heading 8801, 8802 or   8806~Other~Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

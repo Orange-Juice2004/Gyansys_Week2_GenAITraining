@@ -1,0 +1,367 @@
+{
+    "chapter": "49",
+    "chapter_name": "Printed books, pictures, newspapers, and other products of the printingindustry, typescripts, manuscripts, and plans",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-49-printed-books-pictures-newspapers-and-other-products-of-the-printing-industry-typescripts-manuscripts-and-plans/",
+    "hsn_tree": [
+        {
+            "hsn_code": "4901",
+            "description": "PRINTED BOOKS, BROCHURES, LEAFLETS AND SIMILAR PRINTED MATTER, WHETHER OR NOT IN SINGLE SHEETS",
+            "children": [
+                {
+                    "hsn_code": "490110",
+                    "description": "In single sheets, whether or not folded",
+                    "children": [
+                        {
+                            "hsn_code": "49011010",
+                            "description": "PRINTED BOOKS, BROCHURES, LEAFLETS AND SIMILAR PRINTED MATTER, WHETHER OR NOT IN SINGLE SHEETS IN SINGLE SHEETS, WHETHER OR NOT FOLDED : PRINTED BOOKS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "49011020",
+                            "description": "PRINTED BOOKS, BROCHURES, LEAFLETS AND SIMILAR PRINTED MATTER, WHETHER OR NOT IN SINGLE SHEETS IN SINGLE SHEETS, WHETHER OR NOT FOLDED : PAMPHLETS, BOOKLETS, BROCHURES, LEAFLETS AND SIMILAR PRINTED MATTER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "490191",
+                    "description": "PRINTED BOOKS, NEWSPAPERS, PICTURES AND OTHER PRODUCTS OF THE PRINTING INDUSTRY; MANUSCRIPTS, TYPESCRIPTS AND PLANS~",
+                    "children": [
+                        {
+                            "hsn_code": "49019100",
+                            "description": "PRINTED BOOKS, BROCHURES, LEAFLETS AND SIMILAR PRINTED MATTER, WHETHER OR NOT IN SINGLE SHEETS – OTHER : DICTIONARIES AND ENCYCLOPAEDIAS, AND SERIAL INSTALMENTS THEREOF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "490199",
+                    "description": "PRINTED BOOKS, NEWSPAPERS, PICTURES AND OTHER PRODUCTS OF THE PRINTING INDUSTRY; MANUSCRIPTS, TYPESCRIPTS AND PLANS~",
+                    "children": [
+                        {
+                            "hsn_code": "49019900",
+                            "description": "PRINTED BOOKS, BROCHURES, LEAFLETS AND SIMILAR PRINTED MATTER, WHETHER OR NOT IN SINGLE SHEETS – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4902",
+            "description": "NEWSPAPERS, JOURNALS AND PERIODICALS, WHETHER OR NOT I LLUSTRATED OR CONTAINING ADVERTISING MATERIAL",
+            "children": [
+                {
+                    "hsn_code": "490210",
+                    "description": "Appearing at least four times a week",
+                    "children": [
+                        {
+                            "hsn_code": "49021010",
+                            "description": "NEWSPAPERS, JOURNALS AND PERIODICALS, WHETHER OR NOT ILLUSTRATED OR CONTAINING ADVERTISING MATERIAL APPEARING AT LEAST FOUR TIMES A WEEK : NEWSPAPERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "49021020",
+                            "description": "NEWSPAPERS, JOURNALS AND PERIODICALS, WHETHER OR NOT ILLUSTRATED OR CONTAINING ADVERTISING MATERIAL APPEARING AT LEAST FOUR TIMES A WEEK : JOURNALS AND PERIODICALS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "490290",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "49029010",
+                            "description": "NEWSPAPERS, JOURNALS AND PERIODICALS, WHETHER OR NOT ILLUSTRATED OR CONTAINING ADVERTISING MATERIAL OTHER : NEWSPAPERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "49029020",
+                            "description": "NEWSPAPERS, JOURNALS AND PERIODICALS, WHETHER OR NOT ILLUSTRATED OR CONTAINING ADVERTISING MATERIAL OTHER : JOURNALS AND PERIODICALS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4903",
+            "description": "CHILDREN’S PICTURE, DRAWING OR COLOURING BOOKS",
+            "children": [
+                {
+                    "hsn_code": "490300",
+                    "description": "Childrens picture, drawing or colouring books",
+                    "children": [
+                        {
+                            "hsn_code": "49030010",
+                            "description": "CHILDREN’S PICTURE, DRAWING OR COLOURING BOOKS CHILDREN’S PICTURE, DRAWING OR COLOURING BOOKS : PICTURE BOOKS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "49030020",
+                            "description": "CHILDREN’S PICTURE, DRAWING OR COLOURING BOOKS CHILDREN’S PICTURE, DRAWING OR COLOURING BOOKS : DRAWING OR COLOURING BOOKS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4904",
+            "description": "MUSIC, PRINTED OR IN MANUSCRIPT, WHETHER OR NOT FOUND OR ILLUSTRATED",
+            "children": [
+                {
+                    "hsn_code": "490400",
+                    "description": "PRINTED BOOKS, NEWSPAPERS, PICTURES AND OTHER PRODUCTS OF THE PRINTING INDUSTRY; MANUSCRIPTS, TYPESCRIPTS AND PLANS~Music, printed or in manuscript, whether or not bound or illustrated~Music, printed or in manuscript, whether or not bound or illustrated",
+                    "children": [
+                        {
+                            "hsn_code": "49040000",
+                            "description": "MUSIC, PRINTED OR IN MANUSCRIPT, WHETHER OR NOT BOUND OR ILLUSTRATED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4905",
+            "description": "MAPS AND HYDROGRAPHIC OR SIMILAR CHARTS OF ALL KINDS, INCLUDING ATLASES, WALL MAPS, TOPOGRAPHICAL PLANS AND GLOBES, PRINTED",
+            "children": [
+                {
+                    "hsn_code": "490520",
+                    "description": "PRINTED BOOKS, NEWSPAPERS, PICTURES AND OTHER PRODUCTS OF THE PRINTING INDUSTRY; MANUSCRIPTS, TYPESCRIPTS AND PLANS~Maps and hydrographic or similar charts of all kinds, including atlases, wall maps, topographical plans and globes, printed~In book form",
+                    "children": [
+                        {
+                            "hsn_code": "49052000",
+                            "description": "PRINTED BOOKS, NEWSPAPERS, PICTURES AND OTHER PRODUCTS OF THE PRINTING INDUSTRY; MANUSCRIPTS, TYPESCRIPTS AND PLANS~Maps and hydrographic or similar charts of all kinds, including atlases, wall maps, topographical plans and globes, printed~In book form~I…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "490590",
+                    "description": "PRINTED BOOKS, NEWSPAPERS, PICTURES AND OTHER PRODUCTS OF THE PRINTING INDUSTRY; MANUSCRIPTS, TYPESCRIPTS AND PLANS~Maps and hydrographic or similar charts of all kinds, including atlases, wall maps, topographical plans and globes, printed~Other :",
+                    "children": [
+                        {
+                            "hsn_code": "49059010",
+                            "description": "PRINTED BOOKS, NEWSPAPERS, PICTURES AND OTHER PRODUCTS OF THE PRINTING INDUSTRY; MANUSCRIPTS, TYPESCRIPTS AND PLANS~Maps and hydrographic or similar charts of all kinds, including atlases, wall maps, topographical plans and globes, printed~Other :~Geogra…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "49059020",
+                            "description": "PRINTED BOOKS, NEWSPAPERS, PICTURES AND OTHER PRODUCTS OF THE PRINTING INDUSTRY; MANUSCRIPTS, TYPESCRIPTS AND PLANS~Maps and hydrographic or similar charts of all kinds, including atlases, wall maps, topographical plans and globes, printed~Other :~Globe",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "49059090",
+                            "description": "PRINTED BOOKS, NEWSPAPERS, PICTURES AND OTHER PRODUCTS OF THE PRINTING INDUSTRY; MANUSCRIPTS, TYPESCRIPTS AND PLANS~Maps and hydrographic or similar charts of all kinds, including atlases, wall maps, topographical plans and globes, printed~Other :~Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "490599",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "49059910",
+                            "description": "MAPS AND HYDROGRAPHIC OR SIMILAR CHARTS OF ALL KINDS, INCLUDING ATLASES, WALL MAPS, TOPOGRAPHICAL PLANS AND GLOBES, PRINTED – OTHER : – OTHER: GEOGRAPHICAL, HYDROLOGICAL, ASTRONOMICAL MAPS OR CHARTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "49059990",
+                            "description": "MAPS AND HYDROGRAPHIC OR SIMILAR CHARTS OF ALL KINDS, INCLUDING ATLASES, WALL MAPS, TOPOGRAPHICAL PLANS AND GLOBES, PRINTED – OTHER : – OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4906",
+            "description": "PLANS AND DRAWINGS FOR ARCHITECTURAL, ENGINEERING, INDUSTRIAL, COMMERCIAL, TOPOGRAPHICAL OR SIMILAR PURPOSES, BEING ORIGINALS DRAWN BY HAND; HAND-WRITTEN TEXTS; PHOTOGRAPHIC REPRODUCTIONS ON SENSITISED PAPER AND CARBON COPIES OF THE FOREGOING",
+            "children": [
+                {
+                    "hsn_code": "490600",
+                    "description": "PRINTED BOOKS, NEWSPAPERS, PICTURES AND OTHER PRODUCTS OF THE PRINTING INDUSTRY; MANUSCRIPTS, TYPESCRIPTS AND PLANS~Plans and drawings for architectural, engineering, industrial, commercial, topographical or similar purposes, being originals drawn by han…",
+                    "children": [
+                        {
+                            "hsn_code": "49060000",
+                            "description": "PLANS AND DRAWINGS FORARCHITECTURAL,ENGINEERING,INDUSTRIAL, COMMERCIAL,TOPOGRAPHICAL OR SIMILARPURPOSES,BEING ORIGINALS RAWN BY HAND; HANDWRITTENTEXTS; PHOTOGRAPHIC REPRODUCTIONS NSENSITISED PAPER AND CARBON COPIES OF THE FOREGOING",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4907",
+            "description": "UNUSED POSTAGE, REVENUE OR SIMILAR STAMPS OF CURRENT OR NEW ISSUE IN THE COUNTRY IN WHICH THEY HAVE, OR WILL HAVE, A RECOGNIZED FACE VALUE; STAMP-IMPRESSED PAPER; BANK NOTES; CHEQUE FORMS; STOCK, SHARE OR BOND CERTIFICATES AND SIMILAR DOCUMENTS OF TITLE",
+            "children": [
+                {
+                    "hsn_code": "490700",
+                    "description": "Unused postage, revenue or similar stamps of current or new issue in the country in which they have, or will have, a recognized face value; stamp-impressed paper; bank notes; cheque forms; stock, share or bond certificates and similar documents of title",
+                    "children": [
+                        {
+                            "hsn_code": "49070010",
+                            "description": "UNUSED POSTAGE, REVENUE OR SIMILAR STAMPS OF CURRENT OR NEW ISSUE IN THE COUNTRY IN WHICH THEY HAVE, OR WILL HAVE, A RECOGNIZED FACE VALUE; STAMP-IMPRESSED PAPER; BANK NOTES; CHEQUE FORMS; STOCK, SHARE OR BOND CERTIFICATES AND SIMILAR DOCUMENTS OF TITLE …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "49070020",
+                            "description": "UNUSED POSTAGE, REVENUE OR SIMILAR STAMPS OF CURRENT OR NEW ISSUE IN THE COUNTRY IN WHICH THEY HAVE, OR WILL HAVE, A RECOGNIZED FACE VALUE; STAMP-IMPRESSED PAPER; BANK NOTES; CHEQUE FORMS; STOCK, SHARE OR BOND CERTIFICATES AND SIMILAR DOCUMENTS OF TITLE …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "49070030",
+                            "description": "UNUSED POSTAGE, REVENUE OR SIMILAR STAMPS OF CURRENT OR NEW ISSUE IN THE COUNTRY IN WHICH THEY HAVE, OR WILL HAVE, A RECOGNIZED FACE VALUE; STAMP-IMPRESSED PAPER; BANK NOTES; CHEQUE FORMS; STOCK, SHARE OR BOND CERTIFICATES AND SIMILAR DOCUMENTS OF TITLE …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "49070090",
+                            "description": "UNUSED POSTAGE, REVENUE OR SIMILAR STAMPS OF CURRENT OR NEW ISSUE IN THE COUNTRY IN WHICH THEY HAVE, OR WILL HAVE, A RECOGNIZED FACE VALUE; STAMP-IMPRESSED PAPER; BANK NOTES; CHEQUE FORMS; STOCK, SHARE OR BOND CERTIFICATES AND SIMILAR DOCUMENTS OF TITLE …",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4908",
+            "description": "TRANSFERS (DECALCOMANIAS)",
+            "children": [
+                {
+                    "hsn_code": "490810",
+                    "description": "PRINTED BOOKS, NEWSPAPERS, PICTURES AND OTHER PRODUCTS OF THE PRINTING INDUSTRY; MANUSCRIPTS, TYPESCRIPTS AND PLANS~Transfers (decalcomanias)~Transfers (decalcomanias), vitrifiable",
+                    "children": [
+                        {
+                            "hsn_code": "49081000",
+                            "description": "TRANSFERS (DECALCOMANIAS) TRANSFERS (DECALCOMANIAS), VITRIFIABLE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "490890",
+                    "description": "PRINTED BOOKS, NEWSPAPERS, PICTURES AND OTHER PRODUCTS OF THE PRINTING INDUSTRY; MANUSCRIPTS, TYPESCRIPTS AND PLANS~Transfers (decalcomanias)~Other",
+                    "children": [
+                        {
+                            "hsn_code": "49089000",
+                            "description": "TRANSFERS (DECALCOMANIAS) OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4909",
+            "description": "PRINTED OR ILLUSTRATED POSTCARDS; PRINTED CARDS BEARING PERSONAL GREETINGS, MESSAGES OR ANNOUNCEMENTS, WHETHER OR NOT ILLUSTRATED, WITH OR WITHOUT ENVELOPES OR TRIMMINGS",
+            "children": [
+                {
+                    "hsn_code": "490900",
+                    "description": "Printed or illustrated postcards; printed cards bearing personal greetings, messages or announcements, whether or not illustrated, with or without envelopes or trimmings",
+                    "children": [
+                        {
+                            "hsn_code": "49090010",
+                            "description": "PRINTED OR ILLUSTRATED POSTCARDS; PRINTED CARDS BEARING PERSONAL GREETINGS, MESSAGES OR ANNOUNCEMENTS, WHETHER OR NOT ILLUSTRATED, WITH OR WITHOUT ENVELOPES OR TRIMMINGS PRINTED OR ILLUSTRATED POSTCARDS; PRINTED CARDS BEARING PERSONAL GREETINGS, MESSAGES…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "49090090",
+                            "description": "PRINTED OR ILLUSTRATED POSTCARDS; PRINTED CARDS BEARING PERSONAL GREETINGS, MESSAGES OR ANNOUNCEMENTS, WHETHER OR NOT ILLUSTRATED, WITH OR WITHOUT ENVELOPES OR TRIMMINGS PRINTED OR ILLUSTRATED POSTCARDS; PRINTED CARDS BEARING PERSONAL GREETINGS, MESSAGES…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4910",
+            "description": "CALENDARS OF ANY KIND, PRINTED, INCLUDING CALENDAR BLOCKS",
+            "children": [
+                {
+                    "hsn_code": "491000",
+                    "description": "Calendars of any kind, printed, including calendar blocks",
+                    "children": [
+                        {
+                            "hsn_code": "49100010",
+                            "description": "CALENDARS OF ANY KIND, PRINTED, INCLUDING CALENDAR BLOCKS – CALENDARS OF ANY KIND, PRINTED, INCLUDING CALENDAR BLOCKS : ADVERTISING CALENDAR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "49100090",
+                            "description": "CALENDARS OF ANY KIND, PRINTED, INCLUDING CALENDAR BLOCKS – CALENDARS OF ANY KIND, PRINTED, INCLUDING CALENDAR BLOCKS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4911",
+            "description": "OTHER PRINTED MATTER, INCLUDING PRINTED PICTURES AND PHOTOGRAPHS",
+            "children": [
+                {
+                    "hsn_code": "491110",
+                    "description": "Trade advertising material, commercial catalogues and the like",
+                    "children": [
+                        {
+                            "hsn_code": "49111010",
+                            "description": "OTHER PRINTED MATTER, INCLUDING PRINTED PICTURES AND PHOTOGRAPHS TRADE ADVERTISING MATERIAL, COMMERCIAL CATALOGUES AND THE LIKE : POSTERS, PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "49111020",
+                            "description": "OTHER PRINTED MATTER, INCLUDING PRINTED PICTURES AND PHOTOGRAPHS TRADE ADVERTISING MATERIAL, COMMERCIAL CATALOGUES AND THE LIKE : COMMERCIAL CATALOGUES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "49111030",
+                            "description": "OTHER PRINTED MATTER, INCLUDING PRINTED PICTURES AND PHOTOGRAPHS TRADE ADVERTISING MATERIAL, COMMERCIAL CATALOGUES AND THE LIKE : PRINTED INLAY CARDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "49111090",
+                            "description": "OTHER PRINTED MATTER, INCLUDING PRINTED PICTURES AND PHOTOGRAPHS TRADE ADVERTISING MATERIAL, COMMERCIAL CATALOGUES AND THE LIKE : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "491191",
+                    "description": "PRINTED BOOKS, NEWSPAPERS, PICTURES AND OTHER PRODUCTS OF THE PRINTING INDUSTRY; MANUSCRIPTS, TYPESCRIPTS AND PLANS~Other printed matter, including printed",
+                    "children": [
+                        {
+                            "hsn_code": "49119100",
+                            "description": "OTHER PRINTED MATTER, INCLUDING PRINTED PICTURES AND PHOTOGRAPHS – OTHER : PICTURES, DESIGNS AND PHOTOGRAPHS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "491199",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "49119910",
+                            "description": "OTHER PRINTED MATTER, INCLUDING PRINTED PICTURES AND PHOTOGRAPHS – OTHER : OTHER : HARD COPY (PRINTED) OF COMPUTER SOFTWARE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "49119920",
+                            "description": "OTHER PRINTED MATTER, INCLUDING PRINTED PICTURES AND PHOTOGRAPHS – OTHER : OTHER : PLAN AND DRAWINGS FOR ARCHITECTURAL ENGINEERING, INDUSTRIAL, COMMERCIAL, TOPOGRAPHICAL OR SIMILAR PURPOSES REPRODUCED WITH THE AID OF COMPUTER OR ANY OTHER DEVICES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "49119990",
+                            "description": "OTHER PRINTED MATTER, INCLUDING PRINTED PICTURES AND PHOTOGRAPHS – OTHER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

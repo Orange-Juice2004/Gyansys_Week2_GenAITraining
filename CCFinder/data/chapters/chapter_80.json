@@ -1,0 +1,155 @@
+{
+    "chapter": "80",
+    "chapter_name": "Tin Products and Articles",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-80-tin-products-and-articles/",
+    "hsn_tree": [
+        {
+            "hsn_code": "8001",
+            "description": "UNWROUGHT TIN",
+            "children": [
+                {
+                    "hsn_code": "800110",
+                    "description": "Tin, not alloyed",
+                    "children": [
+                        {
+                            "hsn_code": "80011010",
+                            "description": "UNWROUGHT TIN – TIN, NOT ALLOYED : BLOCKS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "80011090",
+                            "description": "UNWROUGHT TIN – TIN, NOT ALLOYED : INGOTS, PIGS, SLABS AND OTHER PRIMARY FORMS OF TIN",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8002",
+            "description": "TIN WASTE AND SCRAP",
+            "children": [
+                {
+                    "hsn_code": "800200",
+                    "description": "Tin waste and scrap",
+                    "children": [
+                        {
+                            "hsn_code": "80020010",
+                            "description": "TIN WASTE AND SCRAP – TIN WASTE AND SCRAP : TIN SCRAP, NAMELY THE FOLLOWING : BLOCK TIN COVERED BY ISRI CODE WORD `RANCH; HIGH TIN BASE BABBIT COVERED BY ISRI CODE WORD `RAVES; PEWTER COVERED BY ISRI CODE WORD `RANKS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "80020090",
+                            "description": "TIN WASTE AND SCRAP – TIN WASTE AND SCRAP : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8003",
+            "description": "TIN BARS, RODS, PROFILES AND WIRE",
+            "children": [
+                {
+                    "hsn_code": "800300",
+                    "description": "Tin bars, rods, profiles and wire",
+                    "children": [
+                        {
+                            "hsn_code": "80030010",
+                            "description": "TIN BARS, RODS, PROFILES AND WIRE – TIN BARS, RODS, PROFILES AND WIRE : HOLLOW BARS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "80030020",
+                            "description": "TIN BARS, RODS, PROFILES AND WIRE – TIN BARS, RODS, PROFILES AND WIRE : BARS, OTHER THAN HOLLOW BARS; RODS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "80030030",
+                            "description": "TIN BARS, RODS, PROFILES AND WIRE – TIN BARS, RODS, PROFILES AND WIRE : PROFILES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "80030040",
+                            "description": "TIN BARS, RODS, PROFILES AND WIRE – TIN BARS, RODS, PROFILES AND WIRE : WIRE",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8004",
+            "description": "OMITTED",
+            "children": []
+        },
+        {
+            "hsn_code": "8005",
+            "description": "OMITTED",
+            "children": []
+        },
+        {
+            "hsn_code": "8006",
+            "description": "OMITTED",
+            "children": []
+        },
+        {
+            "hsn_code": "8007",
+            "description": "OTHER ARTICLES OF TIN",
+            "children": [
+                {
+                    "hsn_code": "800700",
+                    "description": "Other articles of tin",
+                    "children": [
+                        {
+                            "hsn_code": "80070010",
+                            "description": "OTHER ARTICLES OF TIN – OTHER ARTICLES OF TIN : BLANKS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "80070090",
+                            "description": "OTHER ARTICLES OF TIN – OTHER ARTICLES OF TIN : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8011",
+            "description": "Coconuts",
+            "children": []
+        },
+        {
+            "hsn_code": "8012",
+            "description": "Brazil nuts",
+            "children": []
+        },
+        {
+            "hsn_code": "8013",
+            "description": "Cashew nuts",
+            "children": []
+        },
+        {
+            "hsn_code": "8021",
+            "description": "Almonds",
+            "children": []
+        },
+        {
+            "hsn_code": "8022",
+            "description": "Hazelnuts or fiberts (Corylus spp.)",
+            "children": []
+        },
+        {
+            "hsn_code": "8023",
+            "description": "Walnuts",
+            "children": []
+        },
+        {
+            "hsn_code": "8071",
+            "description": "Melons (including watermelons)",
+            "children": []
+        }
+    ]
+}

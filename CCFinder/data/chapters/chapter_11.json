@@ -1,0 +1,433 @@
+{
+    "chapter": "11",
+    "chapter_name": "Milling Products, Malt, Wheat Gluten, Starches, and Inulin",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-11-milling-products-malt-wheat-gluten-starches-and-inulin/",
+    "hsn_tree": [
+        {
+            "hsn_code": "1101",
+            "description": "WHEAT OR MESLIN FLOUR",
+            "children": [
+                {
+                    "hsn_code": "110100",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~Wheat or Meslin Flour~Wheat or Meslin Flour",
+                    "children": [
+                        {
+                            "hsn_code": "11010000",
+                            "description": "WHEAT OR MESLIN FLOUR",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1102",
+            "description": "CEREAL FLOURS OTHER THAN THAT OF WHEAT OR MESLIN",
+            "children": [
+                {
+                    "hsn_code": "110220",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~Cereal flours other than that of wheat or meslin~Maize (corn) flour",
+                    "children": [
+                        {
+                            "hsn_code": "11022000",
+                            "description": "CEREAL FLOURS OTHER THAN THAT OF WHEAT OR MESLIN MAIZE (CORN) FLOUR",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "110290",
+                    "description": "other",
+                    "children": [
+                        {
+                            "hsn_code": "11029000",
+                            "description": "CEREAL FLOURS OTHER THAN THAT OF WHEAT OR MESLIN OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "11029010",
+                            "description": "Rye Flour and Rice Flour",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "11029021",
+                            "description": "Brown rice flour",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "11029022",
+                            "description": "white rice flour",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "11029029",
+                            "description": "other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "11029090",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1103",
+            "description": "CEREAL GROATS, MEAL AND PELLETS",
+            "children": [
+                {
+                    "hsn_code": "110311",
+                    "description": "Of wheat",
+                    "children": [
+                        {
+                            "hsn_code": "11031110",
+                            "description": "CEREAL GROATS, MEAL AND PELLETS GROATS AND MEAL : OF WHEAT : GROAT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "11031120",
+                            "description": "CEREAL GROATS, MEAL AND PELLETS GROATS AND MEAL : OF WHEAT : MEAL",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "110313",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~Cereal groats, meal and pellets~Of maize (corn)",
+                    "children": [
+                        {
+                            "hsn_code": "11031300",
+                            "description": "CEREAL GROATS, MEAL AND PELLETS GROATS AND MEAL : OF MAIZE (CORN)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "110319",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~Cereal groats, meal and pellets~Of other cereals",
+                    "children": [
+                        {
+                            "hsn_code": "11031900",
+                            "description": "CEREAL GROATS, MEAL AND PELLETS GROATS AND MEAL : OF OTHER CEREALS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "110320",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~Cereal groats, meal and pellets~Pellets",
+                    "children": [
+                        {
+                            "hsn_code": "11032000",
+                            "description": "CEREAL GROATS, MEAL AND PELLETS PELLETS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1104",
+            "description": "CEREAL GRAINS OTHERWISE WORKED (FOR EXAMPLE, HULLED, ROLLED, FLAKED, PEARLED, SLICED, OR KIBBLED), EXCEPT RICE OF HEADING 1006; GERM OF CEREALS, WHOLE, ROLLED, FLAKED OR GROUND",
+            "children": [
+                {
+                    "hsn_code": "110412",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~Cereal grains otherwise worked (for example, hulled, rolled, flaked, pearled, sliced, or kibbled), except rice of heading 1006; germ of cereals, whole, rolled, flaked or ground~Of oats",
+                    "children": [
+                        {
+                            "hsn_code": "11041200",
+                            "description": "CEREAL GRAINS OTHERWISE WORKED (FOR EXAMPLE, HULLED, ROLLED, FLAKED, PEARLED, SLICED, OR KIBBLED), EXCEPT RICE OF HEADING 1006; GERM OF CEREALS, WHOLE, ROLLED, FLAKED OR GROUND ROLLED OR FLAKED GRAINS : OF OATS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "110419",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~Cereal grains otherwise worked (for example, hulled, rolled, flaked, pearled, sliced, or kibbled), except rice of heading 1006; germ of cereals, whole, rolled, flaked or ground~Of oth…",
+                    "children": [
+                        {
+                            "hsn_code": "11041900",
+                            "description": "CEREAL GRAINS OTHERWISE WORKED (FOR EXAMPLE, HULLED, ROLLED, FLAKED, PEARLED, SLICED, OR KIBBLED), EXCEPT RICE OF HEADING 1006; GERM OF CEREALS, WHOLE, ROLLED, FLAKED OR GROUND ROLLED OR FLAKED GRAINS : OF OTHER CEREALS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "110422",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~Cereal grains otherwise worked (for example, hulled, rolled, flaked, pearled, sliced, or kibbled), except rice of heading 1006; germ of cereals, whole, rolled, flaked or ground~Of oats",
+                    "children": [
+                        {
+                            "hsn_code": "11042200",
+                            "description": "CEREAL GRAINS OTHERWISE WORKED (FOR EXAMPLE, HULLED, ROLLED, FLAKED, PEARLED, SLICED, OR KIBBLED), EXCEPT RICE OF HEADING 1006; GERM OF CEREALS, WHOLE, ROLLED, FLAKED OR GROUND OTHER WORKED GRAINS (FOR EXAMPLE, HULLED, PEARLED, SLICED OR KIBBLED) : OF OATS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "110423",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~Cereal grains otherwise worked (for example, hulled, rolled, flaked, pearled, sliced, or kibbled), except rice of heading 1006; germ of cereals, whole, rolled, flaked or ground~Of mai…",
+                    "children": [
+                        {
+                            "hsn_code": "11042300",
+                            "description": "CEREAL GRAINS OTHERWISE WORKED (FOR EXAMPLE, HULLED, ROLLED, FLAKED, PEARLED, SLICED, OR KIBBLED), EXCEPT RICE OF HEADING 1006; GERM OF CEREALS, WHOLE, ROLLED, FLAKED OR GROUND OTHER WORKED GRAINS (FOR EXAMPLE, HULLED, PEARLED, SLICED OR KIBBLED) : OF MA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "110429",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~Cereal grains otherwise worked (for example, hulled, rolled, flaked, pearled, sliced, or kibbled), except rice of heading 1006; germ of cereals, whole, rolled, flaked or ground~Of oth…",
+                    "children": [
+                        {
+                            "hsn_code": "11042900",
+                            "description": "CEREAL GRAINS OTHERWISE WORKED (FOR EXAMPLE, HULLED, ROLLED, FLAKED, PEARLED, SLICED, OR KIBBLED), EXCEPT RICE OF HEADING 1006; GERM OF CEREALS, WHOLE, ROLLED, FLAKED OR GROUND OTHER WORKED GRAINS (FOR EXAMPLE, HULLED, PEARLED, SLICED OR KIBBLED) : OF OT…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "110430",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~Cereal grains otherwise worked (for example, hulled, rolled, flaked, pearled, sliced, or kibbled), except rice of heading 1006; germ of cereals, whole, rolled, flaked or ground~Germ o…",
+                    "children": [
+                        {
+                            "hsn_code": "11043000",
+                            "description": "CEREAL GRAINS OTHERWISE WORKED (FOR EXAMPLE, HULLED, ROLLED, FLAKED, PEARLED, SLICED, OR KIBBLED), EXCEPT RICE OF HEADING 1006; GERM OF CEREALS, WHOLE, ROLLED, FLAKED OR GROUND GERM OF CEREALS, WHOLE, ROLLED, FLAKED OR GROUND",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1105",
+            "description": "FLOUR, MEAL, POWDER, FLAKES, GRANULES AND PELLETS OF POTATOES",
+            "children": [
+                {
+                    "hsn_code": "110510",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~Flour, meal, powder, flakes, granules and pellets of potatoes~Flour, meal and powder",
+                    "children": [
+                        {
+                            "hsn_code": "11051000",
+                            "description": "FLOUR, MEAL, POWDER, FLAKES, GRANULES AND PELLETS OF POTATOES FLOUR, MEAL AND POWDER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "110520",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~Flour, meal, powder, flakes, granules and pellets of potatoes~Flakes, granules and pellets",
+                    "children": [
+                        {
+                            "hsn_code": "11052000",
+                            "description": "FLOUR, MEAL, POWDER, FLAKES, GRANULES AND PELLETS OF POTATOES FLAKES, GRANULES AND PELLETS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1106",
+            "description": "FLOUR, MEAL AND POWDER OF THE DRIED LEGUMINOUS VEGETABLES OF HEADING 0713, OF SAGO OR OF ROOTS OR TUBERS OF HEADING 0714 OR OF THE PRODUCTS OF CHAPTER 8",
+            "children": [
+                {
+                    "hsn_code": "110610",
+                    "description": "Of the dried leguminous vegetables of heading 0713",
+                    "children": [
+                        {
+                            "hsn_code": "11061000",
+                            "description": "FLOUR, MEAL AND POWDER OF THE DRIED LEGUMINOUS VEGETABLES OF HEADING 0713, OF SAGO OR OF ROOTS OR TUBERS OF HEADING 0714 OR OF THE PRODUCTS OF CHAPTER 8 OF THE DRIED LEGUMINOUS VEGETABLES OF HEADING 0713",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "11061010",
+                            "description": "Guar Meal",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "11061090",
+                            "description": "Others",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "110620",
+                    "description": "Of sago or of roots or tubers of heading 0714",
+                    "children": [
+                        {
+                            "hsn_code": "11062010",
+                            "description": "FLOUR, MEAL AND POWDER OF THE DRIED LEGUMINOUS VEGETABLES OF HEADING 0713, OF SAGO OR OF ROOTS OR TUBERS OF HEADING 0714 OR OF THE PRODUCTS OF CHAPTER 8 OF SAGO OR OF ROOTS OR TUBERS OF HEADING 0714 : OF SAGO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "11062020",
+                            "description": "FLOUR, MEAL AND POWDER OF THE DRIED LEGUMINOUS VEGETABLES OF HEADING 0713, OF SAGO OR OF ROOTS OR TUBERS OF HEADING 0714 OR OF THE PRODUCTS OF CHAPTER 8 OF SAGO OR OF ROOTS OR TUBERS OF HEADING 0714 : OF MANIOC (CASSAVA)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "11062090",
+                            "description": "FLOUR, MEAL AND POWDER OF THE DRIED LEGUMINOUS VEGETABLES OF HEADING 0713, OF SAGO OR OF ROOTS OR TUBERS OF HEADING 0714 OR OF THE PRODUCTS OF CHAPTER 8 OF SAGO OR OF ROOTS OR TUBERS OF HEADING 0714 : OF OTHER ROOTS AND TUBERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "110630",
+                    "description": "Of the products of Chapter 8",
+                    "children": [
+                        {
+                            "hsn_code": "11063010",
+                            "description": "FLOUR, MEAL AND POWDER OF THE DRIED LEGUMINOUS VEGETABLES OF HEADING 0713, OF SAGO OR OF ROOTS OR TUBERS OF HEADING 0714 OR OF THE PRODUCTS OF CHAPTER 8 OF THE PRODUCTS OF CHAPTER 8 : OF TAMARIND",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "11063020",
+                            "description": "FLOUR, MEAL AND POWDER OF THE DRIED LEGUMINOUS VEGETABLES OF HEADING 0713, OF SAGO OR OF ROOTS OR TUBERS OF HEADING 0714 OR OF THE PRODUCTS OF CHAPTER 8 OF THE PRODUCTS OF CHAPTER 8 : OF SINGODA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "11063030",
+                            "description": "FLOUR, MEAL AND POWDER OF THE DRIED LEGUMINOUS VEGETABLES OF HEADING 0713, OF SAGO OR OF ROOTS OR TUBERS OF HEADING 0714 OR OF THE PRODUCTS OF CHAPTER 8 OF THE PRODUCTS OF CHAPTER 8 : MANGO FLOUR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "11063090",
+                            "description": "FLOUR, MEAL AND POWDER OF THE DRIED LEGUMINOUS VEGETABLES OF HEADING 0713, OF SAGO OR OF ROOTS OR TUBERS OF HEADING 0714 OR OF THE PRODUCTS OF CHAPTER 8 OF THE PRODUCTS OF CHAPTER 8 : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1107",
+            "description": "MALT, WHETHER OR NOT ROASTED",
+            "children": [
+                {
+                    "hsn_code": "110710",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~",
+                    "children": [
+                        {
+                            "hsn_code": "11071000",
+                            "description": "MALT, WHETHER OR NOT ROASTED NOT ROASTED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "110720",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~",
+                    "children": [
+                        {
+                            "hsn_code": "11072000",
+                            "description": "MALT, WHETHER OR NOT ROASTED ROASTED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1108",
+            "description": "STARCHES; INULIN",
+            "children": [
+                {
+                    "hsn_code": "110811",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~Starches; inulin~Wheat starch",
+                    "children": [
+                        {
+                            "hsn_code": "11081100",
+                            "description": "STARCHES; INULIN STARCHES : WHEAT STARCH",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "110812",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~Starches; inulin~Maize (corn) starch",
+                    "children": [
+                        {
+                            "hsn_code": "11081200",
+                            "description": "STARCHES; INULIN STARCHES : MAIZE (CORN) STARCH",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "110813",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~Starches; inulin~Potato starch",
+                    "children": [
+                        {
+                            "hsn_code": "11081300",
+                            "description": "STARCHES; INULIN STARCHES : POTATO STARCH",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "110814",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~Starches; inulin~Manioc (cassava) starch",
+                    "children": [
+                        {
+                            "hsn_code": "11081400",
+                            "description": "STARCHES; INULIN STARCHES : MANIOC (CASSAVA) STARCH",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "110819",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "11081910",
+                            "description": "STARCHES; INULIN STARCHES : OTHER : SAGO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "11081990",
+                            "description": "STARCHES; INULIN STARCHES : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "110820",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~Starches; inulin~Inulin",
+                    "children": [
+                        {
+                            "hsn_code": "11082000",
+                            "description": "STARCHES; INULIN INSULIN",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1109",
+            "description": "WHEAT GLUTEN, WHETHER OR NOT DRIED",
+            "children": [
+                {
+                    "hsn_code": "110900",
+                    "description": "PRODUCTS OF THE MILLING INDUSTRY; MALT; STARCHES; INULIN; WHEAT GLUTEN~Wheat gluten, whether or not dried~Wheat gluten, whether or not dried",
+                    "children": [
+                        {
+                            "hsn_code": "11090000",
+                            "description": "WHEAT GLUTEN, WHETHER OR NOT DRIED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1111",
+            "description": "AKASH test",
+            "children": []
+        }
+    ]
+}

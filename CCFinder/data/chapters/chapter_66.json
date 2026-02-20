@@ -1,0 +1,96 @@
+{
+    "chapter": "66",
+    "chapter_name": "Umbrellas, Sun Umbrellas, Walking Sticks, Seat Sticks, Riding Crops, and Parts Thereof, Including Whips",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-66-umbrellas-sun-umbrellas-walking-sticks-seat-sticks-riding-crops-and-parts-thereof-including-whips/",
+    "hsn_tree": [
+        {
+            "hsn_code": "6601",
+            "description": "UMBRELLAS AND SUN UMBRELLAS (INCLUDING WALKING-STICK UMBRELLAS, GARDEN UMBRELLAS AND SIMILAR UMBRELLAS)",
+            "children": [
+                {
+                    "hsn_code": "660110",
+                    "description": "UMBRELLAS, SUN UMBRELLAS, WALKING-STICKS, SEAT-STICKS, WHIPS, RIDING-CROPS AND PARTS THEREOF~Umbrellas and sun umbrellas (including   walking-stick   umbrellas, garden umbrellas and similar umbrellas)~Garden or similar umbrellas",
+                    "children": [
+                        {
+                            "hsn_code": "66011000",
+                            "description": "UMBRELLAS AND SUN UMBRELLAS (INCLUDING WALKINGSTICK UMBRELLAS, GARDEN UMBRELLAS AND SIMILAR UMBRELLAS) – GARDEN OR SIMILAR UMBRELLAS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "660191",
+                    "description": "UMBRELLAS, SUN UMBRELLAS, WALKING-STICKS, SEAT-STICKS, WHIPS, RIDING-CROPS AND PARTS THEREOF~Umbrellas and sun umbrellas (including   walking-stick   umbrellas, garden umbrellas and similar umbrellas)~Having a telescopic shaft",
+                    "children": [
+                        {
+                            "hsn_code": "66019100",
+                            "description": "UMBRELLAS AND SUN UMBRELLAS (INCLUDING WALKINGSTICK UMBRELLAS, GARDEN UMBRELLAS AND SIMILAR UMBRELLAS)- OTHER: HAVING A TELESCOPIC SHAFT",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "660199",
+                    "description": "UMBRELLAS, SUN UMBRELLAS, WALKING-STICKS, SEAT-STICKS, WHIPS, RIDING-CROPS AND PARTS THEREOF~Umbrellas and sun umbrellas (including   walking-stick   umbrellas, garden umbrellas and similar umbrellas)~Other",
+                    "children": [
+                        {
+                            "hsn_code": "66019900",
+                            "description": "UMBRELLAS AND SUN UMBRELLAS (INCLUDING WALKINGSTICK UMBRELLAS, GARDEN UMBRELLAS AND SIMILAR UMBRELLAS)- OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6602",
+            "description": "WALKING-STICKS, SEAT-STICKS, WHIPS, RIDING CROPS AND THE LIKE",
+            "children": [
+                {
+                    "hsn_code": "660200",
+                    "description": "UMBRELLAS, SUN UMBRELLAS, WALKING-STICKS, SEAT-STICKS, WHIPS, RIDING-CROPS AND PARTS THEREOF~Walking-sticks, seat-sticks, whips, riding crops and the like~Walking-sticks, seat-sticks, whips, riding crops and the like",
+                    "children": [
+                        {
+                            "hsn_code": "66020000",
+                            "description": "WALKING-STICKS, SEAT-STICKS, WHIPS, RIDING CROPS AND THE LIKE",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6603",
+            "description": "PARTS, TRIMMINGS AND ACCESSORIES OF ARTICLES OF HEADING 6601 TO 6602",
+            "children": [
+                {
+                    "hsn_code": "660320",
+                    "description": "UMBRELLAS, SUN UMBRELLAS, WALKING-STICKS, SEAT-STICKS, WHIPS, RIDING-CROPS AND PARTS THEREOF~Parts, trimmings and accessories of articles of heading 6601 to 6602~Umbrella frames, including frames mounted on shafts (sticks)",
+                    "children": [
+                        {
+                            "hsn_code": "66032000",
+                            "description": "PARTS, TRIMMINGS AND ACCESSORIES OF ARTICLES OF HEADING 6601 TO 6602 – UMBRELLA FRAMES, INCLUDING FRAMES MOUNTED ON SHAFTS (STICKS)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "660390",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "66039010",
+                            "description": "PARTS, TRIMMINGS AND ACCESSORIES OF ARTICLES OF HEADING 6601 TO 6602- OTHER:UMBRELLA RIBS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "66039090",
+                            "description": "PARTS, TRIMMINGS AND ACCESSORIES OF ARTICLES OF HEADING 6601 TO 6602- OTHER:OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

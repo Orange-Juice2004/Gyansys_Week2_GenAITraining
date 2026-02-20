@@ -1,0 +1,3216 @@
+{
+    "chapter": "28",
+    "chapter_name": "Inorganic Chemicals, Organic Compounds of Precious Metals, Rare-Earth Metals, Radioactive Elements, or Isotopes",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-28-inorganic-chemicals-organic-compounds-of-precious-metals-rare-earth-metals-radioactive-elements-or-isotopes/",
+    "hsn_tree": [
+        {
+            "hsn_code": "2801",
+            "description": "FLUORINE, CHLORINE, BROMINE AND IODINE",
+            "children": [
+                {
+                    "hsn_code": "280110",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Fluorine, chlorine, bromine and iodine~Chlorine",
+                    "children": [
+                        {
+                            "hsn_code": "28011000",
+                            "description": "FLUORINE, CHLORINE, BROMINE AND IODINE – CHLORINE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "280120",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Fluorine, chlorine, bromine and iodine~Iodine",
+                    "children": [
+                        {
+                            "hsn_code": "28012000",
+                            "description": "FLUORINE, CHLORINE, BROMINE AND IODINE – IODINE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "280130",
+                    "description": "Fluorine; bromine",
+                    "children": [
+                        {
+                            "hsn_code": "28013010",
+                            "description": "FLUORINE, CHLORINE, BROMINE AND IODINE – FLUORINE; BROMINE : FLUORINE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28013020",
+                            "description": "FLUORINE, CHLORINE, BROMINE AND IODINE – FLUORINE; BROMINE : BROMINE",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2802",
+            "description": "SULPHUR, SUBLIMED OR PRECIPITATED; COLLOIDAL SULPHUR",
+            "children": [
+                {
+                    "hsn_code": "280200",
+                    "description": "Sulphur, sublimed or precipitated; colloidal sulphur",
+                    "children": [
+                        {
+                            "hsn_code": "28020010",
+                            "description": "SULPHUR, SUBLIMED OR PRECIPITATED; COLLOIDAL SULPHUR – SULPHUR, SUBLIMED OR PRECIPITATED; COLLOIDAL SULPHUR : SUBLIMED SULPHUR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28020020",
+                            "description": "SULPHUR, SUBLIMED OR PRECIPITATED; COLLOIDAL SULPHUR – SULPHUR, SUBLIMED OR PRECIPITATED; COLLOIDAL SULPHUR : PRECIPITATED SULPHUR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28020030",
+                            "description": "SULPHUR, SUBLIMED OR PRECIPITATED; COLLOIDAL SULPHUR – SULPHUR, SUBLIMED OR PRECIPITATED; COLLOIDAL SULPHUR : COLLOIDAL SULPHUR",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2803",
+            "description": "CARBON (CARBON BLACKS AND OTHER FORMS OF CARBON NOT ELSEWHERE SPECIFIED OR INCLUDED)",
+            "children": [
+                {
+                    "hsn_code": "280300",
+                    "description": "Carbon (carbon blacks and other forms of carbon not elsewhere specified or included)",
+                    "children": [
+                        {
+                            "hsn_code": "28030010",
+                            "description": "CARBON (CARBON BLACKS AND OTHER FORMS OF CARBON NOT ELSEWHERE SPECIFIED OR INCLUDED) – CARBON (CARBON BLACKS AND OTHER FORMS OF CARBON NOT ELSEWHERE SPECIFIED OR INCLUDED) : CARBON BLACKS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28030020",
+                            "description": "CARBON (CARBON BLACKS AND OTHER FORMS OF CARBON NOT ELSEWHERE SPECIFIED OR INCLUDED) – CARBON (CARBON BLACKS AND OTHER FORMS OF CARBON NOT ELSEWHERE SPECIFIED OR INCLUDED) : ACETYLENE BLACK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28030090",
+                            "description": "CARBON (CARBON BLACKS AND OTHER FORMS OF CARBON NOT ELSEWHERE SPECIFIED OR INCLUDED) – CARBON (CARBON BLACKS AND OTHER FORMS OF CARBON NOT ELSEWHERE SPECIFIED OR INCLUDED) : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2804",
+            "description": "HYDROGEN, RARE GASES AND OTHER NON-METALS",
+            "children": [
+                {
+                    "hsn_code": "280410",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Hydrogen, rare gases and other non-metals~Hydrogen",
+                    "children": [
+                        {
+                            "hsn_code": "28041000",
+                            "description": "HYDROGEN, RARE GASES AND OTHER NON-METALS – HYDROGEN",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "280421",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Hydrogen, rare gases and other non-metals~Argon",
+                    "children": [
+                        {
+                            "hsn_code": "28042100",
+                            "description": "HYDROGEN, RARE GASES AND OTHER NON-METALS – RARE GASES : ARGON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "280429",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28042910",
+                            "description": "HYDROGEN, RARE GASES AND OTHER NON-METALS – RARE GASES : – OTHER : HELIUM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28042990",
+                            "description": "HYDROGEN, RARE GASES AND OTHER NON-METALS – RARE GASES : – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "280430",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Hydrogen, rare gases and other non-metals~Nitrogen",
+                    "children": [
+                        {
+                            "hsn_code": "28043000",
+                            "description": "HYDROGEN, RARE GASES AND OTHER NON-METALS – NITROGEN",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "280440",
+                    "description": "Oxygen",
+                    "children": [
+                        {
+                            "hsn_code": "28044010",
+                            "description": "HYDROGEN, RARE GASES AND OTHER NON-METALS – OXYGEN :MEDICINAL GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28044090",
+                            "description": "HYDROGEN, RARE GASES AND OTHER NON-METALS – OXYGEN :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "280450",
+                    "description": "Boron; tellurium",
+                    "children": [
+                        {
+                            "hsn_code": "28045010",
+                            "description": "HYDROGEN, RARE GASES AND OTHER NON-METALS – BORON; TELLURIUM : BORON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28045020",
+                            "description": "HYDROGEN, RARE GASES AND OTHER NON-METALS – BORON; TELLURIUM : TELLURIUM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "280461",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Hydrogen, rare gases and other non-metals~Containing by weight not less than 99.99% of silicon",
+                    "children": [
+                        {
+                            "hsn_code": "28046100",
+                            "description": "HYDROGEN, RARE GASES AND OTHER NON-METALS – SILICON : CONTAINING BY WEIGHT NOT LESS THAN 99.99% OF SILICON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "280469",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Hydrogen, rare gases and other non-metals~Other",
+                    "children": [
+                        {
+                            "hsn_code": "28046900",
+                            "description": "HYDROGEN, RARE GASES AND OTHER NON-METALS – SILICON : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "280470",
+                    "description": "Phosphorus",
+                    "children": [
+                        {
+                            "hsn_code": "28047010",
+                            "description": "HYDROGEN, RARE GASES AND OTHER NON-METALS – PHOSPHORUS : PHOSPHORUS, BLACK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28047020",
+                            "description": "HYDROGEN, RARE GASES AND OTHER NON-METALS – PHOSPHORUS : PHOSPHORUS, RED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28047030",
+                            "description": "HYDROGEN, RARE GASES AND OTHER NON-METALS – PHOSPHORUS : PHOSPHORUS, WHITE OR YELLOW",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "280480",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Hydrogen, rare gases and other non-metals~Arsenic",
+                    "children": [
+                        {
+                            "hsn_code": "28048000",
+                            "description": "HYDROGEN, RARE GASES AND OTHER NON-METALS- ARSENIC",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "280490",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Hydrogen, rare gases and other non-metals~Selenium",
+                    "children": [
+                        {
+                            "hsn_code": "28049000",
+                            "description": "HYDROGEN, RARE GASES AND OTHER NON-METALS- SELENIUM",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2805",
+            "description": "ALKALI OR ALKALINE-EARTH METALS; RARE-EARTH METALS, SCANDIUM AND YTTRIUM, WHETHER OR NOT INTERMIXED OR INTERALLOYED; MERCURY",
+            "children": [
+                {
+                    "hsn_code": "280511",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Alkali or alkaline-earth metals; rare-earth metals,scandium and yttrium, whether or not intermixed or interalloyed; mercu…",
+                    "children": [
+                        {
+                            "hsn_code": "28051100",
+                            "description": "ALKALI OR ALKALINE-EARTH METALS; RARE-EARTH METALS, SCANDIUM AND YTTRIUM, WHETHER OR NOT INTERMIXED OR INTERALLOYED; MERCURY – ALKALI OR ALKALINE-EARTH METALS : SODIUM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "280512",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Alkali or alkaline-earth metals; rare-earth metals,scandium and yttrium, whether or not intermixed or interalloyed; mercu…",
+                    "children": [
+                        {
+                            "hsn_code": "28051200",
+                            "description": "ALKALI OR ALKALINE-EARTH METALS; RARE-EARTH METALS, SCANDIUM AND YTTRIUM, WHETHER OR NOT INTERMIXED OR INTERALLOYED; MERCURY – ALKALI OR ALKALINE-EARTH METALS : CALCIUM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "280519",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Alkali or alkaline-earth metals; rare-earth metals,scandium and yttrium, whether or not intermixed or interalloyed; mercu…",
+                    "children": [
+                        {
+                            "hsn_code": "28051900",
+                            "description": "ALKALI OR ALKALINE-EARTH METALS; RARE-EARTH METALS, SCANDIUM AND YTTRIUM, WHETHER OR NOT INTERMIXED OR INTERALLOYED; MERCURY – ALKALI OR ALKALINE-EARTH METALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "280530",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Alkali or alkaline-earth metals; rare-earth metals,scandium and yttrium, whether or not intermixed or interalloyed; mercu…",
+                    "children": [
+                        {
+                            "hsn_code": "28053000",
+                            "description": "ALKALI OR ALKALINE-EARTH METALS; RARE-EARTH METALS, SCANDIUM AND YTTRIUM, WHETHER OR NOT INTERMIXED OR INTERALLOYED; MERCURY – RARE-EARTH METALS, SCANDIUM AND YTTRIUM, WHETHER OR NOT INTERMIXED OR INTERALLOYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "280540",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Alkali or alkaline-earth metals; rare-earth metals,scandium and yttrium, whether or not intermixed or interalloyed; mercu…",
+                    "children": [
+                        {
+                            "hsn_code": "28054000",
+                            "description": "ALKALI OR ALKALINE-EARTH METALS; RARE-EARTH METALS, SCANDIUM AND YTTRIUM, WHETHER OR NOT INTERMIXED OR INTERALLOYED; MERCURY – MERCURY",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2806",
+            "description": "HYDROGEN CHLORIDE (HYDROCHLORIC ACID); CHLOROSULPHURIC ACID",
+            "children": [
+                {
+                    "hsn_code": "280610",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Hhydrogen chloride (hydrochloric acid); chlorosulphuric acid~Hydrogen chloride (hydrochloric acid)",
+                    "children": [
+                        {
+                            "hsn_code": "28061000",
+                            "description": "HYDROGEN CHLORIDE (HYDROCHLORIC ACID); CHLOROSULPHURIC ACID – HYDROGEN CHLORIDE (HYDROCHLORIC ACID)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "280620",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Hhydrogen chloride (hydrochloric acid); chlorosulphuric acid~Chlorosulphuric acid",
+                    "children": [
+                        {
+                            "hsn_code": "28062000",
+                            "description": "HYDROGEN CHLORIDE (HYDROCHLORIC ACID); CHLOROSULPHURIC ACID – CHLOROSULPHURIC ACID",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2807",
+            "description": "SULPHURIC ACID; OLEUM",
+            "children": [
+                {
+                    "hsn_code": "280700",
+                    "description": "Sulphuric acid; oleum",
+                    "children": [
+                        {
+                            "hsn_code": "28070010",
+                            "description": "SULPHURIC ACID; OLEUM  SULPHURIC ACID; OLEUM : SULPHURIC ACID",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28070020",
+                            "description": "SULPHURIC ACID; OLEUM  SULPHURIC ACID; OLEUM : OLEUM",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2808",
+            "description": "NITRIC ACID; SULPHONITRIC ACIDS",
+            "children": [
+                {
+                    "hsn_code": "280800",
+                    "description": "Nitric acid; sulphonitric acids",
+                    "children": [
+                        {
+                            "hsn_code": "28080010",
+                            "description": "NITRIC ACID; SULPHONITRIC ACIDS – NITRIC ACID; SULPHONITRIC ACIDS : NITRIC ACID",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28080020",
+                            "description": "NITRIC ACID; SULPHONITRIC ACIDS – NITRIC ACID; SULPHONITRIC ACIDS : SULPHONITRIC ACIDS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2809",
+            "description": "DIPHOSPHORUS PENTAOXIDE; PHOSPHORIC ACID; POLYPHOSPHORIC ACIDS, WHETHER OR NOT CHEMICALLY DEFINED",
+            "children": [
+                {
+                    "hsn_code": "280910",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Diphosphorus pentaoxide; phosphoric acid; polyphosphoric acids, whether or not chemically defined~Diphosphorus pentaoxide",
+                    "children": [
+                        {
+                            "hsn_code": "28091000",
+                            "description": "DIPHOSPHORUS PENTAOXIDE; PHOSPHORIC ACID; POLYPHOSPHORIC ACIDS, WHETHER OR NOT CHEMICALLY DEFINED – DIPHOSPHORUS PENTAOXIDE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "280920",
+                    "description": "Phosphoric acid and polyphosphoric acids",
+                    "children": [
+                        {
+                            "hsn_code": "28092010",
+                            "description": "DIPHOSPHORUS PENTAOXIDE; PHOSPHORIC ACID; POLYPHOSPHORIC ACIDS, WHETHER OR NOT CHEMICALLY DEFINED – PHOSPHORIC ACID AND POLYPHOSPHORIC ACIDS : PHOSPORIC ACID",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28092020",
+                            "description": "DIPHOSPHORUS PENTAOXIDE; PHOSPHORIC ACID; POLYPHOSPHORIC ACIDS, WHETHER OR NOT CHEMICALLY DEFINED – PHOSPHORIC ACID AND POLYPHOSPHORIC ACIDS : POLYPHOSPHORIC ACIDS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2810",
+            "description": "OXIDES OF BORON; BORIC ACIDS – Oxides of boron; boric acids:",
+            "children": [
+                {
+                    "hsn_code": "281000",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Oxides of boron; boric acids~Oxides of boron",
+                    "children": [
+                        {
+                            "hsn_code": "28100010",
+                            "description": "OXIDES OF BORON; BORIC ACIDS – OXIDES OF BORON; BORIC ACIDS : OXIDES OF BORON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28100020",
+                            "description": "OXIDES OF BORON; BORIC ACIDS – OXIDES OF BORON; BORIC ACIDS : BORIC ACIDS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2811",
+            "description": "OTHER INORGANIC ACIDS AND OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS – Other inorganic acids :",
+            "children": [
+                {
+                    "hsn_code": "281111",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Other inorganic acids and other inorganic oxygen compounds of non-metals~Hydrogen fluoride (hydrofluoric acid)",
+                    "children": [
+                        {
+                            "hsn_code": "28111100",
+                            "description": "OTHER INORGANIC ACIDS AND OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS – OTHER INORGANIC ACIDS : HYDROGEN FLUORIDE (HYDROFLUORIC ACID)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281112",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Other inorganic acids and other inorganic oxygen compounds of non-metals~Hydrogen cyanide (hydrocyanic acid )",
+                    "children": [
+                        {
+                            "hsn_code": "28111200",
+                            "description": "Hydrogen cyanide (hydrocyanic acid)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281119",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28111910",
+                            "description": "OTHER INORGANIC ACIDS AND OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS – OTHER INORGANIC ACIDS : – OTHER : HYDROCYANIC ACID (HYDROGEN CYANIDE, PRUSSIC ACID)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28111920",
+                            "description": "OTHER INORGANIC ACIDS AND OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS – OTHER INORGANIC ACIDS : – OTHER : HYPOPHOSPHORUS ACID (PHOSPHINIC ACID)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28111930",
+                            "description": "OTHER INORGANIC ACIDS AND OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS – OTHER INORGANIC ACIDS : – OTHER : ACIDS OF ARSENIC",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28111940",
+                            "description": "OTHER INORGANIC ACIDS AND OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS – OTHER INORGANIC ACIDS : – OTHER : SULPHONIC ACID",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28111990",
+                            "description": "OTHER INORGANIC ACIDS AND OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS – OTHER INORGANIC ACIDS : – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281121",
+                    "description": "Carbon dioxide",
+                    "children": [
+                        {
+                            "hsn_code": "28112110",
+                            "description": "OTHER INORGANIC ACIDS AND OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS – OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS : – CARBON DIOXIDE : DRY ICE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28112190",
+                            "description": "OTHER INORGANIC ACIDS AND OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS – OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS : – CARBON DIOXIDE : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281122",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Other inorganic acids and other inorganic oxygen compounds of non-metals~Silicon dioxide",
+                    "children": [
+                        {
+                            "hsn_code": "28112200",
+                            "description": "OTHER INORGANIC ACIDS AND OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS – OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS : SILICON DIOXIDE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281129",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28112910",
+                            "description": "OTHER INORGANIC ACIDS AND OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS – OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS : – OTHER : ARSENIC PENTAOXIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28112920",
+                            "description": "OTHER INORGANIC ACIDS AND OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS – OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS : – OTHER : ARSENIC TRIOXIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28112930",
+                            "description": "OTHER INORGANIC ACIDS AND OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS – OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS : – OTHER : NITROUS OXIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28112940",
+                            "description": "OTHER INORGANIC ACIDS AND OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS – OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS : – OTHER : CARBON MONOXIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28112950",
+                            "description": "OTHER INORGANIC ACIDS AND OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS – OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS : – OTHER : SULPHUR TRIOXIDE (SULPHURIC ANHYDRIDE)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28112990",
+                            "description": "OTHER INORGANIC ACIDS AND OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS – OTHER INORGANIC OXYGEN COMPOUNDS OF NON-METALS : – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2812",
+            "description": "HALIDES AND HALIDE OXIDES OF NON-METALS",
+            "children": [
+                {
+                    "hsn_code": "281210",
+                    "description": "Chlorides and chloride oxides",
+                    "children": [
+                        {
+                            "hsn_code": "28121010",
+                            "description": "HALIDES AND HALIDE OXIDES OF NON-METALS – CHLORIDES AND CHLORIDE OXIDES : PHOSGENE (CARBONYL CHLORIDE, CARBON OXY-CHLORIDE, CHLOROFORMYL CHLORIDE)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28121020",
+                            "description": "HALIDES AND HALIDE OXIDES OF NON-METALS – CHLORIDES AND CHLORIDE OXIDES : PHOSPHORUS TRICHLORIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28121021",
+                            "description": "PHOSPHORUS TRICHLORIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28121022",
+                            "description": "PHOSPHORUS PENTACHLORIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28121030",
+                            "description": "HALIDES AND HALIDE OXIDES OF NON-METALS – CHLORIDES AND CHLORIDE OXIDES : PHOSPHORUS OXYCHLORIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28121040",
+                            "description": "HALIDES AND HALIDE OXIDES OF NON-METALS – CHLORIDES AND CHLORIDE OXIDES : SULPHUR OXYCHLORIDE, THIONYL CHLORIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28121041",
+                            "description": "SULPHUR OXYCHLORIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28121042",
+                            "description": "SULPHUR MONOCHLORIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28121043",
+                            "description": "SULPHUR DICHLORIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28121047",
+                            "description": "THIONYL CHLORIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28121050",
+                            "description": "HALIDES AND HALIDE OXIDES OF NON-METALS – CHLORIDES AND CHLORIDE OXIDES : SILICON TETRACHLORIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28121060",
+                            "description": "ARSENOUS TRICHLORIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28121090",
+                            "description": "HALIDES AND HALIDE OXIDES OF NON-METALS – CHLORIDES AND CHLORIDE OXIDES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281211",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Halides and halide oxides of non-metals ~Carbonyl dichloride (phosgene)",
+                    "children": [
+                        {
+                            "hsn_code": "28121100",
+                            "description": "Carbonyl dichloride (phosgene)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281212",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Halides and halide oxides of non-metals ~Phosphorous oxychloride",
+                    "children": [
+                        {
+                            "hsn_code": "28121200",
+                            "description": "Phosphorous oxychloride",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281213",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Halides and halide oxides of non-metals ~Phosphorous trichloride",
+                    "children": [
+                        {
+                            "hsn_code": "28121300",
+                            "description": "Phosphorous trichloride",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281214",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Halides and halide oxides of non-metals ~Phosphorous pentachloride",
+                    "children": [
+                        {
+                            "hsn_code": "28121400",
+                            "description": "Phosphorous pentachloride",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281215",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Halides and halide oxides of non-metals ~Sulphur monochloride",
+                    "children": [
+                        {
+                            "hsn_code": "28121500",
+                            "description": "Sulphur monochloride",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281216",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Halides and halide oxides of non-metals ~Sulphur dichloride",
+                    "children": [
+                        {
+                            "hsn_code": "28121600",
+                            "description": "Sulphur dichloride",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281217",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Halides and halide oxides of non-metals ~Thionyl chloride",
+                    "children": [
+                        {
+                            "hsn_code": "28121700",
+                            "description": "Thionyl chloride",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281219",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Halides and halide oxides of non-metals ~Other:",
+                    "children": [
+                        {
+                            "hsn_code": "28121910",
+                            "description": "Sulphur oxychloride",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28121920",
+                            "description": "Silicon tetrachloride",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28121930",
+                            "description": "Arsenous trichloride",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28121990",
+                            "description": "other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281290",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Halides and halide oxides of non-metals~Other",
+                    "children": [
+                        {
+                            "hsn_code": "28129000",
+                            "description": "HALIDES AND HALIDE OXIDES OF NON-METALS – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2813",
+            "description": "SULPHIDES OF NON-METALS; COMMERCIAL PHOSPHORUS TRISULPHIDE",
+            "children": [
+                {
+                    "hsn_code": "281310",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Sulphides of non-metals; commercial phosphorus trisulphide~Carbon disulphide",
+                    "children": [
+                        {
+                            "hsn_code": "28131000",
+                            "description": "SULPHIDES OF NON-METALS; COMMERCIAL PHOSPHORUS TRISULPHIDE -CARBON DISULPHIDE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281390",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28139010",
+                            "description": "SULPHIDES OF NON-METALS; COMMERCIAL PHOSPHORUS TRISULPHIDE – OTHER : ARSENIC DISULPHIDE (ARTIFICIAL)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28139020",
+                            "description": "SULPHIDES OF NON-METALS; COMMERCIAL PHOSPHORUS TRISULPHIDE – OTHER : COMMERCIAL PHOSPHORUS TRISULPHIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28139090",
+                            "description": "SULPHIDES OF NON-METALS; COMMERCIAL PHOSPHORUS TRISULPHIDE – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2814",
+            "description": "AMMONIA, ANHYDROUS OR IN AQUEOUS SOLUTION",
+            "children": [
+                {
+                    "hsn_code": "281410",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Ammonia, anhydrous or in aqueous solution~Anhydrous ammonia",
+                    "children": [
+                        {
+                            "hsn_code": "28141000",
+                            "description": "AMMONIA, ANHYDROUS OR IN AQUEOUS SOLUTION – ANHYDROUS AMMONIA",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281420",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Ammonia, anhydrous or in aqueous solution~Ammonia in aqueous solution",
+                    "children": [
+                        {
+                            "hsn_code": "28142000",
+                            "description": "AMMONIA, ANHYDROUS OR IN AQUEOUS SOLUTION – AMMONIA IN AQUEOUS SOLUTION",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2815",
+            "description": "SODIUM HYDROXIDE (CAUSTIC SODA); POTASSIUM HYDROXIDE (CAUSTIC POTASH); PEROXIDES OF SODIUM OR POTASSIUM – Sodium hydroxide (caustic soda) :",
+            "children": [
+                {
+                    "hsn_code": "281511",
+                    "description": "Solid",
+                    "children": [
+                        {
+                            "hsn_code": "28151110",
+                            "description": "SODIUM HYDROXIDE (CAUSTIC SODA); POTASSIUM HYDROXIDE (CAUSTIC POTASH); PEROXIDES OF SODIUM OR POTASSIUM – SODIUM HYDROXIDE (CAUSTIC SODA) : – SOLID : FLAKES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28151190",
+                            "description": "SODIUM HYDROXIDE (CAUSTIC SODA); POTASSIUM HYDROXIDE (CAUSTIC POTASH); PEROXIDES OF SODIUM OR POTASSIUM – SODIUM HYDROXIDE (CAUSTIC SODA) : – SOLID : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281512",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Sodium hydroxide (caustic soda); potassium hydroxide (caustic potash); peroxides of",
+                    "children": [
+                        {
+                            "hsn_code": "28151200",
+                            "description": "SODIUM HYDROXIDE (CAUSTIC SODA); POTASSIUM HYDROXIDE (CAUSTIC POTASH); PEROXIDES OF SODIUM OR POTASSIUM – SODIUM HYDROXIDE (CAUSTIC SODA) : IN AQUEOUS SOLUTION (SODA LYE OR LIQUID SODA)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281520",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Sodium hydroxide (caustic soda); potassium hydroxide (caustic potash); peroxides of",
+                    "children": [
+                        {
+                            "hsn_code": "28152000",
+                            "description": "SODIUM HYDROXIDE (CAUSTIC SODA); POTASSIUM HYDROXIDE (CAUSTIC POTASH); PEROXIDES OF SODIUM OR POTASSIUM – POTASSIUM HYDROXIDE (CAUSTIC POTASH)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281530",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Sodium hydroxide (caustic soda); potassium hydroxide (caustic potash); peroxides of",
+                    "children": [
+                        {
+                            "hsn_code": "28153000",
+                            "description": "SODIUM HYDROXIDE (CAUSTIC SODA); POTASSIUM HYDROXIDE (CAUSTIC POTASH); PEROXIDES OF SODIUM OR POTASSIUM – PEROXIDES OF SODIUM OR POTASSIUM",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2816",
+            "description": "HYDROXIDE AND PEROXIDE OF MAGNESIUM; OXIDES, HYDROXIDES AND PEROXIDES, OF STRONTIUM OR BARIUM",
+            "children": [
+                {
+                    "hsn_code": "281610",
+                    "description": "Hydroxide and peroxide of magnesium",
+                    "children": [
+                        {
+                            "hsn_code": "28161010",
+                            "description": "HYDROXIDE AND PEROXIDE OF MAGNESIUM; OXIDES, HYDROXIDES AND PEROXIDES, OF STRONTIUM OR BARIUM – HYDROXIDE AND PEROXIDE OF MAGNESIUM : HYDROXIDE OF MAGNESIUM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28161020",
+                            "description": "HYDROXIDE AND PEROXIDE OF MAGNESIUM; OXIDES, HYDROXIDES AND PEROXIDES, OF STRONTIUM OR BARIUM – HYDROXIDE AND PEROXIDE OF MAGNESIUM : PEROXIDE OF MAGNESIUM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281640",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Hydroxide and peroxide of magnesium; oxides, hydroxides and peroxides, of strontium or barium~Oxides, hydroxides and pero…",
+                    "children": [
+                        {
+                            "hsn_code": "28164000",
+                            "description": "HYDROXIDE AND PEROXIDE OF MAGNESIUM; OXIDES, HYDROXIDES AND PEROXIDES, OF STRONTIUM OR BARIUM – OXIDES, HYDROXIDES AND PEROXIDES, OF STRONTIUM OR BARIUM",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2817",
+            "description": "ZINC OXIDE; ZINC PEROXIDE",
+            "children": [
+                {
+                    "hsn_code": "281700",
+                    "description": "Zinc oxide; zinc peroxide",
+                    "children": [
+                        {
+                            "hsn_code": "28170010",
+                            "description": "ZINC OXIDE; ZINC PEROXIDE – ZINC OXIDE; ZINC PEROXIDE : ZINC OXIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28170020",
+                            "description": "ZINC OXIDE; ZINC PEROXIDE – ZINC OXIDE; ZINC PEROXIDE : ZINC PEROXIDE",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2818",
+            "description": "ARTIFICIAL CORUNDUM, WHETHER OR NOT CHEMICALLY DEFINED; ALUMINIUM OXIDE; ALUMINIUM HYDROXIDE",
+            "children": [
+                {
+                    "hsn_code": "281810",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Artificial corundum, whether or not chemically defined; aluminium oxide; aluminium hydroxide~Artificial corundum, whether…",
+                    "children": [
+                        {
+                            "hsn_code": "28181000",
+                            "description": "ARTIFICIAL CORUNDUM, WHETHER OR NOT CHEMICALLY DEFINED; ALUMINIUM OXIDE; ALUMINIUM HYDROXIDE ARTIFICIAL CORUNDUM, WHETHER OR NOT CHEMICALLY DEFINED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281820",
+                    "description": "Aluminium oxide, other than artificial corundum :",
+                    "children": [
+                        {
+                            "hsn_code": "28182010",
+                            "description": "ARTIFICIAL CORUNDUM, WHETHER OR NOT CHEMICALLY DEFINED; ALUMINIUM OXIDE; ALUMINIUM HYDROXIDE – ALUMINIUM OXIDE, OTHER THAN ARTIFICIAL CORUNDUM : ALUMINA, CALCINED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28182011",
+                            "description": "Metallurgical grade, conforming to IS 17441",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28182019",
+                            "description": "Non- metallurgical grade, conforming to IS 17441",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28182090",
+                            "description": "ARTIFICIAL CORUNDUM, WHETHER OR NOT CHEMICALLY DEFINED; ALUMINIUM OXIDE; ALUMINIUM HYDROXIDE – ALUMINIUM OXIDE, OTHER THAN ARTIFICIAL CORUNDUM : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281830",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Artificial corundum, whether or not chemically defined; aluminium oxide; aluminium hydroxide~Aluminium hydroxide",
+                    "children": [
+                        {
+                            "hsn_code": "28183000",
+                            "description": "ARTIFICIAL CORUNDUM, WHETHER OR NOT CHEMICALLY DEFINED; ALUMINIUM OXIDE; ALUMINIUM HYDROXIDE -ALUMINIUM HYDROXIDE",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2819",
+            "description": "CHROMIUM OXIDES AND HYDROXIDES",
+            "children": [
+                {
+                    "hsn_code": "281910",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Chromium oxides and hydroxides~Chromium trioxide",
+                    "children": [
+                        {
+                            "hsn_code": "28191000",
+                            "description": "CHROMIUM OXIDES AND HYDROXIDES – CHROMIUM TRIOXIDE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "281990",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Chromium oxides and hydroxides~Other",
+                    "children": [
+                        {
+                            "hsn_code": "28199000",
+                            "description": "CHROMIUM OXIDES AND HYDROXIDES – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2820",
+            "description": "MANGANESE OXIDES",
+            "children": [
+                {
+                    "hsn_code": "282010",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Manganese oxides~Manganese dioxide",
+                    "children": [
+                        {
+                            "hsn_code": "28201000",
+                            "description": "MANGANESE OXIDES – MANGANESE DIOXIDE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282090",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Manganese oxides~Other",
+                    "children": [
+                        {
+                            "hsn_code": "28209000",
+                            "description": "MANGANESE OXIDES – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2821",
+            "description": "IRON OXIDES AND HYDROXIDES; EARTH COLOURS CONTAINING 70% OR MORE BY WEIGHT OF COMBINED IRON EVALUATED AS Fe2O3",
+            "children": [
+                {
+                    "hsn_code": "282110",
+                    "description": "Iron oxides and hydroxides",
+                    "children": [
+                        {
+                            "hsn_code": "28211010",
+                            "description": "IRON OXIDES AND HYDROXIDES; EARTH COLOURS CONTAINING 70% OR MORE BY WEIGHT OF COMBINED IRON EVALUATED AS Fe2O3 – IRON OXIDES AND HYDROXIDES : IRON OXIDES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28211020",
+                            "description": "IRON OXIDES AND HYDROXIDES; EARTH COLOURS CONTAINING 70% OR MORE BY WEIGHT OF COMBINED IRON EVALUATED AS Fe2O3 – IRON OXIDES AND HYDROXIDES : IRON HYDROXIDES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282120",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Iron oxides and hydroxides; earth",
+                    "children": [
+                        {
+                            "hsn_code": "28212000",
+                            "description": "IRON OXIDES AND HYDROXIDES; EARTH COLOURS CONTAINING 70% OR MORE BY WEIGHT OF COMBINED IRON EVALUATED AS Fe2O3 – EARTH COLOURS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2822",
+            "description": "COBALT OXIDES AND HYDROXIDES; COMMERCIAL COBALT OXIDES",
+            "children": [
+                {
+                    "hsn_code": "282200",
+                    "description": "Cobalt oxides and hydroxides; commercial cobalt oxides",
+                    "children": [
+                        {
+                            "hsn_code": "28220010",
+                            "description": "COBALT OXIDES AND HYDROXIDES; COMMERCIAL COBALT OXIDES – COBALT OXIDES AND HYDROXIDES; COMMERCIAL COBALT OXIDES : COBALT OXIDES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28220020",
+                            "description": "COBALT OXIDES AND HYDROXIDES; COMMERCIAL COBALT OXIDES – COBALT OXIDES AND HYDROXIDES; COMMERCIAL COBALT OXIDES : COBALT HYDROXIDES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28220030",
+                            "description": "COBALT OXIDES AND HYDROXIDES; COMMERCIAL COBALT OXIDES – COBALT OXIDES AND HYDROXIDES; COMMERCIAL COBALT OXIDES : COMMERCIAL COBALT OXIDES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2823",
+            "description": "TITANIUM OXIDES",
+            "children": [
+                {
+                    "hsn_code": "282300",
+                    "description": "Titanium oxides",
+                    "children": [
+                        {
+                            "hsn_code": "28230010",
+                            "description": "TITANIUM OXIDES – TITANIUM OXIDES : TITANIUM DIOXIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28230090",
+                            "description": "TITANIUM OXIDES – TITANIUM OXIDES : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2824",
+            "description": "LEAD OXIDES; RED LEAD AND ORANGE LEAD",
+            "children": [
+                {
+                    "hsn_code": "282410",
+                    "description": "Lead monoxide (litharge, massicot)",
+                    "children": [
+                        {
+                            "hsn_code": "28241010",
+                            "description": "LEAD OXIDES; RED LEAD AND ORANGE LEAD – LEAD MONOXIDE (LITHARGE, MASSICOT) : LITHARGE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28241020",
+                            "description": "LEAD OXIDES; RED LEAD AND ORANGE LEAD – LEAD MONOXIDE (LITHARGE, MASSICOT) : MASSICOT",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282490",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Lead oxides; red lead and orange lead~Other",
+                    "children": [
+                        {
+                            "hsn_code": "28249000",
+                            "description": "LEAD OXIDES; RED LEAD AND ORANGE LEAD – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2825",
+            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES",
+            "children": [
+                {
+                    "hsn_code": "282510",
+                    "description": "Hydrazine and hydroxylamine and their inorganic salts",
+                    "children": [
+                        {
+                            "hsn_code": "28251010",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS : HYDRAZINE ANHYDROUS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28251020",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS : HYDRAZINE HYDRATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28251030",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS : HYDRAZINE SULPHATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28251040",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS : HYDROXYLAMINE SULPHATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28251090",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282520",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Hydrazine and hydroxylamine",
+                    "children": [
+                        {
+                            "hsn_code": "28252000",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – LITHIUM OXIDE AND HYDROXIDE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282530",
+                    "description": "Vanadium oxides and hydroxides",
+                    "children": [
+                        {
+                            "hsn_code": "28253010",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – VANADIUM OXIDES AND HYDROXIDES : VANADIUM PENTAOXIDE FLAKES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28253090",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES  VANADIUM OXIDES AND HYDROXIDES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282540",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Hydrazine and hydroxylamine",
+                    "children": [
+                        {
+                            "hsn_code": "28254000",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – NICKEL OXIDES AND HYDROXIDES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282550",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Hydrazine and hydroxylamine",
+                    "children": [
+                        {
+                            "hsn_code": "28255000",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – COPPER OXIDES AND HYDROXIDES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282560",
+                    "description": "Germanium oxides and zirconium dioxide",
+                    "children": [
+                        {
+                            "hsn_code": "28256010",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – GERMANIUM OXIDES AND ZIRCONIUM DIOXIDE : GERMANIUM OXIDES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28256020",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – GERMANIUM OXIDES AND ZIRCONIUM DIOXIDE : ZIRCONIUM DIOXIDE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282570",
+                    "description": "Molybdenum oxides and hydroxides",
+                    "children": [
+                        {
+                            "hsn_code": "28257010",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – MOLYBDENUM OXIDES AND HYDROXIDES : MOLYBDENUM TRIOXIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28257020",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – MOLYBDENUM OXIDES AND HYDROXIDES : MOLYBDIC ACID",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28257090",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – MOLYBDENUM OXIDES AND HYDROXIDES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282580",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Hydrazine and hydroxylamine",
+                    "children": [
+                        {
+                            "hsn_code": "28258000",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES ANTIMONY OXIDES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282590",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28259010",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – OTHER : TIN OXIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28259020",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – OTHER : CADMIUM OXIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28259030",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – OTHER : MERCURY OXIDES (MERCURIC OXIDE)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28259040",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – OTHER : CALCIUM HYDROXIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28259050",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – OTHER : AMMONIUM HYDROXIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28259090",
+                            "description": "HYDRAZINE AND HYDROXYLAMINE AND THEIR INORGANIC SALTS; OTHER INORGANIC BASES; OTHER METAL OXIDES, HYDROXIDES AND PEROXIDES – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2826",
+            "description": "FLUORIDES; FLUOROSILICATES, FLUOROALUMINATES AND OTHER COMPLEX FLUORINE SALTS – Fluorides :",
+            "children": [
+                {
+                    "hsn_code": "282612",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Fluorides; fluorosilicates, fluoroaluminates and other complex fluorine salts~Of aluminium",
+                    "children": [
+                        {
+                            "hsn_code": "28261200",
+                            "description": "FLUORIDES; FLUOROSILICATES, FLUOROALUMINATES AND OTHER COMPLEX FLUORINE SALTS – FLUORIDES : OF ALUMINIUM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282619",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28261910",
+                            "description": "FLUORIDES; FLUOROSILICATES, FLUOROALUMINATES AND OTHER COMPLEX FLUORINE SALTS – FLUORIDES : – OTHER : MAGNESIUM FLUORIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28261990",
+                            "description": "FLUORIDES; FLUOROSILICATES, FLUOROALUMINATES AND OTHER COMPLEX FLUORINE SALTS – FLUORIDES : – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282630",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Fluorides; fluorosilicates, fluoroaluminates and other complex fluorine salts~Sodium hexafluoroaluminate (synthetic cryol…",
+                    "children": [
+                        {
+                            "hsn_code": "28263000",
+                            "description": "FLUORIDES; FLUOROSILICATES, FLUOROALUMINATES AND OTHER COMPLEX FLUORINE SALTS -SODIUM HEXAFLUOROALUMINATE (SYNTHETIC CRYOLITE)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282690",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Fluorides; fluorosilicates, fluoroaluminates and other complex fluorine salts~Other",
+                    "children": [
+                        {
+                            "hsn_code": "28269000",
+                            "description": "FLUORIDES; FLUOROSILICATES, FLUOROALUMINATES AND OTHER COMPLEX FLUORINE SALTS – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2827",
+            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES",
+            "children": [
+                {
+                    "hsn_code": "282710",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Chlorides, chloride oxides and chloride hydroxides; bromides and bromide oxides; iodides and iodide oxides ~Ammonium chlo…",
+                    "children": [
+                        {
+                            "hsn_code": "28271000",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – AMMONIUM CHLORIDE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282720",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Chlorides, chloride oxides and chloride hydroxides; bromides and bromide oxides; iodides and iodide oxides ~Calcium chlor…",
+                    "children": [
+                        {
+                            "hsn_code": "28272000",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – CALCIUM CHLORIDE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282731",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Chlorides, chloride oxides and chloride hydroxides; bromides and bromide oxides; iodides and iodide oxides ~Of magnesium",
+                    "children": [
+                        {
+                            "hsn_code": "28273100",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – OTHER CHLORIDES : OF MAGNESIUM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282732",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Chlorides, chloride oxides and chloride hydroxides; bromides and bromide oxides; iodides and iodide oxides ~Of aluminium",
+                    "children": [
+                        {
+                            "hsn_code": "28273200",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – OTHER CHLORIDES : OF ALUMINIUM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282735",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Chlorides, chloride oxides and chloride hydroxides; bromides and bromide oxides; iodides and iodide oxides ~Of nickel",
+                    "children": [
+                        {
+                            "hsn_code": "28273500",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – OTHER CHLORIDES : OF NICKEL",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282739",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28273910",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – OTHER CHLORIDES : – OTHER : MERCURIC CHLORIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28273920",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – OTHER CHLORIDES : – OTHER : MERCUROUS CHLORIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28273930",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – OTHER CHLORIDES : – OTHER : STRONTIUM CHLORIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28273940",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – OTHER CHLORIDES : – OTHER : CUPROUS CHLORIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28273990",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – OTHER CHLORIDES : – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282741",
+                    "description": "Of copper",
+                    "children": [
+                        {
+                            "hsn_code": "28274110",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – CHLORIDE OXIDES AND CHLORIDE HYDROXIDES : – OF COPPER : COPPER OXYCHLORIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28274190",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – CHLORIDE OXIDES AND CHLORIDE HYDROXIDES : – OF COPPER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282749",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Chlorides, chloride oxides and chloride hydroxides; bromides and bromide oxides; iodides and iodide oxides ~Other",
+                    "children": [
+                        {
+                            "hsn_code": "28274900",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – CHLORIDE OXIDES AND CHLORIDE HYDROXIDES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282751",
+                    "description": "Bromides of sodium or of potassium",
+                    "children": [
+                        {
+                            "hsn_code": "28275110",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – BROMIDES AND BROMIDE OXIDES – BROMIDES OF SODIUM OR OF POTASSIUM : BROMIDES OF SODIUM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28275120",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – BROMIDES AND BROMIDE OXIDES – BROMIDES OF SODIUM OR OF POTASSIUM : BROMIDES OF POTASSIUM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282759",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28275910",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – BROMIDES AND BROMIDE OXIDES – OTHER : MAGNESIUM BROMIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28275990",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – BROMIDES AND BROMIDE OXIDES – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282760",
+                    "description": "Iodides and iodide oxides",
+                    "children": [
+                        {
+                            "hsn_code": "28276010",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – IODIDES AND IODIDE OXIDES – POTASSIUM IODIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28276020",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – IODIDES AND IODIDE OXIDES – SODIUM IODIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28276090",
+                            "description": "CHLORIDES, CHLORIDE OXIDES AND CHLORIDE HYDROXIDES; BROMIDES AND BROMIDE OXIDES; IODIDES AND IODIDE OXIDES – IODIDES AND IODIDE OXIDES – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2828",
+            "description": "HYPOCHLORITES ; COMMERCIAL CALCIUM HYPOCHLORITES; CHLORITES; HYPOBROMITES",
+            "children": [
+                {
+                    "hsn_code": "282810",
+                    "description": "Commercial calcium hypochlorite and other calcium hypochlorites",
+                    "children": [
+                        {
+                            "hsn_code": "28281010",
+                            "description": "HYPOCHLORITES; COMMERCIAL CALCIUM HYPOCHLORITES; CHLORITES; HYPOBROMITES – COMMERCIAL CALCIUM HYPOCHLORITE AND OTHER CALCIUM HYPOCHLORITES : COMMERCIAL CALCIUM HYPOCHLORITE (BLEACHING PASTE OR POWDER)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28281090",
+                            "description": "HYPOCHLORITES; COMMERCIAL CALCIUM HYPOCHLORITES; CHLORITES; HYPOBROMITES – COMMERCIAL CALCIUM HYPOCHLORITE AND OTHER CALCIUM HYPOCHLORITES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282890",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28289011",
+                            "description": "HYPOCHLORITES; COMMERCIAL CALCIUM HYPOCHLORITES; CHLORITES; HYPOBROMITES – OTHER : – SODIUM HYPOCHLORITES : BLEACHING PASTE OR POWDER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28289019",
+                            "description": "HYPOCHLORITES; COMMERCIAL CALCIUM HYPOCHLORITES; CHLORITES; HYPOBROMITES – OTHER : – SODIUM HYPOCHLORITES : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28289020",
+                            "description": "HYPOCHLORITES; COMMERCIAL CALCIUM HYPOCHLORITES; CHLORITES; HYPOBROMITES – OTHER : POTASSIUM HYPOCHLORITES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28289030",
+                            "description": "HYPOCHLORITES; COMMERCIAL CALCIUM HYPOCHLORITES; CHLORITES; HYPOBROMITES – OTHER : SODIUM CHLORITE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28289040",
+                            "description": "HYPOCHLORITES; COMMERCIAL CALCIUM HYPOCHLORITES; CHLORITES; HYPOBROMITES – OTHER : ALUMINIUM CHLORITE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28289050",
+                            "description": "HYPOCHLORITES; COMMERCIAL CALCIUM HYPOCHLORITES; CHLORITES; HYPOBROMITES – OTHER : HYPOBROMITES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28289060",
+                            "description": "HYPOCHLORITES; COMMERCIAL CALCIUM HYPOCHLORITES; CHLORITES; HYPOBROMITES – OTHER : BLEACHING PASTE OR POWDER OF OTHER HYPOCHLORITES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28289090",
+                            "description": "HYPOCHLORITES; COMMERCIAL CALCIUM HYPOCHLORITES; CHLORITES; HYPOBROMITES – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2829",
+            "description": "CHLORATES AND PERCHLORATES; BROMATES AND PERBROMATES; IODATES AND PERIODATES – Chlorates :",
+            "children": [
+                {
+                    "hsn_code": "282911",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Chlorates and perchlorates; bromates and perbromates; iodates and periodates~Of sodium",
+                    "children": [
+                        {
+                            "hsn_code": "28291100",
+                            "description": "CHLORATES AND PERCHLORATES; BROMATES AND PERBROMATES; IODATES AND PERIODATES – CHLORATES : OF SODIUM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282919",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28291910",
+                            "description": "CHLORATES AND PERCHLORATES; BROMATES AND PERBROMATES; IODATES AND PERIODATES – CHLORATES : – OTHER : BARIUM CHLORATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28291920",
+                            "description": "CHLORATES AND PERCHLORATES; BROMATES AND PERBROMATES; IODATES AND PERIODATES – CHLORATES : – OTHER : POTASSIUM CHLORATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28291930",
+                            "description": "CHLORATES AND PERCHLORATES; BROMATES AND PERBROMATES; IODATES AND PERIODATES – CHLORATES : – OTHER : MAGNESIUM CHLORATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28291990",
+                            "description": "CHLORATES AND PERCHLORATES; BROMATES AND PERBROMATES; IODATES AND PERIODATES – CHLORATES : – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "282990",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28299010",
+                            "description": "CHLORATES AND PERCHLORATES; BROMATES AND PERBROMATES; IODATES AND PERIODATES – OTHER : PERCHLORATES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28299020",
+                            "description": "CHLORATES AND PERCHLORATES; BROMATES AND PERBROMATES; IODATES AND PERIODATES – OTHER : BROMATES AND PERBROMATES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28299030",
+                            "description": "CHLORATES AND PERCHLORATES; BROMATES AND PERBROMATES; IODATES AND PERIODATES – OTHER : IODATES AND PERIODATES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2830",
+            "description": "SULPHIDES; POLYSULPHIDES, WHETHER OR NOT CHEMICALLY DEFINED",
+            "children": [
+                {
+                    "hsn_code": "283010",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Sulphides; polysulphides, whether or",
+                    "children": [
+                        {
+                            "hsn_code": "28301000",
+                            "description": "SULPHIDES; POLYSULPHIDES, WHETHER OR NOT CHEMICALLY DEFINED – SODIUM SULPHIDES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283090",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28309010",
+                            "description": "SULPHIDES; POLYSULPHIDES, WHETHER OR NOT CHEMICALLY DEFINED – OTHER – SULPHIDES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28309020",
+                            "description": "SULPHIDES; POLYSULPHIDES, WHETHER OR NOT CHEMICALLY DEFINED – OTHER – POLYSULPHIDES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2831",
+            "description": "DITHIONITES AND SULPHOXYLATES",
+            "children": [
+                {
+                    "hsn_code": "283110",
+                    "description": "Of sodium",
+                    "children": [
+                        {
+                            "hsn_code": "28311010",
+                            "description": "DITHIONITES AND SULPHOXYLATES – OF SODIUM : SODIUM DITHIONITES (SODIUM HYDROSULPHITE)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28311020",
+                            "description": "DITHIONITES AND SULPHOXYLATES – OF SODIUM : SODIUM SULPHOXYLATES (INCLUDING SODIUM FORMALDEHYDE SULPHOXYLATE)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283190",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28319010",
+                            "description": "DITHIONITES AND SULPHOXYLATES – OTHER : DITHIONITES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28319020",
+                            "description": "DITHIONITES AND SULPHOXYLATES – OTHER : SULPHOXYLATES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2832",
+            "description": "SULPHITES; THIOSULPHATES",
+            "children": [
+                {
+                    "hsn_code": "283210",
+                    "description": "Sodium sulphites",
+                    "children": [
+                        {
+                            "hsn_code": "28321010",
+                            "description": "SULPHITES; THIOSULPHATES – SODIUM SULPHITES : SODIUM BISULPHITE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28321020",
+                            "description": "SULPHITES; THIOSULPHATES – SODIUM SULPHITES : SODIUM HYDROSULPHITE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28321090",
+                            "description": "SULPHITES; THIOSULPHATES – SODIUM SULPHITES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283220",
+                    "description": "Other sulphites",
+                    "children": [
+                        {
+                            "hsn_code": "28322010",
+                            "description": "SULPHITES; THIOSULPHATES – OTHER SULPHITES: POTASSIUM METABISULPHITE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28322020",
+                            "description": "SULPHITES; THIOSULPHATES – OTHER SULPHITES: MAGNESIUM SULPHITE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28322090",
+                            "description": "SULPHITES; THIOSULPHATES – OTHER SULPHITES: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283230",
+                    "description": "Thiosulphates",
+                    "children": [
+                        {
+                            "hsn_code": "28323010",
+                            "description": "SULPHITES; THIOSULPHATES – THIOSULPHATES : SODIUM THIOSULPHATE (HYPO)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28323020",
+                            "description": "SULPHITES; THIOSULPHATES – THIOSULPHATES : MAGNESIUM THIOSULPHATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28323090",
+                            "description": "SULPHITES; THIOSULPHATES – THIOSULPHATES : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2833",
+            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES)",
+            "children": [
+                {
+                    "hsn_code": "283311",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Sulphates; alums; peroxosulphates (persulphates)~Disodium sulphate",
+                    "children": [
+                        {
+                            "hsn_code": "28331100",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – SODIUM SULPHATES : DISODIUM SULPHATE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283319",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28331910",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – SODIUM SULPHATES : – OTHER : SODIUM HYDROGEN SULPHATE (ACID SULPHATE)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28331920",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – SODIUM SULPHATES : – OTHER : SODIUM PYROSULPHATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28331990",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – SODIUM SULPHATES : – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283321",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Sulphates; alums; peroxosulphates (persulphates)~Of magnesium",
+                    "children": [
+                        {
+                            "hsn_code": "28332100",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – OTHER SULPHATES : OF MAGNESIUM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283322",
+                    "description": "Of aluminium",
+                    "children": [
+                        {
+                            "hsn_code": "28332210",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – OTHER SULPHATES : – OF ALUMINIUM : ALUMINIUM SULPHATE (IRON FREE)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28332290",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – OTHER SULPHATES : – OF ALUMINIUM : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283324",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Sulphates; alums; peroxosulphates (persulphates)~Of nickel",
+                    "children": [
+                        {
+                            "hsn_code": "28332400",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – OTHER SULPHATES : OF NICKEL",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283325",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Sulphates; alums; peroxosulphates (persulphates)~Of copper",
+                    "children": [
+                        {
+                            "hsn_code": "28332500",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – OTHER SULPHATES : OF COPPER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283327",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Sulphates; alums; peroxosulphates (persulphates)~Of barium",
+                    "children": [
+                        {
+                            "hsn_code": "28332700",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – OTHER SULPHATES : OF BARIUM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283329",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28332910",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – OTHER SULPHATES : – OTHER : FERROUS SULPHATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28332920",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – OTHER SULPHATES : – OTHER : MERCURIC SULPHATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28332930",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – OTHER SULPHATES : – OTHER : QUINIDINE SULPHATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28332940",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – OTHER SULPHATES : – OTHER : MANGANESE SULPHATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28332950",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – OTHER SULPHATES : – OTHER : STRONTIUM SULPHATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28332990",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – OTHER SULPHATES : – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283330",
+                    "description": "Alums",
+                    "children": [
+                        {
+                            "hsn_code": "28333010",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – ALUMS: AMMONIUM ALUM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28333020",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – ALUMS: FERRIC AMMONIUM ALUM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28333030",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – ALUMS: POTASH ALUM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28333090",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – ALUMS: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283340",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Sulphates; alums; peroxosulphates (persulphates)~Peroxosulphates (persulphates)",
+                    "children": [
+                        {
+                            "hsn_code": "28334000",
+                            "description": "SULPHATES; ALUMS; PEROXOSULPHATES (PERSULPHATES) – PEROXOSULPHATES (PERSULPHATES)",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2834",
+            "description": "NITRITES; NITRATES",
+            "children": [
+                {
+                    "hsn_code": "283410",
+                    "description": "Nitrites",
+                    "children": [
+                        {
+                            "hsn_code": "28341010",
+                            "description": "NITRITES; NITRATES – NITRITES : SODIUM NITRITE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28341090",
+                            "description": "NITRITES; NITRATES – NITRITES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283421",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Nitrites; nitrates~Of potassium",
+                    "children": [
+                        {
+                            "hsn_code": "28342100",
+                            "description": "NITRITES; NITRATES – NITRATES: OF POTASSIUM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283429",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28342910",
+                            "description": "NITRITES; NITRATES – NITRATES: – OTHER : STRONTIUM NITRATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28342920",
+                            "description": "NITRITES; NITRATES – NITRATES: – OTHER : MAGNESIUM NITRATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28342930",
+                            "description": "NITRITES; NITRATES – NITRATES: – OTHER : BARIUM NITRATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28342990",
+                            "description": "NITRITES; NITRATES – NITRATES: – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2835",
+            "description": "PHOSPHINATES (HYPOPHOSPHITES), PHOSPHONATES (PHOSPHITES) AND PHOSPHATES; POLYPHOSPHATES, WHETHER OR NOT CHEMICALLY DEFINED",
+            "children": [
+                {
+                    "hsn_code": "283510",
+                    "description": "Phosphinates (hypophosphites) and phosphonates (phosphites)",
+                    "children": [
+                        {
+                            "hsn_code": "28351010",
+                            "description": "PHOSPHINATES (HYPOPHOSPHITES), PHOSPHONATES (PHOSPHITES) AND PHOSPHATES; POLYPHOSPHATES, WHETHER OR NOT CHEMICALLY DEFINED PHOSPHINATES (HYPOPHOSPHITES) AND PHOSPHONATES (PHOSPHITES) : CALCIUM HYPOPHOSPHITE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28351020",
+                            "description": "PHOSPHINATES (HYPOPHOSPHITES), PHOSPHONATES (PHOSPHITES) AND PHOSPHATES; POLYPHOSPHATES, WHETHER OR NOT CHEMICALLY DEFINED PHOSPHINATES (HYPOPHOSPHITES) AND PHOSPHONATES (PHOSPHITES) : MAGNESIUM HYPOPHOSPHITE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28351090",
+                            "description": "PHOSPHINATES (HYPOPHOSPHITES), PHOSPHONATES (PHOSPHITES) AND PHOSPHATES; POLYPHOSPHATES, WHETHER OR NOT CHEMICALLY DEFINED PHOSPHINATES (HYPOPHOSPHITES) AND PHOSPHONATES (PHOSPHITES) :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283522",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Phosphinates (hypophosphites), phosphonates (phosphites) and phosphates; polyphosphates whether or not chemically defined…",
+                    "children": [
+                        {
+                            "hsn_code": "28352200",
+                            "description": "PHOSPHINATES (HYPOPHOSPHITES), PHOSPHONATES (PHOSPHITES) AND PHOSPHATES; POLYPHOSPHATES, WHETHER OR NOT CHEMICALLY DEFINED – PHOSPHATES : OF MONO-OR DISODIUM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283524",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Phosphinates (hypophosphites), phosphonates (phosphites) and phosphates; polyphosphates whether or not chemically defined…",
+                    "children": [
+                        {
+                            "hsn_code": "28352400",
+                            "description": "PHOSPHINATES (HYPOPHOSPHITES), PHOSPHONATES (PHOSPHITES) AND PHOSPHATES; POLYPHOSPHATES, WHETHER OR NOT CHEMICALLY DEFINED – PHOSPHATES : OF POTASSIUM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283525",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Phosphinates (hypophosphites), phosphonates (phosphites) and phosphates; polyphosphates whether or not chemically defined…",
+                    "children": [
+                        {
+                            "hsn_code": "28352500",
+                            "description": "PHOSPHINATES (HYPOPHOSPHITES), PHOSPHONATES (PHOSPHITES) AND PHOSPHATES; POLYPHOSPHATES, WHETHER OR NOT CHEMICALLY DEFINED – PHOSPHATES : CALCIUM HYDROGENORTHOPHOSPHATE (“DICALCIUM PHOSPHATE”)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283526",
+                    "description": "Other phosphates of calcium",
+                    "children": [
+                        {
+                            "hsn_code": "28352610",
+                            "description": "PHOSPHINATES (HYPOPHOSPHITES), PHOSPHONATES (PHOSPHITES) AND PHOSPHATES; POLYPHOSPHATES, WHETHER OR NOT CHEMICALLY DEFINED – PHOSPHATES : – OTHER PHOSPHATES OF CALCIUM : CALCIUM MONOBASIC PHOSPHATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28352620",
+                            "description": "PHOSPHINATES (HYPOPHOSPHITES), PHOSPHONATES (PHOSPHITES) AND PHOSPHATES; POLYPHOSPHATES, WHETHER OR NOT CHEMICALLY DEFINED – PHOSPHATES : – OTHER PHOSPHATES OF CALCIUM : CALCIUM TRIBASIC PHOSPHATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28352690",
+                            "description": "PHOSPHINATES (HYPOPHOSPHITES), PHOSPHONATES (PHOSPHITES) AND PHOSPHATES; POLYPHOSPHATES, WHETHER OR NOT CHEMICALLY DEFINED – PHOSPHATES : – OTHER PHOSPHATES OF CALCIUM : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283529",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28352910",
+                            "description": "PHOSPHINATES (HYPOPHOSPHITES), PHOSPHONATES (PHOSPHITES) AND PHOSPHATES; POLYPHOSPHATES, WHETHER OR NOT CHEMICALLY DEFINED – PHOSPHATES : – OTHER : MAGNESIUM PHOSPHATE, MONOBASIC",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28352920",
+                            "description": "PHOSPHINATES (HYPOPHOSPHITES), PHOSPHONATES (PHOSPHITES) AND PHOSPHATES; POLYPHOSPHATES, WHETHER OR NOT CHEMICALLY DEFINED – PHOSPHATES : – OTHER : MAGNESIUM PHOSPHATE, DIBASIC",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28352930",
+                            "description": "PHOSPHINATES (HYPOPHOSPHITES), PHOSPHONATES (PHOSPHITES) AND PHOSPHATES; POLYPHOSPHATES, WHETHER OR NOT CHEMICALLY DEFINED – PHOSPHATES : – OTHER : MAGNESIUM PHOSPHATE, TRIBASIC",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28352940",
+                            "description": "PHOSPHINATES (HYPOPHOSPHITES), PHOSPHONATES (PHOSPHITES) AND PHOSPHATES; POLYPHOSPHATES, WHETHER OR NOT CHEMICALLY DEFINED – PHOSPHATES : – OTHER : SODIUM HEXAMETAPHOSPHATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28352990",
+                            "description": "PHOSPHINATES (HYPOPHOSPHITES), PHOSPHONATES (PHOSPHITES) AND PHOSPHATES; POLYPHOSPHATES, WHETHER OR NOT CHEMICALLY DEFINED – PHOSPHATES : – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283531",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Phosphinates (hypophosphites), phosphonates (phosphites) and phosphates; polyphosphates whether or not chemically defined…",
+                    "children": [
+                        {
+                            "hsn_code": "28353100",
+                            "description": "PHOSPHINATES (HYPOPHOSPHITES), PHOSPHONATES (PHOSPHITES) AND PHOSPHATES; POLYPHOSPHATES, WHETHER OR NOT CHEMICALLY DEFINED – POLYPHOSPHATES : SODIUM TRIPHOSPHATE (SODIUM TRIPOLY- PHOSPHATE)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283539",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Phosphinates (hypophosphites), phosphonates (phosphites) and phosphates; polyphosphates whether or not chemically defined…",
+                    "children": [
+                        {
+                            "hsn_code": "28353900",
+                            "description": "PHOSPHINATES (HYPOPHOSPHITES), PHOSPHONATES (PHOSPHITES) AND PHOSPHATES; POLYPHOSPHATES, WHETHER OR NOT CHEMICALLY DEFINED – POLYPHOSPHATES : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2836",
+            "description": "CARBONATES; PEROXOCARBONATES (PERCARBONATES); COMMERCIAL AMMONIUM CARBONATE CONTAINING AMMONIUM CARBAMATE",
+            "children": [
+                {
+                    "hsn_code": "283620",
+                    "description": "Disodium carbonate",
+                    "children": [
+                        {
+                            "hsn_code": "28362010",
+                            "description": "CARBONATES; PEROXOCARBONATES (PERCARBONATES); COMMERCIAL AMMONIUM CARBONATE CONTAINING AMMONIUM CARBAMATE – DISODIUM CARBONATE : DISODIUM CARBONATE, DENSE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28362020",
+                            "description": "CARBONATES; PEROXOCARBONATES (PERCARBONATES); COMMERCIAL AMMONIUM CARBONATE CONTAINING AMMONIUM CARBAMATE – DISODIUM CARBONATE : DISODIUM CARBONATE, LIGHT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28362090",
+                            "description": "CARBONATES; PEROXOCARBONATES (PERCARBONATES); COMMERCIAL AMMONIUM CARBONATE CONTAINING AMMONIUM CARBAMATE – DISODIUM CARBONATE : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283630",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Carbonates; peroxocarbonates",
+                    "children": [
+                        {
+                            "hsn_code": "28363000",
+                            "description": "CARBONATES; PEROXOCARBONATES (PERCARBONATES); COMMERCIAL AMMONIUM CARBONATE CONTAINING AMMONIUM CARBAMATE SODIUM HYDROGENCARBONATE (SODIUM BICARBONATE)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283640",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Carbonates; peroxocarbonates",
+                    "children": [
+                        {
+                            "hsn_code": "28364000",
+                            "description": "CARBONATES; PEROXOCARBONATES (PERCARBONATES); COMMERCIAL AMMONIUM CARBONATE CONTAINING AMMONIUM CARBAMATE POTASSIUM CARBONATES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283650",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Carbonates; peroxocarbonates",
+                    "children": [
+                        {
+                            "hsn_code": "28365000",
+                            "description": "CARBONATES; PEROXOCARBONATES (PERCARBONATES); COMMERCIAL AMMONIUM CARBONATE CONTAINING AMMONIUM CARBAMATE CALCIUM CARBONATE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283660",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Carbonates; peroxocarbonates",
+                    "children": [
+                        {
+                            "hsn_code": "28366000",
+                            "description": "CARBONATES; PEROXOCARBONATES (PERCARBONATES); COMMERCIAL AMMONIUM CARBONATE CONTAINING AMMONIUM CARBAMATE BARIUM CARBONATE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283691",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Carbonates; peroxocarbonates",
+                    "children": [
+                        {
+                            "hsn_code": "28369100",
+                            "description": "CARBONATES; PEROXOCARBONATES (PERCARBONATES); COMMERCIAL AMMONIUM CARBONATE CONTAINING AMMONIUM CARBAMATE – OTHER : LITHIUM CARBONATES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283692",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Carbonates; peroxocarbonates",
+                    "children": [
+                        {
+                            "hsn_code": "28369200",
+                            "description": "CARBONATES; PEROXOCARBONATES (PERCARBONATES); COMMERCIAL AMMONIUM CARBONATE CONTAINING AMMONIUM CARBAMATE – OTHER : STRONTIUM CARBONATE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283699",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28369910",
+                            "description": "CARBONATES; PEROXOCARBONATES (PERCARBONATES); COMMERCIAL AMMONIUM CARBONATE CONTAINING AMMONIUM CARBAMATE – OTHER : – OTHER : PERCARBONATES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28369920",
+                            "description": "CARBONATES; PEROXOCARBONATES (PERCARBONATES); COMMERCIAL AMMONIUM CARBONATE CONTAINING AMMONIUM CARBAMATE – OTHER : – OTHER : MAGNESIUM CARBONATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28369930",
+                            "description": "CARBONATES; PEROXOCARBONATES (PERCARBONATES); COMMERCIAL AMMONIUM CARBONATE CONTAINING AMMONIUM CARBAMATE – OTHER : – OTHER : ALUMINIUM BICARBONATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28369990",
+                            "description": "CARBONATES; PEROXOCARBONATES (PERCARBONATES); COMMERCIAL AMMONIUM CARBONATE CONTAINING AMMONIUM CARBAMATE – OTHER : – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2837",
+            "description": "CYANIDES, CYANIDE OXIDES AND COMPLEX CYANIDES – Cyanides and cyanide oxides :",
+            "children": [
+                {
+                    "hsn_code": "283711",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Cyanides, cyanide oxides and complex cyanides~Of sodium",
+                    "children": [
+                        {
+                            "hsn_code": "28371100",
+                            "description": "CYANIDES, CYANIDE OXIDES AND COMPLEX CYANIDES – CYANIDES AND CYANIDE OXIDES : OF SODIUM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283719",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28371910",
+                            "description": "CYANIDES, CYANIDE OXIDES AND COMPLEX CYANIDES – CYANIDES AND CYANIDE OXIDES : – OTHER : POTASSIUM CYANIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28371920",
+                            "description": "CYANIDES, CYANIDE OXIDES AND COMPLEX CYANIDES – CYANIDES AND CYANIDE OXIDES : – OTHER : DOUBLE CYANIDE OF POTASSIUM AND SODIUM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28371990",
+                            "description": "CYANIDES, CYANIDE OXIDES AND COMPLEX CYANIDES – CYANIDES AND CYANIDE OXIDES : – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283720",
+                    "description": "Complex cyanides",
+                    "children": [
+                        {
+                            "hsn_code": "28372010",
+                            "description": "CYANIDES, CYANIDE OXIDES AND COMPLEX CYANIDES – COMPLEX CYANIDES : AMMONIUM SULPHOCYANIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28372020",
+                            "description": "CYANIDES, CYANIDE OXIDES AND COMPLEX CYANIDES – COMPLEX CYANIDES : POTASSIUM FERRICYANIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28372030",
+                            "description": "CYANIDES, CYANIDE OXIDES AND COMPLEX CYANIDES – COMPLEX CYANIDES : POTASSIUM FERROCYANIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28372040",
+                            "description": "CYANIDES, CYANIDE OXIDES AND COMPLEX CYANIDES – COMPLEX CYANIDES : SODIUM FERROCYANIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28372050",
+                            "description": "CYANIDES, CYANIDE OXIDES AND COMPLEX CYANIDES – COMPLEX CYANIDES : SODIUM NITROPRUSSIDE (SODIUM NITROFERRICYANIDE)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28372090",
+                            "description": "CYANIDES, CYANIDE OXIDES AND COMPLEX CYANIDES – COMPLEX CYANIDES : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2838",
+            "description": "FULMINATES, CYANATES AND THIOCYANATES – FULMINATES, CYANATES AND THIOCYANATES : FULMINATES",
+            "children": []
+        },
+        {
+            "hsn_code": "2839",
+            "description": "SILICATES; COMMERCIAL ALKALI METAL SILICATES – Of sodium :",
+            "children": [
+                {
+                    "hsn_code": "283911",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Silicates; commercial alkali metal silicates~Sodium metasilicates",
+                    "children": [
+                        {
+                            "hsn_code": "28391100",
+                            "description": "SILICATES; COMMERCIAL ALKALI METAL SILICATES – OF SODIUM : SODIUM METASILICATES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283919",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Silicates; commercial alkali metal silicates~Other",
+                    "children": [
+                        {
+                            "hsn_code": "28391900",
+                            "description": "SILICATES; COMMERCIAL ALKALI METAL SILICATES – OF SODIUM : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "283990",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28399010",
+                            "description": "SILICATES; COMMERCIAL ALKALI METAL SILICATES – OTHER : MAGNESIUM TRISILICATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28399090",
+                            "description": "SILICATES; COMMERCIAL ALKALI METAL SILICATES – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2840",
+            "description": "BORATES; PEROXOBORATES (PERBORATES) – Disodium tetraborate (refined borax):",
+            "children": [
+                {
+                    "hsn_code": "284011",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Borates; peroxoborates (perborates)~Anhydrous",
+                    "children": [
+                        {
+                            "hsn_code": "28401100",
+                            "description": "BORATES; PEROXOBORATES (PERBORATES) – DISODIUM TETRABORATE (REFINED BORAX) : ANHYDROUS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284019",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Borates; peroxoborates (perborates)~Other",
+                    "children": [
+                        {
+                            "hsn_code": "28401900",
+                            "description": "BORATES; PEROXOBORATES (PERBORATES) – DISODIUM TETRABORATE (REFINED BORAX) : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284020",
+                    "description": "Other borates",
+                    "children": [
+                        {
+                            "hsn_code": "28402010",
+                            "description": "BORATES; PEROXOBORATES (PERBORATES) – OTHER BORATES : MAGNESIUM BORATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28402090",
+                            "description": "BORATES; PEROXOBORATES (PERBORATES) – OTHER BORATES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284030",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Borates; peroxoborates (perborates)~Peroxoborates (perborates)",
+                    "children": [
+                        {
+                            "hsn_code": "28403000",
+                            "description": "BORATES; PEROXOBORATES (PERBORATES) PEROXOBORATES (PERBORATES)",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2841",
+            "description": "SALTS OF OXOMETALLIC OR PEROXOMETALLIC ACIDS",
+            "children": [
+                {
+                    "hsn_code": "284130",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Salts of oxometallic or peroxometallic acids~Sodium dichromate",
+                    "children": [
+                        {
+                            "hsn_code": "28413000",
+                            "description": "SALTS OF OXOMETALLIC OR PEROXOMETALLIC ACIDS SODIUM DICHROMATE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284150",
+                    "description": "Other chromates and dichromates; peroxochromates",
+                    "children": [
+                        {
+                            "hsn_code": "28415010",
+                            "description": "SALTS OF OXOMETALLIC OR PEROXOMETALLIC ACIDS – OTHER CHROMATES AND DICHROMATES; PEROXOCHROMATES : SODIUM CHROMATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28415090",
+                            "description": "SALTS OF OXOMETALLIC OR PEROXOMETALLIC ACIDS – OTHER CHROMATES AND DICHROMATES; PEROXOCHROMATES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284161",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Salts of oxometallic or peroxometallic acids~Potassium permanganate",
+                    "children": [
+                        {
+                            "hsn_code": "28416100",
+                            "description": "SALTS OF OXOMETALLIC OR PEROXOMETALLIC ACIDS – MANGANITES, MANGANATES AND PERMANGANATES : POTASSIUM PERMANGANATE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284169",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Salts of oxometallic or peroxometallic acids~Other",
+                    "children": [
+                        {
+                            "hsn_code": "28416900",
+                            "description": "SALTS OF OXOMETALLIC OR PEROXOMETALLIC ACIDS – MANGANITES, MANGANATES AND PERMANGANATES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284170",
+                    "description": "Molybdates",
+                    "children": [
+                        {
+                            "hsn_code": "28417010",
+                            "description": "SALTS OF OXOMETALLIC OR PEROXOMETALLIC ACIDS – MOLYBDATES : ALUMINIUM MOLYBDATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28417020",
+                            "description": "SALTS OF OXOMETALLIC OR PEROXOMETALLIC ACIDS – MOLYBDATES : SODIUM MOLYBDATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28417090",
+                            "description": "SALTS OF OXOMETALLIC OR PEROXOMETALLIC ACIDS – MOLYBDATES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284180",
+                    "description": "Tungstates (wolframates)",
+                    "children": [
+                        {
+                            "hsn_code": "28418010",
+                            "description": "SALTS OF OXOMETALLIC OR PEROXOMETALLIC ACIDS – TUNGSTATES (WOLFRAMATES) : SODIUM TUNGSTATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28418020",
+                            "description": "SALTS OF OXOMETALLIC OR PEROXOMETALLIC ACIDS – TUNGSTATES (WOLFRAMATES) : MAGNESIUM TUNGSTATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28418090",
+                            "description": "SALTS OF OXOMETALLIC OR PEROXOMETALLIC ACIDS – TUNGSTATES (WOLFRAMATES) : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284190",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Salts of oxometallic or peroxometallic acids~Other",
+                    "children": [
+                        {
+                            "hsn_code": "28419000",
+                            "description": "SALTS OF OXOMETALLIC OR PEROXOMETALLIC ACIDS – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2842",
+            "description": "OTHER SALTS OF INORGANIC ACIDS OR PEROXOACIDS, (INCLUDING ALUMINOSILICATES, WHETHER OR NOT CHEMICALLY DEFINED), OTHER THAN AZIDES",
+            "children": [
+                {
+                    "hsn_code": "284210",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Other salts of inorganic acids or peroxoacids, (including aluminosilicates, whether or not chemically defined), other tha…",
+                    "children": [
+                        {
+                            "hsn_code": "28421000",
+                            "description": "OTHER SALTS OF INORGANIC ACIDS OR PEROXOACIDS, (INCLUDING ALUMINOSILICATES, WHETHER OR NOT CHEMICALLY DEFINED), OTHER THAN AZIDES -DOUBLE OR COMPLEX SILICATES, INCLUDING ALUMINOSILICATES, WHETHER OR NOT CHEMICALLY DEFINED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284290",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28429010",
+                            "description": "OTHER SALTS OF INORGANIC ACIDS OR PEROXOACIDS, (INCLUDING ALUMINOSILICATES, WHETHER OR NOT CHEMICALLY DEFINED), OTHER THAN AZIDES – OTHER : ARSENITES AND ARSENATES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28429020",
+                            "description": "OTHER SALTS OF INORGANIC ACIDS OR PEROXOACIDS, (INCLUDING ALUMINOSILICATES, WHETHER OR NOT CHEMICALLY DEFINED), OTHER THAN AZIDES – OTHER : BICHROMATES AND DICHROMATES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28429090",
+                            "description": "OTHER SALTS OF INORGANIC ACIDS OR PEROXOACIDS, (INCLUDING ALUMINOSILICATES, WHETHER OR NOT CHEMICALLY DEFINED), OTHER THAN AZIDES – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2843",
+            "description": "COLLOIDAL PRECIOUS METALS; INORGANIC OR ORGANIC COMPOUNDS OF PRECIOUS METALS, WHETHER OR NOT CHEMICALLY DEFINED; AMALGAMS OF PRECIOUS METALS",
+            "children": [
+                {
+                    "hsn_code": "284310",
+                    "description": "Colloidal precious metals",
+                    "children": [
+                        {
+                            "hsn_code": "28431010",
+                            "description": "COLLOIDAL PRECIOUS METALS; INORGANIC OR ORGANIC COMPOUNDS OF PRECIOUS METALS, WHETHER OR NOT CHEMICALLY DEFINED; AMALGAMS OF PRECIOUS METALS – COLLOIDAL PRECIOUS METALS : OF GOLD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28431020",
+                            "description": "COLLOIDAL PRECIOUS METALS; INORGANIC OR ORGANIC COMPOUNDS OF PRECIOUS METALS, WHETHER OR NOT CHEMICALLY DEFINED; AMALGAMS OF PRECIOUS METALS – COLLOIDAL PRECIOUS METALS : OF SILVER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28431090",
+                            "description": "COLLOIDAL PRECIOUS METALS; INORGANIC OR ORGANIC COMPOUNDS OF PRECIOUS METALS, WHETHER OR NOT CHEMICALLY DEFINED; AMALGAMS OF PRECIOUS METALS – COLLOIDAL PRECIOUS METALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284321",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Colloidal precious metals; inorganic",
+                    "children": [
+                        {
+                            "hsn_code": "28432100",
+                            "description": "COLLOIDAL PRECIOUS METALS; INORGANIC OR ORGANIC COMPOUNDS OF PRECIOUS METALS, WHETHER OR NOT CHEMICALLY DEFINED; AMALGAMS OF PRECIOUS METALS – SILVER COMPOUNDS : SILVER NITRATE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284329",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Colloidal precious metals; inorganic",
+                    "children": [
+                        {
+                            "hsn_code": "28432900",
+                            "description": "COLLOIDAL PRECIOUS METALS; INORGANIC OR ORGANIC COMPOUNDS OF PRECIOUS METALS, WHETHER OR NOT CHEMICALLY DEFINED; AMALGAMS OF PRECIOUS METALS – SILVER COMPOUNDS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284330",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Colloidal precious metals; inorganic",
+                    "children": [
+                        {
+                            "hsn_code": "28433000",
+                            "description": "COLLOIDAL PRECIOUS METALS; INORGANIC OR ORGANIC COMPOUNDS OF PRECIOUS METALS, WHETHER OR NOT CHEMICALLY DEFINED; AMALGAMS OF PRECIOUS METALS – GOLD COMPOUNDS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284390",
+                    "description": "Other compounds; amalgams",
+                    "children": [
+                        {
+                            "hsn_code": "28439011",
+                            "description": "COLLOIDAL PRECIOUS METALS; INORGANIC OR ORGANIC COMPOUNDS OF PRECIOUS METALS, WHETHER OR NOT CHEMICALLY DEFINED; AMALGAMS OF PRECIOUS METALS – OTHER COMPOUNDS; AMALGAMS : – OTHER COMPOUNDS : SODIUM AUROUS THIOSULPHATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28439012",
+                            "description": "COLLOIDAL PRECIOUS METALS; INORGANIC OR ORGANIC COMPOUNDS OF PRECIOUS METALS, WHETHER OR NOT CHEMICALLY DEFINED; AMALGAMS OF PRECIOUS METALS – OTHER COMPOUNDS; AMALGAMS : – OTHER COMPOUNDS : NOBLE METAL SOLUTIONS OF PLATINUM, RHODIUM AND PALLADIUM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28439019",
+                            "description": "COLLOIDAL PRECIOUS METALS; INORGANIC OR ORGANIC COMPOUNDS OF PRECIOUS METALS, WHETHER OR NOT CHEMICALLY DEFINED; AMALGAMS OF PRECIOUS METALS – OTHER COMPOUNDS; AMALGAMS : – OTHER COMPOUNDS : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28439020",
+                            "description": "COLLOIDAL PRECIOUS METALS; INORGANIC OR ORGANIC COMPOUNDS OF PRECIOUS METALS, WHETHER OR NOT CHEMICALLY DEFINED; AMALGAMS OF PRECIOUS METALS – OTHER COMPOUNDS; AMALGAMS : AMALGAMS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2844",
+            "description": "RADIOACTIVE CHEMICAL ELEMENTS AND RADIOACTIVE ISOTOPES (INCLUDING THE FISSILE OR FERTILE CHEMICAL ELEMENTS AND ISOTOPES) AND THEIR COMPOUNDS; MIXTURES AND RESIDUES CONTAINING THESE PRODUCTS",
+            "children": [
+                {
+                    "hsn_code": "284410",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Radioactive chemical elements and radioactive isotopes (including the fissile or fertile chemical elements and isotopes) …",
+                    "children": [
+                        {
+                            "hsn_code": "28441000",
+                            "description": "RADIOACTIVE CHEMICAL ELEMENTS AND RADIOACTIVE ISOTOPES (INCLUDING THE FISSILE OR FERTILE CHEMICAL ELEMENTS AND ISOTOPES) AND THEIR COMPOUNDS; MIXTURES AND RESIDUES CONTAINING THESE PRODUCTS – NATURAL URANIUM AND ITS COMPOUNDS; ALLOYS, DISPERSIONS (INCLUD…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284420",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Radioactive chemical elements and radioactive isotopes (including the fissile or fertile chemical elements and isotopes) …",
+                    "children": [
+                        {
+                            "hsn_code": "28442000",
+                            "description": "RADIOACTIVE CHEMICAL ELEMENTS AND RADIOACTIVE ISOTOPES (INCLUDING THE FISSILE OR FERTILE CHEMICAL ELEMENTS AND ISOTOPES) AND THEIR COMPOUNDS; MIXTURES AND RESIDUES CONTAINING THESE PRODUCTS – URANIUM ENRICHED IN U235 AND ITS COMPOUNDS; PLUTONIUM AND ITS …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284430",
+                    "description": "Uranium depleted in U235 and its compounds; thorium and its compounds; alloys, dispersions (including cermets), ceramic products and mixtures containing uranium depleted in U235, thorium or compounds of these products",
+                    "children": [
+                        {
+                            "hsn_code": "28443010",
+                            "description": "RADIOACTIVE CHEMICAL ELEMENTS AND RADIOACTIVE ISOTOPES (INCLUDING THE FISSILE OR FERTILE CHEMICAL ELEMENTS AND ISOTOPES) AND THEIR COMPOUNDS; MIXTURES AND RESIDUES CONTAINING THESE PRODUCTS – URANIUM DEPLETED IN U235 AND ITS COMPOUNDS; THORIUM AND ITS CO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28443021",
+                            "description": "RADIOACTIVE CHEMICAL ELEMENTS AND RADIOACTIVE ISOTOPES (INCLUDING THE FISSILE OR FERTILE CHEMICAL ELEMENTS AND ISOTOPES) AND THEIR COMPOUNDS; MIXTURES AND RESIDUES CONTAINING THESE PRODUCTS – URANIUM DEPLETED IN U235 AND ITS COMPOUNDS; THORIUM AND ITS CO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28443022",
+                            "description": "RADIOACTIVE CHEMICAL ELEMENTS AND RADIOACTIVE ISOTOPES (INCLUDING THE FISSILE OR FERTILE CHEMICAL ELEMENTS AND ISOTOPES) AND THEIR COMPOUNDS; MIXTURES AND RESIDUES CONTAINING THESE PRODUCTS – URANIUM DEPLETED IN U235 AND ITS COMPOUNDS; THORIUM AND ITS CO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28443023",
+                            "description": "RADIOACTIVE CHEMICAL ELEMENTS AND RADIOACTIVE ISOTOPES (INCLUDING THE FISSILE OR FERTILE CHEMICAL ELEMENTS AND ISOTOPES) AND THEIR COMPOUNDS; MIXTURES AND RESIDUES CONTAINING THESE PRODUCTS – URANIUM DEPLETED IN U235 AND ITS COMPOUNDS; THORIUM AND ITS CO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28443029",
+                            "description": "RADIOACTIVE CHEMICAL ELEMENTS AND RADIOACTIVE ISOTOPES (INCLUDING THE FISSILE OR FERTILE CHEMICAL ELEMENTS AND ISOTOPES) AND THEIR COMPOUNDS; MIXTURES AND RESIDUES CONTAINING THESE PRODUCTS – URANIUM DEPLETED IN U235 AND ITS COMPOUNDS; THORIUM AND ITS CO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28443030",
+                            "description": "RADIOACTIVE CHEMICAL ELEMENTS AND RADIOACTIVE ISOTOPES (INCLUDING THE FISSILE OR FERTILE CHEMICAL ELEMENTS AND ISOTOPES) AND THEIR COMPOUNDS; MIXTURES AND RESIDUES CONTAINING THESE PRODUCTS – URANIUM DEPLETED IN U235 AND ITS COMPOUNDS; THORIUM AND ITS CO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28443090",
+                            "description": "RADIOACTIVE CHEMICAL ELEMENTS AND RADIOACTIVE ISOTOPES (INCLUDING THE FISSILE OR FERTILE CHEMICAL ELEMENTS AND ISOTOPES) AND THEIR COMPOUNDS; MIXTURES AND RESIDUES CONTAINING THESE PRODUCTS – URANIUM DEPLETED IN U235 AND ITS COMPOUNDS; THORIUM AND ITS CO…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284441",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Radioactive chemical elements and radioactive isotopes (including the fissile or fertile chemical elements and isotopes) …",
+                    "children": [
+                        {
+                            "hsn_code": "28444100",
+                            "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Radioactive chemical elements and radioactive isotopes (including the fissile or fertile chemical elements and isotopes) …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284442",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Radioactive chemical elements and radioactive isotopes (including the fissile or fertile chemical elements and isotopes) …",
+                    "children": [
+                        {
+                            "hsn_code": "28444200",
+                            "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Radioactive chemical elements and radioactive isotopes (including the fissile or fertile chemical elements and isotopes) …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284443",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Radioactive chemical elements and radioactive isotopes (including the fissile or fertile chemical elements and isotopes) …",
+                    "children": [
+                        {
+                            "hsn_code": "28444300",
+                            "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Radioactive chemical elements and radioactive isotopes (including the fissile or fertile chemical elements and isotopes) …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284444",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Radioactive chemical elements and radioactive isotopes (including the fissile or fertile chemical elements and isotopes) …",
+                    "children": [
+                        {
+                            "hsn_code": "28444400",
+                            "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Radioactive chemical elements and radioactive isotopes (including the fissile or fertile chemical elements and isotopes) …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284450",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Radioactive chemical elements and radioactive isotopes (including the fissile or fertile chemical elements and isotopes) …",
+                    "children": [
+                        {
+                            "hsn_code": "28445000",
+                            "description": "RADIOACTIVE CHEMICAL ELEMENTS AND RADIOACTIVE ISOTOPES (INCLUDING THE FISSILE OR FERTILE CHEMICAL ELEMENTS AND ISOTOPES) AND THEIR COMPOUNDS; MIXTURES AND RESIDUES CONTAINING THESE PRODUCTS – SPENT (IRRADIATED) FUEL ELEMENTS (CARTRIDGES) OF NUCLEAR REACT…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2845",
+            "description": "ISOTOPES OTHER THAN THOSE OF HEADING 2844; COMPOUNDS, INORGANIC OR ORGANIC, OF SUCH ISOTOPES, WHETHER OR NOT CHEMICALLY DEFINED",
+            "children": [
+                {
+                    "hsn_code": "284510",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Isotopes other than those of heading 2844; compounds, inorganic or organic, of such isotopes, whether or not chemically d…",
+                    "children": [
+                        {
+                            "hsn_code": "28451000",
+                            "description": "ISOTOPES OTHER THAN THOSE OF HEADING 2844; COMPOUNDS, INORGANIC OR ORGANIC, OF SUCH ISOTOPES, WHETHER OR NOT CHEMICALLY DEFINED -HEAVY WATER (DEUTERIUM OXIDE)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284520",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Isotopes other than those of heading 2844; compounds, inorganic or organic, of such isotopes, whether or not chemically d…",
+                    "children": [
+                        {
+                            "hsn_code": "28452000",
+                            "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Isotopes other than those of heading 2844; compounds, inorganic or organic, of such isotopes, whether or not chemically d…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284530",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Isotopes other than those of heading 2844; compounds, inorganic or organic, of such isotopes, whether or not chemically d…",
+                    "children": [
+                        {
+                            "hsn_code": "28453000",
+                            "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Isotopes other than those of heading 2844; compounds, inorganic or organic, of such isotopes, whether or not chemically d…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284540",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Isotopes other than those of heading 2844; compounds, inorganic or organic, of such isotopes, whether or not chemically d…",
+                    "children": [
+                        {
+                            "hsn_code": "28454000",
+                            "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Isotopes other than those of heading 2844; compounds, inorganic or organic, of such isotopes, whether or not chemically d…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284590",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28459010",
+                            "description": "ISOTOPES OTHER THAN THOSE OF HEADING 2844; COMPOUNDS, INORGANIC OR ORGANIC, OF SUCH ISOTOPES, WHETHER OR NOT CHEMICALLY DEFINED – OTHER : NUCLEAR FUELS NOT ELSEWHERE INCLUDED OR SPECIFIED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28459090",
+                            "description": "ISOTOPES OTHER THAN THOSE OF HEADING 2844; COMPOUNDS, INORGANIC OR ORGANIC, OF SUCH ISOTOPES, WHETHER OR NOT CHEMICALLY DEFINED – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2846",
+            "description": "COMPOUNDS, INORGANIC OR ORGANIC, OF RARE-EARTH METALS, OF YTTRIUM OR OF SCANDIUM OR OF MIXTURES OF THESE METALS",
+            "children": [
+                {
+                    "hsn_code": "284610",
+                    "description": "Cerium compounds",
+                    "children": [
+                        {
+                            "hsn_code": "28461010",
+                            "description": "COMPOUNDS, INORGANIC OR ORGANIC, OF RARE-EARTH METALS, OF YTTRIUM OR OF SCANDIUM OR OF MIXTURES OF THESE METALS – CERIUM COMPOUNDS : CERIUM OXIDES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28461090",
+                            "description": "COMPOUNDS, INORGANIC OR ORGANIC, OF RARE-EARTH METALS, OF YTTRIUM OR OF SCANDIUM OR OF MIXTURES OF THESE METALS – CERIUM COMPOUNDS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284690",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28469010",
+                            "description": "COMPOUNDS, INORGANIC OR ORGANIC, OF RARE-EARTH METALS, OF YTTRIUM OR OF SCANDIUM OR OF MIXTURES OF THESE METALS – OTHER : RARE-EARTH OXIDES NOT ELSEWHERE INCLUDED OR SPECIFIED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28469020",
+                            "description": "COMPOUNDS, INORGANIC OR ORGANIC, OF RARE-EARTH METALS, OF YTTRIUM OR OF SCANDIUM OR OF MIXTURES OF THESE METALS – OTHER : RARE-EARTH FLUORIDES NOT ELSEWHERE INCLUDED OR SPECIFIED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28469030",
+                            "description": "COMPOUNDS, INORGANIC OR ORGANIC, OF RARE-EARTH METALS, OF YTTRIUM OR OF SCANDIUM OR OF MIXTURES OF THESE METALS – OTHER : RARE-EARTH CHLORIDES NOT ELSEWHERE INCLUDED OR SPECIFIED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28469090",
+                            "description": "COMPOUNDS, INORGANIC OR ORGANIC, OF RARE-EARTH METALS, OF YTTRIUM OR OF SCANDIUM OR OF MIXTURES OF THESE METALS – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2847",
+            "description": "HYDROGEN PEROXIDE, WHETHER OR NOT SOLIDIFIED WITH UREA",
+            "children": [
+                {
+                    "hsn_code": "284700",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Hydrogen peroxide, whether or not solidified with urea~Hydrogen peroxide, whether or not solidified with urea",
+                    "children": [
+                        {
+                            "hsn_code": "28470000",
+                            "description": "HYDROGEN PEROXIDE, WHETHER OR NOT SOLIDIFIED WITH UREA",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2848",
+            "description": "PHOSPHIDES, WHETHER OR NOT CHEMICALLY DEFINED, EXCLUDING FERROPHOSPHORUS",
+            "children": [
+                {
+                    "hsn_code": "284800",
+                    "description": "Phosphides, whether or not chemically defined, excluding ferrophosphorus",
+                    "children": [
+                        {
+                            "hsn_code": "28480010",
+                            "description": "PHOSPHIDES, WHETHER OR NOT CHEMICALLY DEFINED, EXCLUDING FERROPHOSPHORUS – PHOSPHIDES, WHETHER OR NOT CHEMICALLY DEFINED, EXCLUDING FERROPHOSPHORUS : OF COPPER (PHOSPHOR COPPER), CONTAINING MORE THAN 15% BY WEIGHT OF PHOSPHORUS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28480020",
+                            "description": "PHOSPHIDES, WHETHER OR NOT CHEMICALLY DEFINED, EXCLUDING FERROPHOSPHORUS – PHOSPHIDES, WHETHER OR NOT CHEMICALLY DEFINED, EXCLUDING FERROPHOSPHORUS : OF ZINC",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28480090",
+                            "description": "PHOSPHIDES, WHETHER OR NOT CHEMICALLY DEFINED, EXCLUDING FERROPHOSPHORUS – PHOSPHIDES, WHETHER OR NOT CHEMICALLY DEFINED, EXCLUDING FERROPHOSPHORUS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2849",
+            "description": "CARBIDES, WHETHER OR NOT CHEMICALLY DEFINED",
+            "children": [
+                {
+                    "hsn_code": "284910",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Carbides, whether or not chemically defined~Of calcium",
+                    "children": [
+                        {
+                            "hsn_code": "28491000",
+                            "description": "CARBIDES, WHETHER OR NOT CHEMICALLY DEFINED – OF CALCIUM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284920",
+                    "description": "Of silicon",
+                    "children": [
+                        {
+                            "hsn_code": "28492010",
+                            "description": "CARBIDES, WHETHER OR NOT CHEMICALLY DEFINED – OF SILICON : CARBORUNDUM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28492090",
+                            "description": "CARBIDES, WHETHER OR NOT CHEMICALLY DEFINED – OF SILICON : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "284990",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28499010",
+                            "description": "CARBIDES, WHETHER OR NOT CHEMICALLY DEFINED – OTHER :BORON CARBIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28499020",
+                            "description": "CARBIDES, WHETHER OR NOT CHEMICALLY DEFINED – OTHER :TUNGSTEN CARBIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28499090",
+                            "description": "CARBIDES, WHETHER OR NOT CHEMICALLY DEFINED – OTHER :OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2850",
+            "description": "HYDRIDES, NITRIDES, AZIDES, SILICIDES AND BORIDES, WHETHER OR NOT CHEMICALLY DEFINED, OTHER THAN COMPOUNDS WHICH ARE ALSO CARBIDES OF HEADING 2849",
+            "children": [
+                {
+                    "hsn_code": "285000",
+                    "description": "Hydrides, nitrides, azides, silicides and borides, whether or not chemically defined, other than compounds which are also carbides of heading 2849",
+                    "children": [
+                        {
+                            "hsn_code": "28500010",
+                            "description": "HYDRIDES, NITRIDES, AZIDES, SILICIDES AND BORIDES, WHETHER OR NOT CHEMICALLY DEFINED, OTHER THAN COMPOUNDS WHICH ARE ALSO CARBIDES OF HEADING 2849 – HYDRIDES, NITRIDES, AZIDES, SILICIDES AND BORIDES, WHETHER OR NOT CHEMICALLY DEFINED, OTHER THAN COMPOUND…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28500020",
+                            "description": "HYDRIDES, NITRIDES, AZIDES, SILICIDES AND BORIDES, WHETHER OR NOT CHEMICALLY DEFINED, OTHER THAN COMPOUNDS WHICH ARE ALSO CARBIDES OF HEADING 2849 – HYDRIDES, NITRIDES, AZIDES, SILICIDES AND BORIDES, WHETHER OR NOT CHEMICALLY DEFINED, OTHER THAN COMPOUND…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28500030",
+                            "description": "HYDRIDES, NITRIDES, AZIDES, SILICIDES AND BORIDES, WHETHER OR NOT CHEMICALLY DEFINED, OTHER THAN COMPOUNDS WHICH ARE ALSO CARBIDES OF HEADING 2849 – HYDRIDES, NITRIDES, AZIDES, SILICIDES AND BORIDES, WHETHER OR NOT CHEMICALLY DEFINED, OTHER THAN COMPOUND…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28500041",
+                            "description": "HYDRIDES, NITRIDES, AZIDES, SILICIDES AND BORIDES, WHETHER OR NOT CHEMICALLY DEFINED, OTHER THAN COMPOUNDS WHICH ARE ALSO CARBIDES OF HEADING 2849 – HYDRIDES, NITRIDES, AZIDES, SILICIDES AND BORIDES, WHETHER OR NOT CHEMICALLY DEFINED, OTHER THAN COMPOUND…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28500049",
+                            "description": "HYDRIDES, NITRIDES, AZIDES, SILICIDES AND BORIDES, WHETHER OR NOT CHEMICALLY DEFINED, OTHER THAN COMPOUNDS WHICH ARE ALSO CARBIDES OF HEADING 2849 – HYDRIDES, NITRIDES, AZIDES, SILICIDES AND BORIDES, WHETHER OR NOT CHEMICALLY DEFINED, OTHER THAN COMPOUND…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28500050",
+                            "description": "HYDRIDES, NITRIDES, AZIDES, SILICIDES AND BORIDES, WHETHER OR NOT CHEMICALLY DEFINED, OTHER THAN COMPOUNDS WHICH ARE ALSO CARBIDES OF HEADING 2849 – HYDRIDES, NITRIDES, AZIDES, SILICIDES AND BORIDES, WHETHER OR NOT CHEMICALLY DEFINED, OTHER THAN COMPOUND…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2851",
+            "description": "–",
+            "children": []
+        },
+        {
+            "hsn_code": "2852",
+            "description": "INORGANIC OR ORGANIC COMPOUNDS OF MERCURY, WHETHER OR NOT CHEMICALLY DEFINED, EXCLUDING AMALGAMS:",
+            "children": [
+                {
+                    "hsn_code": "285210",
+                    "description": "Chemically defined",
+                    "children": [
+                        {
+                            "hsn_code": "28521000",
+                            "description": "INORGANIC OR ORGANIC COMPOUNDS OF MERCURY, WHETHER OR NOT CHEMICALLY DEFINED, EXCLUDING AMALGAMS;-CHEMICALLY DEFINED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "285290",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "28529000",
+                            "description": "INORGANIC OR ORGANIC COMPOUNDS OF MERCURY, WHETHER OR NOT CHEMICALLY DEFINED, EXCLUDING AMALGAMS;-OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2853",
+            "description": "OTHER INORGANIC COMPOUNDS (INCLUDING DISTILLED OR CONDUCTIVITY WATER AND WATER OF SIMILAR PURITY); LIQUID AIR (WHETHER OR NOT RARE GASES HAVE BEEN REMOVED); COMPRESSED AIR; AMALGAMS, OTHER THAN AMALGAMS OF PRECIOUS METALS",
+            "children": [
+                {
+                    "hsn_code": "285300",
+                    "description": "Other inorganic compounds (including distilled or conductivity water and water of similar purity); liquid air (whether or not rare gases have been removed); compressed air; amalgams, other than amalgams of precious metals",
+                    "children": [
+                        {
+                            "hsn_code": "28530010",
+                            "description": "OTHER INORGANIC COMPOUNDS (INCLUDING DISTILLED OR CONDUCTIVITY WATER AND WATER OF SIMILAR PURITY); LIQUID AIR (WHETHER OR NOT RARE GASES HAVE BEEN REMOVED); COMPRESSED AIR; AMALGAMS, OTHER THAN AMALGAMS OF PRECIOUS METALS: – OTHER INORGANIC COMPOUNDS (IN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28530020",
+                            "description": "OTHER INORGANIC COMPOUNDS (INCLUDING DISTILLED OR CONDUCTIVITY WATER AND WATER OF SIMILAR PURITY); LIQUID AIR (WHETHER OR NOT RARE GASES HAVE BEEN REMOVED); COMPRESSED AIR; AMALGAMS, OTHER THAN AMALGAMS OF PRECIOUS METALS: – OTHER INORGANIC COMPOUNDS (IN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28530030",
+                            "description": "OTHER INORGANIC COMPOUNDS (INCLUDING DISTILLED OR CONDUCTIVITY WATER AND WATER OF SIMILAR PURITY); LIQUID AIR (WHETHER OR NOT RARE GASES HAVE BEEN REMOVED); COMPRESSED AIR; AMALGAMS, OTHER THAN AMALGAMS OF PRECIOUS METALS: – OTHER INORGANIC COMPOUNDS (IN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28530040",
+                            "description": "OTHER INORGANIC COMPOUNDS (INCLUDING DISTILLED OR CONDUCTIVITY WATER AND WATER OF SIMILAR PURITY); LIQUID AIR (WHETHER OR NOT RARE GASES HAVE BEEN REMOVED); COMPRESSED AIR; AMALGAMS, OTHER THAN AMALGAMS OF PRECIOUS METALS: – OTHER INORGANIC COMPOUNDS (IN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28530091",
+                            "description": "OTHER INORGANIC COMPOUNDS (INCLUDING DISTILLED OR CONDUCTIVITY WATER AND WATER OF SIMILAR PURITY); LIQUID AIR (WHETHER OR NOT RARE GASES HAVE BEEN REMOVED); COMPRESSED AIR; AMALGAMS, OTHER THAN AMALGAMS OF PRECIOUS METALS: – OTHER INORGANIC COMPOUNDS (IN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28530099",
+                            "description": "OTHER INORGANIC COMPOUNDS (INCLUDING DISTILLED OR CONDUCTIVITY WATER AND WATER OF SIMILAR PURITY); LIQUID AIR (WHETHER OR NOT RARE GASES HAVE BEEN REMOVED); COMPRESSED AIR; AMALGAMS, OTHER THAN AMALGAMS OF PRECIOUS METALS: – OTHER INORGANIC COMPOUNDS (IN…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "285310",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Phosphides, whether or not chemically defined,excluding ferrophosphorus; other inor- ganic compounds (including distilled…",
+                    "children": [
+                        {
+                            "hsn_code": "28531000",
+                            "description": "Cyanogen chloride (Chlorcyan)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "285390",
+                    "description": "INORGANIC CHEMICALS, ORGANIC OR INORGANIC COMPOUNDS OF PRECIOUS METALS, OF RARE-EARTH METALS, OF RADIOACTIVE ELEMENTS OR OF ISOTOPES~Phosphides, whether or not chemically defined,excluding ferrophosphorus; other inor- ganic compounds (including distilled…",
+                    "children": [
+                        {
+                            "hsn_code": "28539010",
+                            "description": "Distilled or conductivity water and water of similar purity",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28539020",
+                            "description": "Liquid air, whether or not rare gases has been removed",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28539030",
+                            "description": "Compressed air",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28539040",
+                            "description": "Amalgams, other than of precious metals",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "28539090",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

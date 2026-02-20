@@ -1,0 +1,803 @@
+{
+    "chapter": "76",
+    "chapter_name": "Aluminium Products and Articles",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-76-aluminium-products-and-articles/",
+    "hsn_tree": [
+        {
+            "hsn_code": "7601",
+            "description": "UNWROUGHT ALUMINIUM",
+            "children": [
+                {
+                    "hsn_code": "760110",
+                    "description": "Aluminium, not alloyed",
+                    "children": [
+                        {
+                            "hsn_code": "76011010",
+                            "description": "UNWROUGHT ALUMINIUM – ALUMINIUM, NOT ALLOYED : INGOTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76011020",
+                            "description": "UNWROUGHT ALUMINIUM – ALUMINIUM, NOT ALLOYED : BILLETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76011030",
+                            "description": "UNWROUGHT ALUMINIUM – ALUMINIUM, NOT ALLOYED : WIRE BARS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76011040",
+                            "description": "UNWROUGHT ALUMINIUM – ALUMINIUM, NOT ALLOYED : WIRE RODS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76011090",
+                            "description": "UNWROUGHT ALUMINIUM – ALUMINIUM, NOT ALLOYED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "760120",
+                    "description": "Aluminium alloys",
+                    "children": [
+                        {
+                            "hsn_code": "76012010",
+                            "description": "UNWROUGHT ALUMINIUM – ALUMINIUM ALLOYS : INGOTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76012020",
+                            "description": "UNWROUGHT ALUMINIUM – ALUMINIUM ALLOYS : BILLETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76012030",
+                            "description": "UNWROUGHT ALUMINIUM – ALUMINIUM ALLOYS : WIRE BARS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76012040",
+                            "description": "UNWROUGHT ALUMINIUM – ALUMINIUM ALLOYS : WIRE RODS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76012090",
+                            "description": "UNWROUGHT ALUMINIUM – ALUMINIUM ALLOYS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7602",
+            "description": "ALUMINIUM WASTE AND SCRAP",
+            "children": [
+                {
+                    "hsn_code": "760200",
+                    "description": "Aluminium waste and scrap",
+                    "children": [
+                        {
+                            "hsn_code": "76020010",
+                            "description": "ALUMINIUM WASTE AND SCRAP – ALUMINIUM WASTE AND SCRAP : ALUMINIUM SCRAP, NAMELY THE FOLLOWING : CLEAN ALUMINIUM LITHOGRAPHIC SHEETS (ISRI) NEW, CLEAN ALUMINIUM LITHOGRAPHIC SHEETS (ISRI)MIXED LOW COPPER ALUMINIUM CLIPPINGS AND SOLIDS (ISRI) CLEAN MIXED O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76020090",
+                            "description": "ALUMINIUM WASTE AND SCRAP – ALUMINIUM WASTE AND SCRAP : OTHER WASTE AND SCRAP",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7603",
+            "description": "ALUMINIUM POWDERS AND FLAKES",
+            "children": [
+                {
+                    "hsn_code": "760310",
+                    "description": "Powders of non-lamellar structure",
+                    "children": [
+                        {
+                            "hsn_code": "76031010",
+                            "description": "ALUMINIUM POWDERS AND FLAKES – POWDERS OF NON-LAMELLAR STRUCTURE : ALUMINIUM POWDER FOR THERMIT PROCESS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76031090",
+                            "description": "ALUMINIUM POWDERS AND FLAKES – POWDERS OF NON-LAMELLAR STRUCTURE : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "760320",
+                    "description": "ALUMINIUM AND ARTICLES THEREOF~Aluminium powders and flakes~Powders of lamellar structure; flakes",
+                    "children": [
+                        {
+                            "hsn_code": "76032000",
+                            "description": "ALUMINIUM POWDERS AND FLAKES – POWDERS OF LAMELLAR STRUCTURE; FLAKES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7604",
+            "description": "ALUMINIUM BARS, RODS AND PROFILES",
+            "children": [
+                {
+                    "hsn_code": "760410",
+                    "description": "Of aluminium, not alloyed",
+                    "children": [
+                        {
+                            "hsn_code": "76041010",
+                            "description": "ALUMINIUM BARS, RODS AND PROFILES – OF ALUMINIUM, NOT ALLOYED : WIRE RODS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76041020",
+                            "description": "ALUMINIUM BARS, RODS AND PROFILES – OF ALUMINIUM, NOT ALLOYED : BARS AND RODS, OTHER THAN WIRE RODS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76041031",
+                            "description": "ALUMINIUM BARS, RODS AND PROFILES – OF ALUMINIUM, NOT ALLOYED : PROFILES : HOLLOW",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76041039",
+                            "description": "ALUMINIUM BARS, RODS AND PROFILES – OF ALUMINIUM, NOT ALLOYED : PROFILES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "760421",
+                    "description": "ALUMINIUM AND ARTICLES THEREOF~Aluminium bars, rods and profiles~Hollow profiles",
+                    "children": [
+                        {
+                            "hsn_code": "76042100",
+                            "description": "ALUMINIUM BARS, RODS AND PROFILES – OF ALUMINIUM ALLOYS : HOLLOW PROFILES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "760429",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "76042910",
+                            "description": "ALUMINIUM BARS, RODS AND PROFILES – OF ALUMINIUM ALLOYS : OTHER : HARD DRAWN BARE ALUMINIUM CONDUCTORS STEEL RE-INFORCED (A.C.S.R.)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76042920",
+                            "description": "ALUMINIUM BARS, RODS AND PROFILES – OF ALUMINIUM ALLOYS : OTHER : WIRE RODS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76042930",
+                            "description": "ALUMINIUM BARS, RODS AND PROFILES – OF ALUMINIUM ALLOYS : OTHER : BARS AND RODS, OTHER THAN WIRE RODS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76042990",
+                            "description": "ALUMINIUM BARS, RODS AND PROFILES – OF ALUMINIUM ALLOYS : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7605",
+            "description": "ALUMINIUM WIRE",
+            "children": [
+                {
+                    "hsn_code": "760511",
+                    "description": "ALUMINIUM AND ARTICLES THEREOF~Aluminium wire~Of which the maximum cross-sectional dimension exceeds 7 mm",
+                    "children": [
+                        {
+                            "hsn_code": "76051100",
+                            "description": "ALUMINIUM WIRE – OF ALUMINIUM, NOT ALLOYED : OF WHICH THE MAXIMUM CROSS-SECTIONAL DIMENSION EXCEEDS 7 MM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "760519",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "76051910",
+                            "description": "ALUMINIUM WIRE – OF ALUMINIUM, NOT ALLOYED : OTHER : OF WHICH THE MAXIMUM CROSS-SECTIONAL DIMENSION EXCEEDS 6 MM BUT DOES NOT EXCEED 7 MM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76051991",
+                            "description": "ALUMINIUM WIRE – OF ALUMINIUM, NOT ALLOYED : OTHER : OTHER : HARD DRAWN BARE-SOLID",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76051999",
+                            "description": "ALUMINIUM WIRE – OF ALUMINIUM, NOT ALLOYED : OTHER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "760521",
+                    "description": "ALUMINIUM AND ARTICLES THEREOF~Aluminium wire~Of which the maximum cross-sectional",
+                    "children": [
+                        {
+                            "hsn_code": "76052100",
+                            "description": "ALUMINIUM WIRE – OF ALUMINIUM ALLOYS : OF WHICH THE MAXIMUM CROSS-SECTIONAL DIMENSION EXCEEDS 7 MM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "760529",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "76052910",
+                            "description": "ALUMINIUM WIRE – OF ALUMINIUM ALLOYS : OTHER : OF WHICH THE MAXIMUM CROSS-SECTIONAL DIMENSION EXCEEDS 6 MM BUT DOES NOT EXCEED 7 MM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76052990",
+                            "description": "ALUMINIUM WIRE – OF ALUMINIUM ALLOYS : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7606",
+            "description": "ALUMINIUM PLATES, SHEETS AND STRIP, OF A THICKNESS EXCEEDING 0.2 mm",
+            "children": [
+                {
+                    "hsn_code": "760611",
+                    "description": "Of aluminium, not alloyed",
+                    "children": [
+                        {
+                            "hsn_code": "76061110",
+                            "description": "ALUMINIUM PLATES, SHEETS AND STRIP, OF A THICKNESS EXCEEDING 0.2 MM – RECTANGULAR (INCLUDING SQUARE) : OF ALUMINIUM, NOT ALLOYED : ELECTROLYTIC PLATES OR SHEETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76061190",
+                            "description": "ALUMINIUM PLATES, SHEETS AND STRIP, OF A THICKNESS EXCEEDING 0.2 MM – RECTANGULAR (INCLUDING SQUARE) : OF ALUMINIUM, NOT ALLOYED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "760612",
+                    "description": "ALUMINIUM AND ARTICLES THEREOF~Aluminium plates, sheets and strip, of a thickness exceeding 0.2 mm~Of aluminium alloys",
+                    "children": [
+                        {
+                            "hsn_code": "76061200",
+                            "description": "ALUMINIUM PLATES, SHEETS AND STRIP, OF A THICKNESS EXCEEDING 0.2 MM – RECTANGULAR (INCLUDING SQUARE) : OF ALUMINIUM ALLOYS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "760691",
+                    "description": "Of aluminium, not alloyed",
+                    "children": [
+                        {
+                            "hsn_code": "76069110",
+                            "description": "ALUMINIUM PLATES, SHEETS AND STRIP, OF A THICKNESS EXCEEDING 0.2 MM – OTHER : OF ALUMINIUM, NOT ALLOYED : CIRCLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76069120",
+                            "description": "ALUMINIUM PLATES, SHEETS AND STRIP, OF A THICKNESS EXCEEDING 0.2 MM – OTHER : OF ALUMINIUM, NOT ALLOYED : ELECTROLYTIC PLATES OR SHEETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76069190",
+                            "description": "ALUMINIUM PLATES, SHEETS AND STRIP, OF A THICKNESS EXCEEDING 0.2 MM – OTHER : OF ALUMINIUM, NOT ALLOYED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "760692",
+                    "description": "Of aluminium alloys",
+                    "children": [
+                        {
+                            "hsn_code": "76069210",
+                            "description": "ALUMINIUM PLATES, SHEETS AND STRIP, OF A THICKNESS EXCEEDING 0.2 MM – OTHER : OF ALUMINIUM ALLOYS : CIRCLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76069290",
+                            "description": "ALUMINIUM PLATES, SHEETS AND STRIP, OF A THICKNESS EXCEEDING 0.2 MM – OTHER : OF ALUMINIUM ALLOYS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7607",
+            "description": "ALUMINIUM FOIL (WHETHER OR NOT PRINTED OR BACKED WITH PAPER, PAPERBOARD, PLASTICS OR SIMILAR BACKING MATERIALS) OF A THICKNESS (EXCLUDING ANY BACKING) NOT EXCEEDING 0.2 MM – Not backed",
+            "children": [
+                {
+                    "hsn_code": "760711",
+                    "description": "Rolled but not further worked",
+                    "children": [
+                        {
+                            "hsn_code": "76071110",
+                            "description": "ALUMINIUM FOIL (WHETHER OR NOT PRINTED OR BACKED WITH PAPER, PAPERBOARD, PLASTICS OR SIMILAR BACKING MATERIALS) OF A THICKNESS (EXCLUDING ANY BACKING) NOT EXCEEDING 0.2 MM – NOT BACKED : ROLLED BUT NOT FURTHER WORKED : ORDINARILY USED FOR TEA CHEST LINING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76071190",
+                            "description": "ALUMINIUM FOIL (WHETHER OR NOT PRINTED OR BACKED WITH PAPER, PAPERBOARD, PLASTICS OR SIMILAR BACKING MATERIALS) OF A THICKNESS (EXCLUDING ANY BACKING) NOT EXCEEDING 0.2 MM – NOT BACKED : ROLLED BUT NOT FURTHER WORKED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "760719",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "76071910",
+                            "description": "ALUMINIUM FOIL (WHETHER OR NOT PRINTED OR BACKED WITH PAPER, PAPERBOARD, PLASTICS OR SIMILAR BACKING MATERIALS) OF A THICKNESS (EXCLUDING ANY BACKING) NOT EXCEEDING 0.2 MM – NOT BACKED : OTHER : ORDINARILY USED FOR TEA CHEST LINING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76071991",
+                            "description": "ALUMINIUM FOIL (WHETHER OR NOT PRINTED OR BACKED WITH PAPER, PAPERBOARD, PLASTICS OR SIMILAR BACKING MATERIALS) OF A THICKNESS (EXCLUDING ANY BACKING) NOT EXCEEDING 0.2 MM – NOT BACKED : OTHER : OTHER : PLAIN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76071992",
+                            "description": "ALUMINIUM FOIL (WHETHER OR NOT PRINTED OR BACKED WITH PAPER, PAPERBOARD, PLASTICS OR SIMILAR BACKING MATERIALS) OF A THICKNESS (EXCLUDING ANY BACKING) NOT EXCEEDING 0.2 MM – NOT BACKED : OTHER : OTHER : EMBOSSED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76071993",
+                            "description": "ALUMINIUM FOIL (WHETHER OR NOT PRINTED OR BACKED WITH PAPER, PAPERBOARD, PLASTICS OR SIMILAR BACKING MATERIALS) OF A THICKNESS (EXCLUDING ANY BACKING) NOT EXCEEDING 0.2 MM – NOT BACKED : OTHER : OTHER : PERFORATED OR CUT-TO-SHAPE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76071994",
+                            "description": "ALUMINIUM FOIL (WHETHER OR NOT PRINTED OR BACKED WITH PAPER, PAPERBOARD, PLASTICS OR SIMILAR BACKING MATERIALS) OF A THICKNESS (EXCLUDING ANY BACKING) NOT EXCEEDING 0.2 MM – NOT BACKED : OTHER : OTHER : COATED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76071995",
+                            "description": "ALUMINIUM FOIL (WHETHER OR NOT PRINTED OR BACKED WITH PAPER, PAPERBOARD, PLASTICS OR SIMILAR BACKING MATERIALS) OF A THICKNESS (EXCLUDING ANY BACKING) NOT EXCEEDING 0.2 MM – NOT BACKED : OTHER : OTHER : PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76071999",
+                            "description": "ALUMINIUM FOIL (WHETHER OR NOT PRINTED OR BACKED WITH PAPER, PAPERBOARD, PLASTICS OR SIMILAR BACKING MATERIALS) OF A THICKNESS (EXCLUDING ANY BACKING) NOT EXCEEDING 0.2 MM – NOT BACKED : OTHER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "760720",
+                    "description": "Backed",
+                    "children": [
+                        {
+                            "hsn_code": "76072010",
+                            "description": "ALUMINIUM FOIL (WHETHER OR NOT PRINTED OR BACKED WITH PAPER, PAPERBOARD, PLASTICS OR SIMILAR BACKING MATERIALS) OF A THICKNESS (EXCLUDING ANY BACKING) NOT EXCEEDING 0.2 MM – BACKED : ORDINARILY USED FOR TEA CHEST LINING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76072090",
+                            "description": "ALUMINIUM FOIL (WHETHER OR NOT PRINTED OR BACKED WITH PAPER, PAPERBOARD, PLASTICS OR SIMILAR BACKING MATERIALS) OF A THICKNESS (EXCLUDING ANY BACKING) NOT EXCEEDING 0.2 MM – BACKED : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7608",
+            "description": "ALUMINIUM TUBES AND PIPES",
+            "children": [
+                {
+                    "hsn_code": "760810",
+                    "description": "ALUMINIUM AND ARTICLES THEREOF~Aluminium tubes and pipes~Of aluminium, not alloyed",
+                    "children": [
+                        {
+                            "hsn_code": "76081000",
+                            "description": "ALUMINIUM TUBES AND PIPE – OF ALUMINIUM, NOT ALLOYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "760820",
+                    "description": "ALUMINIUM AND ARTICLES THEREOF~Aluminium tubes and pipes~Of aluminium alloys",
+                    "children": [
+                        {
+                            "hsn_code": "76082000",
+                            "description": "ALUMINIUM TUBES AND PIPE – OF ALUMINIUM ALLOYS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7609",
+            "description": "ALUMINIUM TUBE OR PIPE FITTINGS (FOR EXAMPLE, COUPLINGS, ELBOWS, SLEEVES)",
+            "children": [
+                {
+                    "hsn_code": "760900",
+                    "description": "ALUMINIUM AND ARTICLES THEREOF~Aluminium tube or pipe fittings (for example, couplings, elbows, sleeves)~Aluminium tube or pipe fittings (for example, couplings, elbows, sleeves)",
+                    "children": [
+                        {
+                            "hsn_code": "76090000",
+                            "description": "ALUMINIUM TUBE OR PIPE FITTINGS (FOR EXAMPLE, COUPLINGS, ELBOWS, SLEEVES)",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7610",
+            "description": "ALUMINIUM STRUCTURES (EXCLUDING PREFABRICATED BUILDINGS OF HEADING 9406) AND PARTS OF STRUCTURES (FOR EXAMPLE, BRIDGES AND BRIDGE-SECTIONS, TOWERS, LATTICE MASTS, ROOFS, ROOFING FRAMEWORKS, DOORS AND WINDOWS AND THEIR FRAMES AND THRESHOLDS FOR DOORS, BAL…",
+            "children": [
+                {
+                    "hsn_code": "761010",
+                    "description": "ALUMINIUM AND ARTICLES THEREOF~Aluminium structures (excluding prefabricated buildings of heading 9406) and parts of structures (for example, bridges and bridge-sections, towers, lattice masts, roofs, roofing frameworks, doors and windows and their frame…",
+                    "children": [
+                        {
+                            "hsn_code": "76101000",
+                            "description": "ALUMINIUM STRUCTURES (EXCLUDING PREFABRICATED BUILDINGS OF HEADING 9406) AND PARTS OF STRUCTURES (FOR EXAMPLE, BRIDGES AND BRIDGE-SECTIONS, TOWERS, LATTICE MASTS, ROOFS, ROOFING FRAMEWORKS, DOORS AND WINDOWS AND THEIR FRAMES AND THRESHOLDS FOR DOORS, BAL…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "761090",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "76109010",
+                            "description": "ALUMINIUM STRUCTURES (EXCLUDING PREFABRICATED BUILDINGS OF HEADING 9406) AND PARTS OF STRUCTURES (FOR EXAMPLE, BRIDGES AND BRIDGE-SECTIONS, TOWERS, LATTICE MASTS, ROOFS, ROOFING FRAMEWORKS, DOORS AND WINDOWS AND THEIR FRAMES AND THRESHOLDS FOR DOORS, BAL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76109020",
+                            "description": "ALUMINIUM STRUCTURES (EXCLUDING PREFABRICATED BUILDINGS OF HEADING 9406) AND PARTS OF STRUCTURES (FOR EXAMPLE, BRIDGES AND BRIDGE-SECTIONS, TOWERS, LATTICE MASTS, ROOFS, ROOFING FRAMEWORKS, DOORS AND WINDOWS AND THEIR FRAMES AND THRESHOLDS FOR DOORS, BAL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76109030",
+                            "description": "ALUMINIUM STRUCTURES (EXCLUDING PREFABRICATED BUILDINGS OF HEADING 9406) AND PARTS OF STRUCTURES (FOR EXAMPLE, BRIDGES AND BRIDGE-SECTIONS, TOWERS, LATTICE MASTS, ROOFS, ROOFING FRAMEWORKS, DOORS AND WINDOWS AND THEIR FRAMES AND THRESHOLDS FOR DOORS, BAL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76109090",
+                            "description": "ALUMINIUM STRUCTURES (EXCLUDING PREFABRICATED BUILDINGS OF HEADING 9406) AND PARTS OF STRUCTURES (FOR EXAMPLE, BRIDGES AND BRIDGE-SECTIONS, TOWERS, LATTICE MASTS, ROOFS, ROOFING FRAMEWORKS, DOORS AND WINDOWS AND THEIR FRAMES AND THRESHOLDS FOR DOORS, BAL…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7611",
+            "description": "ALUMINIUM RESERVOIRS, TANKS, VATS AND SIMILAR CONTAINERS, FOR ANY MATERIAL (OTHER THAN COMPRESSED OR LIQUEFIED GAS), OF A CAPACITY EXCEEDING 300 L, WHETHER OR NOT LINED OR HEAT-INSULATED, BUT NOT FITTED WITH MECHANICAL OR THERMAL EQUIPMENT",
+            "children": [
+                {
+                    "hsn_code": "761100",
+                    "description": "ALUMINIUM AND ARTICLES THEREOF~Aluminium reservoirs, tanks, vats and similar containers, for any material (other than compressed or liquefied gas), of a capacity exceeding 300 l, whether or not lined or heat-insulated, but not fitted with mechanical or t…",
+                    "children": [
+                        {
+                            "hsn_code": "76110000",
+                            "description": "ALUMINIUM RESERVOIRS, TANKS, VATS AND SIMILAR CONTAINERS, FOR ANY MATERIAL (OTHER THAN COMPRESSED OR LIQUEFIED GAS), OF A CAPACITY EXCEEDING 300 L, WHETHER OR NOT LINED OR HEAT-INSULATED, BUT NOT FITTED WITH MECHANICAL OR THERMAL EQUIPMENT",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7612",
+            "description": "ALUMINIUM CASKS, DRUMS, CANS, BOXES AND SIMILAR CONTAINERS (INCLUDING RIGID OR COLLAPSIBLE TUBULAR CONTAINERS), FOR ANY MATERIAL (OTHER THAN COMPRESSED OR LIQUEFIED GAS), OF A CAPACITY NOT EXCEEDING 300 l, WHETHER OR NOT LINED OR HEAT-INSULATED, BUT NOT …",
+            "children": [
+                {
+                    "hsn_code": "761210",
+                    "description": "Collapsible tubular containers",
+                    "children": [
+                        {
+                            "hsn_code": "76121010",
+                            "description": "ALUMINIUM CASKS, DRUMS, CANS, BOXES AND SIMILAR CONTAINERS (INCLUDING RIGID OR COLLAPSIBLE TUBULAR CONTAINERS), FOR ANY MATERIAL (OTHER THAN COMPRESSED OR LIQUEFIED GAS), OF A CAPACITY NOT EXCEEDING 300 L, WHETHER OR NOT LINED OR HEAT-INSULATED, BUT NOT …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76121020",
+                            "description": "ALUMINIUM CASKS, DRUMS, CANS, BOXES AND SIMILAR CONTAINERS (INCLUDING RIGID OR COLLAPSIBLE TUBULAR CONTAINERS), FOR ANY MATERIAL (OTHER THAN COMPRESSED OR LIQUEFIED GAS), OF A CAPACITY NOT EXCEEDING 300 L, WHETHER OR NOT LINED OR HEAT-INSULATED, BUT NOT …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76121030",
+                            "description": "ALUMINIUM CASKS, DRUMS, CANS, BOXES AND SIMILAR CONTAINERS (INCLUDING RIGID OR COLLAPSIBLE TUBULAR CONTAINERS), FOR ANY MATERIAL (OTHER THAN COMPRESSED OR LIQUEFIED GAS), OF A CAPACITY NOT EXCEEDING 300 L, WHETHER OR NOT LINED OR HEAT-INSULATED, BUT NOT …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76121090",
+                            "description": "ALUMINIUM CASKS, DRUMS, CANS, BOXES AND SIMILAR CONTAINERS (INCLUDING RIGID OR COLLAPSIBLE TUBULAR CONTAINERS), FOR ANY MATERIAL (OTHER THAN COMPRESSED OR LIQUEFIED GAS), OF A CAPACITY NOT EXCEEDING 300 L, WHETHER OR NOT LINED OR HEAT-INSULATED, BUT NOT …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "761290",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "76129010",
+                            "description": "ALUMINIUM CASKS, DRUMS, CANS, BOXES AND SIMILAR CONTAINERS (INCLUDING RIGID OR COLLAPSIBLE TUBULAR CONTAINERS), FOR ANY MATERIAL (OTHER THAN COMPRESSED OR LIQUEFIED GAS), OF A CAPACITY NOT EXCEEDING 300 L, WHETHER OR NOT LINED OR HEAT-INSULATED, BUT NOT …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76129020",
+                            "description": "ALUMINIUM CASKS, DRUMS, CANS, BOXES AND SIMILAR CONTAINERS (INCLUDING RIGID OR COLLAPSIBLE TUBULAR CONTAINERS), FOR ANY MATERIAL (OTHER THAN COMPRESSED OR LIQUEFIED GAS), OF A CAPACITY NOT EXCEEDING 300 L, WHETHER OR NOT LINED OR HEAT-INSULATED, BUT NOT …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76129030",
+                            "description": "ALUMINIUM CASKS, DRUMS, CANS, BOXES AND SIMILAR CONTAINERS (INCLUDING RIGID OR COLLAPSIBLE TUBULAR CONTAINERS), FOR ANY MATERIAL (OTHER THAN COMPRESSED OR LIQUEFIED GAS), OF A CAPACITY NOT EXCEEDING 300 L, WHETHER OR NOT LINED OR HEAT-INSULATED, BUT NOT …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76129090",
+                            "description": "ALUMINIUM CASKS, DRUMS, CANS, BOXES AND SIMILAR CONTAINERS (INCLUDING RIGID OR COLLAPSIBLE TUBULAR CONTAINERS), FOR ANY MATERIAL (OTHER THAN COMPRESSED OR LIQUEFIED GAS), OF A CAPACITY NOT EXCEEDING 300 L, WHETHER OR NOT LINED OR HEAT-INSULATED, BUT NOT …",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7613",
+            "description": "ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS",
+            "children": [
+                {
+                    "hsn_code": "761300",
+                    "description": "Aluminium containers for compressed or liquefied gas",
+                    "children": [
+                        {
+                            "hsn_code": "76130011",
+                            "description": "ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS – ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS : LOW PRESSURE CYLINDERS : PLAIN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76130012",
+                            "description": "ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS – ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS : LOW PRESSURE CYLINDERS : LACQUERED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76130013",
+                            "description": "ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS – ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS : LOW PRESSURE CYLINDERS : PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76130019",
+                            "description": "ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS – ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS : LOW PRESSURE CYLINDERS : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76130021",
+                            "description": "ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS – ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS : HIGH PRESSURE CYLINDERS : PLAIN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76130022",
+                            "description": "ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS – ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS : HIGH PRESSURE CYLINDERS : LACQUERED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76130023",
+                            "description": "ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS – ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS : HIGH PRESSURE CYLINDERS : PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76130029",
+                            "description": "ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS – ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS : HIGH PRESSURE CYLINDERS : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76130091",
+                            "description": "ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS – ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS : OTHER : PLAIN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76130092",
+                            "description": "ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS – ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS : OTHER : LACQUERED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76130093",
+                            "description": "ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS – ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS : OTHER : PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76130099",
+                            "description": "ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS – ALUMINIUM CONTAINERS FOR COMPRESSED OR LIQUEFIED GAS : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7614",
+            "description": "STRANDED WIRE, CABLES, PLAITED BANDS AND THE LIKE, OF ALUMINIUM, NOT ELECTRICALLY INSULATED",
+            "children": [
+                {
+                    "hsn_code": "761410",
+                    "description": "ALUMINIUM AND ARTICLES THEREOF~Stranded wire, cables, plaited bands and the like, of aluminium, not electrically insulated~With steel core",
+                    "children": [
+                        {
+                            "hsn_code": "76141000",
+                            "description": "STRANDED WIRE, CABLES, PLAITED BANDS AND THE LIKE, OF ALUMINIUM, NOT ELECTRICALLY INSULATED – WITH STEEL CORE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "761490",
+                    "description": "ALUMINIUM AND ARTICLES THEREOF~Stranded wire, cables, plaited bands and the like, of aluminium, not electrically insulated~Other",
+                    "children": [
+                        {
+                            "hsn_code": "76149000",
+                            "description": "STRANDED WIRE, CABLES, PLAITED BANDS AND THE LIKE, OF ALUMINIUM, NOT ELECTRICALLY INSULATED – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7615",
+            "description": "TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREOF, OF ALUMINIUM; POT SCOURERS AND SCOURING OR POLISHING PADS, GLOVES AND THE LIKE, OF ALUMINIUM; SANITARY WARE AND PARTS THEREOF, OF ALUMINIUM",
+            "children": [
+                {
+                    "hsn_code": "761510",
+                    "description": "Table, kitchen or other household articles and parts thereof; pot scourers and scouring or polishing pads, gloves and the like",
+                    "children": [
+                        {
+                            "hsn_code": "76151011",
+                            "description": "PRESSURE COOKERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76151012",
+                            "description": "SOLAR COLLECTORS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76151021",
+                            "description": "NON-STICK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76151029",
+                            "description": "OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76151030",
+                            "description": "OTHER TABLE,KITCHEN OR HOUSEHOLD ARTICLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76151040",
+                            "description": "POT SCOURERS AND SCOURING OR POLISHING PADS, GLOVES AND THE LIKE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76151090",
+                            "description": "PARTS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "761519",
+                    "description": "Other",
+                    "children": []
+                },
+                {
+                    "hsn_code": "761520",
+                    "description": "Sanitary ware and parts thereof",
+                    "children": [
+                        {
+                            "hsn_code": "76152010",
+                            "description": "TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREOF, OF ALUMINIUM; POT SCOURERS AND SCOURING OR POLISHING PADS, GLOVES AND THE LIKE, OF ALUMINIUM; SANITARY WARE AND PARTS THEREOF, OF ALUMINIUM- SANITARY WARE AND PARTS THEREOF : SANITARY WARE OF …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76152020",
+                            "description": "TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREOF, OF ALUMINIUM; POT SCOURERS AND SCOURING OR POLISHING PADS, GLOVES AND THE LIKE, OF ALUMINIUM; SANITARY WARE AND PARTS THEREOF, OF ALUMINIUM- SANITARY WARE AND PARTS THEREOF : PARTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76152090",
+                            "description": "TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREOF, OF ALUMINIUM; POT SCOURERS AND SCOURING OR POLISHING PADS, GLOVES AND THE LIKE, OF ALUMINIUM; SANITARY WARE AND PARTS THEREOF, OF ALUMINIUM- SANITARY WARE AND PARTS THEREOF : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7616",
+            "description": "OTHER ARTICLES OF ALUMINIUM",
+            "children": [
+                {
+                    "hsn_code": "761610",
+                    "description": "ALUMINIUM AND ARTICLES THEREOF~Other articles of aluminium~Nails, tacks, staples (other than those of heading 8305), screws, bolts, nuts, screw hooks, rivets, cotters, cotter-pins, washers and similar articles",
+                    "children": [
+                        {
+                            "hsn_code": "76161000",
+                            "description": "OTHER ARTICLES OF ALUMINIUM – NAILS, TACKS, STAPLES (OTHER THAN THOSE OF HEADING 8305), SCREWS, BOLTS, NUTS, SCREW HOOKS, RIVETS, COTTERS, COTTER-PMILAR ARTICLES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "761691",
+                    "description": "ALUMINIUM AND ARTICLES THEREOF~Other articles of aluminium~Cloth, grill, netting and fencing, of aluminium wire",
+                    "children": [
+                        {
+                            "hsn_code": "76169100",
+                            "description": "OTHER ARTICLES OF ALUMINIUM – OTHER : CLOTH, GRILL, NETTING AND FENCING, OF ALUMINIUM WIRE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "761699",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "76169910",
+                            "description": "OTHER ARTICLES OF ALUMINIUM – OTHER : OTHER : EXPANDED METAL OF ALUMINIUM AND ALUMINIUM ALLOYS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76169920",
+                            "description": "OTHER ARTICLES OF ALUMINIUM – OTHER : OTHER :CHAINS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76169930",
+                            "description": "OTHER ARTICLES OF ALUMINIUM – OTHER : OTHER : BOBBINS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "76169990",
+                            "description": "OTHER ARTICLES OF ALUMINIUM – OTHER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

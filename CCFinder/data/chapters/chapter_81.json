@@ -1,0 +1,873 @@
+{
+    "chapter": "81",
+    "chapter_name": "Miscellaneous Base Metals, Cermets, and Related Articles",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-81-miscellaneous-base-metals-cermets-and-related-articles/",
+    "hsn_tree": [
+        {
+            "hsn_code": "8101",
+            "description": "TUNGSTEN (WOLFRAM) AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP",
+            "children": [
+                {
+                    "hsn_code": "810110",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Tungsten (wolfram) and articles thereof,",
+                    "children": [
+                        {
+                            "hsn_code": "81011000",
+                            "description": "TUNGSTEN (WOLFRAM) AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP POWDERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810194",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Tungsten (wolfram) and articles thereof,",
+                    "children": [
+                        {
+                            "hsn_code": "81019400",
+                            "description": "TUNGSTEN (WOLFRAM) AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – OTHER: UNWROUGHT TUNGSTEN, INCLUDING BARS AND RODS OBTAINED SIMPLY BY SINTERING",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810196",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Tungsten (wolfram) and articles thereof,",
+                    "children": [
+                        {
+                            "hsn_code": "81019600",
+                            "description": "TUNGSTEN (WOLFRAM) AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – OTHER: WIRE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810197",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Tungsten (wolfram) and articles thereof,",
+                    "children": [
+                        {
+                            "hsn_code": "81019700",
+                            "description": "TUNGSTEN (WOLFRAM) AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – OTHER: WASTE AND SCRAP",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810199",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "81019910",
+                            "description": "TUNGSTEN (WOLFRAM) AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – OTHER: – OTHER: TUNGSTEN FILAMENT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81019990",
+                            "description": "TUNGSTEN (WOLFRAM) AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – OTHER: – OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8102",
+            "description": "MOLYBDENUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP",
+            "children": [
+                {
+                    "hsn_code": "810210",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Molybdenum and articles thereof, including",
+                    "children": [
+                        {
+                            "hsn_code": "81021000",
+                            "description": "MOLYBDENUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP POWDERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810294",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Molybdenum and articles thereof, including",
+                    "children": [
+                        {
+                            "hsn_code": "81029400",
+                            "description": "MOLYBDENUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – OTHER: UNWROUGHT MOLYBDENUM, INCLUDING BARS AND RODS OBTAINED SIMPLY BY SINTERING",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810295",
+                    "description": "Bars and rods, other than those obtained simply by sintering, profiles, plates, sheets, strip and foil",
+                    "children": [
+                        {
+                            "hsn_code": "81029510",
+                            "description": "MOLYBDENUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – OTHER: – BARS AND RODS, OTHER THAN THOSE OBTAINED SIMPLY BY SINTERING, PROFILES, PLATES, SHEETS, STRIP AND FOIL: HOLLOW BARS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81029590",
+                            "description": "MOLYBDENUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – OTHER: – BARS AND RODS, OTHER THAN THOSE OBTAINED SIMPLY BY SINTERING, PROFILES, PLATES, SHEETS, STRIP AND FOIL: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810296",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Molybdenum and articles thereof, including",
+                    "children": [
+                        {
+                            "hsn_code": "81029600",
+                            "description": "MOLYBDENUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – OTHER: WIRE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810297",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Molybdenum and articles thereof, including",
+                    "children": [
+                        {
+                            "hsn_code": "81029700",
+                            "description": "MOLYBDENUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – OTHER: WASTE AND SCRAP",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810299",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Molybdenum and articles thereof, including",
+                    "children": [
+                        {
+                            "hsn_code": "81029900",
+                            "description": "MOLYBDENUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8103",
+            "description": "TANTALUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP",
+            "children": [
+                {
+                    "hsn_code": "810320",
+                    "description": "Unwrought tantalum, including bars and rods obtained simply by sintering; powders",
+                    "children": [
+                        {
+                            "hsn_code": "81032010",
+                            "description": "TANTALUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – UNWROUGHT TANTALUM, INCLUDING BARS AND RODS OBTAINED SIMPLY BY SINTERING; POWDERS: HOLLOW BARS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81032090",
+                            "description": "TANTALUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – UNWROUGHT TANTALUM, INCLUDING BARS AND RODS OBTAINED SIMPLY BY SINTERING; POWDERS: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810330",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Tantalum and articles thereof, including",
+                    "children": [
+                        {
+                            "hsn_code": "81033000",
+                            "description": "TANTALUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – WASTE AND SCRAP",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810391",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Tantalum and articles thereof, including",
+                    "children": [
+                        {
+                            "hsn_code": "81039100",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Tantalum and articles thereof, including",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810399",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Tantalum and articles thereof, including",
+                    "children": [
+                        {
+                            "hsn_code": "81039900",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Tantalum and articles thereof, including",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8104",
+            "description": "MAGNESIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – Unwrought magnesium",
+            "children": [
+                {
+                    "hsn_code": "810411",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Magnesium and articles thereof, including",
+                    "children": [
+                        {
+                            "hsn_code": "81041100",
+                            "description": "MAGNESIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – UNWROUGHT MAGNESIUM:CONTAINING AT LEAST 99.8% BY WEIGHT OF MAGNESIUM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810419",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Magnesium and articles thereof, including",
+                    "children": [
+                        {
+                            "hsn_code": "81041900",
+                            "description": "MAGNESIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – UNWROUGHT MAGNESIUM:OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810420",
+                    "description": "Waste and scrap",
+                    "children": [
+                        {
+                            "hsn_code": "81042010",
+                            "description": "MAGNESIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – WASTE AND SCRAP:MAGNESIUM SCRAP, NAMELY THE FOLLOWING: MAGNESIUM CLIPS COVERED BY ISRI CODE WORD `WAFER; MAGNESIUM SCRAP COVERED BY ISRI CODE WORD `WALNUT; MAGNESIUM ENGRAVER PLATES COVERED BY I…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81042090",
+                            "description": "MAGNESIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – WASTE AND SCRAP: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810430",
+                    "description": "Raspings, turnings and granules, graded according to size; powders",
+                    "children": [
+                        {
+                            "hsn_code": "81043010",
+                            "description": "MAGNESIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – RASPINGS, TURNINGS AND GRANULES, GRADED ACCORDING TO SIZE; POWDERS:RASPINGS, TURNINGS AND GRANULES, GRADED ACCORDING TO SIZE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81043020",
+                            "description": "MAGNESIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – RASPINGS, TURNINGS AND GRANULES, GRADED ACCORDING TO SIZE; POWDERS:POWDERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810490",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "81049010",
+                            "description": "MAGNESIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – OTHER:OTHER MAGNESIUM AND MAGNESIUM BASE ALLOYS, WROUGHT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81049020",
+                            "description": "MAGNESIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – OTHER:FLAKES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81049030",
+                            "description": "MAGNESIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – OTHER:WIRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81049090",
+                            "description": "MAGNESIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – OTHER:OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8105",
+            "description": "COBALT MATTES AND OTHER INTERMEDIATE PRODUCTS OF COBALT METALLURGY; COBALT AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP",
+            "children": [
+                {
+                    "hsn_code": "810520",
+                    "description": "Cobalt mattes and other intermediate products of cobalt metallurgy; unwrought cobalt; powders",
+                    "children": [
+                        {
+                            "hsn_code": "81052010",
+                            "description": "COBALT MATTES AND OTHER INTERMEDIATE PRODUCTS OF COBALT METALLURGY; COBALT AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – COBALT MATTES AND OTHER INTERMEDIATE PRODUCTS OF COBALT METALLURGY; UNWROUGHT COBALT; POWDERS: COBALT MATTES AND OTHER INTERMEDIA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81052020",
+                            "description": "COBALT MATTES AND OTHER INTERMEDIATE PRODUCTS OF COBALT METALLURGY; COBALT AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – COBALT MATTES AND OTHER INTERMEDIATE PRODUCTS OF COBALT METALLURGY; UNWROUGHT COBALT; POWDERS:COBALT UNWROUGHT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81052030",
+                            "description": "COBALT MATTES AND OTHER INTERMEDIATE PRODUCTS OF COBALT METALLURGY; COBALT AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – COBALT MATTES AND OTHER INTERMEDIATE PRODUCTS OF COBALT METALLURGY; UNWROUGHT COBALT; POWDERS:POWDERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810530",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Cobalt mattes and other intermediate products of cobalt metallurgy; cobalt and articles thereof, including waste and scrap~   Waste and scrap",
+                    "children": [
+                        {
+                            "hsn_code": "81053000",
+                            "description": "COBALT MATTES AND OTHER INTERMEDIATE PRODUCTS OF COBALT METALLURGY; COBALT AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP WASTE AND SCRAP",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810590",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Cobalt mattes and other intermediate products of cobalt metallurgy; cobalt and articles thereof, including waste and scrap~   Other",
+                    "children": [
+                        {
+                            "hsn_code": "81059000",
+                            "description": "COBALT MATTES AND OTHER INTERMEDIATE PRODUCTS OF COBALT METALLURGY; COBALT AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8106",
+            "description": "BISMUTH AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP",
+            "children": [
+                {
+                    "hsn_code": "810600",
+                    "description": "Bismuth and articles thereof, including waste and scrap",
+                    "children": [
+                        {
+                            "hsn_code": "81060010",
+                            "description": "BISMUTH AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – BISMUTH AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP:BISMUTH, UNWROUGHT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81060020",
+                            "description": "BISMUTH AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – BISMUTH AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP:WASTE AND SCRAP OF BISMUTH AND BISMUTH ALLOYS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81060030",
+                            "description": "BISMUTH AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – BISMUTH AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP:BISMUTH, WROUGHT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81060090",
+                            "description": "BISMUTH AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – BISMUTH AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP:OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810610",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Bismuth and articles thereof, including waste and scrap~  Containing more than 99.99 % of bismuth, by weight:",
+                    "children": [
+                        {
+                            "hsn_code": "81061010",
+                            "description": "BISMUTH, UNWROUGHT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81061020",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Bismuth and articles thereof, including waste and scrap~  Containing more than 99.99 % of bismuth, by weight:~   Articles of bismuth",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81061090",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Bismuth and articles thereof, including waste and scrap~      Other:~   Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810690",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Bismuth and articles thereof, including waste and scrap~      Other:",
+                    "children": [
+                        {
+                            "hsn_code": "81069010",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Bismuth and articles thereof, including waste and scrap~      Other:~    Waste and scrap of bismuth and bismuth alloys",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81069090",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Bismuth and articles thereof, including waste and scrap~      Other:~   Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8107",
+            "description": "CADMIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP",
+            "children": [
+                {
+                    "hsn_code": "810790",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "81079010",
+                            "description": "CADMIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – OTHER:CADMIUM, WROUGHT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81079090",
+                            "description": "CADMIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – OTHER:OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8108",
+            "description": "TITANIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP",
+            "children": [
+                {
+                    "hsn_code": "810820",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Titanium and articles thereof, including",
+                    "children": [
+                        {
+                            "hsn_code": "81082000",
+                            "description": "TITANIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP UNWROUGHT TITANIUM; POWDERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810830",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Titanium and articles thereof, including",
+                    "children": [
+                        {
+                            "hsn_code": "81083000",
+                            "description": "TITANIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP WASTE AND SCRAP",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810890",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "81089010",
+                            "description": "TITANIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – OTHER:TITANIUM, WROUGHT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81089090",
+                            "description": "TITANIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – OTHER:OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8109",
+            "description": "ZIRCONIUM AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP",
+            "children": [
+                {
+                    "hsn_code": "810921",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Zirconium and articles thereof, including waste and scrap~      Containing less than 1 part hafnium to 500 parts  zirconium by weight",
+                    "children": [
+                        {
+                            "hsn_code": "81092100",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Zirconium and articles thereof, including waste and scrap~      Containing less than 1 part hafnium to 500 parts  zirconium by weight  ~      Containing less than 1 part hafnium to 500 parts  zirconium by weig…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810929",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Zirconium and articles thereof, including waste and scrap~      Other",
+                    "children": [
+                        {
+                            "hsn_code": "81092900",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Zirconium and articles thereof, including waste and scrap~      Other ~      Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810931",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Zirconium and articles thereof, including waste and scrap~           Containing less than 1 part hafnium to 500 parts  zirconium by weight",
+                    "children": [
+                        {
+                            "hsn_code": "81093100",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Zirconium and articles thereof, including waste and scrap~           Containing less than 1 part hafnium to 500 parts  zirconium by weight  ~           Containing less than 1 part hafnium to 500 parts  zirconi…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810939",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Zirconium and articles thereof, including waste and scrap~           Other",
+                    "children": [
+                        {
+                            "hsn_code": "81093900",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Zirconium and articles thereof, including waste and scrap~           Other                                                                         ~           Other                                             …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810991",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Zirconium and articles thereof, including waste and scrap~           Containing less than 1 part hafnium to 500 parts zirconium by weight",
+                    "children": [
+                        {
+                            "hsn_code": "81099100",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Zirconium and articles thereof, including waste and scrap~           Containing less than 1 part hafnium to 500 parts zirconium by weight                  ~           Containing less than 1 part hafnium to 500…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "810999",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Zirconium and articles thereof, including waste and scrap~           Other",
+                    "children": [
+                        {
+                            "hsn_code": "81099900",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Zirconium and articles thereof, including waste and scrap~           Other                                                                         ~           Other                                             …",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8110",
+            "description": "ANTIMONY AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP",
+            "children": [
+                {
+                    "hsn_code": "811010",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Antimony and articles thereof, including",
+                    "children": [
+                        {
+                            "hsn_code": "81101000",
+                            "description": "ANTIMONY AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP UNWROUGHT ANTIMONY; POWDERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "811020",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Antimony and articles thereof, including",
+                    "children": [
+                        {
+                            "hsn_code": "81102000",
+                            "description": "ANTIMONY AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP WASTE AND SCRAP",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "811090",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Antimony and articles thereof, including",
+                    "children": [
+                        {
+                            "hsn_code": "81109000",
+                            "description": "ANTIMONY AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8111",
+            "description": "MANGANESE AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP",
+            "children": [
+                {
+                    "hsn_code": "811100",
+                    "description": "Manganese and articles thereof, including waste and scrap",
+                    "children": [
+                        {
+                            "hsn_code": "81110010",
+                            "description": "MANGANESE AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – MANGANESE AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP:UNWROUGHT MANGANESE AND MANGANESE BASE ALLOYS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81110020",
+                            "description": "MANGANESE AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – MANGANESE AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP:WASTE AND SCRAP OF MANGANESE BASE ALLOYS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81110030",
+                            "description": "MANGANESE AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – MANGANESE AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP:WROUGHT MANGANESE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81110090",
+                            "description": "MANGANESE AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – MANGANESE AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP:OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8112",
+            "description": "BERYLLIUM, CHROMIUM, HAFNIUM, RHENIUM, THALLIUM, CADMIUM, GERMANIUM, VANADIUM, GALLIUM, INDIUM AND NIOBIUM (COLUMBIUM), ARTICLES OF THESE METALS, INCLUDING WASTE AND SCRAP;",
+            "children": [
+                {
+                    "hsn_code": "811212",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Unwrought; powders",
+                    "children": [
+                        {
+                            "hsn_code": "81121200",
+                            "description": "BERYLLIUM, CHROMIUM, GERMANIUM, VANADIUM, GALLIUM, HAFNIUM, INDIUM, NIOBIUM (COLUMBIUM), RHENIUM AND THALLIUM, AND ARTICLES OF THESE METALS, INCLUDING WASTE AND SCRAP – BERYLLIUM: UNWROUGHT; POWDERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "811213",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Waste and scrap",
+                    "children": [
+                        {
+                            "hsn_code": "81121300",
+                            "description": "BERYLLIUM, CHROMIUM, GERMANIUM, VANADIUM, GALLIUM, HAFNIUM, INDIUM, NIOBIUM (COLUMBIUM), RHENIUM AND THALLIUM, AND ARTICLES OF THESE METALS, INCLUDING WASTE AND SCRAP – BERYLLIUM: WASTE AND SCRAP",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "811219",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Other",
+                    "children": [
+                        {
+                            "hsn_code": "81121900",
+                            "description": "BERYLLIUM, CHROMIUM, GERMANIUM, VANADIUM, GALLIUM, HAFNIUM, INDIUM, NIOBIUM (COLUMBIUM), RHENIUM AND THALLIUM, AND ARTICLES OF THESE METALS, INCLUDING WASTE AND SCRAP – BERYLLIUM: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "811221",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Unwrought; powders",
+                    "children": [
+                        {
+                            "hsn_code": "81122100",
+                            "description": "BERYLLIUM, CHROMIUM, GERMANIUM, VANADIUM, GALLIUM, HAFNIUM, INDIUM, NIOBIUM (COLUMBIUM), RHENIUM AND THALLIUM, AND ARTICLES OF THESE METALS, INCLUDING WASTE AND SCRAP – CHROMIUM: UNWROUGHT; POWDERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "811222",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Waste and scrap",
+                    "children": [
+                        {
+                            "hsn_code": "81122200",
+                            "description": "BERYLLIUM, CHROMIUM, GERMANIUM, VANADIUM, GALLIUM, HAFNIUM, INDIUM, NIOBIUM (COLUMBIUM), RHENIUM AND THALLIUM, AND ARTICLES OF THESE METALS, INCLUDING WASTE AND SCRAP – CHROMIUM: WASTE AND SCRAP",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "811229",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Other",
+                    "children": [
+                        {
+                            "hsn_code": "81122900",
+                            "description": "BERYLLIUM, CHROMIUM, GERMANIUM, VANADIUM, GALLIUM, HAFNIUM, INDIUM, NIOBIUM (COLUMBIUM), RHENIUM AND THALLIUM, AND ARTICLES OF THESE METALS, INCLUDING WASTE AND SCRAP – CHROMIUM: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "811231",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Unwrought; waste and scrap; po…",
+                    "children": [
+                        {
+                            "hsn_code": "81123110",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Unwrought; waste and scrap; po…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81123120",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Unwrought; waste and scrap; po…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81123130",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Unwrought; waste and scrap; po…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "811239",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Other",
+                    "children": [
+                        {
+                            "hsn_code": "81123900",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Other~Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "811241",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Unwrought; waste and scrap; po…",
+                    "children": [
+                        {
+                            "hsn_code": "81124110",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Unwrought; waste and scrap; po…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81124120",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Unwrought; waste and scrap; po…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81124130",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Unwrought; waste and scrap; po…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "811249",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Other",
+                    "children": [
+                        {
+                            "hsn_code": "81124900",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Other~Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "811251",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Unwrought; powders",
+                    "children": [
+                        {
+                            "hsn_code": "81125100",
+                            "description": "BERYLLIUM, CHROMIUM, GERMANIUM, VANADIUM, GALLIUM, HAFNIUM, INDIUM, NIOBIUM (COLUMBIUM), RHENIUM AND THALLIUM, AND ARTICLES OF THESE METALS, INCLUDING WASTE AND SCRAP – THALLIUM: UNWROUGHT; POWDERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "811252",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Waste and scrap",
+                    "children": [
+                        {
+                            "hsn_code": "81125200",
+                            "description": "BERYLLIUM, CHROMIUM, GERMANIUM, VANADIUM, GALLIUM, HAFNIUM, INDIUM, NIOBIUM (COLUMBIUM), RHENIUM AND THALLIUM, AND ARTICLES OF THESE METALS, INCLUDING WASTE AND SCRAP – THALLIUM: WASTE AND SCRAP",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "811259",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Other",
+                    "children": [
+                        {
+                            "hsn_code": "81125900",
+                            "description": "BERYLLIUM, CHROMIUM, GERMANIUM, VANADIUM, GALLIUM, HAFNIUM, INDIUM, NIOBIUM (COLUMBIUM), RHENIUM AND THALLIUM, AND ARTICLES OF THESE METALS, INCLUDING WASTE AND SCRAP – THALLIUM: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "811261",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Waste and scrap",
+                    "children": [
+                        {
+                            "hsn_code": "81126100",
+                            "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Waste and scrap~Waste and scrap",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "811269",
+                    "description": "Other:",
+                    "children": [
+                        {
+                            "hsn_code": "81126910",
+                            "description": "Cadmium, unwrought; Powders",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81126920",
+                            "description": "Cadmium, wrought",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81126990",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "811292",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Unwrought; waste and scrap; po…",
+                    "children": [
+                        {
+                            "hsn_code": "81129200",
+                            "description": "BERYLLIUM, CHROMIUM, GERMANIUM, VANADIUM, GALLIUM, HAFNIUM, INDIUM, NIOBIUM (COLUMBIUM), RHENIUM AND THALLIUM, AND ARTICLES OF THESE METALS, INCLUDING WASTE AND SCRAP – OTHER: UNWROUGHT; WASTE AND SCRAP; POWDERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "811299",
+                    "description": "OTHER BASE METALS; CERMETS; ARTICLES THEREOF~Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium and) and articles of these metals, including waste and scrap~Other",
+                    "children": [
+                        {
+                            "hsn_code": "81129900",
+                            "description": "BERYLLIUM, CHROMIUM, GERMANIUM, VANADIUM, GALLIUM, HAFNIUM, INDIUM, NIOBIUM (COLUMBIUM), RHENIUM AND THALLIUM, AND ARTICLES OF THESE METALS, INCLUDING WASTE AND SCRAP – OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8113",
+            "description": "CERMETS AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP",
+            "children": [
+                {
+                    "hsn_code": "811300",
+                    "description": "Cermets and articles thereof, including waste and scrap",
+                    "children": [
+                        {
+                            "hsn_code": "81130010",
+                            "description": "CERMETS AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – CERMETS AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP:UNWROUGHT CERMETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81130020",
+                            "description": "CERMETS AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – CERMETS AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP:WASTE AND SCRAP OF CERMETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81130030",
+                            "description": "CERMETS AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – CERMETS AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP:ARTICLES OF CERMETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "81130090",
+                            "description": "CERMETS AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP – CERMETS AND ARTICLES THEREOF, INCLUDING WASTE AND SCRAP:OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

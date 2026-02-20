@@ -1,0 +1,129 @@
+{
+    "chapter": "14",
+    "chapter_name": "Vegetable Plaiting Materials and Unspecified Vegetable Products",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-14-vegetable-plaiting-materials-and-unspecified-vegetable-products/",
+    "hsn_tree": [
+        {
+            "hsn_code": "1401",
+            "description": "VEGETABLE MATERIALS OF A KIND USED PRIMARILY FOR PLAITING (FOR EXAMPLE, BAMBOOS, RATTANS, REEDS, RUSHES, OSIER, RAFFIA, CLEANED, BLEACHED OR DYED CEREAL STRAW, AND LIME BARK)",
+            "children": [
+                {
+                    "hsn_code": "140110",
+                    "description": "VEGETABLE PLAITING MATERIALS; VEGETABLE PRODUCTS NOT ELSEWHERE SPECIFIED OR INCLUDED~Vegetable materials of a kind used primarily for plaiting (for example, bamboos, rattans, reeds, rushes, osier, raffia, cleaned, bleached or dyed cereal straw, and lime …",
+                    "children": [
+                        {
+                            "hsn_code": "14011000",
+                            "description": "VEGETABLE MATERIALS OF A KIND USED PRIMARILY FOR PLAITING (FOR EXAMPLE, BAMBOOS, RATTANS, REEDS, RUSHES, OSIER, RAFFIA, CLEANED, BLEACHED OR DYED CEREAL STRAW, AND LIME BARK)BAMBOOS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "140120",
+                    "description": "VEGETABLE PLAITING MATERIALS; VEGETABLE PRODUCTS NOT ELSEWHERE SPECIFIED OR INCLUDED~Vegetable materials of a kind used primarily for plaiting (for example, bamboos, rattans, reeds, rushes, osier, raffia, cleaned, bleached or dyed cereal straw, and lime …",
+                    "children": [
+                        {
+                            "hsn_code": "14012000",
+                            "description": "VEGETABLE MATERIALS OF A KIND USED PRIMARILY FOR PLAITING (FOR EXAMPLE, BAMBOOS, RATTANS, REEDS, RUSHES, OSIER, RAFFIA, CLEANED, BLEACHED OR DYED CEREAL STRAW, AND LIME BARK)RATTANS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "140190",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "14019010",
+                            "description": "VEGETABLE MATERIALS OF A KIND USED PRIMARILY FOR PLAITING (FOR EXAMPLE, BAMBOOS, RATTANS, REEDS, RUSHES, OSIER, RAFFIA, CLEANED, BLEACHED OR DYED CEREAL STRAW, AND LIME BARK)OTHER : CANES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "14019090",
+                            "description": "VEGETABLE MATERIALS OF A KIND USED PRIMARILY FOR PLAITING (FOR EXAMPLE, BAMBOOS, RATTANS, REEDS, RUSHES, OSIER, RAFFIA, CLEANED, BLEACHED OR DYED CEREAL STRAW, AND LIME BARK)OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1402",
+            "description": "–",
+            "children": []
+        },
+        {
+            "hsn_code": "1403",
+            "description": "VEGETABLE MATERIAL OF A KIND USED PRIMARILY IN BROOMS OR IN BRUSHES (FOR EXAMPLE, BROOM-CORN, PIASSAVA, COUCH-GRASS AND ISTLE), WHETHER OR NOT IN HANKS OR BUNDLES",
+            "children": []
+        },
+        {
+            "hsn_code": "1404",
+            "description": "VEGETABLE PRODUCTS NOT ELSEWHERE SPECIFIED OR INCLUDED",
+            "children": [
+                {
+                    "hsn_code": "140420",
+                    "description": "VEGETABLE PLAITING MATERIALS; VEGETABLE PRODUCTS NOT ELSEWHERE SPECIFIED OR INCLUDED~Vegetable products not elsewhere specified or included~Cotton linters",
+                    "children": [
+                        {
+                            "hsn_code": "14042000",
+                            "description": "VEGETABLE PRODUCTS NOT ELSEWHERE SPECIFIED OR INCLUDED COTTON LINTERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "140490",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "14049010",
+                            "description": "VEGETABLE PRODUCTS NOT ELSEWHERE SPECIFIED OR INCLUDED OTHER : BIDI WRAPPER LEAVES (TENDU)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "14049021",
+                            "description": "VEGETABLE PRODUCTS NOT ELSEWHERE SPECIFIED OR INCLUDED OTHER : SOAP-NUTS : POWDER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "14049029",
+                            "description": "VEGETABLE PRODUCTS NOT ELSEWHERE SPECIFIED OR INCLUDED OTHER : SOAP-NUTS : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "14049030",
+                            "description": "VEGETABLE PRODUCTS NOT ELSEWHERE SPECIFIED OR INCLUDED OTHER : HARD SEEDS, PIPS, HULLS AND NUTS, OF A KIND USED PRIMARILY FOR CARVING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "14049040",
+                            "description": "VEGETABLE PRODUCTS NOT ELSEWHERE SPECIFIED OR INCLUDED OTHER : BETEL LEAVES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "14049050",
+                            "description": "VEGETABLE PRODUCTS NOT ELSEWHERE SPECIFIED OR INCLUDED OTHER : INDIAN KATHA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "14049060",
+                            "description": "VEGETABLE PRODUCTS NOT ELSEWHERE SPECIFIED OR INCLUDED OTHER : COCONUT SHELL, UNWORKED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "14049070",
+                            "description": "VEGETABLE PRODUCTS NOT ELSEWHERE SPECIFIED OR INCLUDED OTHER : RUDRAKSHA SEEDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "14049090",
+                            "description": "VEGETABLE PRODUCTS NOT ELSEWHERE SPECIFIED OR INCLUDED OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

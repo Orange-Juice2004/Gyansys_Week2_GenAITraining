@@ -1,0 +1,207 @@
+{
+    "chapter": "79",
+    "chapter_name": "Zinc Products and Articles",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-79-zinc-products-and-articles/",
+    "hsn_tree": [
+        {
+            "hsn_code": "7901",
+            "description": "UNWROUGHT ZINC – Zinc, not alloyed",
+            "children": [
+                {
+                    "hsn_code": "790111",
+                    "description": "ZINC AND ARTICLES THEREOF~Unwrought zinc~Containing by weight 99.99% or more of zinc",
+                    "children": [
+                        {
+                            "hsn_code": "79011100",
+                            "description": "UNWROUGHT ZINC – ZINC, NOT ALLOYED : CONTAINING BY WEIGHT 99.99% OR MORE OF ZINC",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "790112",
+                    "description": "ZINC AND ARTICLES THEREOF~Unwrought zinc~Containing by weight less than 99.99% of zinc",
+                    "children": [
+                        {
+                            "hsn_code": "79011200",
+                            "description": "UNWROUGHT ZINC – ZINC, NOT ALLOYED : CONTAINING BY WEIGHT LESS THAN 99.99% OF ZINC",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "790120",
+                    "description": "Zinc alloys",
+                    "children": [
+                        {
+                            "hsn_code": "79012010",
+                            "description": "UNWROUGHT ZINC – ZINC ALLOYS :MOZAK OR ALLOYS OF ZINC AND ALUMINIUM CONTAINING NOT LESS THAN 94% BY WEIGHT OF ZINC",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "79012090",
+                            "description": "UNWROUGHT ZINC – ZINC ALLOYS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7902",
+            "description": "ZINC WASTE AND SCRAP",
+            "children": [
+                {
+                    "hsn_code": "790200",
+                    "description": "Zinc waste and scrap",
+                    "children": [
+                        {
+                            "hsn_code": "79020010",
+                            "description": "ZINC WASTE AND SCRAP – ZINC WASTE AND SCRAP : ZINC SCRAP, NAMELY THE FOLLOWING : OLD ZINC DIE CAST SCRAP COVERED BY ISRI CODE WORD `SAVES; NEW ZINC DIE CAST SCRAP COVERED BY ISRI CODE WORD `SCABS; NEW PLATED ZINC DIE CAST SCRAP COVERED BY ISRI CODE WORD …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "79020090",
+                            "description": "ZINC WASTE AND SCRAP – ZINC WASTE AND SCRAP :OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7903",
+            "description": "ZINC DUST, POWDERS AND FLAKES",
+            "children": [
+                {
+                    "hsn_code": "790310",
+                    "description": "ZINC AND ARTICLES THEREOF~Zinc dust, powders and flakes~ Zinc dust",
+                    "children": [
+                        {
+                            "hsn_code": "79031000",
+                            "description": "ZINC DUST, POWDERS AND FLAKES : ZINC DUST",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "790390",
+                    "description": "ZINC AND ARTICLES THEREOF~Zinc dust, powders and flakes~ Other",
+                    "children": [
+                        {
+                            "hsn_code": "79039000",
+                            "description": "ZINC DUST, POWDERS AND FLAKES : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7904",
+            "description": "ZINC BARS, RODS, PROFILES AND WIRE",
+            "children": [
+                {
+                    "hsn_code": "790400",
+                    "description": "Zinc bars, rods, profiles and wire",
+                    "children": [
+                        {
+                            "hsn_code": "79040011",
+                            "description": "ZINC BARS, RODS, PROFILES AND WIRE – ZINC BARS, RODS, PROFILES AND WIRE : BARS AND RODS :HOLLOW BARS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "79040012",
+                            "description": "ZINC BARS, RODS, PROFILES AND WIRE – ZINC BARS, RODS, PROFILES AND WIRE : BARS AND RODS :RODS, INCLUDING WIRE RODS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "79040019",
+                            "description": "ZINC BARS, RODS, PROFILES AND WIRE – ZINC BARS, RODS, PROFILES AND WIRE : BARS AND RODS :OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "79040021",
+                            "description": "ZINC BARS, RODS, PROFILES AND WIRE – ZINC BARS, RODS, PROFILES AND WIRE : PROFILES : HOLLOW",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "79040022",
+                            "description": "ZINC BARS, RODS, PROFILES AND WIRE – ZINC BARS, RODS, PROFILES AND WIRE : PROFILES : ANGLES, SHAPES AND SECTIONS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "79040029",
+                            "description": "ZINC BARS, RODS, PROFILES AND WIRE – ZINC BARS, RODS, PROFILES AND WIRE : PROFILES : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "79040030",
+                            "description": "ZINC BARS, RODS, PROFILES AND WIRE – ZINC BARS, RODS, PROFILES AND WIRE : WIRE",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7905",
+            "description": "ZINC PLATES, SHEETS, STRIP AND FOIL",
+            "children": [
+                {
+                    "hsn_code": "790500",
+                    "description": "Zinc plates, sheets, strip and foil",
+                    "children": [
+                        {
+                            "hsn_code": "79050010",
+                            "description": "ZINC PLATES, SHEETS, STRIP AND FOIL – ZINC PLATES, SHEETS, STRIP AND FOIL :CALOTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "79050020",
+                            "description": "ZINC PLATES, SHEETS, STRIP AND FOIL – ZINC PLATES, SHEETS, STRIP AND FOIL :PLATES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "79050030",
+                            "description": "ZINC PLATES, SHEETS, STRIP AND FOIL – ZINC PLATES, SHEETS, STRIP AND FOIL :SHEETS, STRIP AND CIRCLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "79050040",
+                            "description": "ZINC PLATES, SHEETS, STRIP AND FOIL – ZINC PLATES, SHEETS, STRIP AND FOIL :FOIL",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7906",
+            "description": "OMITTED",
+            "children": []
+        },
+        {
+            "hsn_code": "7907",
+            "description": "OTHER ARTICLES OF ZINC",
+            "children": [
+                {
+                    "hsn_code": "790700",
+                    "description": "Other articles of zinc",
+                    "children": [
+                        {
+                            "hsn_code": "79070010",
+                            "description": "OTHER ARTICLES OF ZINC : SANITARY FIXTURES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "79070090",
+                            "description": "OTHER ARTICLES OF ZINC : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

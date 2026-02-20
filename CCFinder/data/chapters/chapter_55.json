@@ -1,0 +1,1904 @@
+{
+    "chapter": "55",
+    "chapter_name": "Man-made staple fibres",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-55-man-made-staple-fibres/",
+    "hsn_tree": [
+        {
+            "hsn_code": "5501",
+            "description": "WOOL, NOT CARDED OR COMBED : SYNTHETIC FILAMENT TOW",
+            "children": [
+                {
+                    "hsn_code": "550111",
+                    "description": "MAN-MADE STAPLE FIBRES~Synthetic filament tow~ Of aramides",
+                    "children": [
+                        {
+                            "hsn_code": "55011100",
+                            "description": "MAN-MADE STAPLE FIBRES~Synthetic filament tow~ Of aramides~ Of aramides",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550119",
+                    "description": "MAN-MADE STAPLE FIBRES~Synthetic filament tow~ Other",
+                    "children": [
+                        {
+                            "hsn_code": "55011900",
+                            "description": "MAN-MADE STAPLE FIBRES~Synthetic filament tow~ Other~ Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550120",
+                    "description": "MAN-MADE STAPLE FIBRES~Synthetic filament tow~Of polyesters",
+                    "children": [
+                        {
+                            "hsn_code": "55012000",
+                            "description": "SYNTHETIC FILAMENT TOW – OF POLYESTERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550130",
+                    "description": "MAN-MADE STAPLE FIBRES~Synthetic filament tow~Acrylic or modacrylic",
+                    "children": [
+                        {
+                            "hsn_code": "55013000",
+                            "description": "SYNTHETIC FILAMENT TOW – ACRYLIC OR MODACRYLIC",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550140",
+                    "description": "MAN-MADE STAPLE FIBRES~Synthetic filament tow~Of polypropylene",
+                    "children": [
+                        {
+                            "hsn_code": "55014000",
+                            "description": "SYNTHETIC FILAMENT TOW – OF POLYPROPYLENE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550190",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "55019010",
+                            "description": "SYNTHETIC FILAMENT TOW – OTHER : OF POLYPROPYLENE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55019090",
+                            "description": "SYNTHETIC FILAMENT TOW – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5502",
+            "description": "ARTIFICIAL FILAMENT TOW",
+            "children": [
+                {
+                    "hsn_code": "550200",
+                    "description": "Artificial filament tow",
+                    "children": [
+                        {
+                            "hsn_code": "55020010",
+                            "description": "ARTIFICIAL FILAMENT TOW – ARTIFICIAL FILAMENT TOW : ACETATE RAYON TOW",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55020020",
+                            "description": "ARTIFICIAL FILAMENT TOW – ARTIFICIAL FILAMENT TOW : VISCOSE RAYON TOW",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55020090",
+                            "description": "ARTIFICIAL FILAMENT TOW – ARTIFICIAL FILAMENT TOW : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550210",
+                    "description": "Of cellulose acetate;",
+                    "children": [
+                        {
+                            "hsn_code": "55021010",
+                            "description": "Viscose rayon tow",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55021090",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550290",
+                    "description": "Other;",
+                    "children": [
+                        {
+                            "hsn_code": "55029010",
+                            "description": "Viscose rayon tow",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55029090",
+                            "description": "other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5503",
+            "description": "SYNTHETIC STAPLE FIBRES, NOT CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING – Of nylon or other polyamides",
+            "children": [
+                {
+                    "hsn_code": "550311",
+                    "description": "Of aramids:",
+                    "children": [
+                        {
+                            "hsn_code": "55031100",
+                            "description": "SYNTHETIC STAPLE FIBRES, NOT CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING – OF NYLON OR OTHER POLYAMIDES – OF ARAMIDES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55031110",
+                            "description": "Aramid Flame Retardant Fibre",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55031120",
+                            "description": "MAN-MADE STAPLE FIBRES~Synthetic staple fibres, not carded, combed or otherwise processed for spinning~Of aramids:~Para-aramid Fibre",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55031190",
+                            "description": "MAN-MADE STAPLE FIBRES~Synthetic staple fibres, not carded, combed or otherwise processed for spinning~Of aramids:~Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550319",
+                    "description": "Other:",
+                    "children": [
+                        {
+                            "hsn_code": "55031900",
+                            "description": "SYNTHETIC STAPLE FIBRES, NOT CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING – OF NYLON OR OTHER POLYAMIDES-OTHERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55031910",
+                            "description": "Nylon Staple Fibre",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55031920",
+                            "description": "Nylon Anti Static Staple Fibre",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55031930",
+                            "description": "Nylon 66 fibre conforming to IS 13464 Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55031990",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550320",
+                    "description": "MAN-MADE STAPLE FIBRES~Synthetic staple fibres, not carded, combed or otherwise processed for spinning~Of polyesters",
+                    "children": [
+                        {
+                            "hsn_code": "55032000",
+                            "description": "SYNTHETIC STAPLE FIBRES, NOT CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING – OF POLYESTERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550330",
+                    "description": "Acrylic or modacrylic:",
+                    "children": [
+                        {
+                            "hsn_code": "55033000",
+                            "description": "SYNTHETIC STAPLE FIBRES, NOT CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING – ACRYLIC OR MODACRYLIC",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55033010",
+                            "description": "Pre Oxidised Fibre, conforming to IS 17308",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55033090",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550340",
+                    "description": "MAN-MADE STAPLE FIBRES~Synthetic staple fibres, not carded, combed or otherwise processed for spinning~Of polypropylene",
+                    "children": [
+                        {
+                            "hsn_code": "55034000",
+                            "description": "SYNTHETIC STAPLE FIBRES, NOT CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING – OF POLYPROPYLENE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550390",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "55039010",
+                            "description": "SYNTHETIC STAPLE FIBRES, NOT CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING – OTHER : POLYVINYL STAPLE FIBRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55039020",
+                            "description": "SYNTHETIC STAPLE FIBRES, NOT CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING – OTHER : POLYVINYL CHLORIDE STAPLE FIBRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55039030",
+                            "description": "Ultra high molecular weight poly ethylene staple fibre conforming to ASTM F2848",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55039090",
+                            "description": "SYNTHETIC STAPLE FIBRES, NOT CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5504",
+            "description": "ARTIFICIAL STAPLE FIBRES, NOT CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING",
+            "children": [
+                {
+                    "hsn_code": "550410",
+                    "description": "Of viscose rayon",
+                    "children": [
+                        {
+                            "hsn_code": "55041000",
+                            "description": "ARTIFICIAL STAPLE FIBRES, NOT CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING – OF VISCOSE RAYON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55041010",
+                            "description": "Obtained from wood other than bamboo",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55041011",
+                            "description": "Flame retaradant Viscose Rayon fibre",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55041019",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55041020",
+                            "description": "Obtained from bamboo",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55041021",
+                            "description": "Flame retaradant Viscose Rayon fibre",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55041029",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55041090",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550490",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "55049010",
+                            "description": "ARTIFICIAL STAPLE FIBRES, NOT CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING – OTHER ACETATE RAYON STAPLE FIBRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55049020",
+                            "description": "ARTIFICIAL STAPLE FIBRES, NOT CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING – OTHER POLYNOSIC STAPLE FIBRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55049030",
+                            "description": "ARTIFICIAL STAPLE FIBRES, NOT CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING – OTHER HIGH WET MODULUS STAPLE FIBRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55049090",
+                            "description": "ARTIFICIAL STAPLE FIBRES, NOT CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING – OTHER OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5505",
+            "description": "WASTE (INCLUDING NOILS, YARN WASTE AND GARNETTED STOCK) OF  MAN-MADE FIBRES",
+            "children": [
+                {
+                    "hsn_code": "550510",
+                    "description": "Of synthetic fibers",
+                    "children": [
+                        {
+                            "hsn_code": "55051010",
+                            "description": "WASTE (INCLUDING NOILS, YARN WASTE AND GARNETTED STOCK) OF MAN-MADE FIBRES – OF SYNTHETIC FIBERS : OF ACRYLIC",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55051090",
+                            "description": "WASTE (INCLUDING NOILS, YARN WASTE AND GARNETTED STOCK) OF MAN-MADE FIBRES – OF SYNTHETIC FIBERS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550520",
+                    "description": "MAN-MADE STAPLE FIBRES~Waste (including   noils, yarn waste and garnetted stock) of man-made fibres~Of artificial fibres",
+                    "children": [
+                        {
+                            "hsn_code": "55052000",
+                            "description": "WASTE (INCLUDING NOILS, YARN WASTE AND GARNETTED STOCK) OF MAN-MADE FIBRES OF ARTIFICIAL FIBRES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5506",
+            "description": "SYNTHETIC STAPLE FIBRES, CARDED COMBED OR OTHERWISE PROCESSED FOR SPINNING",
+            "children": [
+                {
+                    "hsn_code": "550610",
+                    "description": "MAN-MADE STAPLE FIBRES~Synthetic staple fibres, carded combed or otherwise processed for spinning~Of nylon or other polyamides",
+                    "children": [
+                        {
+                            "hsn_code": "55061000",
+                            "description": "SYNTHETIC STAPLE FIBRES, CARDED COMBED OR OTHERWISE PROCESSED FOR SPINNING – OF NYLON OR OTHER POLYAMIDES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550620",
+                    "description": "MAN-MADE STAPLE FIBRES~Synthetic staple fibres, carded combed or otherwise processed for spinning~Of polyesters",
+                    "children": [
+                        {
+                            "hsn_code": "55062000",
+                            "description": "SYNTHETIC STAPLE FIBRES, CARDED COMBED OR OTHERWISE PROCESSED FOR SPINNING – OF POLYESTERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550630",
+                    "description": "MAN-MADE STAPLE FIBRES~Synthetic staple fibres, carded combed or otherwise processed for spinning~Acrylic or modacrylic",
+                    "children": [
+                        {
+                            "hsn_code": "55063000",
+                            "description": "SYNTHETIC STAPLE FIBRES, CARDED COMBED OR OTHERWISE PROCESSED FOR SPINNING – ACRYLIC OR MODACRYLIC",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550640",
+                    "description": "MAN-MADE STAPLE FIBRES~Synthetic staple fibres, carded combed or otherwise processed for spinning~Of Polypropylene",
+                    "children": [
+                        {
+                            "hsn_code": "55064000",
+                            "description": "Of polypropylene",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550690",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "55069010",
+                            "description": "SYNTHETIC STAPLE FIBRES, CARDED COMBED OR OTHERWISE PROCESSED FOR SPINNING – OTHER : POLYPROPYLENE TOPS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55069090",
+                            "description": "SYNTHETIC STAPLE FIBRES, CARDED COMBED OR OTHERWISE PROCESSED FOR SPINNING – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5507",
+            "description": "ARTIFICIAL STAPLE FIBRES, CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING",
+            "children": [
+                {
+                    "hsn_code": "550700",
+                    "description": "Artificial staple fibres, carded, combed or otherwise processed for spinning",
+                    "children": [
+                        {
+                            "hsn_code": "55070010",
+                            "description": "ARTIFICIAL STAPLE FIBRES, CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING – ARTIFICIAL STAPLE FIBRES, CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING : ACETATE RAYON TOPS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55070020",
+                            "description": "ARTIFICIAL STAPLE FIBRES, CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING – ARTIFICIAL STAPLE FIBRES, CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING : VISCOSE TOPS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55070030",
+                            "description": "ARTIFICIAL STAPLE FIBRES, CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING – ARTIFICIAL STAPLE FIBRES, CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING : POLYNOSIC TOPS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55070040",
+                            "description": "ARTIFICIAL STAPLE FIBRES, CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING – ARTIFICIAL STAPLE FIBRES, CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING : HIGH WET MODULUS TOPS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55070090",
+                            "description": "ARTIFICIAL STAPLE FIBRES, CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING – ARTIFICIAL STAPLE FIBRES, CARDED, COMBED OR OTHERWISE PROCESSED FOR SPINNING : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5508",
+            "description": "SEWING THREAD OF MAN-MADE STAPLE FIBRES, WHETHER OR NOT PUT UP FOR RETAIL SALE",
+            "children": [
+                {
+                    "hsn_code": "550810",
+                    "description": "MAN-MADE STAPLE FIBRES~Sewing thread of man-made staple fibres, whether or not put up for retail sale~Of synthetic staple fibres",
+                    "children": [
+                        {
+                            "hsn_code": "55081000",
+                            "description": "SEWING THREAD OF MAN-MADE STAPLE FIBRES, WHETHER OR NOT PUT UP FOR RETAIL SALE – OF SYNTHETIC STAPLE FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550820",
+                    "description": "MAN-MADE STAPLE FIBRES~Sewing thread of man-made staple fibres, whether or not put up for retail sale~Of artificial staple fibres",
+                    "children": [
+                        {
+                            "hsn_code": "55082000",
+                            "description": "SEWING THREAD OF MAN-MADE STAPLE FIBRES, WHETHER OR NOT PUT UP FOR RETAIL SALE – OF ARTIFICIAL STAPLE FIBRES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5509",
+            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – Containing 85% or more by weight of staple fibres of nylon or other polyamides",
+            "children": [
+                {
+                    "hsn_code": "550911",
+                    "description": "MAN-MADE STAPLE FIBRES~Yarn (other than sewing thread) of synthetic staple fibres, not put up for retail sale~Single yarn",
+                    "children": [
+                        {
+                            "hsn_code": "55091100",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – CONTAINING 85% OR MORE BY WEIGHT OF STAPLE FIBRES OF NYLON OR OTHER POLYAMIDES : SINGLE YARN",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550912",
+                    "description": "MAN-MADE STAPLE FIBRES~Yarn (other than sewing thread) of synthetic staple fibres, not put up for retail sale~Multiple (folded) or cabled        yarn",
+                    "children": [
+                        {
+                            "hsn_code": "55091200",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – CONTAINING 85% OR MORE BY WEIGHT OF STAPLE FIBRES OF NYLON OR OTHER POLYAMIDES : MULTIPLE (FOLDED) OR CABLED YARN",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550921",
+                    "description": "MAN-MADE STAPLE FIBRES~Yarn (other than sewing thread) of synthetic staple fibres, not put up for retail sale~Single yarn",
+                    "children": [
+                        {
+                            "hsn_code": "55092100",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – CONTAINING 85% OR MORE BY WEIGHT OF POLYESTER STAPLE FIBRES : SINGLE YARN",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550922",
+                    "description": "MAN-MADE STAPLE FIBRES~Yarn (other than sewing thread) of synthetic staple fibres, not put up for retail sale~Multiple (folded) or cabled            yarn",
+                    "children": [
+                        {
+                            "hsn_code": "55092200",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – CONTAINING 85% OR MORE BY WEIGHT OF POLYESTER STAPLE FIBRES : MULTIPLE (FOLDED) OR CABLED YARN",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550931",
+                    "description": "MAN-MADE STAPLE FIBRES~Yarn (other than sewing thread) of synthetic staple fibres, not put up for retail sale~Single yarn",
+                    "children": [
+                        {
+                            "hsn_code": "55093100",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – CONTAINING 85% OR MORE BY WEIGHT OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : SINGLE YARN",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550932",
+                    "description": "MAN-MADE STAPLE FIBRES~Yarn (other than sewing thread) of synthetic staple fibres, not put up for retail sale~Multiple (folded) or cabled            yarn",
+                    "children": [
+                        {
+                            "hsn_code": "55093200",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – CONTAINING 85% OR MORE BY WEIGHT OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : MULTIPLE (FOLDED) OR CABLED YARN",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550941",
+                    "description": "Single yarn",
+                    "children": [
+                        {
+                            "hsn_code": "55094110",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES : SINGLE YARN : POLYPROPYLENE SPUN YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55094120",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES : SINGLE YARN : POLYVINYL ACETATE SPUN YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55094130",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES : SINGLE YARN : POLYVINYL CHLORIDE SPUN YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55094190",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES : SINGLE YARN : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550942",
+                    "description": "Multiple (folded) or cabled yarn",
+                    "children": [
+                        {
+                            "hsn_code": "55094210",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES : MULTIPLE (FOLDED) OR CABLED YARN : POLYPROPYLENE SPUN YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55094220",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES : MULTIPLE (FOLDED) OR CABLED YARN : POLYVINYL ACETATE (PVA) SPUN YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55094230",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES : MULTIPLE (FOLDED) OR CABLED YARN : POLYVINYL CHLORIDE (PVC) SPUN YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55094290",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES : MULTIPLE (FOLDED) OR CABLED YARN : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550951",
+                    "description": "MAN-MADE STAPLE FIBRES~Yarn (other than sewing thread) of synthetic staple fibres, not put up for retail sale~Mixed mainly or solely with artificial staple fibres",
+                    "children": [
+                        {
+                            "hsn_code": "55095100",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, OF POLYESTER STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH ARTIFICIAL STAPLE FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550952",
+                    "description": "MAN-MADE STAPLE FIBRES~Yarn (other than sewing thread) of synthetic staple fibres, not put up for retail sale~Mixed mainly or solely with wool or fine animal hair",
+                    "children": [
+                        {
+                            "hsn_code": "55095200",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, OF POLYESTER STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550953",
+                    "description": "MAN-MADE STAPLE FIBRES~Yarn (other than sewing thread) of synthetic staple fibres, not put up for retail sale~Mixed mainly or solely with cotton",
+                    "children": [
+                        {
+                            "hsn_code": "55095300",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, OF POLYESTER STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550959",
+                    "description": "MAN-MADE STAPLE FIBRES~Yarn (other than sewing thread) of synthetic staple fibres, not put up for retail sale~Other",
+                    "children": [
+                        {
+                            "hsn_code": "55095900",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, OF POLYESTER STAPLE FIBRES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550961",
+                    "description": "MAN-MADE STAPLE FIBRES~Yarn (other than sewing thread) of synthetic staple fibres, not put up for retail sale~Mixed mainly or solely with wool or fine animal hair",
+                    "children": [
+                        {
+                            "hsn_code": "55096100",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550962",
+                    "description": "MAN-MADE STAPLE FIBRES~Yarn (other than sewing thread) of synthetic staple fibres, not put up for retail sale~Mixed mainly or solely with cotton",
+                    "children": [
+                        {
+                            "hsn_code": "55096200",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550969",
+                    "description": "MAN-MADE STAPLE FIBRES~Yarn (other than sewing thread) of synthetic staple fibres, not put up for retail sale~Other",
+                    "children": [
+                        {
+                            "hsn_code": "55096900",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550991",
+                    "description": "MAN-MADE STAPLE FIBRES~Yarn (other than sewing thread) of synthetic staple fibres, not put up for retail sale~Mixed mainly or solely with wool or fine animal hair",
+                    "children": [
+                        {
+                            "hsn_code": "55099100",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN : MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550992",
+                    "description": "MAN-MADE STAPLE FIBRES~Yarn (other than sewing thread) of synthetic staple fibres, not put up for retail sale~Mixed mainly or solely with cotton",
+                    "children": [
+                        {
+                            "hsn_code": "55099200",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN : MIXED MAINLY OR SOLELY WITH COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "550999",
+                    "description": "Other:",
+                    "children": [
+                        {
+                            "hsn_code": "55099900",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF SYNTHETIC STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55099910",
+                            "description": "Yarn made of 100% inherent FR synthetic fibre",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55099990",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5510",
+            "description": "YARN (OTHER THAN SEWING THREAD) OF ARTIFICIAL STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – Containing 85% or more by weight of artificial staple fibres",
+            "children": [
+                {
+                    "hsn_code": "551011",
+                    "description": "Single yarn",
+                    "children": [
+                        {
+                            "hsn_code": "55101110",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF ARTIFICIAL STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL STAPLE FIBRES : SINGLE YARN : VISCOSE RAYON SPUN YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55101120",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF ARTIFICIAL STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL STAPLE FIBRES : SINGLE YARN : ACETATE RAYON SPUN YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55101190",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF ARTIFICIAL STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL STAPLE FIBRES : SINGLE YARN : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551012",
+                    "description": "Multiple (folded) or cabled yarn",
+                    "children": [
+                        {
+                            "hsn_code": "55101210",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF ARTIFICIAL STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL STAPLE FIBRES : MULTIPLE (FOLDED) OR CABLED YARN : VISCOSE RAYON SPUN YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55101220",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF ARTIFICIAL STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL STAPLE FIBRES : MULTIPLE (FOLDED) OR CABLED YARN : ACETATE RAYON SPUN YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55101290",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF ARTIFICIAL STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL STAPLE FIBRES : MULTIPLE (FOLDED) OR CABLED YARN : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551020",
+                    "description": "Other yarn, mixed mainly or solely with wool or fine animal hair",
+                    "children": [
+                        {
+                            "hsn_code": "55102010",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF ARTIFICIAL STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR : VISCOSE RAYON SPUN YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55102020",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF ARTIFICIAL STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR : ACETATE RAYON SPUN YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55102090",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF ARTIFICIAL STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551030",
+                    "description": "Other yarn, mixed mainly or solely with cotton",
+                    "children": [
+                        {
+                            "hsn_code": "55103010",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF ARTIFICIAL STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, MIXED MAINLY OR SOLELY WITH COTTON : VISCOSE RAYON SPUN YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55103020",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF ARTIFICIAL STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, MIXED MAINLY OR SOLELY WITH COTTON : ACETATE RAYON SPUN YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55103090",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF ARTIFICIAL STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN, MIXED MAINLY OR SOLELY WITH COTTON : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551090",
+                    "description": "Other yarn",
+                    "children": [
+                        {
+                            "hsn_code": "55109010",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF ARTIFICIAL STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN : VISCOSE RAYON SPUN YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55109020",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF ARTIFICIAL STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN : ACETATE RAYON SPUN YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55109030",
+                            "description": "Yarn made of 100% inherent FR artificial fibre",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55109090",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF ARTIFICIAL STAPLE FIBRES, NOT PUT UP FOR RETAIL SALE – OTHER YARN : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5511",
+            "description": "YARN (OTHER THAN SEWING THREAD) OF MAN-MADE STAPLE FIBRES, PUT UP FOR RETAIL SALE",
+            "children": [
+                {
+                    "hsn_code": "551110",
+                    "description": "MAN-MADE STAPLE FIBRES~Yarn (other than sewing thread) of man-made staple fibres, put up for retail sale~Of synthetic staple fibres, containing 85% or more by weight of such fibres",
+                    "children": [
+                        {
+                            "hsn_code": "55111000",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF MANMADE STAPLE FIBRES, PUT UP FOR RETAIL SALE – OF SYNTHETIC STAPLE FIBRES, CONTAINING 85% OR MORE BY WEIGHT OF SUCH FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551120",
+                    "description": "MAN-MADE STAPLE FIBRES~Yarn (other than sewing thread) of man-made staple fibres, put up for retail sale~ Of synthetic staple fibres, containing less than 85% by weight of such fibres",
+                    "children": [
+                        {
+                            "hsn_code": "55112000",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF MANMADE STAPLE FIBRES, PUT UP FOR RETAIL SALE – OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551130",
+                    "description": "Of artificial staple fibres",
+                    "children": [
+                        {
+                            "hsn_code": "55113010",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF MANMADE STAPLE FIBRES, PUT UP FOR RETAIL SALE – OF ARTIFICIAL STAPLE FIBRES : CONTAINING MORE THAN 85% BY WEIGHT OF STAPLE FIBRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55113090",
+                            "description": "YARN (OTHER THAN SEWING THREAD) OF MANMADE STAPLE FIBRES, PUT UP FOR RETAIL SALE – OF ARTIFICIAL STAPLE FIBRES : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5512",
+            "description": "Woven fabrics of synthetic staple fibres, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES – Containing 85% or more by weight of polyester staple fibres",
+            "children": [
+                {
+                    "hsn_code": "551211",
+                    "description": "Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "55121110",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES – CONTAINING 85% OR MORE BY WEIGHT OF POLYESTER STAPLE FIBRES : UNBLEACHED OR BLEACHED : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55121120",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES – CONTAINING 85% OR MORE BY WEIGHT OF POLYESTER STAPLE FIBRES : UNBLEACHED OR BLEACHED : BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551219",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "55121910",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES – CONTAINING 85% OR MORE BY WEIGHT OF POLYESTER STAPLE FIBRES : OTHER : DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55121920",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES – CONTAINING 85% OR MORE BY WEIGHT OF POLYESTER STAPLE FIBRES : OTHER : PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55121990",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES – CONTAINING 85% OR MORE BY WEIGHT OF POLYESTER STAPLE FIBRES : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551221",
+                    "description": "Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "55122110",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES – CONTAINING 85% OR MORE BY WEIGHT OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : UNBLEACHED OR BLEACHED : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55122120",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES – CONTAINING 85% OR MORE BY WEIGHT OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : UNBLEACHED OR BLEACHED : BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551229",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "55122910",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES – CONTAINING 85% OR MORE BY WEIGHT OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : OTHER : DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55122920",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES – CONTAINING 85% OR MORE BY WEIGHT OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : OTHER : PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55122990",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES – CONTAINING 85% OR MORE BY WEIGHT OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551291",
+                    "description": "Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "55129110",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES – OTHER : UNBLEACHED OR BLEACHED : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55129120",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES – OTHER : UNBLEACHED OR BLEACHED : BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551299",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "55129910",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES – OTHER : OTHER : DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55129920",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES – OTHER : OTHER : PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55129990",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC STAPLE FIBRES – OTHER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5513",
+            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT NOT EXCEEDING 170 g/m2 – Unbleached or bleached",
+            "children": [
+                {
+                    "hsn_code": "551311",
+                    "description": "Of polyester staple fibres, plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "55131110",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT NOT EXCEEDING 170 G/M2 – UNBLEACHED OR BLEACHED : OF POLYESTER STAPLE FIBRES, PLAIN WEAVE : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55131120",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT NOT EXCEEDING 170 G/M2 – UNBLEACHED OR BLEACHED : OF POLYESTER STAPLE FIBRES, PLAIN WEAVE : BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551312",
+                    "description": "3-thread or 4-thread twill, including cross twill, of polyester staple fibres",
+                    "children": [
+                        {
+                            "hsn_code": "55131210",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT NOT EXCEEDING 170 G/M2 – UNBLEACHED OR BLEACHED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL, OF POLYESTER…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55131220",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT NOT EXCEEDING 170 G/M2 – UNBLEACHED OR BLEACHED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL, OF POLYESTER…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551313",
+                    "description": "Other woven fabrics of polyester staple fibres",
+                    "children": [
+                        {
+                            "hsn_code": "55131310",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT NOT EXCEEDING 170 G/M2 – UNBLEACHED OR BLEACHED : OTHER WOVEN FABRICS OF POLYESTER STAPLE FIBRES : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55131320",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT NOT EXCEEDING 170 G/M2 – UNBLEACHED OR BLEACHED : OTHER WOVEN FABRICS OF POLYESTER STAPLE FIBRES : BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551319",
+                    "description": "Other woven fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "55131910",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT NOT EXCEEDING 170 G/M2 – UNBLEACHED OR BLEACHED : OTHER WOVEN FABRICS : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55131920",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT NOT EXCEEDING 170 G/M2 – UNBLEACHED OR BLEACHED : OTHER WOVEN FABRICS : BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551321",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of synthetic staple fibres, containing less than 85% by weight of such fibres, mixed mainly or solely with cotton, of a weight not exceeding 170 g/m2~Of polyester staple fibres, plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "55132100",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT NOT EXCEEDING 170 G/M2 – DYED : OF POLYESTER STAPLE FIBRES, PLAIN WEAVE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551323",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of synthetic staple fibres, containing less than 85% by weight of such fibres, mixed mainly or solely with cotton, of a weight not exceeding 170 g/m2~Other woven fabrics of  polyester staple fibres",
+                    "children": [
+                        {
+                            "hsn_code": "55132300",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT NOT EXCEEDING 170 G/M2 – DYED : OTHER WOVEN FABRICS OF POLYESTER STAPLE FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551329",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of synthetic staple fibres, containing less than 85% by weight of such fibres, mixed mainly or solely with cotton, of a weight not exceeding 170 g/m2~Other woven fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "55132900",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT NOT EXCEEDING 170 G/M2 – DYED : OTHER WOVEN FABRICS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551331",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of synthetic staple fibres, containing less than 85% by weight of such fibres, mixed mainly or solely with cotton, of a weight not exceeding 170 g/m2~Of polyester staple fibres,plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "55133100",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT NOT EXCEEDING 170 G/M2 – OF YARNS OF DIFFERENT COLOURS : OF POLYESTER STAPLE FIBRES, PLAIN WEAVE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551339",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of synthetic staple fibres, containing less than 85% by weight of such fibres, mixed mainly or solely with cotton, of a weight not exceeding 170 g/m2~Other woven fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "55133900",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT NOT EXCEEDING 170 G/M2 – OF YARNS OF DIFFERENT COLOURS : OTHER WOVEN FABRICS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551341",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of synthetic staple fibres, containing less than 85% by weight of such fibres, mixed mainly or solely with cotton, of a weight not exceeding 170 g/m2~Of polyester staple fibres, plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "55134100",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT NOT EXCEEDING 170 G/M2 – PRINTED : OF POLYESTER STAPLE FIBRES, PLAIN WEAVE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551349",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of synthetic staple fibres, containing less than 85% by weight of such fibres, mixed mainly or solely with cotton, of a weight not exceeding 170 g/m2~Other woven fabric.",
+                    "children": [
+                        {
+                            "hsn_code": "55134900",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT NOT EXCEEDING 170 G/M2 – PRINTED : OTHER WOVEN FABRICS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5514",
+            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT EXCEEDING 170 G/M2 – Unbleached or bleached",
+            "children": [
+                {
+                    "hsn_code": "551411",
+                    "description": "Of polyester staple fibres, plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "55141110",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT EXCEEDING 170 G/M2 – UNBLEACHED OR BLEACHED : OF POLYESTER STAPLE FIBRES, PLAIN WEAVE : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55141120",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT EXCEEDING 170 G/M2 – UNBLEACHED OR BLEACHED : OF POLYESTER STAPLE FIBRES, PLAIN WEAVE : BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551412",
+                    "description": "3-thread or 4-thread twill, including cross twill, of polyester staple fibres",
+                    "children": [
+                        {
+                            "hsn_code": "55141210",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT EXCEEDING 170 G/M2 – UNBLEACHED OR BLEACHED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL, OF POLYESTER STA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55141220",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT EXCEEDING 170 G/M2 – UNBLEACHED OR BLEACHED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL, OF POLYESTER STA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551419",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "55141910",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT EXCEEDING 170 G/M2 – UNBLEACHED OR BLEACHED : OTHER : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55141920",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT EXCEEDING 170 G/M2 – UNBLEACHED OR BLEACHED : OTHER : BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551421",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of synthetic staple fibres, containing less than 85% by weight of such fibres, mixed mainly or solely with cotton, of a weight exceeding 170 g/m2~Of polyester staple fibres, plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "55142100",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT EXCEEDING 170 G/M2 – DYED : OF POLYESTER STAPLE FIBRES, PLAIN WEAVE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551422",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of synthetic staple fibres, containing less than 85% by weight of such fibres, mixed mainly or solely with cotton, of a weight exceeding 170 g/m2~3-thread or 4-thread twill, including cross twill, of polyester staple …",
+                    "children": [
+                        {
+                            "hsn_code": "55142200",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT EXCEEDING 170 G/M2 – DYED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL, OF POLYESTER STAPLE FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551423",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of synthetic staple fibres, containing less than 85% by weight of such fibres, mixed mainly or solely with cotton, of a weight exceeding 170 g/m2~Other woven fabrics of  polyester staple fibres",
+                    "children": [
+                        {
+                            "hsn_code": "55142300",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT EXCEEDING 170 G/M2 – DYED : OTHER WOVEN FABRICS OF POLYESTER STAPLE FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551429",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of synthetic staple fibres, containing less than 85% by weight of such fibres, mixed mainly or solely with cotton, of a weight exceeding 170 g/m2~Other woven fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "55142900",
+                            "description": "OTHER WOVEN FABRICS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551430",
+                    "description": "Of yarns of different colours",
+                    "children": [
+                        {
+                            "hsn_code": "55143011",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT EXCEEDING 170 G/M2-OF YARNS OF DIFFERENT COLOURS: —- OF POLYESTER STAPLE FIBRES, PLAIN WEAVE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55143012",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT EXCEEDING 170 G/M2- OF YARNS OF DIFFERENT COLOURS: —- 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL OF POLY…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55143013",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT EXCEEDING 170 G/M2 – OF YARNS OF DIFFERENT COLOURS: —- OTHER WOVEN FBBRICS OF POLYESTER STAPLE FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55143019",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT EXCEEDING 170 G/M2 – OF YARNS OF DIFFERENT COLOURS:—- OTHER WOVEN FABRICS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551441",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of synthetic staple fibres, containing less than 85% by weight of such fibres, mixed mainly or solely with cotton, of a weight exceeding 170 g/m2~Of polyester staple fibres, plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "55144100",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT EXCEEDING 170 G/M2 – PRINTED OF POLYESTER STAPLE FIBRES, PLAIN WEAVE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551442",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of synthetic staple fibres, containing less than 85% by weight of such fibres, mixed mainly or solely with cotton, of a weight exceeding 170 g/m2~3-thread or 4-thread twill, including cross twill, of polyester staple …",
+                    "children": [
+                        {
+                            "hsn_code": "55144200",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT EXCEEDING 170 G/M2 – PRINTED 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL, OF POLYESTER STAPLE FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551443",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of synthetic staple fibres, containing less than 85% by weight of such fibres, mixed mainly or solely with cotton, of a weight exceeding 170 g/m2~Other woven fabrics of polyester staple fibres",
+                    "children": [
+                        {
+                            "hsn_code": "55144300",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT EXCEEDING 170 G/M2 – PRINTED OTHER WOVEN FABRICS OF POLYESTER STAPLE FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551449",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of synthetic staple fibres, containing less than 85% by weight of such fibres, mixed mainly or solely with cotton, of a weight exceeding 170 g/m2~Other woven fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "55144900",
+                            "description": "WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES, CONTAINING LESS THAN 85% BY WEIGHT OF SUCH FIBRES, MIXED MAINLY OR SOLELY WITH COTTON, OF A WEIGHT EXCEEDING 170 G/M2 – PRINTED OTHER WOVEN FABRICS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5515",
+            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – Of polyester staple fibres",
+            "children": [
+                {
+                    "hsn_code": "551511",
+                    "description": "Mixed mainly or solely with viscos rayon staple fibres",
+                    "children": [
+                        {
+                            "hsn_code": "55151110",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH VISCOSE RAYON STAPLE FIBRES : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55151120",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH VISCOSE RAYON STAPLE FIBRES : BLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55151130",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH VISCOSE RAYON STAPLE FIBRES : DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55151140",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH VISCOSE RAYON STAPLE FIBRES : PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55151190",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH VISCOSE RAYON STAPLE FIBRES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551512",
+                    "description": "Mixed mainly or solely with man-made filaments",
+                    "children": [
+                        {
+                            "hsn_code": "55151210",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH MAN-MADE FILAMENTS : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55151220",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH MAN-MADE FILAMENTS : BLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55151230",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH MAN-MADE FILAMENTS : DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55151240",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH MAN-MADE FILAMENTS : PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55151290",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH MAN-MADE FILAMENTS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551513",
+                    "description": "Mixed mainly or solely with wool or fine animal hair",
+                    "children": [
+                        {
+                            "hsn_code": "55151310",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55151320",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR : BLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55151330",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR : DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55151340",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR : PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55151390",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551519",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "55151910",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : OTHER : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55151920",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : OTHER : BLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55151930",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : OTHER : DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55151940",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : OTHER : PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55151990",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF POLYESTER STAPLE FIBRES : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551521",
+                    "description": "Mixed mainly or solely with man-made filaments",
+                    "children": [
+                        {
+                            "hsn_code": "55152110",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH MAN-MADE FILAMENTS : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55152120",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH MAN-MADE FILAMENTS : BLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55152130",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH MAN-MADE FILAMENTS : DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55152140",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH MAN-MADE FILAMENTS : PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55152190",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH MAN-MADE FILAMENTS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551522",
+                    "description": "Mixed mainly or solely with wool or fine animal hair",
+                    "children": [
+                        {
+                            "hsn_code": "55152210",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55152220",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR : BLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55152230",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR : DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55152240",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR : PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55152290",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551529",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "55152910",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : OTHER : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55152920",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : OTHER : BLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55152930",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : OTHER : DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55152940",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : OTHER : PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55152990",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OF ACRYLIC OR MODACRYLIC STAPLE FIBRES : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551591",
+                    "description": "Mixed mainly or solely with man-made filaments",
+                    "children": [
+                        {
+                            "hsn_code": "55159110",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OTHER WOVEN FABRICS : MIXED MAINLY OR SOLELY WITH MAN-MADE FILAMENTS : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55159120",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OTHER WOVEN FABRICS : MIXED MAINLY OR SOLELY WITH MAN-MADE FILAMENTS : BLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55159130",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OTHER WOVEN FABRICS : MIXED MAINLY OR SOLELY WITH MAN-MADE FILAMENTS : DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55159140",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OTHER WOVEN FABRICS : MIXED MAINLY OR SOLELY WITH MAN-MADE FILAMENTS : PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55159190",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OTHER WOVEN FABRICS : MIXED MAINLY OR SOLELY WITH MAN-MADE FILAMENTS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551599",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "55159910",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OTHER WOVEN FABRICS : OTHER : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55159920",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OTHER WOVEN FABRICS : OTHER : BLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55159930",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OTHER WOVEN FABRICS : OTHER : DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55159940",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OTHER WOVEN FABRICS : OTHER : PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55159950",
+                            "description": "Fabrics made of 100% inherent FR m2 synthetic fibre",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55159990",
+                            "description": "OTHER WOVEN FABRICS OF SYNTHETIC STAPLE FIBRES – OTHER WOVEN FABRICS : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5516",
+            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – Containing 85% or more by weight of artificial staple fibres",
+            "children": [
+                {
+                    "hsn_code": "551611",
+                    "description": "Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "55161110",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL STAPLE FIBRES : UNBLEACHED OR BLEACHED : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55161120",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL STAPLE FIBRES : UNBLEACHED OR BLEACHED : BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551612",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of artificial staple fibres~Dyed",
+                    "children": [
+                        {
+                            "hsn_code": "55161200",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL STAPLE FIBRES : DYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551613",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of artificial staple fibres~Of yarns of different colours",
+                    "children": [
+                        {
+                            "hsn_code": "55161300",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL STAPLE FIBRES : OF YARNS OF DIFFERENT COLOURS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551614",
+                    "description": "Printed",
+                    "children": [
+                        {
+                            "hsn_code": "55161410",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL STAPLE FIBRES : PRINTED : SPUN RAYON PRINTED SHANTUNG",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55161420",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL STAPLE FIBRES : PRINTED : SPUN RAYON PRINTED LINEN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55161490",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL STAPLE FIBRES : PRINTED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551621",
+                    "description": "Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "55162110",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING LESS THAN 85% BY WEIGHT OF ARTIFICIAL STAPLE FIBRES, MIXED MAINLY OR SOLELY WITH MANMADE FILAMENTS : UNBLEACHED OR BLEACHED : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55162120",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING LESS THAN 85% BY WEIGHT OF ARTIFICIAL STAPLE FIBRES, MIXED MAINLY OR SOLELY WITH MANMADE FILAMENTS : UNBLEACHED OR BLEACHED : BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551622",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of artificial staple fibres~Dyed",
+                    "children": [
+                        {
+                            "hsn_code": "55162200",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING LESS THAN 85% BY WEIGHT OF ARTIFICIAL STAPLE FIBRES, MIXED MAINLY OR SOLELY WITH MANMADE FILAMENTS : DYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551623",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of artificial staple fibres~Of yarns of different colours",
+                    "children": [
+                        {
+                            "hsn_code": "55162300",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING LESS THAN 85% BY WEIGHT OF ARTIFICIAL STAPLE FIBRES, MIXED MAINLY OR SOLELY WITH MANMADE FILAMENTS : OF YARNS OF DIFFERENT COLOURS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551624",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of artificial staple fibres~Printed",
+                    "children": [
+                        {
+                            "hsn_code": "55162400",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING LESS THAN 85% BY WEIGHT OF ARTIFICIAL STAPLE FIBRES, MIXED MAINLY OR SOLELY WITH MANMADE FILAMENTS : PRINTED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551631",
+                    "description": "Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "55163110",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING LESS THAN 85% BY WEIGHT OF ARTIFICIAL STAPLE FIBRES, MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR : UNBLEACHED OR BLEACHED : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55163120",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING LESS THAN 85% BY WEIGHT OF ARTIFICIAL STAPLE FIBRES, MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR : UNBLEACHED OR BLEACHED : BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551632",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of artificial staple fibres~Dyed",
+                    "children": [
+                        {
+                            "hsn_code": "55163200",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING LESS THAN 85% BY WEIGHT OF ARTIFICIAL STAPLE FIBRES, MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR : DYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551633",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of artificial staple fibres~Of yarns of different colours",
+                    "children": [
+                        {
+                            "hsn_code": "55163300",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING LESS THAN 85% BY WEIGHT OF ARTIFICIAL STAPLE FIBRES, MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR : OF YARNS OF DIFFERENT COLOURS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551634",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of artificial staple fibres~Printed",
+                    "children": [
+                        {
+                            "hsn_code": "55163400",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING LESS THAN 85% BY WEIGHT OF ARTIFICIAL STAPLE FIBRES, MIXED MAINLY OR SOLELY WITH WOOL OR FINE ANIMAL HAIR : PRINTED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551641",
+                    "description": "Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "55164110",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING LESS THAN 85% BY WEIGHT OF ARTIFICIAL STAPLE FIBRES, MIXED MAINLY OR SOLELY WITH COTTON : UNBLEACHED OR BLEACHED : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55164120",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING LESS THAN 85% BY WEIGHT OF ARTIFICIAL STAPLE FIBRES, MIXED MAINLY OR SOLELY WITH COTTON : UNBLEACHED OR BLEACHED : BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551642",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of artificial staple fibres~Dyed",
+                    "children": [
+                        {
+                            "hsn_code": "55164200",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING LESS THAN 85% BY WEIGHT OF ARTIFICIAL STAPLE FIBRES, MIXED MAINLY OR SOLELY WITH COTTON : DYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551643",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of artificial staple fibres~Of yarns of different colours",
+                    "children": [
+                        {
+                            "hsn_code": "55164300",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING LESS THAN 85% BY WEIGHT OF ARTIFICIAL STAPLE FIBRES, MIXED MAINLY OR SOLELY WITH COTTON : OF YARNS OF DIFFERENT COLOURS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551644",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of artificial staple fibres~Printed",
+                    "children": [
+                        {
+                            "hsn_code": "55164400",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – CONTAINING LESS THAN 85% BY WEIGHT OF ARTIFICIAL STAPLE FIBRES, MIXED MAINLY OR SOLELY WITH COTTON : PRINTED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551691",
+                    "description": "Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "55169110",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – OTHER : UNBLEACHED OR BLEACHED : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "55169120",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – OTHER : UNBLEACHED OR BLEACHED : BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551692",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of artificial staple fibres~Dyed",
+                    "children": [
+                        {
+                            "hsn_code": "55169200",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – OTHER : DYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551693",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of artificial staple fibres~Of yarns of different colours",
+                    "children": [
+                        {
+                            "hsn_code": "55169300",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – OTHER : OF YARNS OF DIFFERENT COLOURS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "551694",
+                    "description": "MAN-MADE STAPLE FIBRES~Woven fabrics of artificial staple fibres~Printed",
+                    "children": [
+                        {
+                            "hsn_code": "55169400",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL STAPLE FIBRES – OTHER : PRINTED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

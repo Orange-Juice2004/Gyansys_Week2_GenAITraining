@@ -1,0 +1,497 @@
+{
+    "chapter": "01",
+    "chapter_name": "Live Animals and Animal Products",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-1-live-animals-and-animal-products/",
+    "hsn_tree": [
+        {
+            "hsn_code": "0101",
+            "description": "LIVE HORSES, ASSES, MULES AND HINNIES – Horses:",
+            "children": [
+                {
+                    "hsn_code": "010121",
+                    "description": "Horses",
+                    "children": [
+                        {
+                            "hsn_code": "01012100",
+                            "description": "Pure-bred bredding animals",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010129",
+                    "description": "other",
+                    "children": [
+                        {
+                            "hsn_code": "01012910",
+                            "description": "Horses for polo",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "01012990",
+                            "description": "other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010130",
+                    "description": "Asses",
+                    "children": [
+                        {
+                            "hsn_code": "01013010",
+                            "description": "Pure-bred breeding animals",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "01013020",
+                            "description": "livestock",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "01013090",
+                            "description": "other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010190",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "01019010",
+                            "description": "LIVE HORSES, ASSES, MULES AND HINNIES – OTHER – HORSES FOR POLO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "01019020",
+                            "description": "LIVE HORSES, ASSES, MULES AND HINNIES – OTHER – ASSES, MULES AND HINNIES AS LIVE STOCK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "01019030",
+                            "description": "Mules and hinnies as livestock",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "01019090",
+                            "description": "LIVE HORSES, ASSES, MULES AND HINNIES – OTHER – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0102",
+            "description": "LIVE BOVINE ANIMALS – Cattle:",
+            "children": [
+                {
+                    "hsn_code": "010221",
+                    "description": "Pure-bred breeding animals",
+                    "children": [
+                        {
+                            "hsn_code": "01022110",
+                            "description": "Bulls",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "01022120",
+                            "description": "Cows",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010229",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "01022910",
+                            "description": "Bulls",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "01022990",
+                            "description": "Other including calves",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010231",
+                    "description": "LIVE ANIMALS~Live bovine animals.~Pure-bred breeding animals",
+                    "children": [
+                        {
+                            "hsn_code": "01023100",
+                            "description": "Pure-bred breeding animals",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010239",
+                    "description": "LIVE ANIMALS~Live bovine animals.~Other",
+                    "children": [
+                        {
+                            "hsn_code": "01023900",
+                            "description": "Others",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010290",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "01029010",
+                            "description": "LIVE BOVINE ANIMALS – OTHER – BULLS – ADULT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "01029020",
+                            "description": "LIVE BOVINE ANIMALS – OTHER – BUFFALOES, ADULT AND CALVES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "01029090",
+                            "description": "LIVE BOVINE ANIMALS – OTHER – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0103",
+            "description": "LIVE SWINE",
+            "children": [
+                {
+                    "hsn_code": "010310",
+                    "description": "LIVE ANIMALS~Live swine.~Pure-bred breeding animals",
+                    "children": [
+                        {
+                            "hsn_code": "01031000",
+                            "description": "LIVE SWINE PURE-BRED BREEDING ANIMALS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010391",
+                    "description": "LIVE ANIMALS~Live swine.~Weighing less than 50Kg",
+                    "children": [
+                        {
+                            "hsn_code": "01039100",
+                            "description": "LIVE SWINE – OTHER – WEIGHING LESS THAN 50 KG.",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010392",
+                    "description": "LIVE ANIMALS~Live swine.~Weighing 50Kg or more",
+                    "children": [
+                        {
+                            "hsn_code": "01039200",
+                            "description": "LIVE SWINE- OTHER  WEIGHING 50KG. OR MORE",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0104",
+            "description": "LIVE SHEEP AND GOATS",
+            "children": [
+                {
+                    "hsn_code": "010410",
+                    "description": "Sheep",
+                    "children": [
+                        {
+                            "hsn_code": "01041010",
+                            "description": "LIVE SHEEP AND GOATS – SHEEP : SHEEP INCLUDING LAMB FOR BREEDING PURPOSE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "01041090",
+                            "description": "LIVE SHEEP A ND GOATS SHEEP OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010420",
+                    "description": "LIVE ANIMALS~Live sheep and goats.~Goats",
+                    "children": [
+                        {
+                            "hsn_code": "01042000",
+                            "description": "LIVE SHEEP AND GOATS GOATS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0105",
+            "description": "LIVE POULTRY, THAT IS TO SAY, FOWLS OF THE SPECIES GALLUS DOMESTICUS, DUCKS, GEESE, TURKEYS AND GUINEA FOWLS – Weighing not more than 185 g:",
+            "children": [
+                {
+                    "hsn_code": "010511",
+                    "description": "LIVE ANIMALS~Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.~Fowls of the species Gallus domesticus",
+                    "children": [
+                        {
+                            "hsn_code": "01051100",
+                            "description": "SPECIES GALLU SDOMESTICUS, DUCKS, GEESE, TURKEYS AND GUINEA FOWLS WEIGHING NOT MORE THAN 185G : FOWLSOFTHESPECIESGALLUSDOMESTICUS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010512",
+                    "description": "LIVE ANIMALS~Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.~Turkeys",
+                    "children": [
+                        {
+                            "hsn_code": "01051200",
+                            "description": "SPECIES GALLU SDOMESTICUS, DUCKS, GEESE, TURKEYS AND GUINEA FOWLS WEIGHING NOT MORE THAN 185G : TURKEYS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010513",
+                    "description": "LIVE ANIMALS~Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.~Ducks",
+                    "children": [
+                        {
+                            "hsn_code": "01051300",
+                            "description": "Ducks",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010514",
+                    "description": "LIVE ANIMALS~Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.~Geese",
+                    "children": [
+                        {
+                            "hsn_code": "01051400",
+                            "description": "Geese",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010515",
+                    "description": "LIVE ANIMALS~Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.~Guinea fowls",
+                    "children": [
+                        {
+                            "hsn_code": "01051500",
+                            "description": "Guinea fowls",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010594",
+                    "description": "LIVE ANIMALS~Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.~Fowls of the species Gallus domesticus",
+                    "children": [
+                        {
+                            "hsn_code": "01059400",
+                            "description": "LIVE POULTRY, THAT IS TO SAY, FOWLS OF THE SPECIES GALLUS DOMESTICUS, DUCKS, GEESE, TURKEYS AND GUINEAFOWLS – OTHER – FOWLS OF THE SPECIES GALLUS DOMESTICUS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010599",
+                    "description": "LIVE ANIMALS~Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.~Other",
+                    "children": [
+                        {
+                            "hsn_code": "01059900",
+                            "description": "SPECIES GALLUSDOMESTICUS, DUCKS, GEESE,TURKEYS AND GUINEA FOWLS – OTHER – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0106",
+            "description": "OTHER LIVE ANIMALS – Mammals:",
+            "children": [
+                {
+                    "hsn_code": "010611",
+                    "description": "LIVE ANIMALS~Other live animals.~Primates",
+                    "children": [
+                        {
+                            "hsn_code": "01061100",
+                            "description": "OTHER LIVE ANIMALS MAMMALS : PRIMATES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010612",
+                    "description": "LIVE ANIMALS~Other live animals.~Whales, dolphins and porpoises (mammals of the order Cetacea); manatees and dugongs (mammals of the order Sirenia); seals, sea lions and walruses (mammals of the suborder Pinnipedia)",
+                    "children": [
+                        {
+                            "hsn_code": "01061200",
+                            "description": "OTHER LIVE ANIMALS MAMMALS WHALES,DOLPHINS AND PORPOISES (MAMMALS OF THE ORDER CETACEA); MANATEES AND DUGONGS(MAMMALS OF THE ORDER SIRENIA)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010613",
+                    "description": "LIVE ANIMALS~Other live animals.~Camels and other camelids (Camelidae)",
+                    "children": [
+                        {
+                            "hsn_code": "01061300",
+                            "description": "Camels and other camelids (Camelidae)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010614",
+                    "description": "LIVE ANIMALS~Other live animals.~Rabbits and hares",
+                    "children": [
+                        {
+                            "hsn_code": "01061400",
+                            "description": "Rabits and Hares",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010619",
+                    "description": "LIVE ANIMALS~Other live animals.~Other",
+                    "children": [
+                        {
+                            "hsn_code": "01061900",
+                            "description": "OTHER LIVE ANIMALS MAMMALS OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010620",
+                    "description": "LIVE ANIMALS~Other live animals.~Reptiles(including snakes and turtles)",
+                    "children": [
+                        {
+                            "hsn_code": "01062000",
+                            "description": "OTHER LIVE ANIMALS REPTILES (INCLUDING SNAKES AND TURTLES)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010631",
+                    "description": "LIVE ANIMALS~Other live animals.~Birds of prey",
+                    "children": [
+                        {
+                            "hsn_code": "01063100",
+                            "description": "OTHER LIVE ANIMALS BIRDS : BIRDS OF PREY",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010632",
+                    "description": "LIVE ANIMALS~Other live animals.~ psittaciformes “incl. parrots, parrakeets, macaws and cockatoos”",
+                    "children": [
+                        {
+                            "hsn_code": "01063200",
+                            "description": "OTHER LIVE ANIMALS BIRDS PSITTACIFORMES(INCLUDING PARROTS, PARAKEETS,MACAWS AND COCKATOOS)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010633",
+                    "description": "LIVE ANIMALS~Other live animals.~Ostriches;emus (Dromaius novaehollandiae)",
+                    "children": [
+                        {
+                            "hsn_code": "01063300",
+                            "description": "Ostriches; emus(Dromaius novaehollandiae)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010639",
+                    "description": "LIVE ANIMALS~Other live animals.~Other",
+                    "children": [
+                        {
+                            "hsn_code": "01063900",
+                            "description": "OTHER LIVE ANIMALS BIRDS OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010641",
+                    "description": "Bees",
+                    "children": [
+                        {
+                            "hsn_code": "01064110",
+                            "description": "Pureline stock",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "01064190",
+                            "description": "other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010649",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "01064910",
+                            "description": "Pureline Stock",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "01064990",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "010690",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "01069000",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "01069010",
+                            "description": "OTHERLIVE ANIMALS- OTHER – BEESANDOTHERINSECTS,NOTELSEWHEREINCLUDEDORSPECIFIED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "01069020",
+                            "description": "OTHER LIVE ANIMALS – OTHER – PURE LINE STOCK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "01069090",
+                            "description": "OTHER LIVE ANIMALS – OTHER – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

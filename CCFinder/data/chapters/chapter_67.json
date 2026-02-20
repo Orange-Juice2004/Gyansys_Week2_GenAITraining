@@ -1,0 +1,199 @@
+{
+    "chapter": "67",
+    "chapter_name": "Feathers, Down, Artificial Flowers, and Hair-based Articles",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-67-feathers-down-artificial-flowers-and-hair-based-articles/",
+    "hsn_tree": [
+        {
+            "hsn_code": "6701",
+            "description": "SKINS AND OTHER PARTS OF BIRDSWITH THEIR FEATHERS OR DOWN, FEATHERS, PARTS OF FEATHERS, DOWN AND ARTICLES THEREOF (OTHER THAN GOODS OF HEADING 0505 AND WORKED QUILLS AND SCAPES)",
+            "children": [
+                {
+                    "hsn_code": "670100",
+                    "description": "Skins and other parts of birds with their feathers or down, feathers, parts of feathers, down and articles thereof (other than goods of heading 0505 and worked quills and scapes)",
+                    "children": [
+                        {
+                            "hsn_code": "67010010",
+                            "description": "SKINS AND OTHER PARTS OF BIRDS WITH THEIR FEATHERS OR DOWN, FEATHERS, PARTS OF FEATHERS, DOWN AND ARTICLES THEREOF (OTHER THAN GOODS OF HEADING 0505 AND WORKED QUILLS AND SCAPES) SKINS AND OTHER PARTS OF BIRDS WITH THEIR FEATHERS OR DOWN, FEATHERS, PARTS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "67010090",
+                            "description": "SKINS AND OTHER PARTS OF BIRDS WITH THEIR FEATHERS OR DOWN, FEATHERS, PARTS OF FEATHERS, DOWN AND ARTICLES THEREOF (OTHER THAN GOODS OF HEADING 0505 AND WORKED QUILLS AND SCAPES) SKINS AND OTHER PARTS OF BIRDS WITH THEIR FEATHERS OR DOWN, FEATHERS, PARTS…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6702",
+            "description": "ARTIFICIAL FLOWERS, FOLIAGE AND FRUIT AND PARTS THEREOF; ARTICLES MADE OF ARTIFICIAL FLOWERS, FOLIAGE OR FRUIT",
+            "children": [
+                {
+                    "hsn_code": "670210",
+                    "description": "Of plastics",
+                    "children": [
+                        {
+                            "hsn_code": "67021010",
+                            "description": "ARTIFICIAL FLOWERS, FOLIAGE AND FRUIT AND PARTS THEREOF; ARTICLES MADE OF ARTIFICIAL FLOWERS, FOLIAGE OR FRUIT OF PLASTICS: DECORATIVE PLANTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "67021090",
+                            "description": "ARTIFICIAL FLOWERS, FOLIAGE AND FRUIT AND PARTS THEREOF; ARTICLES MADE OF ARTIFICIAL FLOWERS, FOLIAGE OR FRUIT OF PLASTICS: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "670290",
+                    "description": "Of other materials",
+                    "children": [
+                        {
+                            "hsn_code": "67029010",
+                            "description": "ARTIFICIAL FLOWERS, FOLIAGE AND FRUIT AND PARTS THEREOF; ARTICLES MADE OF ARTIFICIAL FLOWERS, FOLIAGE OR FRUIT OF OTHER MATERIALS: OF JUTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "67029090",
+                            "description": "ARTIFICIAL FLOWERS, FOLIAGE AND FRUIT AND PARTS THEREOF; ARTICLES MADE OF ARTIFICIAL FLOWERS, FOLIAGE OR FRUIT OF OTHER MATERIALS: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6703",
+            "description": "HUMAN HAIR, DRESSED, THINNED, BLEACHED OR OTHERWISE WORKED; WOOL OR OTHER ANIMAL HAIR OR OTHER TEXTILE MATERIALS, PREPARED FOR USE IN MAKING WIGS OR THE LIKE",
+            "children": [
+                {
+                    "hsn_code": "670300",
+                    "description": "Human hair, dressed, thinned, bleached or otherwise worked; wool or other animal hair or other textile materials, prepared for use in making wigs or the like",
+                    "children": [
+                        {
+                            "hsn_code": "67030010",
+                            "description": "HUMAN HAIR, DRESSED, THINNED, BLEACHED OR OTHERWISE WORKED; WOOL OR OTHER ANIMAL HAIR OR OTHER TEXTILE ATERIALS, PREPARED FOR USE IN MAKING WIGS OR THE LIKE HUMAN HAIR, DRESSED, THINNED, BLEACHED OR OTHERWISE WORKED; WOOL OR OTHERANIMAL HAIROR OTHER TEXT…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "67030020",
+                            "description": "HUMAN HAIR, DRESSED, THINNED, BLEACHED OR OTHERWISE WORKED; WOOL OR OTHER ANIMAL HAIR OR OTHER TEXTILE ATERIALS, PREPARED FOR USE IN MAKING WIGS OR THE LIKE HUMAN HAIR, DRESSED, THINNED, BLEACHED OR OTHERWISE WORKED; WOOL OR OTHERANIMAL HAIROR OTHER TEXT…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6704",
+            "description": "WIGS, FALSE BEARDS, EYEBROWS AND EYELASHES, SWITCHES AND THE LIKE, OF HUMAN OR ANIMAL HAIR OR OF TEXTILE MATERIALS; ARTICLES OF HUMAN HAIR NOT ELSEWHERE SPECIFIED OR INCLUDED – Of synthetic textile materials",
+            "children": [
+                {
+                    "hsn_code": "670411",
+                    "description": "PREPARED FEATHERS AND DOWN AND ARTICLES MADE OF FEATHERS OR OF DOWN; ARTIFICIAL FLOWERS; ARTICLES OF HUMAN HAIR~Human hair, dressed, thinned, bleached or otherwise worked; wool or other animal hair or other textile materials, prepared for use in making w…",
+                    "children": [
+                        {
+                            "hsn_code": "67041100",
+                            "description": "WIGS, FALSE BEARDS, EYEBROWS AND EYELASHES,SWITCHES AND THE LIKE, OF HUMAN OR ANIMAL HAIR OR OF TEXTILE MATERIALS; ARTICLES OF HUMAN HAIR NOT ELSEWHERE SPECIFIED OR INCLUDED – OF SYNTHETIC TEXTILE MATERIALS: COMPLETE WIGS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "670419",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "67041910",
+                            "description": "WIGS, FALSE BEARDS, EYEBROWS AND EYELASHES, SWITCHES AND THE LIKE, OF HUMAN OR ANIMAL HAIR OR OF TEXTILE MATERIALS; ARTICLES OF HUMAN HAIR NOT ELSEWHERE SPECIFIED OR INCLUDED – OF SYNTHETIC TEXTILE MATERIALS: OTHER: HAIR NETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "67041990",
+                            "description": "WIGS, FALSE BEARDS, EYEBROWS AND EYELASHES, SWITCHES AND THE LIKE, OF HUMAN OR ANIMAL HAIR OR OF TEXTILE MATERIALS; ARTICLES OF HUMAN HAIR NOT ELSEWHERE SPECIFIED OR INCLUDED – OF SYNTHETIC TEXTILE MATERIALS: OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "670420",
+                    "description": "Of human hair",
+                    "children": [
+                        {
+                            "hsn_code": "67042010",
+                            "description": "WIGS, FALSE BEARDS, EYEBROWS AND EYELASHES, SWITCHES AND THE LIKE, OF HUMAN OR ANIMAL HAIR OR OF TEXTILE MATERIALS; ARTICLES OF HUMAN HAIR NOT ELSEWHERE SPECIFIED OR INCLUDED OF HUMAN HAIR: WIGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "67042020",
+                            "description": "WIGS, FALSE BEARDS, EYEBROWS AND EYELASHES, SWITCHES AND THE LIKE, OF HUMAN OR ANIMAL HAIR OR OF TEXTILE MATERIALS; ARTICLES OF HUMAN HAIR NOT ELSEWHERE SPECIFIED OR INCLUDED OF HUMAN HAIR: HAIR NETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "67042090",
+                            "description": "WIGS, FALSE BEARDS, EYEBROWS AND EYELASHES, SWITCHES AND THE LIKE, OF HUMAN OR ANIMAL HAIR OR OF TEXTILE MATERIALS; ARTICLES OF HUMAN HAIR NOT ELSEWHERE SPECIFIED OR INCLUDED OF HUMAN HAIR: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "670490",
+                    "description": "PREPARED FEATHERS AND DOWN AND ARTICLES MADE OF FEATHERS OR OF DOWN; ARTIFICIAL FLOWERS; ARTICLES OF HUMAN HAIR~Human hair, dressed, thinned, bleached or otherwise worked; wool or other animal hair or other textile materials, prepared for use in making w…",
+                    "children": [
+                        {
+                            "hsn_code": "67049000",
+                            "description": "WIGS, FALSE BEARDS, EYEBROWS AND EYELASHES, SWITCHES AND THE LIKE, OF HUMAN OR ANIMAL HAIR OR OF TEXTILE MATERIALS; ARTICLES OF HUMAN HAIR NOT ELSEWHERE SPECIFIED OR INCLUDED OF OTHER MATERIALS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6705",
+            "description": "PREPARED FEATHERS AND DOWN AND ARTICLES MADE OF FEATHERS OR OF DOWN; ARTIFICIAL FLOWERS; ARTICLES OF HUMAN HAIR~Human hair, dressed, thinned, bleached or otherwise worked; wool or other animal hair or other textile materials, prepared for use in making w…",
+            "children": []
+        },
+        {
+            "hsn_code": "6706",
+            "description": "PREPARED FEATHERS AND DOWN AND ARTICLES MADE OF FEATHERS OR OF DOWN; ARTIFICIAL FLOWERS; ARTICLES OF HUMAN HAIR~Wigs, false beards, eyebrows and eyelashes, switches and the like, of human or animal hair or of textile materials; articles of human",
+            "children": []
+        },
+        {
+            "hsn_code": "6707",
+            "description": "PREPARED FEATHERS AND DOWN AND ARTICLES MADE OF FEATHERS OR OF DOWN; ARTIFICIAL FLOWERS; ARTICLES OF HUMAN HAIR~Human hair, dressed, thinned, bleached or otherwise worked; wool or other animal hair or other textile materials, prepared for use in making w…",
+            "children": []
+        },
+        {
+            "hsn_code": "6708",
+            "description": "PREPARED FEATHERS AND DOWN AND ARTICLES MADE OF FEATHERS OR OF DOWN; ARTIFICIAL FLOWERS; ARTICLES OF HUMAN HAIR~Wigs, false beards, eyebrows and eyelashes, switches and the like, of human or animal hair or of textile materials; articles of human",
+            "children": []
+        },
+        {
+            "hsn_code": "6709",
+            "description": "PREPARED FEATHERS AND DOWN AND ARTICLES MADE OF FEATHERS OR OF DOWN; ARTIFICIAL FLOWERS; ARTICLES OF HUMAN HAIR~Human hair, dressed, thinned, bleached or otherwise worked; wool or other animal hair or other textile materials, prepared for use in making w…",
+            "children": []
+        },
+        {
+            "hsn_code": "6710",
+            "description": "PREPARED FEATHERS AND DOWN AND ARTICLES MADE OF FEATHERS OR OF DOWN; ARTIFICIAL FLOWERS; ARTICLES OF HUMAN HAIR~Wigs, false beards, eyebrows and eyelashes, switches and the like, of human or animal hair or of textile materials; articles of human",
+            "children": []
+        },
+        {
+            "hsn_code": "6711",
+            "description": "PREPARED FEATHERS AND DOWN AND ARTICLES MADE OF FEATHERS OR OF DOWN; ARTIFICIAL FLOWERS; ARTICLES OF HUMAN HAIR~Human hair, dressed, thinned, bleached or otherwise worked; wool or other animal hair or other textile materials, prepared for use in making w…",
+            "children": []
+        },
+        {
+            "hsn_code": "6712",
+            "description": "PREPARED FEATHERS AND DOWN AND ARTICLES MADE OF FEATHERS OR OF DOWN; ARTIFICIAL FLOWERS; ARTICLES OF HUMAN HAIR~Wigs, false beards, eyebrows and eyelashes, switches and the like, of human or animal hair or of textile materials; articles of human",
+            "children": []
+        },
+        {
+            "hsn_code": "6713",
+            "description": "PREPARED FEATHERS AND DOWN AND ARTICLES MADE OF FEATHERS OR OF DOWN; ARTIFICIAL FLOWERS; ARTICLES OF HUMAN HAIR~Human hair, dressed, thinned, bleached or otherwise worked; wool or other animal hair or other textile materials, prepared for use in making w…",
+            "children": []
+        }
+    ]
+}

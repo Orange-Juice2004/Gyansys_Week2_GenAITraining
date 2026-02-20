@@ -1,0 +1,673 @@
+{
+    "chapter": "57",
+    "chapter_name": "Carpets and other textile floor coverings",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-57-carpets-and-other-textile-floor-coverings/",
+    "hsn_tree": [
+        {
+            "hsn_code": "5701",
+            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, KNOTTED, WHETHER OR NOT MADE UP",
+            "children": [
+                {
+                    "hsn_code": "570110",
+                    "description": "Of wool or fine animal hair",
+                    "children": [
+                        {
+                            "hsn_code": "57011000",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, KNOTTED, WHETHER OR NOT MADE UP – OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57011010",
+                            "description": "Hand-made",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57011090",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570190",
+                    "description": "Of other textile materials;",
+                    "children": [
+                        {
+                            "hsn_code": "57019010",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, KNOTTED, WHETHER OR NOT MADE UP – OF OTHER TEXTILE MATERIALS : OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57019011",
+                            "description": "Hand-made",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57019019",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57019020",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, KNOTTED, WHETHER OR NOT MADE UP – OF COIR INCLUDING GEO TEXTILE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57019031",
+                            "description": "Hand-made",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57019039",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57019090",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, KNOTTED, WHETHER OR NOT MADE UP – OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5702",
+            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS,WOVEN, NOT TUFTED ORFLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND-WOVEN RUGS",
+            "children": [
+                {
+                    "hsn_code": "570210",
+                    "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS~Carpets and other textile floor coverings,woven, not tufted or flocked, whether  or not made up, including “kelem”, “schumacks”, “karamanie” and similar hand-woven rugs~“Kelem”, “Schumacks”, …",
+                    "children": [
+                        {
+                            "hsn_code": "57021000",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND-WOVEN RUGS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570220",
+                    "description": "Floor coverings of coconut fibres (coir)",
+                    "children": [
+                        {
+                            "hsn_code": "57022010",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – FLOOR COVERINGS OF COCONUT FIBRES (COIR) : COIR MATTING, WOVEN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57022020",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – FLOOR COVERINGS OF COCONUT FIBRES (COIR) : COIR CARPETS AND OTHER RUGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57022090",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – FLOOR COVERINGS OF COCONUT FIBRES (COIR) : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570231",
+                    "description": "Of wool or fine animal hair",
+                    "children": [
+                        {
+                            "hsn_code": "57023110",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, NOT MADE UP : OF WOOL OR FINE ANIMAL HAIR : CARPETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57023120",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, NOT MADE UP : OF WOOL OR FINE ANIMAL HAIR : DRUGGETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57023130",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, NOT MADE UP : OF WOOL OR FINE ANIMAL HAIR : MATS AND MATTING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57023140",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, NOT MADE UP : OF WOOL OR FINE ANIMAL HAIR : CARPETING , FL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57023190",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, NOT MADE UP : OF WOOL OR FINE ANIMAL HAIR : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570232",
+                    "description": "Of man-made textile material",
+                    "children": [
+                        {
+                            "hsn_code": "57023210",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, NOT MADE UP : OF MAN – MADE TEXTILE MATERIAL : CARPETS, CA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57023220",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, NOT MADE UP : OF MAN – MADE TEXTILE MATERIAL : MATS AND MA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57023290",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, NOT MADE UP : OF MAN – MADE TEXTILE MATERIAL : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570239",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "57023910",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, NOT MADE UP : OF OTHER TEXTILE MATERIALS : CARPETS AND OTH…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57023920",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, NOT MADE UP : OF OTHER TEXTILE MATERIALS : CARPETS AND OTH…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57023990",
+                            "description": "Carpets and other textile floor coverings, woven, not tufted or flocked, whether or not made up, including “Kelem”, “Schumacks”, “Karamanie” and similar hand-woven rugs – Other, of pile construction, not made up : Of other textile materials: Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570241",
+                    "description": "Of wool or fine animal hair",
+                    "children": [
+                        {
+                            "hsn_code": "57024110",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, MADE UP : OF WOOL OR FINE ANIMAL HAIR : CARPETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57024120",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, MADE UP : OF WOOL OR FINE ANIMAL HAIR : DRUGGETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57024130",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, MADE UP : OF WOOL OR FINE ANIMAL HAIR : MATS AND MATTING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57024140",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, MADE UP : OF WOOL OR FINE ANIMAL HAIR : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57024190",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570242",
+                    "description": "Of man-made textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "57024210",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, MADE UP : OF MAN MADE TEXTILE MATERIALS : CARPETS, CARPETI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57024220",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, MADE UP : OF MAN MADE TEXTILE MATERIALS : MATS AND MATTINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57024230",
+                            "description": "CARPETS, RUGS AND MATS OF HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57024290",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, MADE UP : OF MAN MADE TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570249",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "57024910",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, MADE UP : OF OTHER TEXTILE MATERIALS : CARPETS AND OTHER F…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57024920",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, MADE UP : OF OTHER TEXTILE MATERIALS : CARPETS AND OTHER F…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57024990",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, OF PILE CONSTRUCTION, MADE UP : OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570250",
+                    "description": "Of man-made textile materials;",
+                    "children": [
+                        {
+                            "hsn_code": "57025021",
+                            "description": "CARPETS, CARPETING AND RUGS – OF MAN MADE TEXTILE MATERIALS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57025022",
+                            "description": "MATS AND MATTING – OF MAN-MADE TEXTILE MATERIALS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57025029",
+                            "description": "OTHERS – NOT ELSEWHERE SPECIFIED – OF MAN-MADE TEXTILE MATERIALS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57025031",
+                            "description": "CARPETS AND OTHER FLOOR COVERINGS, OF COTTON OTHER THAN DURRIES – OF OTHER TEXTILE MATERIALS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57025032",
+                            "description": "CARPETS AND OTHER FLOOR COVERINGS, OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57025033",
+                            "description": "PLACE MAT AND OTHER SIMILAR GOODS – OF OTHER TEXTILE MATERIALS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57025039",
+                            "description": "OTHERS NOT ELSEWHERE SPECIFIED – OF OTHER TEXTILE MATERIALS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570291",
+                    "description": "Of wool or fine animal hair",
+                    "children": [
+                        {
+                            "hsn_code": "57029110",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, NOT OF PILE CONSTRUCTION, MADE UP : OF WOOL OR FINE ANIMAL HAIR : CARPETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57029120",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, NOT OF PILE CONSTRUCTION, MADE UP : OF WOOL OR FINE ANIMAL HAIR : DRUGGETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57029130",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, NOT OF PILE CONSTRUCTION, MADE UP : OF WOOL OR FINE ANIMAL HAIR : MATS AND MATTING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57029140",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, NOT OF PILE CONSTRUCTION, MADE UP : OF WOOL OR FINE ANIMAL HAIR : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57029190",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570292",
+                    "description": "Of man-made textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "57029210",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, NOT OF PILE CONSTRUCTION, MADE UP : OF MAN – MADE TEXTILE MATERIALS : CARPETS, C…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57029220",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, NOT OF PILE CONSTRUCTION, MADE UP : OF MAN – MADE TEXTILE MATERIALS : MATS AND M…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57029290",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, NOT OF PILE CONSTRUCTION, MADE UP : OF MAN – MADE TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570299",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "57029910",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, NOT OF PILE CONSTRUCTION, MADE UP : OF OTHER TEXTILE MATERIALS : CARPETS AND OTH…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57029920",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, NOT OF PILE CONSTRUCTION, MADE UP : OF OTHER TEXTILE MATERIALS : CARPETS AND OTH…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57029990",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WOVEN, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP, INCLUDING KELEM, SCHUMACKS, KARAMANIE AND SIMILAR HAND – WOVEN RUGS – OTHER, NOT OF PILE CONSTRUCTION, MADE UP : OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5703",
+            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, (INCLUDING TURF), TUFTED, WHETHER OR NOT MADE UP",
+            "children": [
+                {
+                    "hsn_code": "570310",
+                    "description": "Of wool or fine animal hair",
+                    "children": [
+                        {
+                            "hsn_code": "57031010",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, (INCLUDING TURF), TUFTED, WHETHER OR NOT MADE UP-OF WOOL OR FINE ANIMAL HAIR–CARPETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57031020",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, (INCLUDING TURF), TUFTED, WHETHER OR NOT MADE UP-OF WOOL OR FINE ANIMAL HAIR–MATS AND MATTING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57031090",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, (INCLUDING TURF), TUFTED, WHETHER OR NOT MADE UP-OF WOOL OR FINE ANIMAL HAIR–OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570320",
+                    "description": "Of nylon or other polyamides",
+                    "children": [
+                        {
+                            "hsn_code": "57032010",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, TUFTED, WHETHER OR NOT MADE UP – OF NYLON OR OTHER POLYAMIDES : CARPETS, CARPETING AND RUGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57032020",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, TUFTED, WHETHER OR NOT MADE UP – OF NYLON OR OTHER POLYAMIDES : 100% POLYAMIDE TUFTED VELOUR, CUT PILE OR LOOP PILE CARPET MATS WITH JUTE, RUBBER LATEX OR PU FOAM BACKING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57032090",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, TUFTED, WHETHER OR NOT MADE UP – OF NYLON OR OTHER POLYAMIDES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570321",
+                    "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS~Carpets  and other   textile floor",
+                    "children": [
+                        {
+                            "hsn_code": "57032100",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS~Carpets  and other   textile floor",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570329",
+                    "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS~Carpets  and other   textile floor",
+                    "children": [
+                        {
+                            "hsn_code": "57032910",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS~Carpets  and other   textile floor",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57032920",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS~Carpets  and other   textile floor",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57032990",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS~Carpets  and other   textile floor",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570330",
+                    "description": "Of other man-made textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "57033010",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, TUFTED, WHETHER OR NOT MADE UP – OF OTHER MAN – MADE TEXTILE MATERIALS : CARPETS, CARPETING AND RUGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57033020",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, TUFTED, WHETHER OR NOT MADE UP – OF OTHER MAN – MADE TEXTILE MATERIALS : 100% POLYPROPYLENE CARPET MATS WITH JUTE, RUBBER, LATEX OR PU FOAM BACKING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57033090",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, TUFTED, WHETHER OR NOT MADE UP – OF OTHER MAN – MADE TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570331",
+                    "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS~Carpets  and other   textile floor",
+                    "children": [
+                        {
+                            "hsn_code": "57033100",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS~Carpets  and other   textile floor",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570339",
+                    "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS~Carpets  and other   textile floor",
+                    "children": [
+                        {
+                            "hsn_code": "57033910",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS~Carpets  and other   textile floor",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57033920",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS~Carpets  and other   textile floor",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57033990",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS~Carpets  and other   textile floor",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570390",
+                    "description": "OF OTHER TEXTILE MATERIALS:",
+                    "children": [
+                        {
+                            "hsn_code": "57039010",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, (INCLUDING TURF), TUFTED, WHETHER OR NOT MADE UP -OF OTHER TEXTILE MATERIALS– CARPETS AND OTHER FLOOR COVERINGS, OF COTTON, OTHER THAN DURRIES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57039020",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, (INCLUDING TURF), TUFTED, WHETHER OR NOT MADE UP -OF OTHER TEXTILE MATERIALS– CARPETS AND FLOOR COVERINGS OF COIR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57039090",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, (INCLUDING TURF), TUFTED, WHETHER OR NOT MADE UP -OF OTHER TEXTILE MATERIALS– OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5704",
+            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, OF FELT, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP",
+            "children": [
+                {
+                    "hsn_code": "570410",
+                    "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS~Carpets and other textile floor coverings, of felt, not tufted or flocked, whether or not made up~Tiles, having a maximum surface area of 0.3 m2",
+                    "children": [
+                        {
+                            "hsn_code": "57041000",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, OF FELT, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP – TILES, HAVING A MAXIMUM SURFACE AREA OF 0.3 M2",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570420",
+                    "description": "Tiles, having a maximum surface area exceeding 0.3 m2 but not exceeding 1 m2",
+                    "children": [
+                        {
+                            "hsn_code": "57042010",
+                            "description": "Cotton",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57042020",
+                            "description": "woollen, other than artware",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57042090",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "570490",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "57049010",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, OF FELT, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP – OTHER : COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57049020",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, OF FELT, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP – OTHER : WOOLLEN, OTHER THAN ARTWARE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57049090",
+                            "description": "CARPETS AND OTHER TEXTILE FLOOR COVERINGS, OF FELT, NOT TUFTED OR FLOCKED, WHETHER OR NOT MADE UP – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5705",
+            "description": "OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP",
+            "children": [
+                {
+                    "hsn_code": "570500",
+                    "description": "Other carpets and other textile floor coverings whether or not made-up",
+                    "children": [
+                        {
+                            "hsn_code": "57050011",
+                            "description": "OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP – OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP : CARPETS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57050019",
+                            "description": "OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP – OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP : CARPETS : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57050021",
+                            "description": "OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP – OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP : DURRIES : DURRIES COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57050022",
+                            "description": "OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP – OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP : DURRIES : DURRIES OF MAN-MADE FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57050023",
+                            "description": "OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP – OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP : DURRIES : DURRIES OF WOOL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57050024",
+                            "description": "COTTON DURRIES OF HANDLOOM (INCLUDING CHINDI DURRIES, COTTON CHENILLE DURRIES, RAG RUG DURRIE, PRINTED DURRIES, DRUGGETS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57050029",
+                            "description": "OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP – OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP : DURRIES : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57050031",
+                            "description": "OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP – OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP : OF JUTE : OF BLENDED JUTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57050032",
+                            "description": "OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP – OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP : OF JUTE : OF COIR JUTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57050039",
+                            "description": "OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP – OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP : OF JUTE : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57050041",
+                            "description": "OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP – OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP : CARPETS, CARPETING, RUGS, MATS AND MATTINGS : KNITTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57050042",
+                            "description": "MATS AND MATTINGS INCLUDING BATH MATS, WHERE COTTON PREDOMINATES BY WEIGHT, OF HANDLOOM, COTTON RUGS OF HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57050049",
+                            "description": "OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP – OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP : CARPETS, CARPETING, RUGS, MATS AND MATTINGS : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "57050090",
+                            "description": "OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP – OTHER CARPETS AND OTHER TEXTILE FLOOR COVERINGS, WHETHER OR NOT MADE UP : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

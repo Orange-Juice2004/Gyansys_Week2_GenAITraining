@@ -1,0 +1,543 @@
+{
+    "chapter": "64",
+    "chapter_name": "Footwear and Parts Thereof",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-64-footwear-and-parts-thereof/",
+    "hsn_tree": [
+        {
+            "hsn_code": "6401",
+            "description": "WATERPROOF FOOTWEAR WITH OUTER SOLES AND UPPERS OF RUBBER OR OF PLASTICS, THE UPPERS OF WHICH ARE NEITHER FIXED TO THE SOLE NOR ASSEMBLED BY STITCHING, RIVETING, NAILING, SCREWING, PLUGGING OR SIMILAR PROCESSES",
+            "children": [
+                {
+                    "hsn_code": "640110",
+                    "description": "Footwear incorporating a protective metal toe-cap",
+                    "children": [
+                        {
+                            "hsn_code": "64011010",
+                            "description": "WATERPROOF FOOTWEAR WITH OUTER SOLES AND UPPERS OF RUBBER OR OF PLASTICS, THE UPPERS OF WHICH ARE NEITHER FIXED TO THE SOLE NOR ASSEMBLED BY STITCHING, RIVETING, NAILING, SCREWING, PLUGGING OR SIMILAR PROCESSES FOOTWEAR INCORPORATING A PROTECTIVE METAL T…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64011090",
+                            "description": "WATERPROOF FOOTWEAR WITH OUTER SOLES AND UPPERS OF RUBBER OR OF PLASTICS, THE UPPERS OF WHICH ARE NEITHER FIXED TO THE SOLE NOR ASSEMBLED BY STITCHING, RIVETING, NAILING, SCREWING, PLUGGING OR SIMILAR PROCESSES FOOTWEAR INCORPORATING A PROTECTIVE METAL T…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640192",
+                    "description": "Covering the ankle but not covering the knee",
+                    "children": [
+                        {
+                            "hsn_code": "64019210",
+                            "description": "WATERPROOF FOOTWEAR WITH OUTER SOLES AND UPPERS OF RUBBER OR OF PLASTICS, THE UPPERS OF WHICH ARE NEITHER FIXED TO THE SOLE NOR ASSEMBLED BY STITCHING, RIVETING, NAILING, SCREWING, PLUGGING OR SIMILAR PROCESSES OTHER FOOTWEAR : COVERING THE ANKLE BUT NOT…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64019290",
+                            "description": "WATERPROOF FOOTWEAR WITH OUTER SOLES AND UPPERS OF RUBBER OR OF PLASTICS, THE UPPERS OF WHICH ARE NEITHER FIXED TO THE SOLE NOR ASSEMBLED BY STITCHING, RIVETING, NAILING, SCREWING, PLUGGING OR SIMILAR PROCESSES OTHER FOOTWEAR : COVERING THE ANKLE BUT NOT…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640199",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "64019910",
+                            "description": "WATERPROOF FOOTWEAR WITH OUTER SOLES AND UPPERS OF RUBBER OR OF PLASTICS, THE UPPERS OF WHICH ARE NEITHER FIXED TO THE SOLE NOR ASSEMBLED BY STITCHING, RIVETING, NAILING, SCREWING, PLUGGING OR SIMILAR PROCESSES OTHER FOOTWEAR : OTHER: OF RUBBER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64019990",
+                            "description": "WATERPROOF FOOTWEAR WITH OUTER SOLES AND UPPERS OF RUBBER OR OF PLASTICS, THE UPPERS OF WHICH ARE NEITHER FIXED TO THE SOLE NOR ASSEMBLED BY STITCHING, RIVETING, NAILING, SCREWING, PLUGGING OR SIMILAR PROCESSES OTHER FOOTWEAR : OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6402",
+            "description": "OTHER FOOTWEAR WITH OUTER SOLES AND UPPERS OF RUBBER OR PLASTICS – Sports footwear",
+            "children": [
+                {
+                    "hsn_code": "640212",
+                    "description": "Ski-boots, cross-country ski footwear and snowboard boots",
+                    "children": [
+                        {
+                            "hsn_code": "64021210",
+                            "description": "OTHER FOOTWEAR WITH OUTER SOLES AND UPPERS OF RUBBER OR PLASTICS SPORTS FOOTWEAR : SKI-BOOTS, CROSS-COUNTRY SKI FOOTWEAR AND SNOWBOARD BOOTS: OF RUBBER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64021290",
+                            "description": "OTHER FOOTWEAR WITH OUTER SOLES AND UPPERS OF RUBBER OR PLASTICS SPORTS FOOTWEAR : SKI-BOOTS, CROSS-COUNTRY SKI FOOTWEAR AND SNOWBOARD BOOTS: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640219",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "64021910",
+                            "description": "OTHER FOOTWEAR WITH OUTER SOLES AND UPPERS OF RUBBER OR PLASTICS SPORTS FOOTWEAR : OTHER : OF RUBBER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64021990",
+                            "description": "OTHER FOOTWEAR WITH OUTER SOLES AND UPPERS OF RUBBER OR PLASTICS SPORTS FOOTWEAR : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640220",
+                    "description": "Footwear with upper straps or thongs assembled to the sole by means of plugs",
+                    "children": [
+                        {
+                            "hsn_code": "64022010",
+                            "description": "OTHER FOOTWEAR WITH OUTER SOLES AND UPPERS OF RUBBER OR PLASTICS FOOTWEAR WITH UPPER STRAPS OR THONGS ASSEMBLED TO THE SOLE BY MEANS OF PLUGS: OF RUBBER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64022090",
+                            "description": "OTHER FOOTWEAR WITH OUTER SOLES AND UPPERS OF RUBBER OR PLASTICS FOOTWEAR WITH UPPER STRAPS OR THONGS ASSEMBLED TO THE SOLE BY MEANS OF PLUGS: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640291",
+                    "description": "Covering the ankle",
+                    "children": [
+                        {
+                            "hsn_code": "64029110",
+                            "description": "OTHER FOOTWEAR WITH OUTER SOLES AND UPPERS OF RUBBER OR PLASTICS OTHER FOOTWEAR :COVERING THE ANKLE:OF RUBBER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64029190",
+                            "description": "OTHER FOOTWEAR WITH OUTER SOLES AND UPPERS OF RUBBER OR PLASTICS OTHER FOOTWEAR :COVERING THE ANKLE:OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640299",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "64029910",
+                            "description": "OTHER FOOTWEAR WITH OUTER SOLES AND UPPERS OF RUBBER OR PLASTICS OTHER FOOTWEAR :OTHER: OF RUBBER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64029990",
+                            "description": "OTHER FOOTWEAR WITH OUTER SOLES AND UPPERS OF RUBBER OR PLASTICS OTHER FOOTWEAR :OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6403",
+            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER – Sports footwear",
+            "children": [
+                {
+                    "hsn_code": "640312",
+                    "description": "FOOTWEAR, GAITERS AND THE LIKE; PARTS OF SUCH ARTICLES~Footwear with outer soles of rubber, plastics, leather or composition",
+                    "children": [
+                        {
+                            "hsn_code": "64031200",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER SPORTS FOOTWEAR : SKI-BOOTS, CROSS-COUNTRY SKI FOOTWEAR AND SNOWBOARD BOOTS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640319",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "64031910",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER SPORTS FOOTWEAR : OTHER: WITH OUTER SOLES OF LEATHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64031920",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER SPORTS FOOTWEAR : OTHER: WITH OUTER SOLES OF RUBBER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64031990",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER SPORTS FOOTWEAR :OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640320",
+                    "description": "Footwear with outer soles of leather, and uppers which consist of leather straps across the instep and around the big toe",
+                    "children": [
+                        {
+                            "hsn_code": "64032011",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER FOOTWEAR WITH OUTER SOLES OF LEATHER, AND UPPERS WHICH CONSIST OF LEATHER STRAPS ACROSS THE INSTEP AND AROUND THE BIG TOE: ALL LEATHER, CLOSED TOE: FOR MEN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64032012",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER FOOTWEAR WITH OUTER SOLES OF LEATHER, AND UPPERS WHICH CONSIST OF LEATHER STRAPS ACROSS THE INSTEP AND AROUND THE BIG TOE: ALL LEATHER, CLOSED TOE: FOR WO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64032013",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER FOOTWEAR WITH OUTER SOLES OF LEATHER, AND UPPERS WHICH CONSIST OF LEATHER STRAPS ACROSS THE INSTEP AND AROUND THE BIG TOE: ALL LEATHER, CLOSED TOE: FOR CH…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64032019",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER FOOTWEAR WITH OUTER SOLES OF LEATHER, AND UPPERS WHICH CONSIST OF LEATHER STRAPS ACROSS THE INSTEP AND AROUND THE BIG TOE: ALL LEATHER, CLOSED TOE: OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64032021",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER FOOTWEAR WITH OUTER SOLES OF LEATHER, AND UPPERS WHICH CONSIST OF LEATHER STRAPS ACROSS THE INSTEP AND AROUND THE BIG TOE: ALL LEATHER, OPEN TOE: FOR MEN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64032022",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER FOOTWEAR WITH OUTER SOLES OF LEATHER, AND UPPERS WHICH CONSIST OF LEATHER STRAPS ACROSS THE INSTEP AND AROUND THE BIG TOE: ALL LEATHER, OPEN TOE:FOR WOMEN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64032023",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER FOOTWEAR WITH OUTER SOLES OF LEATHER, AND UPPERS WHICH CONSIST OF LEATHER STRAPS ACROSS THE INSTEP AND AROUND THE BIG TOE: ALL LEATHER, OPEN TOE:FOR CHILD…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64032029",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER FOOTWEAR WITH OUTER SOLES OF LEATHER, AND UPPERS WHICH CONSIST OF LEATHER STRAPS ACROSS THE INSTEP AND AROUND THE BIG TOE: ALL LEATHER, OPEN TOE:OTHERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64032030",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER FOOTWEAR WITH OUTER SOLES OF LEATHER, AND UPPERS WHICH CONSIST OF LEATHER STRAPS ACROSS THE INSTEP AND AROUND THE BIG TOE: OF LEATHER SOLES WITH EMBROIDER…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64032040",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER FOOTWEAR WITH OUTER SOLES OF LEATHER, AND UPPERS WHICH CONSIST OF LEATHER STRAPS ACROSS THE INSTEP AND AROUND THE BIG TOE: KOLAPURI CHAPPALS AND SIMILAR F…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64032090",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER FOOTWEAR WITH OUTER SOLES OF LEATHER, AND UPPERS WHICH CONSIST OF LEATHER STRAPS ACROSS THE INSTEP AND AROUND THE BIG TOE: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640340",
+                    "description": "FOOTWEAR, GAITERS AND THE LIKE; PARTS OF SUCH ARTICLES~Footwear with outer soles of rubber, plastics, leather or composition",
+                    "children": [
+                        {
+                            "hsn_code": "64034000",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER OTHER FOOTWEAR, INCORPORATING A PROTECTIVE METAL TOE-CAP",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640351",
+                    "description": "Covering the ankle",
+                    "children": [
+                        {
+                            "hsn_code": "64035111",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER OTHER FOOTWEAR, WITH OUTER SOLES OF LEATHER : COVERING THE ANKLE: ALL LEATHER SHOES: FOR MEN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64035112",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER OTHER FOOTWEAR, WITH OUTER SOLES OF LEATHER : COVERING THE ANKLE: ALL LEATHER SHOES: FOR WOMEN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64035113",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER OTHER FOOTWEAR, WITH OUTER SOLES OF LEATHER : COVERING THE ANKLE: ALL LEATHER SHOES: FOR CHILDREN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64035119",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER OTHER FOOTWEAR, WITH OUTER SOLES OF LEATHER : COVERING THE ANKLE: ALL LEATHER SHOES: OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64035190",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER OTHER FOOTWEAR, WITH OUTER SOLES OF LEATHER : COVERING THE ANKLE: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640359",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "64035910",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER OTHER FOOTWEAR, WITH OUTER SOLES OF LEATHER : OTHER: FOR MEN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64035920",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER OTHER FOOTWEAR, WITH OUTER SOLES OF LEATHER : OTHER: FOR WOMEN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64035930",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER OTHER FOOTWEAR, WITH OUTER SOLES OF LEATHER : OTHER: FOR CHILDREN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64035990",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER OTHER FOOTWEAR, WITH OUTER SOLES OF LEATHER : OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640391",
+                    "description": "Covering the ankle",
+                    "children": [
+                        {
+                            "hsn_code": "64039110",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER OTHER FOOTWEAR: COVERING THE ANKLE: LEATHER BOOTS AND OTHER FOOTWEAR WITH RUBBER SOLE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64039120",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER OTHER FOOTWEAR: COVERING THE ANKLE: LEATHER FOOTWEAR WITH PLASTIC AND SYNTHETIC SOLE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64039190",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER OTHER FOOTWEAR: COVERING THE ANKLE: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640399",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "64039910",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER OTHER FOOTWEAR: OTHER: LEATHER SANDALS WITH RUBBER SOLE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64039920",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER OTHER FOOTWEAR: OTHER: LEATHER SANDALS WITH PLASTIC OR SYNTHETIC SOLE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64039990",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF LEATHER OTHER FOOTWEAR: OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6404",
+            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF TEXTILE MATERIALS – Footwear with outer soles of rubber or plastics",
+            "children": [
+                {
+                    "hsn_code": "640411",
+                    "description": "Sports footwear; tennis shoes, basketball shoes, gym shoes, training shoes and the like",
+                    "children": [
+                        {
+                            "hsn_code": "64041110",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF TEXTILE MATERIALS FOOTWEAR WITH OUTER SOLES OF RUBBER OR PLASTICS : SPORTS FOOTWEAR; TENNIS SHOES, BASKETBALL SHOES, GYM SHOES, TRAINING SHOES AND THE LIKE: OF RU…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64041120",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF TEXTILE MATERIALS FOOTWEAR WITH OUTER SOLES OF RUBBER OR PLASTICS : SPORTS FOOTWEAR; TENNIS SHOES, BASKETBALL SHOES, GYM SHOES, TRAINING SHOES AND THE LIKE: OF RU…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64041190",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF TEXTILE MATERIALS FOOTWEAR WITH OUTER SOLES OF RUBBER OR PLASTICS : SPORTS FOOTWEAR; TENNIS SHOES, BASKETBALL SHOES, GYM SHOES, TRAINING SHOES AND THE LIKE: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640419",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "64041910",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF TEXTILE MATERIALS FOOTWEAR WITH OUTER SOLES OF RUBBER OR PLASTICS : OTHER: OF RUBBER SOLE WITH CANVAS UPPER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64041920",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF TEXTILE MATERIALS FOOTWEAR WITH OUTER SOLES OF RUBBER OR PLASTICS : OTHER: OF RUBBER SOLE WITH LEATHER CLOTH UPPERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64041990",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF TEXTILE MATERIALS FOOTWEAR WITH OUTER SOLES OF RUBBER OR PLASTICS : OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640420",
+                    "description": "FOOTWEAR, GAITERS AND THE LIKE; PARTS OF SUCH ARTICLES~Footwear with outer soles of rubber, plastics, leather or composition leather and uppers of textile   materials~Footwear with outer soles of leather or composition leather",
+                    "children": [
+                        {
+                            "hsn_code": "64042000",
+                            "description": "FOOTWEAR WITH OUTER SOLES OF RUBBER, PLASTICS, LEATHER OR COMPOSITION LEATHER AND UPPERS OF TEXTILE MATERIALS FOOTWEAR WITH OUTER SOLES OF LEATHER OR COMPOSITION LEATHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6405",
+            "description": "OTHER FOOTWEAR",
+            "children": [
+                {
+                    "hsn_code": "640510",
+                    "description": "FOOTWEAR, GAITERS AND THE LIKE; PARTS OF SUCH ARTICLES~Other Footwear~With uppers of leather or composition leather",
+                    "children": [
+                        {
+                            "hsn_code": "64051000",
+                            "description": "OTHER FOOTWEAR WITH UPPERS OF LEATHER OR COMPOSITION LEATHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640520",
+                    "description": "FOOTWEAR, GAITERS AND THE LIKE; PARTS OF SUCH ARTICLES~Other Footwear~With uppers of textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "64052000",
+                            "description": "OTHER FOOTWEAR WITH UPPERS OF TEXTILE MATERIALS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640590",
+                    "description": "FOOTWEAR, GAITERS AND THE LIKE; PARTS OF SUCH ARTICLES~Other Footwear~Other",
+                    "children": [
+                        {
+                            "hsn_code": "64059000",
+                            "description": "OTHER FOOTWEAR OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6406",
+            "description": "PARTS OF FOOTWEAR (INCLUDING UPPERS WHETHER OR NOT ATTACHED TO SOLES OTHER THAN OUTER SOLES); REMOVABLE IN-SOLES, HEEL CUSHIONS AND SIMILAR ARTICLES; GAITERS, LEGGINGS AND SIMILAR ARTICLES, AND PARTS THEREOF",
+            "children": [
+                {
+                    "hsn_code": "640610",
+                    "description": "Uppers and parts thereof, other",
+                    "children": [
+                        {
+                            "hsn_code": "64061010",
+                            "description": "PARTS OF FOOTWEAR (INCLUDING UPPERS WHETHER OR NOT ATTACHED TO SOLES OTHER THAN OUTER SOLES); REMOVABLE IN-SOLES, HEEL CUSHIONS AND SIMILAR ARTICLES; GAITERS, LEGGINGS AND SIMILAR ARTICLES, AND PARTS THEREOF UPPERS AND PARTS THEREOF, OTHER THAN STIFFENER…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64061020",
+                            "description": "PARTS OF FOOTWEAR (INCLUDING UPPERS WHETHER OR NOT ATTACHED TO SOLES OTHER THAN OUTER SOLES); REMOVABLE IN-SOLES, HEEL CUSHIONS AND SIMILAR ARTICLES; GAITERS, LEGGINGS AND SIMILAR ARTICLES, AND PARTS THEREOF UPPERS AND PARTS THEREOF, OTHER THAN STIFFENER…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64061030",
+                            "description": "PARTS OF FOOTWEAR (INCLUDING UPPERS WHETHER OR NOT ATTACHED TO SOLES OTHER THAN OUTER SOLES); REMOVABLE IN-SOLES, HEEL CUSHIONS AND SIMILAR ARTICLES; GAITERS, LEGGINGS AND SIMILAR ARTICLES, AND PARTS THEREOF UPPERS AND PARTS THEREOF, OTHER THAN STIFFENER…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64061040",
+                            "description": "PARTS OF FOOTWEAR (INCLUDING UPPERS WHETHER OR NOT ATTACHED TO SOLES OTHER THAN OUTER SOLES); REMOVABLE IN-SOLES, HEEL CUSHIONS AND SIMILAR ARTICLES; GAITERS, LEGGINGS AND SIMILAR ARTICLES, AND PARTS THEREOF UPPERS AND PARTS THEREOF, OTHER THAN STIFFENER…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64061090",
+                            "description": "PARTS OF FOOTWEAR (INCLUDING UPPERS WHETHER OR NOT ATTACHED TO SOLES OTHER THAN OUTER SOLES); REMOVABLE IN-SOLES, HEEL CUSHIONS AND SIMILAR ARTICLES; GAITERS, LEGGINGS AND SIMILAR ARTICLES, AND PARTS THEREOF UPPERS AND PARTS THEREOF, OTHER THAN STIFFENER…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640620",
+                    "description": "Outer soles and heels, of rubber and plastics",
+                    "children": [
+                        {
+                            "hsn_code": "64062000",
+                            "description": "PARTS OF FOOTWEAR (INCLUDING UPPERS WHETHER OR NOT ATTACHED TO SOLES OTHER THAN OUTER SOLES); REMOVABLE IN-SOLES, HEEL CUSHIONS AND SIMILAR ARTICLES; GAITERS, LEGGINGS AND SIMILAR ARTICLES, AND PARTS THEREOF OUTER SOLES AND HEELS, OF RUBBER OR PLASTICS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640690",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "64069010",
+                            "description": "PARTS OF FOOTWEAR (INCLUDING UPPERS WHETHER OR NOT ATTACHED TO SOLES OTHER THAN OUTER SOLES); REMOVABLE IN-SOLES, HEEL CUSHIONS AND SIMILAR ARTICLES; GAITERS, LEGGINGS AND SIMILAR ARTICLES, AND PARTS THEREOF- OTHER—OF WOOD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64069020",
+                            "description": "PARTS OF FOOTWEAR (INCLUDING UPPERS WHETHER OR NOT ATTACHED TO SOLES OTHER THAN OUTER SOLES); REMOVABLE IN-SOLES, HEEL CUSHIONS AND SIMILAR ARTICLES; GAITERS, LEGGINGS AND SIMILAR ARTICLES, AND PARTS THEREOF- OTHER—LEATHER PARTS OTHER THAN SOLES AND PR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64069030",
+                            "description": "PARTS OF FOOTWEAR (INCLUDING UPPERS WHETHER OR NOT ATTACHED TO SOLES OTHER THAN OUTER SOLES); REMOVABLE IN-SOLES, HEEL CUSHIONS AND SIMILAR ARTICLES; GAITERS, LEGGINGS AND SIMILAR ARTICLES, AND PARTS THEREOF- OTHER—LEATHER SOLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64069040",
+                            "description": "PARTS OF FOOTWEAR (INCLUDING UPPERS WHETHER OR NOT ATTACHED TO SOLES OTHER THAN OUTER SOLES); REMOVABLE IN-SOLES, HEEL CUSHIONS AND SIMILAR ARTICLES; GAITERS, LEGGINGS AND SIMILAR ARTICLES, AND PARTS THEREOF- OTHER—GAITERS, LEGGINGS AND SIMILAR ARTICLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64069050",
+                            "description": "PARTS OF FOOTWEAR (INCLUDING UPPERS WHETHER OR NOT ATTACHED TO SOLES OTHER THAN OUTER SOLES); REMOVABLE IN-SOLES, HEEL CUSHIONS AND SIMILAR ARTICLES; GAITERS, LEGGINGS AND SIMILAR ARTICLES, AND PARTS THEREOF- OTHER—PARTS OF GAITERS, LEGGINGS AND SIMILA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "64069090",
+                            "description": "PARTS OF FOOTWEAR (INCLUDING UPPERS WHETHER OR NOT ATTACHED TO SOLES OTHER THAN OUTER SOLES); REMOVABLE IN-SOLES, HEEL CUSHIONS AND SIMILAR ARTICLES; GAITERS, LEGGINGS AND SIMILAR ARTICLES, AND PARTS THEREOF- OTHER—OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "640699",
+                    "description": "Of other materials",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

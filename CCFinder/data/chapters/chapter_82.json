@@ -1,0 +1,976 @@
+{
+    "chapter": "82",
+    "chapter_name": "Tools, Implements, Cutlery, and Parts Thereof Made of Base Metal",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-82-tools-implements-cutlery-and-parts-thereof-made-of-base-metal/",
+    "hsn_tree": [
+        {
+            "hsn_code": "8201",
+            "description": "HAND TOOLS, THE FOLLOWING: SPADES, SHOVELS, MATTOCKS, PICKS, HOES, FORKS AND RAKES; AXES, BILL HOOKS AND SIMILAR HEWING TOOLS; SECATEURS AND PRUNERS OF ANY KIND; SCYTHES, SICKLES, HAY KNIVES, HEDGE SHEARS, TIMBER WEDGES AND OTHER TOOLS OF A KIND USED IN …",
+            "children": [
+                {
+                    "hsn_code": "820110",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Hand tools, the following: spades, shovels,",
+                    "children": [
+                        {
+                            "hsn_code": "82011000",
+                            "description": "HAND TOOLS, THE FOLLOWING : SPADES, SHOVELS, MATTOCKS, PICKS, HOES, FORKS AND RAKES; AXES, BILL HOOKS AND SIMILAR HEWING TOOLS; SECATEURS AND PRUNERS OF ANY KIND; SCYTHES, SICKLES, HAY KNIVES, HEDGE SHEARS, TIMBER WEDGES AND OTHER TOOLS OF A KIND USED IN…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820130",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Hand tools, the following: spades, shovels,",
+                    "children": [
+                        {
+                            "hsn_code": "82013000",
+                            "description": "HAND TOOLS, THE FOLLOWING : SPADES, SHOVELS, MATTOCKS, PICKS, HOES, FORKS AND RAKES; AXES, BILL HOOKS AND SIMILAR HEWING TOOLS; SECATEURS AND PRUNERS OF ANY KIND; SCYTHES, SICKLES, HAY KNIVES, HEDGE SHEARS, TIMBER WEDGES AND OTHER TOOLS OF A KIND USED IN…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820140",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Hand tools, the following: spades, shovels,",
+                    "children": [
+                        {
+                            "hsn_code": "82014000",
+                            "description": "HAND TOOLS, THE FOLLOWING : SPADES, SHOVELS, MATTOCKS, PICKS, HOES, FORKS AND RAKES; AXES, BILL HOOKS AND SIMILAR HEWING TOOLS; SECATEURS AND PRUNERS OF ANY KIND; SCYTHES, SICKLES, HAY KNIVES, HEDGE SHEARS, TIMBER WEDGES AND OTHER TOOLS OF A KIND USED IN…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820150",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Hand tools, the following: spades, shovels,",
+                    "children": [
+                        {
+                            "hsn_code": "82015000",
+                            "description": "HAND TOOLS, THE FOLLOWING : SPADES, SHOVELS, MATTOCKS, PICKS, HOES, FORKS AND RAKES; AXES, BILL HOOKS AND SIMILAR HEWING TOOLS; SECATEURS AND PRUNERS OF ANY KIND; SCYTHES, SICKLES, HAY KNIVES, HEDGE SHEARS, TIMBER WEDGES AND OTHER TOOLS OF A KIND USED IN…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820160",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Hand tools, the following: spades, shovels,",
+                    "children": [
+                        {
+                            "hsn_code": "82016000",
+                            "description": "HAND TOOLS, THE FOLLOWING : SPADES, SHOVELS, MATTOCKS, PICKS, HOES, FORKS AND RAKES; AXES, BILL HOOKS AND SIMILAR HEWING TOOLS; SECATEURS AND PRUNERS OF ANY KIND; SCYTHES, SICKLES, HAY KNIVES, HEDGE SHEARS, TIMBER WEDGES AND OTHER TOOLS OF A KIND USED IN…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820190",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Hand tools, the following: spades, shovels,",
+                    "children": [
+                        {
+                            "hsn_code": "82019000",
+                            "description": "HAND TOOLS, THE FOLLOWING : SPADES, SHOVELS, MATTOCKS, PICKS, HOES, FORKS AND RAKES; AXES, BILL HOOKS AND SIMILAR HEWING TOOLS; SECATEURS AND PRUNERS OF ANY KIND; SCYTHES, SICKLES, HAY KNIVES, HEDGE SHEARS, TIMBER WEDGES AND OTHER TOOLS OF A KIND USED IN…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8202",
+            "description": "HAND SAWS; BLADES FOR SAWS OF ALL KINDS (INCLUDING SLITTING, SLOTTING OR TOOTHLESS SAW BLADES)",
+            "children": [
+                {
+                    "hsn_code": "820210",
+                    "description": "Hand saws",
+                    "children": [
+                        {
+                            "hsn_code": "82021010",
+                            "description": "HAND SAWS; BLADES FOR SAWS OF ALL KINDS (INCLUDING SLITTING, SLOTTING OR TOOTHLESS SAW BLADES) – HAND SAWS : METAL WORKING HAND SAWS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82021020",
+                            "description": "HAND SAWS; BLADES FOR SAWS OF ALL KINDS (INCLUDING SLITTING, SLOTTING OR TOOTHLESS SAW BLADES) – HAND SAWS : WOOD WORKING AND SIMILAR HAND SAWS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82021090",
+                            "description": "HAND SAWS; BLADES FOR SAWS OF ALL KINDS (INCLUDING SLITTING, SLOTTING OR TOOTHLESS SAW BLADES) – HAND SAWS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820220",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Hand saws; blades for saws of all kinds (including slitting, slotting or toothless saw blades)~Band saw blades",
+                    "children": [
+                        {
+                            "hsn_code": "82022000",
+                            "description": "HAND SAWS; BLADES FOR SAWS OF ALL KINDS (INCLUDING SLITTING, SLOTTING OR TOOTHLESS SAW BLADES)BAND SAW BLADES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820231",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Hand saws; blades for saws of all kinds (including slitting, slotting or toothless saw blades)~With working part of steel",
+                    "children": [
+                        {
+                            "hsn_code": "82023100",
+                            "description": "HAND SAWS; BLADES FOR SAWS OF ALL KINDS (INCLUDING SLITTING, SLOTTING OR TOOTHLESS SAW BLADES)- CIRCULAR SAW BLADES (INCLUDING SLITTING OR SLOTTING SAW BLADES) : WITH WORKING PART OF STEEL",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820239",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Hand saws; blades for saws of all kinds (including slitting, slotting or toothless saw blades)~Other, including parts",
+                    "children": [
+                        {
+                            "hsn_code": "82023900",
+                            "description": "HAND SAWS; BLADES FOR SAWS OF ALL KINDS (INCLUDING SLITTING, SLOTTING OR TOOTHLESS SAW BLADES)- CIRCULAR SAW BLADES (INCLUDING SLITTING OR SLOTTING SAW BLADES) : OTHER, INCLUDING PARTS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820240",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Hand saws; blades for saws of all kinds (including slitting, slotting or toothless saw blades)~Chain saw blades",
+                    "children": [
+                        {
+                            "hsn_code": "82024000",
+                            "description": "HAND SAWS; BLADES FOR SAWS OF ALL KINDS (INCLUDING SLITTING, SLOTTING OR TOOTHLESS SAW BLADES)CHAIN SAW BLADES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820291",
+                    "description": "Straight saw blades, for working metal",
+                    "children": [
+                        {
+                            "hsn_code": "82029110",
+                            "description": "HAND SAWS; BLADES FOR SAWS OF ALL KINDS (INCLUDING SLITTING, SLOTTING OR TOOTHLESS SAW BLADES)- OTHER SAW BLADES : – STRAIGHT SAW BLADES, FOR WORKING METAL : MACHINE OPERATED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82029120",
+                            "description": "HAND SAWS; BLADES FOR SAWS OF ALL KINDS (INCLUDING SLITTING, SLOTTING OR TOOTHLESS SAW BLADES)- OTHER SAW BLADES : – STRAIGHT SAW BLADES, FOR WORKING METAL : HAND OPERATED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820299",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "82029910",
+                            "description": "HAND SAWS; BLADES FOR SAWS OF ALL KINDS (INCLUDING SLITTING, SLOTTING OR TOOTHLESS SAW BLADES)- OTHER SAW BLADES : – OTHER : HACKSAW FRAMES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82029990",
+                            "description": "HAND SAWS; BLADES FOR SAWS OF ALL KINDS (INCLUDING SLITTING, SLOTTING OR TOOTHLESS SAW BLADES)- OTHER SAW BLADES : – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8203",
+            "description": "FILES, RASPS, PLIERS (INCLUDING CUTTING PLIERS), PINCERS, TWEEZERS, METAL CUTTING SHEARS, PIPECUTTERS, BOLT CROPPERS, PERFORATING PUNCHES AND SIMILAR HAND TOOLS",
+            "children": [
+                {
+                    "hsn_code": "820310",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Files, rasps, pliers (including cutting pliers), pincers, tweezers, metal cutting shears, pipe- cutters, bolt croppers, perforating punches",
+                    "children": [
+                        {
+                            "hsn_code": "82031000",
+                            "description": "FILES, RASPS, PLIERS (INCLUDING CUTTING PLIERS), PINCERS, TWEEZERS, METAL CUTTING SHEARS, PIPE- CUTTERS, BOLT CROPPERS, PERFORATING PUNCHES AND SIMILAR HAND TOOLS – FILES, RASPS AND SIMILAR TOOLS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820320",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Files, rasps, pliers (including cutting pliers), pincers, tweezers, metal cutting shears, pipe- cutters, bolt croppers, perforating punches",
+                    "children": [
+                        {
+                            "hsn_code": "82032000",
+                            "description": "FILES, RASPS, PLIERS (INCLUDING CUTTING PLIERS), PINCERS, TWEEZERS, METAL CUTTING SHEARS, PIPE- CUTTERS, BOLT CROPPERS, PERFORATING PUNCHES AND SIMILAR HAND TOOLS – PLIERS (INCLUDING CUTTING PLIERS), PINCERS, TWEEZERS AND SIMILAR TOOLS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820330",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Files, rasps, pliers (including cutting pliers), pincers, tweezers, metal cutting shears, pipe- cutters, bolt croppers, perforating punches",
+                    "children": [
+                        {
+                            "hsn_code": "82033000",
+                            "description": "FILES, RASPS, PLIERS (INCLUDING CUTTING PLIERS), PINCERS, TWEEZERS, METAL CUTTING SHEARS, PIPE- CUTTERS, BOLT CROPPERS, PERFORATING PUNCHES AND SIMILAR HAND TOOLS – METAL CUTTING SHEARS AND SIMILAR TOOLS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820340",
+                    "description": "Pipe-cutters, bolt croppers, perforating punches and similar tools",
+                    "children": [
+                        {
+                            "hsn_code": "82034010",
+                            "description": "FILES, RASPS, PLIERS (INCLUDING CUTTING PLIERS), PINCERS, TWEEZERS, METAL CUTTING SHEARS, PIPE- CUTTERS, BOLT CROPPERS, PERFORATING PUNCHES AND SIMILAR HAND TOOLS – PIPE- CUTTERS, BOLT CROPPERS, PERFORATING PUNCHES AND SIMILAR TOOLS : PERFORATING PUNCHES…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82034090",
+                            "description": "FILES, RASPS, PLIERS (INCLUDING CUTTING PLIERS), PINCERS, TWEEZERS, METAL CUTTING SHEARS, PIPE- CUTTERS, BOLT CROPPERS, PERFORATING PUNCHES AND SIMILAR HAND TOOLS – PIPE- CUTTERS, BOLT CROPPERS, PERFORATING PUNCHES AND SIMILAR TOOLS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8204",
+            "description": "HAND-OPERATED SPANNERS AND WRENCHES (INCLUDING TORQUE METER WRENCHES BUT NOT INCLUDING TAP WRENCHES); INTERCHANGEABLE SPANNER SOCKETS, WITH OR WITHOUT HANDLES – Hand-operated spanners and wrenches",
+            "children": [
+                {
+                    "hsn_code": "820411",
+                    "description": "Non-adjustable",
+                    "children": [
+                        {
+                            "hsn_code": "82041110",
+                            "description": "HAND- OPERATED SPANNERS AND WRENCHES (INCLUDING TORQUE METER WRENCHES BUT NOT INCLUDING TAP WRENCHES); INTERCHANGEABLE SPANNER SOCKETS, WITH OR WITHOUT HANDLES – HAND- OPERATED SPANNERS AND WRENCHES : NON- ADJUSTABLE : SPANNERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82041120",
+                            "description": "HAND- OPERATED SPANNERS AND WRENCHES (INCLUDING TORQUE METER WRENCHES BUT NOT INCLUDING TAP WRENCHES); INTERCHANGEABLE SPANNER SOCKETS, WITH OR WITHOUT HANDLES – HAND- OPERATED SPANNERS AND WRENCHES : NON- ADJUSTABLE : WRENCHES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820412",
+                    "description": "Adjustable",
+                    "children": [
+                        {
+                            "hsn_code": "82041210",
+                            "description": "HAND- OPERATED SPANNERS AND WRENCHES (INCLUDING TORQUE METER WRENCHES BUT NOT INCLUDING TAP WRENCHES); INTERCHANGEABLE SPANNER SOCKETS, WITH OR WITHOUT HANDLES – HAND- OPERATED SPANNERS AND WRENCHES : ADJUSTABLE : SPANNERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82041220",
+                            "description": "HAND- OPERATED SPANNERS AND WRENCHES (INCLUDING TORQUE METER WRENCHES BUT NOT INCLUDING TAP WRENCHES); INTERCHANGEABLE SPANNER SOCKETS, WITH OR WITHOUT HANDLES – HAND- OPERATED SPANNERS AND WRENCHES : ADJUSTABLE : WRENCHES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820420",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Hand-operated spanners and wrenches (including torque meter wrenches but not including tap wrenches); interchangeable spanner sockets, with or without handles~Interc…",
+                    "children": [
+                        {
+                            "hsn_code": "82042000",
+                            "description": "HAND- OPERATED SPANNERS AND WRENCHES (INCLUDING TORQUE METER WRENCHES BUT NOT INCLUDING TAP WRENCHES); INTERCHANGEABLE SPANNER SOCKETS, WITH OR WITHOUT HANDLES – INTERCHANGEABLE SPANNER SOCKETS, WITH OR WITHOUT HANDLES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8205",
+            "description": "HAND TOOLS (INCLUDING GLAZIERS’ DIAMONDS), NOT ELSEWHERE SPECIFIED OR INCLUDED; BLOW LAMPS; VICES; CLAMPS AND THE LIKE, OTHER THAN ACCESSORIES FOR AND PARTS OF, MACHINE TOOLS; ANVILS; PORTABLE FORGES; HAND-OR PEDALOPERATED GRINDING WHEELS WITH FRAMEWORKS",
+            "children": [
+                {
+                    "hsn_code": "820510",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Hand tools (including   glaziers’ diamonds), not elsewhere specified or included; blow lamps; vices; clamps and the like, other than accessories for and parts of, …",
+                    "children": [
+                        {
+                            "hsn_code": "82051000",
+                            "description": "HAND TOOLS (INCLUDING GLAZIERS DIAMONDS), NOT ELSEWHERE SPECIFIED OR INCLUDED; BLOW LAMPS; VICES; CLAMPS AND THE LIKE, OTHER THAN ACCESSORIES FOR AND PARTS OF, MACHINE TOOLS; ANVILS; PORTABLE FORGES; HAND- OR PEDAL- OPERATED GRINDING WHEELS WITH FRAMEWOR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820520",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Hand tools (including   glaziers’ diamonds), not elsewhere specified or included; blow lamps; vices; clamps and the like, other than accessories for and parts of, …",
+                    "children": [
+                        {
+                            "hsn_code": "82052000",
+                            "description": "HAND TOOLS (INCLUDING GLAZIERS DIAMONDS), NOT ELSEWHERE SPECIFIED OR INCLUDED; BLOW LAMPS; VICES; CLAMPS AND THE LIKE, OTHER THAN ACCESSORIES FOR AND PARTS OF, MACHINE TOOLS; ANVILS; PORTABLE FORGES; HAND- OR PEDAL- OPERATED GRINDING WHEELS WITH FRAMEWOR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820530",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Hand tools (including   glaziers’ diamonds), not elsewhere specified or included; blow lamps; vices; clamps and the like, other than accessories for and parts of, …",
+                    "children": [
+                        {
+                            "hsn_code": "82053000",
+                            "description": "HAND TOOLS (INCLUDING GLAZIERS DIAMONDS), NOT ELSEWHERE SPECIFIED OR INCLUDED; BLOW LAMPS; VICES; CLAMPS AND THE LIKE, OTHER THAN ACCESSORIES FOR AND PARTS OF, MACHINE TOOLS; ANVILS; PORTABLE FORGES; HAND- OR PEDAL- OPERATED GRINDING WHEELS WITH FRAMEWOR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820540",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Hand tools (including   glaziers’ diamonds), not elsewhere specified or included; blow lamps; vices; clamps and the like, other than accessories for and parts of, …",
+                    "children": [
+                        {
+                            "hsn_code": "82054000",
+                            "description": "HAND TOOLS (INCLUDING GLAZIERS DIAMONDS), NOT ELSEWHERE SPECIFIED OR INCLUDED; BLOW LAMPS; VICES; CLAMPS AND THE LIKE, OTHER THAN ACCESSORIES FOR AND PARTS OF, MACHINE TOOLS; ANVILS; PORTABLE FORGES; HAND- OR PEDAL- OPERATED GRINDING WHEELS WITH FRAMEWOR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820551",
+                    "description": "Household tools",
+                    "children": [
+                        {
+                            "hsn_code": "82055110",
+                            "description": "HAND TOOLS (INCLUDING GLAZIERS DIAMONDS), NOT ELSEWHERE SPECIFIED OR INCLUDED; BLOW LAMPS; VICES; CLAMPS AND THE LIKE, OTHER THAN ACCESSORIES FOR AND PARTS OF, MACHINE TOOLS; ANVILS; PORTABLE FORGES; HAND- OR PEDAL- OPERATED GRINDING WHEELS WITH FRAMEWOR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82055190",
+                            "description": "HAND TOOLS (INCLUDING GLAZIERS DIAMONDS), NOT ELSEWHERE SPECIFIED OR INCLUDED; BLOW LAMPS; VICES; CLAMPS AND THE LIKE, OTHER THAN ACCESSORIES FOR AND PARTS OF, MACHINE TOOLS; ANVILS; PORTABLE FORGES; HAND- OR PEDAL- OPERATED GRINDING WHEELS WITH FRAMEWOR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820559",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "82055910",
+                            "description": "HAND TOOLS (INCLUDING GLAZIERS DIAMONDS), NOT ELSEWHERE SPECIFIED OR INCLUDED; BLOW LAMPS; VICES; CLAMPS AND THE LIKE, OTHER THAN ACCESSORIES FOR AND PARTS OF, MACHINE TOOLS; ANVILS; PORTABLE FORGES; HAND- OR PEDAL- OPERATED GRINDING WHEELS WITH FRAMEWOR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82055920",
+                            "description": "HAND TOOLS (INCLUDING GLAZIERS DIAMONDS), NOT ELSEWHERE SPECIFIED OR INCLUDED; BLOW LAMPS; VICES; CLAMPS AND THE LIKE, OTHER THAN ACCESSORIES FOR AND PARTS OF, MACHINE TOOLS; ANVILS; PORTABLE FORGES; HAND- OR PEDAL- OPERATED GRINDING WHEELS WITH FRAMEWOR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82055930",
+                            "description": "HAND TOOLS (INCLUDING GLAZIERS DIAMONDS), NOT ELSEWHERE SPECIFIED OR INCLUDED; BLOW LAMPS; VICES; CLAMPS AND THE LIKE, OTHER THAN ACCESSORIES FOR AND PARTS OF, MACHINE TOOLS; ANVILS; PORTABLE FORGES; HAND- OR PEDAL- OPERATED GRINDING WHEELS WITH FRAMEWOR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82055940",
+                            "description": "FORKS OTHER THAN THOSE OF HEADING 8201 AND 8215",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82055990",
+                            "description": "HAND TOOLS (INCLUDING GLAZIERS DIAMONDS)- OTHER HAND TOOLS (INCLUDING GLAZIERS DIAMONDS) : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820560",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Hand tools (including   glaziers’ diamonds), not elsewhere specified or included; blow lamps; vices; clamps and the like, other than accessories for and parts of, …",
+                    "children": [
+                        {
+                            "hsn_code": "82056000",
+                            "description": "HAND TOOLS (INCLUDING GLAZIERS DIAMONDS), NOT ELSEWHERE SPECIFIED OR INCLUDED; BLOW LAMPS; VICES; CLAMPS AND THE LIKE, OTHER THAN ACCESSORIES FOR AND PARTS OF, MACHINE TOOLS; ANVILS; PORTABLE FORGES; HAND- OR PEDAL- OPERATED GRINDING WHEELS WITH FRAMEWOR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820570",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Hand tools (including   glaziers’ diamonds), not elsewhere specified or included; blow lamps; vices; clamps and the like, other than accessories for and parts of, …",
+                    "children": [
+                        {
+                            "hsn_code": "82057000",
+                            "description": "HAND TOOLS (INCLUDING GLAZIERS DIAMONDS), NOT ELSEWHERE SPECIFIED OR INCLUDED; BLOW LAMPS; VICES; CLAMPS AND THE LIKE, OTHER THAN ACCESSORIES FOR AND PARTS OF, MACHINE TOOLS; ANVILS; PORTABLE FORGES; HAND- OR PEDAL- OPERATED GRINDING WHEELS WITH FRAMEWOR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820580",
+                    "description": "Anvils; portable forges; hand or pedal-operated grinding wheels with frameworks",
+                    "children": []
+                },
+                {
+                    "hsn_code": "820590",
+                    "description": "Other, including sets of articles of two or more subheadins of this heading",
+                    "children": [
+                        {
+                            "hsn_code": "82059010",
+                            "description": "ANVILS AND PORTABLE FORGES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82059020",
+                            "description": "GRINDING WHEELS WITH FRAME, HAND-OR- PEDAL-OPERATED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82059030",
+                            "description": "SETS OF ARTICLES OF TWO OR MORE OF THE FOREGOING SUB-HEADINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82059090",
+                            "description": "OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8206",
+            "description": "TOOLS OF TWO OR MORE OF THE HEADINGS 8202 TO 8205, PUT UP IN SETS FOR RETAIL SALE",
+            "children": [
+                {
+                    "hsn_code": "820600",
+                    "description": "Tools of two or more of the headings 8202 to 8205, put up in sets for retail sale",
+                    "children": [
+                        {
+                            "hsn_code": "82060010",
+                            "description": "TOOLS OF TWO OR MORE OF THE HEADINGS 8202 TO 8205, PUT UP IN SETS FOR RETAIL SALE – TOOLS OF TWO OR MORE OF THE HEADINGS 8202 TO 8205, PUT UP IN SETS FOR RETAIL SALE : GARAGE TOOLS IN SETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82060090",
+                            "description": "TOOLS OF TWO OR MORE OF THE HEADINGS 8202 TO 8205, PUT UP IN SETS FOR RETAIL SALE – TOOLS OF TWO OR MORE OF THE HEADINGS 8202 TO 8205, PUT UP IN SETS FOR RETAIL SALE : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8207",
+            "description": "INTERCHANGEABLE TOOLS FOR HAND TOOLS, WHETHER OR NOT POWER-OPERATED, OR FOR MACHINE-TOOLS (FOR EXAMPLE, FOR PRESSING, STAMPING, PUNCHING, TAPPING, THREADING, DRILLING, BORING, BROACHING, MILLING, TURNING OR SCREW DRIVING), INCLUDING DIES FOR DRAWING OR E…",
+            "children": [
+                {
+                    "hsn_code": "820713",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Interchangeable tools for hand  tools,",
+                    "children": [
+                        {
+                            "hsn_code": "82071300",
+                            "description": "INTERCHANGEABLE TOOLS FOR HAND TOOLS, WHETHER OR NOT POWER- OPERATED, OR FOR MACHINE- TOOLS (FOR EXAMPLE, FOR PRESSING, STAMPING, PUNCHING, TAPPING, THREADING, DRILLING, BORING, BROACHING, MILLING, TURNING OR SCREW DRIVING), INCLUDING DIES FOR DRAWING OR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820719",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Interchangeable tools for hand  tools,",
+                    "children": [
+                        {
+                            "hsn_code": "82071900",
+                            "description": "INTERCHANGEABLE TOOLS FOR HAND TOOLS, WHETHER OR NOT POWER- OPERATED, OR FOR MACHINE- TOOLS (FOR EXAMPLE, FOR PRESSING, STAMPING, PUNCHING, TAPPING, THREADING, DRILLING, BORING, BROACHING, MILLING, TURNING OR SCREW DRIVING), INCLUDING DIES FOR DRAWING OR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820720",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Interchangeable tools for hand  tools,",
+                    "children": [
+                        {
+                            "hsn_code": "82072000",
+                            "description": "INTERCHANGEABLE TOOLS FOR HAND TOOLS, WHETHER OR NOT POWER- OPERATED, OR FOR MACHINE- TOOLS (FOR EXAMPLE, FOR PRESSING, STAMPING, PUNCHING, TAPPING, THREADING, DRILLING, BORING, BROACHING, MILLING, TURNING OR SCREW DRIVING), INCLUDING DIES FOR DRAWING OR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820730",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Interchangeable tools for hand  tools,",
+                    "children": [
+                        {
+                            "hsn_code": "82073000",
+                            "description": "INTERCHANGEABLE TOOLS FOR HAND TOOLS, WHETHER OR NOT POWER- OPERATED, OR FOR MACHINE- TOOLS (FOR EXAMPLE, FOR PRESSING, STAMPING, PUNCHING, TAPPING, THREADING, DRILLING, BORING, BROACHING, MILLING, TURNING OR SCREW DRIVING), INCLUDING DIES FOR DRAWING OR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820740",
+                    "description": "Tools for tapping or threading",
+                    "children": [
+                        {
+                            "hsn_code": "82074010",
+                            "description": "INTERCHANGEABLE TOOLS FOR HAND TOOLS, WHETHER OR NOT POWER- OPERATED, OR FOR MACHINE- TOOLS (FOR EXAMPLE, FOR PRESSING, STAMPING, PUNCHING, TAPPING, THREADING, DRILLING, BORING, BROACHING, MILLING, TURNING OR SCREW DRIVING), INCLUDING DIES FOR DRAWING OR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82074090",
+                            "description": "INTERCHANGEABLE TOOLS FOR HAND TOOLS, WHETHER OR NOT POWER- OPERATED, OR FOR MACHINE- TOOLS (FOR EXAMPLE, FOR PRESSING, STAMPING, PUNCHING, TAPPING, THREADING, DRILLING, BORING, BROACHING, MILLING, TURNING OR SCREW DRIVING), INCLUDING DIES FOR DRAWING OR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820750",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Interchangeable tools for hand  tools,",
+                    "children": [
+                        {
+                            "hsn_code": "82075000",
+                            "description": "INTERCHANGEABLE TOOLS FOR HAND TOOLS, WHETHER OR NOT POWER- OPERATED, OR FOR MACHINE- TOOLS (FOR EXAMPLE, FOR PRESSING, STAMPING, PUNCHING, TAPPING, THREADING, DRILLING, BORING, BROACHING, MILLING, TURNING OR SCREW DRIVING), INCLUDING DIES FOR DRAWING OR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820760",
+                    "description": "Tools for boring or broaching",
+                    "children": [
+                        {
+                            "hsn_code": "82076010",
+                            "description": "INTERCHANGEABLE TOOLS FOR HAND TOOLS, WHETHER OR NOT POWER- OPERATED, OR FOR MACHINE- TOOLS (FOR EXAMPLE, FOR PRESSING, STAMPING, PUNCHING, TAPPING, THREADING, DRILLING, BORING, BROACHING, MILLING, TURNING OR SCREW DRIVING), INCLUDING DIES FOR DRAWING OR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82076090",
+                            "description": "INTERCHANGEABLE TOOLS FOR HAND TOOLS, WHETHER OR NOT POWER- OPERATED, OR FOR MACHINE- TOOLS (FOR EXAMPLE, FOR PRESSING, STAMPING, PUNCHING, TAPPING, THREADING, DRILLING, BORING, BROACHING, MILLING, TURNING OR SCREW DRIVING), INCLUDING DIES FOR DRAWING OR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820770",
+                    "description": "Tools for milling",
+                    "children": [
+                        {
+                            "hsn_code": "82077010",
+                            "description": "INTERCHANGEABLE TOOLS FOR HAND TOOLS, WHETHER OR NOT POWER- OPERATED, OR FOR MACHINE- TOOLS (FOR EXAMPLE, FOR PRESSING, STAMPING, PUNCHING, TAPPING, THREADING, DRILLING, BORING, BROACHING, MILLING, TURNING OR SCREW DRIVING), INCLUDING DIES FOR DRAWING OR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82077090",
+                            "description": "INTERCHANGEABLE TOOLS FOR HAND TOOLS, WHETHER OR NOT POWER- OPERATED, OR FOR MACHINE- TOOLS (FOR EXAMPLE, FOR PRESSING, STAMPING, PUNCHING, TAPPING, THREADING, DRILLING, BORING, BROACHING, MILLING, TURNING OR SCREW DRIVING), INCLUDING DIES FOR DRAWING OR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820780",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Interchangeable tools for hand  tools,",
+                    "children": [
+                        {
+                            "hsn_code": "82078000",
+                            "description": "INTERCHANGEABLE TOOLS FOR HAND TOOLS, WHETHER OR NOT POWER- OPERATED, OR FOR MACHINE- TOOLS (FOR EXAMPLE, FOR PRESSING, STAMPING, PUNCHING, TAPPING, THREADING, DRILLING, BORING, BROACHING, MILLING, TURNING OR SCREW DRIVING), INCLUDING DIES FOR DRAWING OR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820790",
+                    "description": "Other interchangeable tools",
+                    "children": [
+                        {
+                            "hsn_code": "82079010",
+                            "description": "INTERCHANGEABLE TOOLS FOR HAND TOOLS, WHETHER OR NOT POWER- OPERATED, OR FOR MACHINE- TOOLS (FOR EXAMPLE, FOR PRESSING, STAMPING, PUNCHING, TAPPING, THREADING, DRILLING, BORING, BROACHING, MILLING, TURNING OR SCREW DRIVING), INCLUDING DIES FOR DRAWING OR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82079020",
+                            "description": "INTERCHANGEABLE TOOLS FOR HAND TOOLS, WHETHER OR NOT POWER- OPERATED, OR FOR MACHINE- TOOLS (FOR EXAMPLE, FOR PRESSING, STAMPING, PUNCHING, TAPPING, THREADING, DRILLING, BORING, BROACHING, MILLING, TURNING OR SCREW DRIVING), INCLUDING DIES FOR DRAWING OR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82079030",
+                            "description": "INTERCHANGEABLE TOOLS FOR HAND TOOLS, WHETHER OR NOT POWER- OPERATED, OR FOR MACHINE- TOOLS (FOR EXAMPLE, FOR PRESSING, STAMPING, PUNCHING, TAPPING, THREADING, DRILLING, BORING, BROACHING, MILLING, TURNING OR SCREW DRIVING), INCLUDING DIES FOR DRAWING OR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82079090",
+                            "description": "INTERCHANGEABLE TOOLS FOR HAND TOOLS, WHETHER OR NOT POWER- OPERATED, OR FOR MACHINE- TOOLS (FOR EXAMPLE, FOR PRESSING, STAMPING, PUNCHING, TAPPING, THREADING, DRILLING, BORING, BROACHING, MILLING, TURNING OR SCREW DRIVING), INCLUDING DIES FOR DRAWING OR…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8208",
+            "description": "KNIVES AND CUTTING BLADES, FOR MACHINES OR FOR MECHANICAL APPLIANCES",
+            "children": [
+                {
+                    "hsn_code": "820810",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Knives and cutting blades, for machines or",
+                    "children": [
+                        {
+                            "hsn_code": "82081000",
+                            "description": "KNIVES AND CUTTING BLADES, FOR MACHINES OR FOR MECHANICAL APPLIANCES – FOR METAL WORKING",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820820",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Knives and cutting blades, for machines or",
+                    "children": [
+                        {
+                            "hsn_code": "82082000",
+                            "description": "KNIVES AND CUTTING BLADES, FOR MACHINES OR FOR MECHANICAL APPLIANCES – FOR WOOD WORKING",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820830",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Knives and cutting blades, for machines or",
+                    "children": [
+                        {
+                            "hsn_code": "82083000",
+                            "description": "KNIVES AND CUTTING BLADES, FOR MACHINES OR FOR MECHANICAL APPLIANCES – FOR KITCHEN APPLIANCES OR FOR MACHINES USED BY THE FOOD INDUSTRY",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820840",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Knives and cutting blades, for machines or",
+                    "children": [
+                        {
+                            "hsn_code": "82084000",
+                            "description": "KNIVES AND CUTTING BLADES, FOR MACHINES OR FOR MECHANICAL APPLIANCES – FOR AGRICULTURAL, HORTICULTURAL OR FORESTRY MACHINES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "820890",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "82089010",
+                            "description": "KNIVES AND CUTTING BLADES, FOR MACHINES OR FOR MECHANICAL APPLIANCES – OTHER : KNIVES AND CUTTING BLADES FOR PAPER CUTTING MACHINES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82089020",
+                            "description": "KNIVES AND CUTTING BLADES, FOR MACHINES OR FOR MECHANICAL APPLIANCES – OTHER : BELL SKIVING KNIVES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82089030",
+                            "description": "KNIVES AND CUTTING BLADES, FOR MACHINES OR FOR MECHANICAL APPLIANCES – OTHER : BAND KNIVES FOR SPLITTING MACHINE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82089040",
+                            "description": "KNIVES AND CUTTING BLADES, FOR MACHINES OR FOR MECHANICAL APPLIANCES – OTHER : CUTTING AND CLICKING DIES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82089090",
+                            "description": "KNIVES AND CUTTING BLADES, FOR MACHINES OR FOR MECHANICAL APPLIANCES – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8209",
+            "description": "PLATES, STICKS, TIPS AND THE LIKE FOR TOOLS, UNMOUNTED, OF CERMETS",
+            "children": [
+                {
+                    "hsn_code": "820900",
+                    "description": "Plates, sticks, tips and the like for tools, unmounted, of cermets",
+                    "children": [
+                        {
+                            "hsn_code": "82090010",
+                            "description": "PLATES, STICKS, TIPS AND THE LIKE FOR TOOLS, UNMOUNTED, OF CERMETS – PLATES, STICKS, TIPS AND THE LIKE FOR TOOLS, UNMOUNTED, OF CERMETS : TUNGSTEN CARBIDE TIPS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82090090",
+                            "description": "PLATES, STICKS, TIPS AND THE LIKE FOR TOOLS, UNMOUNTED, OF CERMETS – PLATES, STICKS, TIPS AND THE LIKE FOR TOOLS, UNMOUNTED, OF CERMETS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8210",
+            "description": "HAND-OPERATED MECHANICAL APPLIANCES, WEIGHING 10 KG OR LESS, USED IN THE PREPARATION, CONDITIONING OR SERVING OF FOOD OR DRINK",
+            "children": [
+                {
+                    "hsn_code": "821000",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Hand-operated mechanical appliances, weighing 10 kg. or less, used in the preparation, conditioning or serving of food or drink~Hand-operated mechanical appliances, …",
+                    "children": [
+                        {
+                            "hsn_code": "82100000",
+                            "description": "HAND-OPERATED MECHANICAL APPLIANCES, WEIGHING 10 KG. OR LESS, USED IN THE PREPARATION, CONDITIONING OR SERVING OF FOOD OR DRINK",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8211",
+            "description": "KNIVES WITH CUTTING BLADES, SERRATED OR NOT (INCLUDING PRUNING KNIVES), OTHER THAN KNIVES OF HEADING 8208, AND BLADES THEREFOR",
+            "children": [
+                {
+                    "hsn_code": "821110",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Knives with cutting blades, serrated or not",
+                    "children": [
+                        {
+                            "hsn_code": "82111000",
+                            "description": "KNIVES WITH CUTTING BLADES, SERRATED OR NOT (INCLUDING PRUNING KNIVES), OTHER THAN KNIVES OF HEADING 8208, AND BLADES THEREFOR – SETS OF ASSORTED ARTICLES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "821191",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Knives with cutting blades, serrated or not",
+                    "children": [
+                        {
+                            "hsn_code": "82119100",
+                            "description": "KNIVES WITH CUTTING BLADES, SERRATED OR NOT (INCLUDING PRUNING KNIVES), OTHER THAN KNIVES OF HEADING 8208, AND BLADES THEREFOR – OTHER : TABLE KNIVES HAVING FIXED BLADES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "821192",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Knives with cutting blades, serrated or not",
+                    "children": [
+                        {
+                            "hsn_code": "82119200",
+                            "description": "KNIVES WITH CUTTING BLADES, SERRATED OR NOT (INCLUDING PRUNING KNIVES), OTHER THAN KNIVES OF HEADING 8208, AND BLADES THEREFOR – OTHER : OTHER KNIVES HAVING FIXED BLADES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "821193",
+                    "description": "Knives having other than fixed blades",
+                    "children": [
+                        {
+                            "hsn_code": "82119310",
+                            "description": "KNIVES WITH CUTTING BLADES, SERRATED OR NOT (INCLUDING PRUNING KNIVES), OTHER THAN KNIVES OF HEADING 8208, AND BLADES THEREFOR – OTHER : – KNIVES HAVING OTHER THAN FIXED BLADES : POCKET KNIVES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82119390",
+                            "description": "KNIVES WITH CUTTING BLADES, SERRATED OR NOT (INCLUDING PRUNING KNIVES), OTHER THAN KNIVES OF HEADING 8208, AND BLADES THEREFOR – OTHER : – KNIVES HAVING OTHER THAN FIXED BLADES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "821194",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Knives with cutting blades, serrated or not",
+                    "children": [
+                        {
+                            "hsn_code": "82119400",
+                            "description": "KNIVES WITH CUTTING BLADES, SERRATED OR NOT (INCLUDING PRUNING KNIVES), OTHER THAN KNIVES OF HEADING 8208, AND BLADES THEREFOR – OTHER : BLADES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "821195",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Knives with cutting blades, serrated or not",
+                    "children": [
+                        {
+                            "hsn_code": "82119500",
+                            "description": "KNIVES WITH CUTTING BLADES, SERRATED OR NOT (INCLUDING PRUNING KNIVES), OTHER THAN KNIVES OF HEADING 8208, AND BLADES THEREFOR – OTHER : HANDLES OF BASE METAL",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8212",
+            "description": "RAZORS AND RAZOR BLADES (INCLUDING RAZOR BLADE BLANKS IN STRIPS)",
+            "children": [
+                {
+                    "hsn_code": "821210",
+                    "description": "Razors",
+                    "children": [
+                        {
+                            "hsn_code": "82121010",
+                            "description": "RAZORS AND RAZOR BLADES (INCLUDING RAZOR BLADE BLANKS IN STRIPS)- RAZORS : TWIN TYPE SHAVING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82121090",
+                            "description": "RAZORS AND RAZOR BLADES (INCLUDING RAZOR BLADE BLANKS IN STRIPS)- RAZORS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "821220",
+                    "description": "Safety razor blades, including razor blade blanks in strips",
+                    "children": [
+                        {
+                            "hsn_code": "82122011",
+                            "description": "RAZORS AND RAZOR BLADES (INCLUDING RAZOR BLADE BLANKS IN STRIPS)- SAFETY RAZOR BLADES, INCLUDING RAZOR BLADE BLANKS IN STRIPS : – SAFETY RAZOR BLADES : DISPOSABLE CATRIDGE BLADES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82122019",
+                            "description": "RAZORS AND RAZOR BLADES (INCLUDING RAZOR BLADE BLANKS IN STRIPS)- SAFETY RAZOR BLADES, INCLUDING RAZOR BLADE BLANKS IN STRIPS : – SAFETY RAZOR BLADES : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82122020",
+                            "description": "RAZORS AND RAZOR BLADES (INCLUDING RAZOR BLADE BLANKS IN STRIPS)- SAFETY RAZOR BLADES, INCLUDING RAZOR BLADE BLANKS IN STRIPS : SAFETY RAZOR BLADE BLANKS, IN STRIPS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "821290",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Razors and razor blades (including razor  blade blanks in strips)~Other parts",
+                    "children": [
+                        {
+                            "hsn_code": "82129000",
+                            "description": "RAZORS AND RAZOR BLADES (INCLUDING RAZOR BLADE BLANKS IN STRIPS)OTHER PARTS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8213",
+            "description": "SCISSORS, TAILORS SHEARS AND SIMILAR SHEARS, AND BLADES THEREFOR",
+            "children": [
+                {
+                    "hsn_code": "821300",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Scissors, tailors’ shears and similar shears, and blades therefor~Scissors, tailors’ shears and similar shears, and blades therefor",
+                    "children": [
+                        {
+                            "hsn_code": "82130000",
+                            "description": "SCISSORS, TAILORS’ SHEARS AND SIMILAR SHEARS, AND BLADES THEREFOR",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8214",
+            "description": "OTHER ARTICLES OF CUTLERY (FOR EXAMPLE, HAIR CLIPPERS, BUTCHERS OR KITCHEN CLEAVERS, CHOPPERS AND MINCING KNIVES, PAPER KNIVES); MANICURE OR PEDICURE SETS AND INSTRUMENTS (INCLUDING NAIL FILES)",
+            "children": [
+                {
+                    "hsn_code": "821410",
+                    "description": "Paper knives, letter openers, erasing knives, pencil sharpeners and blades therefor",
+                    "children": [
+                        {
+                            "hsn_code": "82141010",
+                            "description": "OTHER ARTICLES OF CUTLERY (FOR EXAMPLE, HAIR CLIPPERS, BUTCHERS OR KITCHEN CLEAVERS, CHOPPERS AND MINCING KNIVES, PAPER KNIVES); MANICURE OR PEDICURE SETS AND INSTRUMENTS (INCLUDING NAIL FILES) – PAPER KNIVES, LETTER OPENERS, ERASING KNIVES, PENCIL SHARP…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82141090",
+                            "description": "OTHER ARTICLES OF CUTLERY (FOR EXAMPLE, HAIR CLIPPERS, BUTCHERS OR KITCHEN CLEAVERS, CHOPPERS AND MINCING KNIVES, PAPER KNIVES); MANICURE OR PEDICURE SETS AND INSTRUMENTS (INCLUDING NAIL FILES) – PAPER KNIVES, LETTER OPENERS, ERASING KNIVES, PENCIL SHARP…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "821420",
+                    "description": "Manicure or pedicure sets and instruments (including nail files)",
+                    "children": [
+                        {
+                            "hsn_code": "82142010",
+                            "description": "OTHER ARTICLES OF CUTLERY (FOR EXAMPLE, HAIR CLIPPERS, BUTCHERS OR KITCHEN CLEAVERS, CHOPPERS AND MINCING KNIVES, PAPER KNIVES); MANICURE OR PEDICURE SETS AND INSTRUMENTS (INCLUDING NAIL FILES) – MANICURE OR PEDICURE SETS AND INSTRUMENTS (INCLUDING NAIL …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82142090",
+                            "description": "OTHER ARTICLES OF CUTLERY (FOR EXAMPLE, HAIR CLIPPERS, BUTCHERS OR KITCHEN CLEAVERS, CHOPPERS AND MINCING KNIVES, PAPER KNIVES); MANICURE OR PEDICURE SETS AND INSTRUMENTS (INCLUDING NAIL FILES) – MANICURE OR PEDICURE SETS AND INSTRUMENTS (INCLUDING NAIL …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "821490",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "82149010",
+                            "description": "OTHER ARTICLES OF CUTLERY (FOR EXAMPLE, HAIR CLIPPERS, BUTCHERS OR KITCHEN CLEAVERS, CHOPPERS AND MINCING KNIVES, PAPER KNIVES); MANICURE OR PEDICURE SETS AND INSTRUMENTS (INCLUDING NAIL FILES) – OTHER : HANDLES OF CUTLERY OF BASE METAL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "82149090",
+                            "description": "OTHER ARTICLES OF CUTLERY (FOR EXAMPLE, HAIR CLIPPERS, BUTCHERS OR KITCHEN CLEAVERS, CHOPPERS AND MINCING KNIVES, PAPER KNIVES); MANICURE OR PEDICURE SETS AND INSTRUMENTS (INCLUDING NAIL FILES) – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8215",
+            "description": "SPOONS, FORKS, LADLES, SKIMMERS, CAKE-SERVERS, FISH-KNIVES, BUTTER-KNIVES, SUGAR TONGS AND SIMILAR KITCHEN OR TABLEWARE",
+            "children": [
+                {
+                    "hsn_code": "821510",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Spoons, forks, ladles, skimmers, cake-servers, fish-knives, butter-knives, sugar tongs and similar kitchen or tableware~Sets of assorted articles containing at least…",
+                    "children": [
+                        {
+                            "hsn_code": "82151000",
+                            "description": "SPOONS, FORKS, LADLES, SKIMMERS, CAKE- SERVERS, FISHKNIVES, BUTTER- KNIVES, SUGAR TONGS AND SIMILAR KITCHEN OR TABLEWARE SETS OF ASSORTED ARTICLES CONTAINING AT LEAST ONE ARTICLE PLATED WITH PRECIOUS METAL",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "821520",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Spoons, forks, ladles, skimmers, cake-servers, fish-knives, butter-knives, sugar tongs and similar kitchen or tableware~Other sets of assorted articles",
+                    "children": [
+                        {
+                            "hsn_code": "82152000",
+                            "description": "SPOONS, FORKS, LADLES, SKIMMERS, CAKE- SERVERS, FISHKNIVES, BUTTER- KNIVES, SUGAR TONGS AND SIMILAR KITCHEN OR TABLEWARE OTHER SETS OF ASSORTED ARTICLES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "821591",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Spoons, forks, ladles, skimmers, cake-servers, fish-knives, butter-knives, sugar tongs and similar kitchen or tableware~Plated with precious metal",
+                    "children": [
+                        {
+                            "hsn_code": "82159100",
+                            "description": "SPOONS, FORKS, LADLES, SKIMMERS, CAKE- SERVERS, FISHKNIVES, BUTTER- KNIVES, SUGAR TONGS AND SIMILAR KITCHEN OR TABLEWARE – OTHER : PLATED WITH PRECIOUS METAL",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "821599",
+                    "description": "TOOLS, IMPLEMENTS, CUTLERY, SPOONS AND FORKS, OF BASE METAL; PARTS THEREOF OF BASE METAL~Spoons, forks, ladles, skimmers, cake-servers, fish-knives, butter-knives, sugar tongs and similar kitchen or tableware~Other",
+                    "children": [
+                        {
+                            "hsn_code": "82159900",
+                            "description": "SPOONS, FORKS, LADLES, SKIMMERS, CAKE- SERVERS, FISHKNIVES, BUTTER- KNIVES, SUGAR TONGS AND SIMILAR KITCHEN OR TABLEWARE – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

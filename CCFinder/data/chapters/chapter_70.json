@@ -1,0 +1,1152 @@
+{
+    "chapter": "70",
+    "chapter_name": "Glass Products and Glassware Items",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-70-glass-products-and-glassware-items/",
+    "hsn_tree": [
+        {
+            "hsn_code": "7001",
+            "description": "CULLET AND OTHER WASTE AND SCRAP OF GLASS, EXCLUDING GLASS FROM CATHODE RAY TUBES OR OTHER ACTIVATED GLASS OF HEADING 8549; GLASS IN THE MASS",
+            "children": [
+                {
+                    "hsn_code": "700100",
+                    "description": "CULLET AND OTHER WASTE AND SCRAP OF GLASS; EXCLUDING GLASS FROM CATHODE RAY TUBES OR OTHER ACTIVATED GLASS OF HEADING 8549; GLASS IN THE MASS",
+                    "children": [
+                        {
+                            "hsn_code": "70010010",
+                            "description": "CULLET AND OTHER WASTE AND SCRAP OF GLASS; GLASS IN THE MASS – CULLET AND OTHER WASTE AND SCRAP OF GLASS; GLASS IN THE MASS: CULLET AND OTHER WASTE AND SCRAP OF GLASS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70010020",
+                            "description": "CULLET AND OTHER WASTE AND SCRAP OF GLASS; GLASS IN THE MASS – CULLET AND OTHER WASTE AND SCRAP OF GLASS; GLASS IN THE MASS: ENAMEL GLASS IN THE MASS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70010090",
+                            "description": "CULLET AND OTHER WASTE AND SCRAP OF GLASS; GLASS IN THE MASS – CULLET AND OTHER WASTE AND SCRAP OF GLASS; GLASS IN THE MASS: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7002",
+            "description": "GLASS IN BALLS (OTHER THAN MICROSPHERES OF HEADING 7018), RODS OR TUBES, UNWORKED",
+            "children": [
+                {
+                    "hsn_code": "700210",
+                    "description": "GLASS AND GLASSWARE~Glass in balls (other than microspheres of heading 7018), rods or tubes, unworked~Balls",
+                    "children": [
+                        {
+                            "hsn_code": "70021000",
+                            "description": "GLASS IN BALLS (OTHER THAN MICROSPHERES OF HEADING 7018), RODS OR TUBES, UNWORKED – BALLS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "700220",
+                    "description": "Rods",
+                    "children": [
+                        {
+                            "hsn_code": "70022010",
+                            "description": "GLASS IN BALLS (OTHER THAN MICROSPHERES OF HEADING 7018), RODS OR TUBES, UNWORKED – RODS: ENAMEL GLASS RODS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70022090",
+                            "description": "GLASS IN BALLS (OTHER THAN MICROSPHERES OF HEADING 7018), RODS OR TUBES, UNWORKED – RODS: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "700231",
+                    "description": "GLASS AND GLASSWARE~Glass in balls (other than microspheres of heading 7018), rods or tubes, unworked~Of fused quartz or other fused silica",
+                    "children": [
+                        {
+                            "hsn_code": "70023100",
+                            "description": "GLASS IN BALLS (OTHER THAN MICROSPHERES OF HEADING 7018), RODS OR TUBES, UNWORKED – TUBES: OF FUSED QUARTZ OR OTHER FUSED SILICA",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "700232",
+                    "description": "GLASS AND GLASSWARE~Glass in balls (other than microspheres of heading 7018), rods or tubes, unworked~Of other glass having a linear coefficient of expansion not exceeding 5 x 10-6 per Kelvin within a temperature range of 00C to 3000C",
+                    "children": [
+                        {
+                            "hsn_code": "70023200",
+                            "description": "GLASS IN BALLS (OTHER THAN MICROSPHERES OF HEADING 7018), RODS OR TUBES, UNWORKED – TUBES: OF OTHER GLASS HAVING A LINEAR COEFFICIENT OF EXPANSION NOT EXCEEDING 5 X 10-6 PER KELVIN WITHIN A TEMPERATURE RANGE OF 00C TO 3000C",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "700239",
+                    "description": "GLASS AND GLASSWARE~Glass in balls (other than microspheres of heading 7018), rods or tubes, unworked~Other",
+                    "children": [
+                        {
+                            "hsn_code": "70023900",
+                            "description": "GLASS IN BALLS (OTHER THAN MICROSPHERES OF HEADING 7018), RODS OR TUBES, UNWORKED – TUBES: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7003",
+            "description": "CAST GLASS AND ROLLED GLASS, IN SHEETS OR PROFILES, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER, BUT NOT OTHERWISE WORKED – Non-wired sheets",
+            "children": [
+                {
+                    "hsn_code": "700312",
+                    "description": "Coloured throughout the mass (body-tinted), opacified, flashed or having an absorbent, reflecting or non-reflecting layer",
+                    "children": [
+                        {
+                            "hsn_code": "70031210",
+                            "description": "CAST GLASS AND ROLLED GLASS, IN SHEETS OR PROFILES, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER, BUT NOT OTHERWISE WORKED – NON-WIRED SHEETS : COLOURED THROUGHOUT THE MASS (BODY-TINTED), OPACIFIED, FLASHED OR HAVING AN ABSORBEN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70031290",
+                            "description": "CAST GLASS AND ROLLED GLASS, IN SHEETS OR PROFILES, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER, BUT NOT OTHERWISE WORKED – NON-WIRED SHEETS : COLOURED THROUGHOUT THE MASS (BODY-TINTED), OPACIFIED, FLASHED OR HAVING AN ABSORBEN…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "700319",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "70031910",
+                            "description": "CAST GLASS AND ROLLED GLASS, IN SHEETS OR PROFILES, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER, BUT NOT OTHERWISE WORKED – NON-WIRED SHEETS : OTHER: TINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70031990",
+                            "description": "CAST GLASS AND ROLLED GLASS, IN SHEETS OR PROFILES, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER, BUT NOT OTHERWISE WORKED – NON-WIRED SHEETS : OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "700320",
+                    "description": "Wired sheets",
+                    "children": [
+                        {
+                            "hsn_code": "70032010",
+                            "description": "CAST GLASS AND ROLLED GLASS, IN SHEETS OR PROFILES, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER, BUT NOT OTHERWISE WORKED – WIRED SHEETS: TINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70032090",
+                            "description": "CAST GLASS AND ROLLED GLASS, IN SHEETS OR PROFILES, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER, BUT NOT OTHERWISE WORKED – WIRED SHEETS: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "700330",
+                    "description": "Profiles",
+                    "children": [
+                        {
+                            "hsn_code": "70033010",
+                            "description": "CAST GLASS AND ROLLED GLASS, IN SHEETS OR PROFILES, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER, BUT NOT OTHERWISE WORKED – PROFILES: TINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70033090",
+                            "description": "CAST GLASS AND ROLLED GLASS, IN SHEETS OR PROFILES, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER, BUT NOT OTHERWISE WORKED – PROFILES: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7004",
+            "description": "DRAWN GLASS AND BLOWN GLASS, IN SHEETS, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER, BUT NOT OTHERWISE WORKED",
+            "children": [
+                {
+                    "hsn_code": "700420",
+                    "description": "Glass, coloured throughout the mass (body tinted), opacified, flashed or having an absorbent, reflecting or non-reflecting layer",
+                    "children": [
+                        {
+                            "hsn_code": "70042011",
+                            "description": "DRAWN GLASS AND BLOWN GLASS, IN SHEETS, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NONREFLECTING LAYER, BUT NOT OTHERWISE WORKED – GLASS, COLOURED THROUGHOUT THE MASS (BODY TINTED), OPACIFIED, FLASHED OR HAVING AN ABSORBENT, REFLECTING OR NON-REFL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70042019",
+                            "description": "DRAWN GLASS AND BLOWN GLASS, IN SHEETS, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NONREFLECTING LAYER, BUT NOT OTHERWISE WORKED – GLASS, COLOURED THROUGHOUT THE MASS (BODY TINTED), OPACIFIED, FLASHED OR HAVING AN ABSORBENT, REFLECTING OR NON-REFL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70042091",
+                            "description": "DRAWN GLASS AND BLOWN GLASS, IN SHEETS, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NONREFLECTING LAYER, BUT NOT OTHERWISE WORKED – GLASS, COLOURED THROUGHOUT THE MASS (BODY TINTED), OPACIFIED, FLASHED OR HAVING AN ABSORBENT, REFLECTING OR NON-REFL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70042099",
+                            "description": "DRAWN GLASS AND BLOWN GLASS, IN SHEETS, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NONREFLECTING LAYER, BUT NOT OTHERWISE WORKED – GLASS, COLOURED THROUGHOUT THE MASS (BODY TINTED), OPACIFIED, FLASHED OR HAVING AN ABSORBENT, REFLECTING OR NON-REFL…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "700490",
+                    "description": "Other glass",
+                    "children": [
+                        {
+                            "hsn_code": "70049011",
+                            "description": "DRAWN GLASS AND BLOWN GLASS, IN SHEETS, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NONREFLECTING LAYER, BUT NOT OTHERWISE WORKED – OTHER GLASS: WINDOW GLASS (SHEET GLASS): TINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70049019",
+                            "description": "DRAWN GLASS AND BLOWN GLASS, IN SHEETS, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NONREFLECTING LAYER, BUT NOT OTHERWISE WORKED – OTHER GLASS: WINDOW GLASS (SHEET GLASS): OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70049091",
+                            "description": "DRAWN GLASS AND BLOWN GLASS, IN SHEETS, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NONREFLECTING LAYER, BUT NOT OTHERWISE WORKED – OTHER GLASS: OTHER: TINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70049099",
+                            "description": "DRAWN GLASS AND BLOWN GLASS, IN SHEETS, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NONREFLECTING LAYER, BUT NOT OTHERWISE WORKED – OTHER GLASS: OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7005",
+            "description": "FLOAT GLASS AND SURFACE GROUND OR POLISHED GLASS, IN SHEETS, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER, BUT NOT OTHERWISE WORKED",
+            "children": [
+                {
+                    "hsn_code": "700510",
+                    "description": "Non-wired glass, having an absorbent, reflecting or non-reflecting layer",
+                    "children": [
+                        {
+                            "hsn_code": "70051010",
+                            "description": "FLOAT GLASS AND SURFACE GROUND OR POLISHED GLASS, IN SHEETS, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER, BUT NOT OTHERWISE WORKED – NON-WIRED GLASS, HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER: TINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70051090",
+                            "description": "FLOAT GLASS AND SURFACE GROUND OR POLISHED GLASS, IN SHEETS, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER, BUT NOT OTHERWISE WORKED – NON-WIRED GLASS, HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "700521",
+                    "description": "Coloured throughout the mass (body tinted),opacified, flashed or merely surface ground",
+                    "children": [
+                        {
+                            "hsn_code": "70052110",
+                            "description": "FLOAT GLASS AND SURFACE GROUND OR POLISHED GLASS, IN SHEETS, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER, BUT NOT OTHERWISE WORKED – OTHER NON-WIRED GLASS : COLOURED THROUGHOUT THE MASS (BODY TINTED) OPACIFIED, FLASHED OR MEREL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70052190",
+                            "description": "FLOAT GLASS AND SURFACE GROUND OR POLISHED GLASS, IN SHEETS, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER, BUT NOT OTHERWISE WORKED – OTHER NON-WIRED GLASS : COLOURED THROUGHOUT THE MASS (BODY TINTED) OPACIFIED, FLASHED OR MEREL…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "700529",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "70052910",
+                            "description": "FLOAT GLASS AND SURFACE GROUND OR POLISHED GLASS, IN SHEETS, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER, BUT NOT OTHERWISE WORKED – OTHER NON-WIRED GLASS : OTHER: TINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70052990",
+                            "description": "FLOAT GLASS AND SURFACE GROUND OR POLISHED GLASS, IN SHEETS, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER, BUT NOT OTHERWISE WORKED – OTHER NON-WIRED GLASS : OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "700530",
+                    "description": "Wired glass",
+                    "children": [
+                        {
+                            "hsn_code": "70053010",
+                            "description": "FLOAT GLASS AND SURFACE GROUND OR POLISHED GLASS, IN SHEETS, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER, BUT NOT OTHERWISE WORKED – WIRED GLASS: TINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70053090",
+                            "description": "FLOAT GLASS AND SURFACE GROUND OR POLISHED GLASS, IN SHEETS, WHETHER OR NOT HAVING AN ABSORBENT, REFLECTING OR NON-REFLECTING LAYER, BUT NOT OTHERWISE WORKED – WIRED GLASS: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7006",
+            "description": "OMITTED",
+            "children": [
+                {
+                    "hsn_code": "700600",
+                    "description": "GLASS AND GLASSWARE~Glass of heading 7003, 7004 or 7005, bent, edge worked, engraved, drilled, enameled or otherwise worked, but not framed or fitted with other  materials~Glass of heading 7003, 7004 or 7005, bent, edge worked, engraved, drilled, enamele…",
+                    "children": [
+                        {
+                            "hsn_code": "70060000",
+                            "description": "GLASS OF HEADING 7003, 7004 OR 7005, BENT, EDGE-WORKED, ENGRAVED, DRILLED, ENAMELLED OR OTHERWISE WORKED, BUT NOT FRAMED OR FITTED WITH OTHER MATERIALS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7007",
+            "description": "SAFETY GLASS, CONSISTING OF TOUGHENED (TEMPERED) OR LAMINATED GLASS – Toughened (tempered) safety glass",
+            "children": [
+                {
+                    "hsn_code": "700711",
+                    "description": "GLASS AND GLASSWARE~Safety glass, consisting of toughened",
+                    "children": [
+                        {
+                            "hsn_code": "70071100",
+                            "description": "SAFETY GLASS, CONSISTING OF TOUGHENED (TEMPERED) OR LAMINATED GLASS – TOUGHENED (TEMPERED) SAFETY GLASS : OF SIZE AND SHAPE SUITABLE FOR INCORPORATION IN VEHICLES, AIRCRAFT, SPACECRAFT OR VESSELS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "700719",
+                    "description": "GLASS AND GLASSWARE~Safety glass, consisting of toughened",
+                    "children": [
+                        {
+                            "hsn_code": "70071900",
+                            "description": "SAFETY GLASS, CONSISTING OF TOUGHENED (TEMPERED) OR LAMINATED GLASS – TOUGHENED (TEMPERED) SAFETY GLASS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "700721",
+                    "description": "Of size and shape suitable for incorporation in vehicles, aircraft, spacecraft or vessels",
+                    "children": [
+                        {
+                            "hsn_code": "70072110",
+                            "description": "SAFETY GLASS, CONSISTING OF TOUGHENED (TEMPERED) OR LAMINATED GLASS – LAMINATED SAFETY GLASS : OF SIZE AND SHAPE SUITABLE FOR INCORPORATION IN VEHICLES, AIRCRAFT, SPACECRAFT OR VESSELS: BULLET PROOF GLASS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70072190",
+                            "description": "SAFETY GLASS, CONSISTING OF TOUGHENED (TEMPERED) OR LAMINATED GLASS – LAMINATED SAFETY GLASS : OF SIZE AND SHAPE SUITABLE FOR INCORPORATION IN VEHICLES, AIRCRAFT, SPACECRAFT OR VESSELS: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "700729",
+                    "description": "GLASS AND GLASSWARE~Safety glass, consisting of toughened",
+                    "children": [
+                        {
+                            "hsn_code": "70072900",
+                            "description": "SAFETY GLASS, CONSISTING OF TOUGHENED (TEMPERED) OR LAMINATED GLASS – LAMINATED SAFETY GLASS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7008",
+            "description": "MULTIPLE-WALLED INSULATING UNITS OF GLASS",
+            "children": [
+                {
+                    "hsn_code": "700800",
+                    "description": "Multiple-walled insulating units of glass",
+                    "children": [
+                        {
+                            "hsn_code": "70080010",
+                            "description": "MULTIPLE-WALLED INSULATING UNITS OF GLASS – MULTIPLE-WALLED INSULATING UNITS OF GLASS: GLAZED GLASS, DOUBLE WALLED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70080020",
+                            "description": "MULTIPLE-WALLED INSULATING UNITS OF GLASS – MULTIPLE-WALLED INSULATING UNITS OF GLASS: GLAZED GLASS, MULTIPLE WALLED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70080090",
+                            "description": "MULTIPLE-WALLED INSULATING UNITS OF GLASS – MULTIPLE-WALLED INSULATING UNITS OF GLASS: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7009",
+            "description": "GLASS MIRRORS, WHETHER OR NOT FRAMED, INCLUDING REAR-VIEW MIRRORS",
+            "children": [
+                {
+                    "hsn_code": "700910",
+                    "description": "Rear-view mirrors for vehicles",
+                    "children": [
+                        {
+                            "hsn_code": "70091010",
+                            "description": "GLASS MIRRORS, WHETHER OR NOT FRAMED, INCLUDING REAR-VIEW MIRRORS – REAR-VIEW MIRRORS FOR VEHICLES: PRISMATIC REAR-VIEW MIRROR FOR VEHICLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70091090",
+                            "description": "GLASS MIRRORS, WHETHER OR NOT FRAMED, INCLUDING REAR-VIEW MIRRORS – REAR-VIEW MIRRORS FOR VEHICLES: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "700991",
+                    "description": "GLASS AND GLASSWARE~Glass mirrors, whether or not framed, including rear-view mirrors~Unframed",
+                    "children": [
+                        {
+                            "hsn_code": "70099100",
+                            "description": "GLASS MIRRORS, WHETHER OR NOT FRAMED, INCLUDING REAR-VIEW MIRRORS – OTHER : UNFRAMED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "700992",
+                    "description": "GLASS AND GLASSWARE~Glass mirrors, whether or not framed, including rear-view mirrors~Framed",
+                    "children": [
+                        {
+                            "hsn_code": "70099200",
+                            "description": "GLASS MIRRORS, WHETHER OR NOT FRAMED, INCLUDING REAR-VIEW MIRRORS – OTHER : FRAMED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7010",
+            "description": "CARBOYS, BOTTLES, FLASKS, JARS, POTS, PHIALS, AMPOULES AND OTHER CONTAINERS, OF GLASS, OF A KIND USED FOR THE CONVEYANCE OR PACKING OF GOODS; PRESERVING JARS OF GLASS; STOPPERS, LIDS AND OTHER CLOSURES, OF GLASS",
+            "children": [
+                {
+                    "hsn_code": "701010",
+                    "description": "GLASS AND GLASSWARE~Carboys, bottles, flasks, jars, pots, phials, ampoules and other containers, of glass, of a kind used for the conveyance or packing of goods; preserving jars of glass; stoppers, lids and other closures, of glass ~Ampoules",
+                    "children": [
+                        {
+                            "hsn_code": "70101000",
+                            "description": "CARBOYS, BOTTLES, FLASKS, JARS, POTS, PHIALS, AMPOULES AND OTHER CONTAINERS, OF GLASS, OF A KIND USED FOR THE CONVEYANCE OR PACKING OF GOODS; PRESERVING JARS OF GLASS; STOPPERS, LIDS AND OTHER CLOSURES, OF GLASS – AMPOULES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701020",
+                    "description": "GLASS AND GLASSWARE~Carboys, bottles, flasks, jars, pots, phials, ampoules and other containers, of glass, of a kind used for the conveyance or packing of goods; preserving jars of glass; stoppers, lids and other closures, of glass ~Stoppers, lids and ot…",
+                    "children": [
+                        {
+                            "hsn_code": "70102000",
+                            "description": "CARBOYS, BOTTLES, FLASKS, JARS, POTS, PHIALS, AMPOULES AND OTHER CONTAINERS, OF GLASS, OF A KIND USED FOR THE CONVEYANCE OR PACKING OF GOODS; PRESERVING JARS OF GLASS; STOPPERS, LIDS AND OTHER CLOSURES, OF GLASS – STOPPERS, LIDS AND OTHER CLOSURES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701090",
+                    "description": "GLASS AND GLASSWARE~Carboys, bottles, flasks, jars, pots, phials, ampoules and other containers, of glass, of a kind used for the conveyance or packing of goods; preserving jars of glass; stoppers, lids and other closures, of glass ~Other",
+                    "children": [
+                        {
+                            "hsn_code": "70109000",
+                            "description": "CARBOYS, BOTTLES, FLASKS, JARS, POTS, PHIALS, AMPOULES AND OTHER CONTAINERS, OF GLASS, OF A KIND USED FOR THE CONVEYANCE OR PACKING OF GOODS; PRESERVING JARS OF GLASS; STOPPERS, LIDS AND OTHER CLOSURES, OF GLASS – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7011",
+            "description": "GLASS ENVELOPES (INCLUDING BULBS AND TUBES), OPEN, AND GLASS PARTS THEREOF, WITHOUT FITTINGS, FOR ELECTRIC LAMPS AND LIGHT SOURCES, CATHODERAY TUBES OR THE LIK",
+            "children": [
+                {
+                    "hsn_code": "701110",
+                    "description": "For electric lighting",
+                    "children": [
+                        {
+                            "hsn_code": "70111010",
+                            "description": "GLASS ENVELOPES (INCLUDING BULBS AND TUBES), OPEN, AND GLASS PARTS THEREOF, WITHOUT FITTINGS, FOR ELECTRIC LAMPS, CATHODE-RAY TUBES OR THE LIKE – FOR ELECTRIC LIGHTING: GLASS ENVELOPES FOR FLUORESCENT LAMPS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70111020",
+                            "description": "GLASS ENVELOPES (INCLUDING BULBS AND TUBES), OPEN, AND GLASS PARTS THEREOF, WITHOUT FITTINGS, FOR ELECTRIC LAMPS, CATHODE-RAY TUBES OR THE LIKE – FOR ELECTRIC LIGHTING: GLASS ENVELOPES FOR FILAMENT LAMPS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70111090",
+                            "description": "GLASS ENVELOPES (INCLUDING BULBS AND TUBES), OPEN, AND GLASS PARTS THEREOF, WITHOUT FITTINGS, FOR ELECTRIC LAMPS, CATHODE-RAY TUBES OR THE LIKE – FOR ELECTRIC LIGHTING: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701120",
+                    "description": "GLASS AND GLASSWARE~Glass envelopes (including bulbs and tubes), open, and glass parts thereof, without fittings, for electric lamps and light sources, cathode-ray tubes or the like~For cathode-ray tubes",
+                    "children": [
+                        {
+                            "hsn_code": "70112000",
+                            "description": "GLASS ENVELOPES (INCLUDING BULBS AND TUBES), OPEN, AND GLASS PARTS THEREOF, WITHOUT FITTINGS, FOR ELECTRIC LAMPS, CATHODE-RAY TUBES OR THE LIKE – FOR CATHODE-RAY TUBES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701190",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "70119010",
+                            "description": "GLASS ENVELOPES (INCLUDING BULBS AND TUBES), OPEN, AND GLASS PARTS THEREOF, WITHOUT FITTINGS, FOR ELECTRIC LAMPS, CATHODE-RAY TUBES OR THE LIKE – OTHER: GLASS ENVELOPES FOR ELECTRONIC VALVES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70119090",
+                            "description": "GLASS ENVELOPES (INCLUDING BULBS AND TUBES), OPEN, AND GLASS PARTS THEREOF, WITHOUT FITTINGS, FOR ELECTRIC LAMPS, CATHODE-RAY TUBES OR THE LIKE – OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7012",
+            "description": "OMITTED",
+            "children": []
+        },
+        {
+            "hsn_code": "7013",
+            "description": "GLASSWARE OF A KIND USED FOR TABLE, KITCHEN, TOILET, OFFICE, INDOOR DECORATION OR SIMILAR PURPOSES (OTHER THAN THAT OF HEADING 7010 OR 7018)",
+            "children": [
+                {
+                    "hsn_code": "701310",
+                    "description": "GLASS AND GLASSWARE~Glassware of a kind used for table, kitchen, toilet, office, indoor decoration or similar purposes (other than that   of   heading   7010 or 7018)~Of glass-ceramics",
+                    "children": [
+                        {
+                            "hsn_code": "70131000",
+                            "description": "GLASSWARE OF A KIND USED FOR TABLE, KITCHEN, TOILET, OFFICE, INDOOR DECORATION OR SIMILAR PURPOSES (OTHER THAN THAT OF HEADING 7010 OR 7018) OF GLASS-CERAMICS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701322",
+                    "description": "GLASS AND GLASSWARE~Glassware of a kind used for table, kitchen, toilet, office, indoor decoration or similar purposes (other than that   of   heading   7010 or 7018)~Of lead crystal",
+                    "children": [
+                        {
+                            "hsn_code": "70132200",
+                            "description": "GLASSWARE OF A KIND USED FOR TABLE, KITCHEN, TOILET, OFFICE, INDOOR DECORATION OR SIMILAR PURPOSES (OTHER THAN THAT OF HEADING 7010 OR 7018) – STEMWARE DRINKING GLASSES, OTHER THAN OF GLASS-CERAMICS: — OF LEAD CRYSTAL",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701328",
+                    "description": "GLASS AND GLASSWARE~Glassware of a kind used for table, kitchen, toilet, office, indoor decoration or similar purposes (other than that   of   heading   7010 or 7018)~Other",
+                    "children": [
+                        {
+                            "hsn_code": "70132800",
+                            "description": "GLASSWARE OF A KIND USED FOR TABLE, KITCHEN, TOILET, OFFICE, INDOOR DECORATION OR SIMILAR PURPOSES (OTHER THAN THAT OF HEADING 7010 OR 7018) – STEMWARE DRINKING GLASSES, OTHER THAN OF GLASS-CERAMICS: — OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701333",
+                    "description": "GLASS AND GLASSWARE~Glassware of a kind used for table, kitchen, toilet, office, indoor decoration or similar purposes (other than that   of   heading   7010 or 7018)~Of lead crystal",
+                    "children": [
+                        {
+                            "hsn_code": "70133300",
+                            "description": "GLASSWARE OF A KIND USED FOR TABLE, KITCHEN, TOILET, OFFICE, INDOOR DECORATION OR SIMILAR PURPOSES (OTHER THAN THAT OF HEADING 7010 OR 7018) – OTHER DRINKING GLASSES, OTHER THAN OF GLASS-CERAMICS: — OF LEAD CRYSTAL",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701337",
+                    "description": "GLASS AND GLASSWARE~Glassware of a kind used for table, kitchen, toilet, office, indoor decoration or similar purposes (other than that   of   heading   7010 or 7018)~Other",
+                    "children": [
+                        {
+                            "hsn_code": "70133700",
+                            "description": "GLASSWARE OF A KIND USED FOR TABLE, KITCHEN, TOILET, OFFICE, INDOOR DECORATION OR SIMILAR PURPOSES (OTHER THAN THAT OF HEADING 7010 OR 7018) – OTHER DRINKING GLASSES, OTHER THAN OF GLASS-CERAMICS: — OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701341",
+                    "description": "GLASS AND GLASSWARE~Glassware of a kind used for table, kitchen, toilet, office, indoor decoration or similar purposes (other than that   of   heading   7010 or 7018)~Of lead crystal",
+                    "children": [
+                        {
+                            "hsn_code": "70134100",
+                            "description": "GLASSWARE OF A KIND USED FOR TABLE, KITCHEN, TOILET, OFFICE, INDOOR DECORATION OR SIMILAR PURPOSES (OTHER THAN THAT OF HEADING 7010 OR 7018) – GLASSWARE OF A KIND USED FOR TABLE (OTHER THAN DRINKING GLASSES) OR KITCHEN PURPOSED, OTHER THAN OF GLASS-CERAM…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701342",
+                    "description": "GLASS AND GLASSWARE~Glassware of a kind used for table, kitchen, toilet, office, indoor decoration or similar purposes (other than that   of   heading   7010 or 7018)~Of glass having a linear coefficient of expansion not exceeding 5 x 10 -6 per Kelvin wi…",
+                    "children": [
+                        {
+                            "hsn_code": "70134200",
+                            "description": "GLASSWARE OF A KIND USED FOR TABLE, KITCHEN, TOILET, OFFICE, INDOOR DECORATION OR SIMILAR PURPOSES (OTHER THAN THAT OF HEADING 7010 OR 7018) – GLASSWARE OF A KIND USED FOR TABLE (OTHER THAN DRINKING GLASSES) OR KITCHEN PURPOSED, OTHER THAN OF GLASS-CERAM…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701349",
+                    "description": "GLASS AND GLASSWARE~Glassware of a kind used for table, kitchen, toilet, office, indoor decoration or similar purposes (other than that   of   heading   7010 or 7018)~Other",
+                    "children": [
+                        {
+                            "hsn_code": "70134900",
+                            "description": "GLASSWARE OF A KIND USED FOR TABLE, KITCHEN, TOILET, OFFICE, INDOOR DECORATION OR SIMILAR PURPOSES (OTHER THAN THAT OF HEADING 7010 OR 7018) – GLASSWARE OF A KIND USED FOR TABLE (OTHER THAN DRINKING GLASSES) OR KITCHEN PURPOSED, OTHER THAN OF GLASS-CERAM…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701391",
+                    "description": "GLASS AND GLASSWARE~Glassware of a kind used for table, kitchen, toilet, office, indoor decoration or similar purposes (other than that   of   heading   7010 or 7018)~Of lead crystal",
+                    "children": [
+                        {
+                            "hsn_code": "70139100",
+                            "description": "GLASSWARE OF A KIND USED FOR TABLE, KITCHEN, TOILET, OFFICE, INDOOR DECORATION OR SIMILAR PURPOSES (OTHER THAN THAT OF HEADING 7010 OR 7018) – GLASSWARE OF A KIND USED FOR TABLE (OTHER THAN DRINKING GLASSES) OR KITCHEN PURPOSED, OTHER THAN OF GLASS-CERAM…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70139110",
+                            "description": "GLASSWARE OF A KIND USED FOR TABLE, KITCHEN, TOILET, OFFICE, INDOOR DECORATION OR SIMILAR PURPOSES (OTHER THAN THAT OF HEADING 7010 OR 7018) – OTHER GLASSWARE : OF LEAD CRYSTAL: GLASS STATUES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70139190",
+                            "description": "GLASSWARE OF A KIND USED FOR TABLE, KITCHEN, TOILET, OFFICE, INDOOR DECORATION OR SIMILAR PURPOSES (OTHER THAN THAT OF HEADING 7010 OR 7018) – OTHER GLASSWARE : OF LEAD CRYSTAL: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701399",
+                    "description": "GLASS AND GLASSWARE~Glassware of a kind used for table, kitchen, toilet, office, indoor decoration or similar purposes (other than that   of   heading   7010 or 7018)~Other",
+                    "children": [
+                        {
+                            "hsn_code": "70139900",
+                            "description": "GLASSWARE OF A KIND USED FOR TABLE, KITCHEN, TOILET, OFFICE, INDOOR DECORATION OR SIMILAR PURPOSES (OTHER THAN THAT OF HEADING 7010 OR 7018) – GLASSWARE OF A KIND USED FOR TABLE (OTHER THAN DRINKING GLASSES) OR KITCHEN PURPOSED, OTHER THAN OF GLASS-CERAM…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70139910",
+                            "description": "GLASSWARE OF A KIND USED FOR TABLE, KITCHEN, TOILET, OFFICE, INDOOR DECORATION OR SIMILAR PURPOSES (OTHER THAN THAT OF HEADING 7010 OR 7018) – OTHER GLASSWARE : OTHER: GLASS STATUES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70139990",
+                            "description": "GLASSWARE OF A KIND USED FOR TABLE, KITCHEN, TOILET, OFFICE, INDOOR DECORATION OR SIMILAR PURPOSES (OTHER THAN THAT OF HEADING 7010 OR 7018) – OTHER GLASSWARE : OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7014",
+            "description": "SIGNALLING GLASSWARE AND OPTICAL ELEMENTS OF GLASS (OTHER THAN THOSE OF HEADING 7012.5), NOT OPTICALLY WORKED",
+            "children": [
+                {
+                    "hsn_code": "701400",
+                    "description": "Signalling glassware and optical elements of glass (other than those of heading 7012.5), not optically worked",
+                    "children": [
+                        {
+                            "hsn_code": "70140010",
+                            "description": "SIGNALLING GLASSWARE AND OPTICAL ELEMENTS OF GLASS (OTHER THAN THOSE OF HEADING 7015), NOT OPTICALLY WORKED – SIGNALLING GLASSWARE AND OPTICAL ELEMENTS OF GLASS (OTHER THAN THOSE OF HEADING 7015), NOT OPTICALLY WORKED: SIGNALLING GLASSWARE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70140020",
+                            "description": "SIGNALLING GLASSWARE AND OPTICAL ELEMENTS OF GLASS (OTHER THAN THOSE OF HEADING 7015), NOT OPTICALLY WORKED – SIGNALLING GLASSWARE AND OPTICAL ELEMENTS OF GLASS (OTHER THAN THOSE OF HEADING 7015), NOT OPTICALLY WORKED: OPTICAL ELEMENTS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7015",
+            "description": "CLOCK OR WATCH GLASSES AND SIMILAR GLASSES, GLASSES FOR NON-CORRECTIVE OR CORRECTIVE SPECTACLES, CURVED, BENT, HOLLOWED OR THE LIKE; NOT OPTICALLY WORKED; HOLLOW GLASS SPHERES AND THEIR SEGMENTS, FOR THE MANUFACTURE OF SUCH GLASSES",
+            "children": [
+                {
+                    "hsn_code": "701510",
+                    "description": "Glasses for corrective spectacles",
+                    "children": [
+                        {
+                            "hsn_code": "70151010",
+                            "description": "CLOCK OR WATCH GLASSES AND SIMILAR GLASSES, GLASSES FOR NON-CORRECTIVE OR CORRECTIVE SPECTACLES, CURVED, BENT, HOLLOWED OR THE LIKE; NOT OPTICALLY WORKED; HOLLOW GLASS SPHERES AND THEIR SEGMENTS, FOR THE MANUFACTURE OF SUCH GLASSES – GLASSES FOR CORRECTI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70151020",
+                            "description": "CLOCK OR WATCH GLASSES AND SIMILAR GLASSES, GLASSES FOR NON-CORRECTIVE OR CORRECTIVE SPECTACLES, CURVED, BENT, HOLLOWED OR THE LIKE; NOT OPTICALLY WORKED; HOLLOW GLASS SPHERES AND THEIR SEGMENTS, FOR THE MANUFACTURE OF SUCH GLASSES – GLASSES FOR CORRECTI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70151090",
+                            "description": "CLOCK OR WATCH GLASSES AND SIMILAR GLASSES, GLASSES FOR NON-CORRECTIVE OR CORRECTIVE SPECTACLES, CURVED, BENT, HOLLOWED OR THE LIKE; NOT OPTICALLY WORKED; HOLLOW GLASS SPHERES AND THEIR SEGMENTS, FOR THE MANUFACTURE OF SUCH GLASSES – GLASSES FOR CORRECTI…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701590",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "70159010",
+                            "description": "CLOCK OR WATCH GLASSES AND SIMILAR GLASSES, GLASSES FOR NON-CORRECTIVE OR CORRECTIVE SPECTACLES, CURVED, BENT, HOLLOWED OR THE LIKE; NOT OPTICALLY WORKED; HOLLOW GLASS SPHERES AND THEIR SEGMENTS, FOR THE MANUFACTURE OF SUCH GLASSES – OTHER: CLOCK AND WAT…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70159020",
+                            "description": "CLOCK OR WATCH GLASSES AND SIMILAR GLASSES, GLASSES FOR NON-CORRECTIVE OR CORRECTIVE SPECTACLES, CURVED, BENT, HOLLOWED OR THE LIKE; NOT OPTICALLY WORKED; HOLLOW GLASS SPHERES AND THEIR SEGMENTS, FOR THE MANUFACTURE OF SUCH GLASSES – OTHER: GLASS FOR SUN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70159090",
+                            "description": "CLOCK OR WATCH GLASSES AND SIMILAR GLASSES, GLASSES FOR NON-CORRECTIVE OR CORRECTIVE SPECTACLES, CURVED, BENT, HOLLOWED OR THE LIKE; NOT OPTICALLY WORKED; HOLLOW GLASS SPHERES AND THEIR SEGMENTS, FOR THE MANUFACTURE OF SUCH GLASSES – OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7016",
+            "description": "PAVING BLOCKS, SLABS, BRICKS, SQUARES, TILES AND OTHER ARTICLES OF PRESSED OR MOULDED GLASS, WHETHER OR NOT WIRED, OF A KIND USED FOR BUILDING OR CONSTRUCTION PURPOSES; GLASS CUBES AND OTHER GLASS SMALL WARES, WHETHER OR NOT ON A BACKING, FOR MOSAICS OR …",
+            "children": [
+                {
+                    "hsn_code": "701610",
+                    "description": "GLASS AND GLASSWARE~Paving blocks, slabs, bricks, squares, tiles and other articles of pressed or mouldedglass, whether or not wired, of a kind used for building   or   construction   purposes; glass cubes and other glass small wares, whether or not on a…",
+                    "children": [
+                        {
+                            "hsn_code": "70161000",
+                            "description": "PAVING BLOCKS, SLABS, BRICKS, SQUARES, TILES AND OTHER ARTICLES OF PRESSED OR MOULDED GLASS, WHETHER OR NOT WIRED, OF A KIND USED FOR BUILDING OR CONSTRUCTION PURPOSES; GLASS CUBES AND OTHER GLASS SMALL WARES, WHETHER OR NOT ON A BACKING, FOR MOSAICS OR …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701690",
+                    "description": "GLASS AND GLASSWARE~Paving blocks, slabs, bricks, squares, tiles and other articles of pressed or mouldedglass, whether or not wired, of a kind used for building   or   construction   purposes; glass cubes and other glass small wares, whether or not on a…",
+                    "children": [
+                        {
+                            "hsn_code": "70169000",
+                            "description": "PAVING BLOCKS, SLABS, BRICKS, SQUARES, TILES AND OTHER ARTICLES OF PRESSED OR MOULDED GLASS, WHETHER OR NOT WIRED, OF A KIND USED FOR BUILDING OR CONSTRUCTION PURPOSES; GLASS CUBES AND OTHER GLASS SMALL WARES, WHETHER OR NOT ON A BACKING, FOR MOSAICS OR …",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7017",
+            "description": "LABORATORY, HYGIENIC OR PHARMACEUTICAL GLASSWARE, WHETHER OR NOT GRADUATED OR CALIBRATED",
+            "children": [
+                {
+                    "hsn_code": "701710",
+                    "description": "GLASS AND GLASSWARE~Laboratory, hygienic or pharmaceutical glassware, whether or not graduated or",
+                    "children": [
+                        {
+                            "hsn_code": "70171000",
+                            "description": "LABORATORY, HYGIENIC OR PHARMACEUTICAL GLASSWARE, WHETHER OR NOT GRADUATED OR CALIBRATED – OF FUSED QUARTZ OR OTHER FUSED SILICA",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701720",
+                    "description": "GLASS AND GLASSWARE~Laboratory, hygienic or pharmaceutical glassware, whether or not graduated or",
+                    "children": [
+                        {
+                            "hsn_code": "70172000",
+                            "description": "LABORATORY, HYGIENIC OR PHARMACEUTICAL GLASSWARE, WHETHER OR NOT GRADUATED OR CALIBRATED – OF OTHER GLASS HAVING A LINEAR COEFFICIENT OF EXPANSION NOT EXCEEDING 5 X 10-6 PER KELVIN WITHIN A TEMPERATURE RANGE OF 00C TO 3000C",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701790",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "70179010",
+                            "description": "LABORATORY, HYGIENIC OR PHARMACEUTICAL GLASSWARE, WHETHER OR NOT GRADUATED OR CALIBRATED – OTHER: GRADUATED OR CALIBRATED LABORATORY GLASSWARE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70179020",
+                            "description": "LABORATORY, HYGIENIC OR PHARMACEUTICAL GLASSWARE, WHETHER OR NOT GRADUATED OR CALIBRATED – OTHER: PHARMACEUTICAL GLASSWARE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70179030",
+                            "description": "LABORATORY, HYGIENIC OR PHARMACEUTICAL GLASSWARE, WHETHER OR NOT GRADUATED OR CALIBRATED – OTHER: HYGIENIC GLASSWARE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70179090",
+                            "description": "LABORATORY, HYGIENIC OR PHARMACEUTICAL GLASSWARE, WHETHER OR NOT GRADUATED OR CALIBRATED – OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7018",
+            "description": "GLASS BEADS, IMITATION PEARLS, IMITATION PRECIOUS OR SEMI-PRECIOUS STONES AND SIMILAR GLASS SMALLWARES, AND ARTICLES THEREOF OTHER THAN IMITATION JEWELLERY, GLASS EYES OTHER THAN PROSTHETIC ARTICLES; STATUETTES AND OTHER ORNAMENTS OF LAMP-WORKED GLASS, O…",
+            "children": [
+                {
+                    "hsn_code": "701810",
+                    "description": "Glass beads, imitation pearls, imitation precious or",
+                    "children": [
+                        {
+                            "hsn_code": "70181010",
+                            "description": "GLASS BEADS, IMITATION PEARLS, IMITATION PRECIOUS OR SEMI-PRECIOUS STONES AND SIMILAR GLASS SMALLWARES, AND ARTICLES THEREOF OTHER THAN IMITATION JEWELLERY, GLASS EYES OTHER THAN PROSTHETIC ARTICLES; STATUETTES AND OTHER ORNAMENTS OF LAMP-WORKED GLASS, O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70181020",
+                            "description": "GLASS BEADS, IMITATION PEARLS, IMITATION PRECIOUS OR SEMI-PRECIOUS STONES AND SIMILAR GLASS SMALLWARES, AND ARTICLES THEREOF OTHER THAN IMITATION JEWELLERY, GLASS EYES OTHER THAN PROSTHETIC ARTICLES; STATUETTES AND OTHER ORNAMENTS OF LAMP-WORKED GLASS, O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70181090",
+                            "description": "GLASS BEADS, IMITATION PEARLS, IMITATION PRECIOUS OR SEMI-PRECIOUS STONES AND SIMILAR GLASS SMALLWARES, AND ARTICLES THEREOF OTHER THAN IMITATION JEWELLERY, GLASS EYES OTHER THAN PROSTHETIC ARTICLES; STATUETTES AND OTHER ORNAMENTS OF LAMP-WORKED GLASS, O…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701820",
+                    "description": "GLASS AND GLASSWARE~Glass beads, imitation pearls, imitation",
+                    "children": [
+                        {
+                            "hsn_code": "70182000",
+                            "description": "GLASS BEADS, IMITATION PEARLS, IMITATION PRECIOUS OR SEMI-PRECIOUS STONES AND SIMILAR GLASS SMALLWARES, AND ARTICLES THEREOF OTHER THAN IMITATION JEWELLERY, GLASS EYES OTHER THAN PROSTHETIC ARTICLES; STATUETTES AND OTHER ORNAMENTS OF LAMP-WORKED GLASS, O…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701890",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "70189010",
+                            "description": "GLASS BEADS, IMITATION PEARLS, IMITATION PRECIOUS OR SEMI-PRECIOUS STONES AND SIMILAR GLASS SMALLWARES, AND ARTICLES THEREOF OTHER THAN IMITATION JEWELLERY, GLASS EYES OTHER THAN PROSTHETIC ARTICLES; STATUETTES AND OTHER ORNAMENTS OF LAMP-WORKED GLASS, O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70189090",
+                            "description": "GLASS BEADS, IMITATION PEARLS, IMITATION PRECIOUS OR SEMI-PRECIOUS STONES AND SIMILAR GLASS SMALLWARES, AND ARTICLES THEREOF OTHER THAN IMITATION JEWELLERY, GLASS EYES OTHER THAN PROSTHETIC ARTICLES; STATUETTES AND OTHER ORNAMENTS OF LAMP-WORKED GLASS, O…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7019",
+            "description": "GLASS FIBRES (INCLUDING GLASS WOOL) AND ARTICLES THEREOF (FOR EXAMPLE, YARN, ROVINGS, WOVEN FABRICS)",
+            "children": [
+                {
+                    "hsn_code": "701911",
+                    "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Chopped strands, of a length of not more than 50 mm",
+                    "children": [
+                        {
+                            "hsn_code": "70191100",
+                            "description": "GLASS FIBRES (INCLUDING GLASS WOOL) AND ARTICLES THEREOF (FOR EXAMPLE, YARN, ROVINGS, WOVEN FABRICS)-SLIVERS, ROVINGS, YARN AND CHOPPED STRANDS AND MATS THEREOF–CHOPPED STRANDS, OF A LENGTH OF NOT MORE THAN 50 MM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701912",
+                    "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Rovings",
+                    "children": [
+                        {
+                            "hsn_code": "70191200",
+                            "description": "GLASS FIBRES (INCLUDING GLASS WOOL) AND ARTICLES THEREOF (FOR EXAMPLE, YARN, ROVINGS, WOVEN FABRICS)-SLIVERS, ROVINGS, YARN AND CHOPPED STRANDS AND MATS THEREOF–ROVINGS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701913",
+                    "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Other yarn, slivers",
+                    "children": [
+                        {
+                            "hsn_code": "70191300",
+                            "description": "GLASS FIBRES (INCLUDING GLASS WOOL) AND ARTICLES THEREOF (FOR EXAMPLE, YARN, ROVINGS, WOVEN FABRICS)-SLIVERS, ROVINGS, YARN AND CHOPPED STRANDS AND MATS THEREOF–OTHER YARN, SLIVERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701914",
+                    "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Mechanically bonded mats",
+                    "children": [
+                        {
+                            "hsn_code": "70191400",
+                            "description": "GLASS FIBRES (INCLUDING GLASS WOOL) AND ARTICLES THEREOF (FOR EXAMPLE, YARN, ROVINGS, WOVEN FABRICS)-SLIVERS, ROVINGS, YARN AND CHOPPED STRANDS AND MATS THEREOF–MECHANICALLY BONDED MATS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701915",
+                    "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Chemically bonded mats",
+                    "children": [
+                        {
+                            "hsn_code": "70191500",
+                            "description": "GLASS FIBRES (INCLUDING GLASS WOOL) AND ARTICLES THEREOF (FOR EXAMPLE, YARN, ROVINGS, WOVEN FABRICS)-SLIVERS, ROVINGS, YARN AND CHOPPED STRANDS AND MATS THEREOF–CHEMICALLY BONDED MATS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701919",
+                    "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Other",
+                    "children": [
+                        {
+                            "hsn_code": "70191900",
+                            "description": "GLASS FIBRES (INCLUDING GLASS WOOL) AND ARTICLES THEREOF (FOR EXAMPLE, YARN, ROVINGS, WOVEN FABRICS)-SLIVERS, ROVINGS, YARN AND CHOPPED STRANDS AND MATS THEREOF–OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701961",
+                    "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Closed woven fabrics of rovings",
+                    "children": [
+                        {
+                            "hsn_code": "70196100",
+                            "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Closed woven fabrics of rovings~Closed woven fabrics of rovings",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701962",
+                    "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Other closed fabrics of rovings",
+                    "children": [
+                        {
+                            "hsn_code": "70196200",
+                            "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Other closed fabrics of rovings~Other closed fabrics of rovings",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701963",
+                    "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Closed woven fabrics, plain weave, of yarns, not coated or laminated",
+                    "children": [
+                        {
+                            "hsn_code": "70196300",
+                            "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Closed woven fabrics, plain weave, of yarns, not coated or laminated~Closed woven fabrics, plain weave, of yarns, not coated or lamin…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701964",
+                    "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Closed woven fabrics, plain weave, of yarns, coated or laminated",
+                    "children": [
+                        {
+                            "hsn_code": "70196400",
+                            "description": "CLOSED WOVEN FABRICS, PLAIN WEAVE, OF YARNS, COATED OR LAMINATED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701965",
+                    "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Open woven fabrics of a width not exceeding 30cm",
+                    "children": [
+                        {
+                            "hsn_code": "70196500",
+                            "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Open woven fabrics of a width not exceeding 30cm ~Open woven fabrics of a width not exceeding 30cm",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701966",
+                    "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Open woven fabrics of a width exceeding 30 cm",
+                    "children": [
+                        {
+                            "hsn_code": "70196600",
+                            "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Open woven fabrics of a width exceeding 30 cm~Open woven fabrics of a width exceeding 30 cm",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701969",
+                    "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Other",
+                    "children": [
+                        {
+                            "hsn_code": "70196900",
+                            "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Other~Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701971",
+                    "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Veils (thin sheets)",
+                    "children": [
+                        {
+                            "hsn_code": "70197100",
+                            "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Veils (thin sheets)~Veils (thin sheets)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701972",
+                    "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Other closed fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "70197200",
+                            "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Other closed fabrics~Other closed fabrics",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701973",
+                    "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Other open fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "70197300",
+                            "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Other open fabrics~Other open fabrics",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701980",
+                    "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Glass wool and articles of glass wool",
+                    "children": [
+                        {
+                            "hsn_code": "70198000",
+                            "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Glass wool and articles of glass wool~Glass wool and articles of glass wool",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "701990",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "70199000",
+                            "description": "GLASS AND GLASSWARE~Glass fibres (including glass wool) and articles thereof (for example, yarn, rovings, woven fabrics)~Other~Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70199010",
+                            "description": "GLASS FIBRES (INCLUDING GLASS WOOL) AND ARTICLES THEREOF (FOR EXAMPLE, YARN, WOVEN FABRICS) – OTHER: GLASS WOOL OR GLASS FIBRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70199090",
+                            "description": "GLASS FIBRES (INCLUDING GLASS WOOL) AND ARTICLES THEREOF (FOR EXAMPLE, YARN, WOVEN FABRICS) – OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7020",
+            "description": "OTHER ARTICLES OF GLASS",
+            "children": [
+                {
+                    "hsn_code": "702000",
+                    "description": "Other articles of glass",
+                    "children": [
+                        {
+                            "hsn_code": "70200011",
+                            "description": "OTHER ARTICLES OF GLASS OTHER ARTICLES OF GLASS: GLASS SHELLS, GLASS GLOBES AND GLASS FOUNTS: GLOBES FOR LAMPS AND LANTERNS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70200012",
+                            "description": "OTHER ARTICLES OF GLASS OTHER ARTICLES OF GLASS: GLASS SHELLS, GLASS GLOBES AND GLASS FOUNTS: FOUNTS FOR KEROSENE WICK LAMPS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70200019",
+                            "description": "OTHER ARTICLES OF GLASS OTHER ARTICLES OF GLASS: GLASS SHELLS, GLASS GLOBES AND GLASS FOUNTS: OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70200021",
+                            "description": "OTHER ARTICLES OF GLASS OTHER ARTICLES OF GLASS: GLASS CHIMNEYS: FOR LAMPS AND LANTERNS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70200029",
+                            "description": "OTHER ARTICLES OF GLASS OTHER ARTICLES OF GLASS: GLASS CHIMNEYS: OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "70200090",
+                            "description": "OTHER ARTICLES OF GLASS OTHER ARTICLES OF GLASS: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7051",
+            "description": "Lettuce",
+            "children": []
+        },
+        {
+            "hsn_code": "7052",
+            "description": "Chicory",
+            "children": []
+        },
+        {
+            "hsn_code": "7095",
+            "description": "Mushrooms and truffles",
+            "children": []
+        }
+    ]
+}

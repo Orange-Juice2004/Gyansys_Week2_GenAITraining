@@ -1,0 +1,166 @@
+{
+    "chapter": "65",
+    "chapter_name": "Headgear and Parts Thereof",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-65-headgear-and-parts-thereof/",
+    "hsn_tree": [
+        {
+            "hsn_code": "6501",
+            "description": "HATS AND OTHER HEADGER, KNITTED OR CROCHETED, OR MADE UP FROM LACE, FELT OR OTHER TEXTILE FABRIC, IN THE PIECE (BUT NOT IN STRIPS), WHETHER OR NOT LINED OR TRIMMED; HAIR-NETS OF ANY MATERIAL, WHETHER OR NOT LINED OR TRIMMED",
+            "children": [
+                {
+                    "hsn_code": "650100",
+                    "description": "Hat-forms, hat bodies and hoods of felt, neither blocked to shape nor with made brims; plateaux and manchons (including slit manchons), of felt",
+                    "children": [
+                        {
+                            "hsn_code": "65010010",
+                            "description": "HAT-FORMS, HAT BODIES AND HOODS OF FELT, NEITHER BLOCKED TO SHAPE NOR WITH MADE BRIMS; PLATEAUX AND MANCHONS (INCLUDING SLIT MANCHONS), OF FELT HAT-FORMS, HAT BODIES AND HOODS OF FELT, NEITHER BLOCKED TO SHAPE NOR WITH MADE BRIMS; PLATEAUX AND MANCHONS (…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "65010020",
+                            "description": "HAT-FORMS, HAT BODIES AND HOODS OF FELT, NEITHER BLOCKED TO SHAPE NOR WITH MADE BRIMS; PLATEAUX AND MANCHONS (INCLUDING SLIT MANCHONS), OF FELT HAT-FORMS, HAT BODIES AND HOODS OF FELT, NEITHER BLOCKED TO SHAPE NOR WITH MADE BRIMS; PLATEAUX AND MANCHONS (…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "65010090",
+                            "description": "HAT-FORMS, HAT BODIES AND HOODS OF FELT, NEITHER BLOCKED TO SHAPE NOR WITH MADE BRIMS; PLATEAUX AND MANCHONS (INCLUDING SLIT MANCHONS), OF FELT HAT-FORMS, HAT BODIES AND HOODS OF FELT, NEITHER BLOCKED TO SHAPE NOR WITH MADE BRIMS; PLATEAUX AND MANCHONS (…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6502",
+            "description": "HAT-SHAPES, PLAITED OR MADE BY ASSEMBLING STRIPS OF ANY MATERIAL, NEITHER BLOCKED TO SHAPE, NOR WITH MADE BRIMS, NOR LINED, NOR TRIMMED",
+            "children": [
+                {
+                    "hsn_code": "650200",
+                    "description": "Hat-shapes, plaited or made by assembling strips of any material, neither blocked to shape, nor with made brims, nor lined, nor trimmed",
+                    "children": [
+                        {
+                            "hsn_code": "65020010",
+                            "description": "HAT-SHAPES, PLAITED OR MADE BY ASSEMBLING STRIPS OF ANY MATERIAL, NEITHER BLOCKED TO SHAPE, NOR WITH MADE BRIMS, NOR LINED, NOR TRIMMED HAT-SHAPES, PLAITED OR MADE BY ASSEMBLING STRIPS OF ANY MATERIAL, NEITHER BLOCKED TO SHAPE, NOR WITH MADE BRIMS, NOR L…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "65020020",
+                            "description": "HAT-SHAPES, PLAITED OR MADE BY ASSEMBLING STRIPS OF ANY MATERIAL, NEITHER BLOCKED TO SHAPE, NOR WITH MADE BRIMS, NOR LINED, NOR TRIMMED HAT-SHAPES, PLAITED OR MADE BY ASSEMBLING STRIPS OF ANY MATERIAL, NEITHER BLOCKED TO SHAPE, NOR WITH MADE BRIMS, NOR L…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "65020090",
+                            "description": "HAT-SHAPES, PLAITED OR MADE BY ASSEMBLING STRIPS OF ANY MATERIAL, NEITHER BLOCKED TO SHAPE, NOR WITH MADE BRIMS, NOR LINED, NOR TRIMMED HAT-SHAPES, PLAITED OR MADE BY ASSEMBLING STRIPS OF ANY MATERIAL, NEITHER BLOCKED TO SHAPE, NOR WITH MADE BRIMS, NOR L…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6503",
+            "description": "OMITTED",
+            "children": []
+        },
+        {
+            "hsn_code": "6504",
+            "description": "HATS AND OTHER HEADGEAR, PLAITED OR MADE BY ASSEMBLING STRIPS OF ANY MATERIAL, WHETHER ORNOT LINED OR TRIMMED",
+            "children": [
+                {
+                    "hsn_code": "650400",
+                    "description": "Hats and other head gear",
+                    "children": [
+                        {
+                            "hsn_code": "65040000",
+                            "description": "HATS AND OTHER HEADGEAR, PLAITED OR MADE BY ASSEMBLING STRIPS OF ANY MATERIAL, WHETHER ORNOT LINED OR TRIMMED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6505",
+            "description": "HATS AND OTHER HEADGEAR, KNITTED OR CROCHETED, OR MADE UP FROM LACE, FELT OR OTHER TEXTILE FABRIC, IN THE PIECE (BUT NOT IN STRIPS), WHETHER OR NOT LINED OR TRIMMED; HAIR-NETS OF ANY MATERIAL, WHETHER OR NOT LINED OR TRIMMED",
+            "children": [
+                {
+                    "hsn_code": "650500",
+                    "description": "Hats and other headgear, knitted or crocheted, or made up from lace, felt or other textile fabric, in the piece (but not in strips), whether or not lined or trimmed; hair-nets of any material, whether or not lined or trimmed",
+                    "children": [
+                        {
+                            "hsn_code": "65050010",
+                            "description": "HATS AND OTHER HEADGEAR, KNITTED OR CROCHETED, OR MADE UP FROM LACE, FELT OR OTHER TEXTILE FABRIC, IN THE PIECE (BUT NOT IN STRIPS), WHETHER OR NOT LINED OR TRIMMED; HAIR-NETS OF ANY MATERIAL, WHETHER OR NOT LINED OR TRIMMED— HAIR-NETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "65050090",
+                            "description": "HATS AND OTHER HEADGEAR, KNITTED OR CROCHETED, OR MADE UP FROM LACE, FELT OR OTHER TEXTILE FABRIC, IN THE PIECE (BUT NOT IN STRIPS), WHETHER OR NOT LINED OR TRIMMED; HAIR-NETS OF ANY MATERIAL, WHETHER OR NOT LINED OR TRIMME—OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6506",
+            "description": "OTHER HEADGEAR, WHETHER OR NOT LINED OR TRIMMED",
+            "children": [
+                {
+                    "hsn_code": "650610",
+                    "description": "Safety headgear",
+                    "children": [
+                        {
+                            "hsn_code": "65061010",
+                            "description": "OTHER HEADGEAR, WHETHER OR NOT LINED OR TRIMMED SAFETY HEADGEAR: SPEED GLASS WELDING HELMETS OR OTHER HELMETS MEANT FOR INDUSTRIAL USE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "65061090",
+                            "description": "OTHER HEADGEAR, WHETHER OR NOT LINED OR TRIMMED SAFETY HEADGEAR: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "650691",
+                    "description": "HEADGEAR AND PARTS THEREOF~Other headgear, whether or not lined",
+                    "children": [
+                        {
+                            "hsn_code": "65069100",
+                            "description": "OTHER HEADGEAR, WHETHER OR NOT LINED OR TRIMMED OTHER:OF RUBBER OR OF PLASTICS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "650699",
+                    "description": "HEADGEAR AND PARTS THEREOF~Other headgear, whether or not lined",
+                    "children": [
+                        {
+                            "hsn_code": "65069900",
+                            "description": "OTHER HEADGEAR, WHETHER OR NOT LINED OR TRIMMED OTHER:OF OTHER MATERIALS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6507",
+            "description": "HEAD-BANDS, LININGS, COVERS, HAT FOUNDATIONS, HAT FRAMES, PEAKS AND CHINSTRAPS, FOR HEADGEAR",
+            "children": [
+                {
+                    "hsn_code": "650700",
+                    "description": "HEADGEAR AND PARTS THEREOF~Head-bands, linings, covers, hatfoundations, hat frames, peaks and chinstraps, for headgear~Head-bands, linings, covers, hatfoundations, hat frames, peaks and chinstraps, for headgear",
+                    "children": [
+                        {
+                            "hsn_code": "65070000",
+                            "description": "HEAD-BANDS, LININGS, COVERS, HAT FOUNDATIONS, HAT FRAMES, PEAKS AND CHINSTRAPS, FOR HEADGEAR",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

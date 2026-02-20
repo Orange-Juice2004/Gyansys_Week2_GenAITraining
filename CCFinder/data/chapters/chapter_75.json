@@ -1,0 +1,292 @@
+{
+    "chapter": "75",
+    "chapter_name": "Nickel Products and Articles",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-75-nickel-products-and-articles/",
+    "hsn_tree": [
+        {
+            "hsn_code": "7501",
+            "description": "NICKEL MATTES, NICKEL OXIDE SINTERS AND OTHER INTERMEDIATE",
+            "children": [
+                {
+                    "hsn_code": "750110",
+                    "description": "NICKEL AND ARTICLES THEREOF~Nickel mattes, nickel oxide sinters and other intermediate products of nickel metallurgy~Nickel mattes",
+                    "children": [
+                        {
+                            "hsn_code": "75011000",
+                            "description": "NICKEL MATTES, NICKEL OXIDE SINTERS AND OTHER INTERMEDIATE PRODUCTS OF NICKEL METALLURGY – NICKEL MATTES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "750120",
+                    "description": "NICKEL AND ARTICLES THEREOF~Nickel mattes, nickel oxide sinters and other intermediate products of nickel metallurgy~Nickel oxide sinters and other intermediate products of Nickel metallurgy",
+                    "children": [
+                        {
+                            "hsn_code": "75012000",
+                            "description": "NICKEL MATTES, NICKEL OXIDE SINTERS AND OTHER INTERMEDIATE PRODUCTS OF NICKEL METALLURGY – NICKEL OXIDE SINTERS AND OTHER INTERMEDIATE PRODUCTS OF NICKEL METALLURGY",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7502",
+            "description": "UNWROUGHT NICKEL",
+            "children": [
+                {
+                    "hsn_code": "750210",
+                    "description": "NICKEL AND ARTICLES THEREOF~Unwrought nickel~Nickel, not alloyed",
+                    "children": [
+                        {
+                            "hsn_code": "75021000",
+                            "description": "UNWROUGHT NICKEL – NICKEL, NOT ALLOYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "750220",
+                    "description": "Nickel alloys",
+                    "children": [
+                        {
+                            "hsn_code": "75022010",
+                            "description": "UNWROUGHT NICKEL – NICKEL ALLOYS :CUPRO-NICKEL CONTAINING MORE THAN 40% BY WEIGHT OF NICKEL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "75022020",
+                            "description": "UNWROUGHT NICKEL – NICKEL ALLOYS :MONEL METAL INCLUDING `K MONEL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "75022030",
+                            "description": "UNWROUGHT NICKEL – NICKEL ALLOYS :NICKEL ALLOYS CONTAINING MORE THAN 40% BY WEIGHT OF NICKEL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "75022040",
+                            "description": "UNWROUGHT NICKEL – NICKEL ALLOYS :NICKEL ALLOYS CONTAINING MORE THAN 10 % BUT NOT MORE THAN 40 % BY WEIGHT OF NICKEL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "75022090",
+                            "description": "UNWROUGHT NICKEL – NICKEL ALLOYS :OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7503",
+            "description": "NICKEL WASTE AND SCRAP",
+            "children": [
+                {
+                    "hsn_code": "750300",
+                    "description": "Nickel waste and scrap",
+                    "children": [
+                        {
+                            "hsn_code": "75030010",
+                            "description": "NICKEL WASTE AND SCRAP – NICKEL WASTE AND SCRAP : NICKEL SCRAP, NAMELY THE FOLLOWING : NEW NICKEL SCRAP COVERED BY ISRI CODE WORD `AROMA; OLD NICKEL SCRAP COVERED BY ISRI CODE WORD `BURLY; NEW CUPRO NICKEL CLIPS AND SOLIDS COVERED BY ISRI CODE WORD `DAND…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "75030090",
+                            "description": "NICKEL WASTE AND SCRAP – NICKEL WASTE AND SCRAP : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7504",
+            "description": "NICKEL POWDERS AND FLAKES",
+            "children": [
+                {
+                    "hsn_code": "750400",
+                    "description": "NICKEL AND ARTICLES THEREOF~Nickel powders and flakes~Nickel powders and flakes",
+                    "children": [
+                        {
+                            "hsn_code": "75040000",
+                            "description": "NICKEL POWDERS AND FLAKES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7505",
+            "description": "NICKEL BARS, RODS, PROFILES AND WIRE – Bars, rods and profiles",
+            "children": [
+                {
+                    "hsn_code": "750511",
+                    "description": "Of nickel, not alloyed",
+                    "children": [
+                        {
+                            "hsn_code": "75051110",
+                            "description": "NICKEL BARS, RODS, PROFILES AND WIRE – BARS, RODS AND PROFILES : OF NICKEL, NOT ALLOYED : HOLLOW BARS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "75051120",
+                            "description": "NICKEL BARS, RODS, PROFILES AND WIRE – BARS, RODS AND PROFILES : OF NICKEL, NOT ALLOYED : OTHER BARS; RODS AND PROFILES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "750512",
+                    "description": "Of nickel alloys",
+                    "children": [
+                        {
+                            "hsn_code": "75051210",
+                            "description": "NICKEL BARS, RODS, PROFILES AND WIRE – BARS, RODS AND PROFILES : OF NICKEL ALLOYS : HOLLOW BARS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "75051220",
+                            "description": "NICKEL BARS, RODS, PROFILES AND WIRE – BARS, RODS AND PROFILES : OF NICKEL ALLOYS : OTHER BARS; RODS AND PROFILES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "750521",
+                    "description": "NICKEL AND ARTICLES THEREOF~Nickel bars, rods, profiles and wire~Of nickel, not alloyed",
+                    "children": [
+                        {
+                            "hsn_code": "75052100",
+                            "description": "NICKEL BARS, RODS, PROFILES AND WIRE – WIRE : OF NICKEL, NOT ALLOYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "750522",
+                    "description": "NICKEL AND ARTICLES THEREOF~Nickel bars, rods, profiles and wire~Of nickel alloys",
+                    "children": [
+                        {
+                            "hsn_code": "75052200",
+                            "description": "NICKEL BARS, RODS, PROFILES AND WIRE – WIRE : OF NICKEL ALLOYS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7506",
+            "description": "NICKEL PLATES, SHEETS, STRIP AND FOIL",
+            "children": [
+                {
+                    "hsn_code": "750610",
+                    "description": "NICKEL AND ARTICLES THEREOF~Nickel plates, sheets, strip and foil~ Of nickel, not alloyed",
+                    "children": [
+                        {
+                            "hsn_code": "75061000",
+                            "description": "NICKEL PLATES, SHEETS, STRIP AND FOIL – OF NICKEL, NOT ALLOYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "750620",
+                    "description": "NICKEL AND ARTICLES THEREOF~Nickel plates, sheets, strip and foil~ Of nickel alloys",
+                    "children": [
+                        {
+                            "hsn_code": "75062000",
+                            "description": "NICKEL PLATES, SHEETS, STRIP AND FOIL – OF NICKEL ALLOYS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7507",
+            "description": "NICKEL TUBES, PIPES AND TUBE OR PIPE FITTINGS (FOR EXAMPLE, COUPLINGS, ELBOWS, SLEEVES) – Tubes and pipes",
+            "children": [
+                {
+                    "hsn_code": "750711",
+                    "description": "NICKEL AND ARTICLES THEREOF~Nickel tubes, pipes and tube or pipe fittings",
+                    "children": [
+                        {
+                            "hsn_code": "75071100",
+                            "description": "NICKEL TUBES, PIPES AND TUBE OR PIPE FITTINGS (FOR EXAMPLE, COUPLINGS, ELBOWS, SLEEVES) – TUBES AND PIPES : OF NICKEL, NOT ALLOYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "750712",
+                    "description": "NICKEL AND ARTICLES THEREOF~Nickel tubes, pipes and tube or pipe fittings",
+                    "children": [
+                        {
+                            "hsn_code": "75071200",
+                            "description": "NICKEL TUBES, PIPES AND TUBE OR PIPE FITTINGS (FOR EXAMPLE, COUPLINGS, ELBOWS, SLEEVES) – TUBES AND PIPES : OF NICKEL ALLOYS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "750720",
+                    "description": "NICKEL AND ARTICLES THEREOF~Nickel tubes, pipes and tube or pipe fittings",
+                    "children": [
+                        {
+                            "hsn_code": "75072000",
+                            "description": "NICKEL TUBES, PIPES AND TUBE OR PIPE FITTINGS (FOR EXAMPLE, COUPLINGS, ELBOWS, SLEEVES) – TUBE OR PIPE FITTINGS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7508",
+            "description": "OTHER ARTICLES OF NICKEL",
+            "children": [
+                {
+                    "hsn_code": "750810",
+                    "description": "NICKEL AND ARTICLES THEREOF~Other articles of nickel~Cloth, grill and netting, of nickel wire",
+                    "children": [
+                        {
+                            "hsn_code": "75081000",
+                            "description": "OTHER ARTICLES OF NICKEL – CLOTH, GRILL AND NETTING, OF NICKEL WIRE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "750890",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "75089010",
+                            "description": "OTHER ARTICLES OF NICKEL – OTHER : ELECTROPLATING ANODES OF NICKEL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "75089020",
+                            "description": "OTHER ARTICLES OF NICKEL – OTHER : BLANKS ORDINARILY USED FOR MANUFACTURING TUBES AND PIPES OF NICKEL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "75089030",
+                            "description": "OTHER ARTICLES OF NICKEL – OTHER : NICKEL SCREEN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "75089090",
+                            "description": "OTHER ARTICLES OF NICKEL – OTHER : OTHER ARTICLES OF NICKEL AND NICKEL ALLOY",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

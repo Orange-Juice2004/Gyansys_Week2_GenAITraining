@@ -1,0 +1,404 @@
+{
+    "chapter": "86",
+    "chapter_name": "Tramway or Railway Locomotives, Track Fixtures and Fittings, Rolling Stock, and Traffic Signalling Equipment",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-86-tramway-or-railway-locomotives-track-fixtures-and-fittings-rolling-stock-and-traffic-signalling-equipment/",
+    "hsn_tree": [
+        {
+            "hsn_code": "8601",
+            "description": "RAIL LOCOMOTIVES POWERED FROM AN EXTERNAL SOURCE OF ELECTRICITY OR BY ELECTRIC ACCUMULATORS",
+            "children": [
+                {
+                    "hsn_code": "860110",
+                    "description": "RAILWAY OR TRAMWAY LOCOMOTIVES, ROLLING-STOCK AND PARTS THEREOF; RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS AND PARTS THEREOF; MECHANICAL (INCLUDING ELECTRO-MECHANICAL) TRAFFIC SIGNALLING EQUIPMENT OF ALL KIND ~Rail locomotives powered from an extern…",
+                    "children": [
+                        {
+                            "hsn_code": "86011000",
+                            "description": "RAIL LOCOMOTIVES POWERED FROM AN EXTERNAL SOURCE OF ELECTRICITY OR BY ELECTRIC ACCUMULATORS POWERED FROM AN EXTERNAL SOURCE OF ELECTRICITY",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "860120",
+                    "description": "RAILWAY OR TRAMWAY LOCOMOTIVES, ROLLING-STOCK AND PARTS THEREOF; RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS AND PARTS THEREOF; MECHANICAL (INCLUDING ELECTRO-MECHANICAL) TRAFFIC SIGNALLING EQUIPMENT OF ALL KIND ~Rail locomotives powered from an extern…",
+                    "children": [
+                        {
+                            "hsn_code": "86012000",
+                            "description": "RAIL LOCOMOTIVES POWERED FROM AN EXTERNAL SOURCE OF ELECTRICITY OR BY ELECTRIC ACCUMULATORS POWERED BY ELECTRIC ACCUMULATORS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8602",
+            "description": "OTHER RAIL LOCOMOTIVES; LOCOMOTIVE TENDERs",
+            "children": [
+                {
+                    "hsn_code": "860210",
+                    "description": "RAILWAY OR TRAMWAY LOCOMOTIVES, ROLLING-STOCK AND PARTS THEREOF; RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS AND PARTS THEREOF; MECHANICAL (INCLUDING ELECTRO-MECHANICAL) TRAFFIC SIGNALLING EQUIPMENT OF ALL KIND ~Other rail locomotives; locomotive tend…",
+                    "children": [
+                        {
+                            "hsn_code": "86021000",
+                            "description": "OTHER RAIL LOCOMOTIVES; LOCOMOTIVE TENDERS DIESEL-ELECTRIC LOCOMOTIVES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "860290",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "86029010",
+                            "description": "OTHER RAIL LOCOMOTIVES; LOCOMOTIVE TENDERS – OTHER : STEAM LOCOMOTIVES AND TENDERS THEREOF",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "86029090",
+                            "description": "OTHER RAIL LOCOMOTIVES; LOCOMOTIVE TENDERS – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8603",
+            "description": "SELF-PROPELLED RAILWAY OR TRAMWAY COACHES, VANS AND TRUCKS, OTHER THAN THOSE OF HEADING 8604",
+            "children": [
+                {
+                    "hsn_code": "860310",
+                    "description": "RAILWAY OR TRAMWAY LOCOMOTIVES, ROLLING-STOCK AND PARTS THEREOF; RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS AND PARTS THEREOF; MECHANICAL (INCLUDING ELECTRO-MECHANICAL) TRAFFIC SIGNALLING EQUIPMENT OF ALL KIND ~Self-propelled railway or tramway coach…",
+                    "children": [
+                        {
+                            "hsn_code": "86031000",
+                            "description": "SELF-PROPELLED RAILWAY OR TRAMWAY COACHES, VANS AND TRUCKS, OTHER THAN THOSE OF HEADING 8604 POWERED FROM AN EXTERNAL SOURCE OF ELECTRICITY",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "860390",
+                    "description": "RAILWAY OR TRAMWAY LOCOMOTIVES, ROLLING-STOCK AND PARTS THEREOF; RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS AND PARTS THEREOF; MECHANICAL (INCLUDING ELECTRO-MECHANICAL) TRAFFIC SIGNALLING EQUIPMENT OF ALL KIND ~Self-propelled railway or tramway coach…",
+                    "children": [
+                        {
+                            "hsn_code": "86039000",
+                            "description": "SELF-PROPELLED RAILWAY OR TRAMWAY COACHES, VANS AND TRUCKS, OTHER THAN THOSE OF HEADING 8604 OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8604",
+            "description": "RAILWAY OR TRAMWAY MAINTENANCE OR SERVICE VEHICLES WHETHER OR NOT SELF-PROPELLED (FOR EXAMPLE, WORKSHOPS, CRANES, BALLAST TAMPERS, TRACK-LINERS, TESTING COACHES AND TRACK INSPECTION VEHICLES)",
+            "children": [
+                {
+                    "hsn_code": "860400",
+                    "description": "RAILWAY OR TRAMWAY LOCOMOTIVES, ROLLING-STOCK AND PARTS THEREOF; RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS AND PARTS THEREOF; MECHANICAL (INCLUDING ELECTRO-MECHANICAL) TRAFFIC SIGNALLING EQUIPMENT OF ALL KIND ~Railway or tramway maintenance or servi…",
+                    "children": [
+                        {
+                            "hsn_code": "86040000",
+                            "description": "RAILWAY OR TRAMWAY MAINTENANCE OR SERVICE VEHICLES WHETHER OR NOT SELF-PROPELLED (FOR EXAMPLE, WORKSHOPS, CRANES, BALLAST TAMPERS, TRACK-LINERS,TESTING COACHES AND TRACK INSPECTION VEHICLES)",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8605",
+            "description": "RAILWAY OR TRAMWAY PASSENGER COACHES, NOT SELF-PROPELLED; LUGGAGE VANS, POST OFFICE COACHES AND OTHER SPECIAL PURPOSE RAILWAY OR TRAMWAY COACHES, NOT SELF-PROPELLED (EXCLUDING THOSE OF HEADING 8604)",
+            "children": [
+                {
+                    "hsn_code": "860500",
+                    "description": "RAILWAY OR TRAMWAY LOCOMOTIVES, ROLLING-STOCK AND PARTS THEREOF; RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS AND PARTS THEREOF; MECHANICAL (INCLUDING ELECTRO-MECHANICAL) TRAFFIC SIGNALLING EQUIPMENT OF ALL KIND ~Railway or tramway passenger coaches, n…",
+                    "children": [
+                        {
+                            "hsn_code": "86050000",
+                            "description": "RAILWAY OR TRAMWAY PASSENGER COACHES, NOT  SELF-PROPELLED; LUGGAGE VANS, POST OFFICE COACHES AND OTHER SPECIAL PURPOSE RAILWAY OR TRAMWAY COACHES, NOT SELF-PROPELLED (EXCLUDING THOSE OF HEADING 8604)",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8606",
+            "description": "RAILWAY OR TRAMWAY GOODS VANS AND WAGONS, NOT SELF-PROPELLED",
+            "children": [
+                {
+                    "hsn_code": "860610",
+                    "description": "Tank wagons and the like",
+                    "children": [
+                        {
+                            "hsn_code": "86061010",
+                            "description": "RAILWAY OR TRAMWAY GOODS VANS AND WAGONS, NOT SELF-PROPELLED – TANK WAGONS AND THE LIKE : FOUR WHEELER TANK WAGONS OF PAY-LOAD EXCEEDING 23 TONNES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "86061020",
+                            "description": "RAILWAY OR TRAMWAY GOODS VANS AND WAGONS, NOT SELF-PROPELLED – TANK WAGONS AND THE LIKE : EIGHT WHEELER TANK WAGONS OF PAY-LOAD NOT EXCEEDING 60 TONNES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "86061090",
+                            "description": "RAILWAY OR TRAMWAY GOODS VANS AND WAGONS, NOT SELF-PROPELLED – RAILWAY OR TRAMWAY GOODS VANS AND WAGONS, NOT SELF-PROPELLED – TANK WAGONS AND THE LIKE : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "860630",
+                    "description": "RAILWAY OR TRAMWAY LOCOMOTIVES, ROLLING-STOCK AND PARTS THEREOF; RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS AND PARTS THEREOF; MECHANICAL (INCLUDING ELECTRO-MECHANICAL) TRAFFIC SIGNALLING EQUIPMENT OF ALL KIND ~Railway or tramway goods vans and wagon…",
+                    "children": [
+                        {
+                            "hsn_code": "86063000",
+                            "description": "RAILWAY OR TRAMWAY GOODS VANS AND WAGONS, NOT SELF-PROPELLED – SELF-DISCHARGING VANS AND WAGONS, OTHER THAN THOSE OF SUB-HEADING 8606 10",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "860691",
+                    "description": "Covered and closed",
+                    "children": [
+                        {
+                            "hsn_code": "86069110",
+                            "description": "RAILWAY OR TRAMWAY GOODS VANS AND WAGONS, NOT SELF-PROPELLED – OTHER: COVERED AND CLOSED : METER GUAGE EIGHT WHEELER COVERED WAGONS OF PAY-LOAD NOT EXCEEDING 38 TONNES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "86069120",
+                            "description": "RAILWAY OR TRAMWAY GOODS VANS AND WAGONS, NOT SELF-PROPELLED – OTHER: COVERED AND CLOSED : BROAD GUAGE EIGHT WHEELER COVERED WAGONS OF PAY-LOAD NOT EXCEEDING 60 TONNES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "86069190",
+                            "description": "RAILWAY OR TRAMWAY GOODS VANS AND WAGONS, NOT SELF-PROPELLED – OTHER: COVERED AND CLOSED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "860692",
+                    "description": "Open with non-removable sides of a height exceeding 60 cms",
+                    "children": [
+                        {
+                            "hsn_code": "86069210",
+                            "description": "RAILWAY OR TRAMWAY GOODS VANS AND WAGONS, NOT SELF-PROPELLED – OTHER: OPEN WITH NON-REMOVABLE SIDES OF A HEIGHT EXCEEDING 60 CMS: BOGIE EIGHT WHEELER WAGONS OF PAY-LOAD NOT EXCEEDING 60 TONNES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "86069220",
+                            "description": "RAILWAY OR TRAMWAY GOODS VANS AND WAGONS, NOT SELF-PROPELLED – OTHER: OPEN WITH NON-REMOVABLE SIDES OF A HEIGHT EXCEEDING 60 CMS: BROAD GUAGE BOGIE EIGHT WHEELER WAGONS OF PAY-LOAD EXCEEDING 60 TONNES BUT NOT EXCEEDING 67 TONNES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "86069290",
+                            "description": "RAILWAY OR TRAMWAY GOODS VANS AND WAGONS, NOT SELF-PROPELLED – OTHER: OPEN WITH NON-REMOVABLE SIDES OF A HEIGHT EXCEEDING 60 CMS: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "860699",
+                    "description": "RAILWAY OR TRAMWAY LOCOMOTIVES, ROLLING-STOCK AND PARTS THEREOF; RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS AND PARTS THEREOF; MECHANICAL (INCLUDING ELECTRO-MECHANICAL) TRAFFIC SIGNALLING EQUIPMENT OF ALL KIND ~Railway or tramway goods vans and wagon…",
+                    "children": [
+                        {
+                            "hsn_code": "86069900",
+                            "description": "RAILWAY OR TRAMWAY GOODS VANS AND WAGONS, NOT SELF-PROPELLED – OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8607",
+            "description": "PARTS OF RAILWAY OR TRAMWAY LOCOMOTIVES OR ROLLING-STOCK – Bogies, bissel-bogies, axles and wheels, and parts thereof",
+            "children": [
+                {
+                    "hsn_code": "860711",
+                    "description": "RAILWAY OR TRAMWAY LOCOMOTIVES, ROLLING-STOCK AND PARTS THEREOF; RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS AND PARTS THEREOF; MECHANICAL (INCLUDING ELECTRO-MECHANICAL) TRAFFIC SIGNALLING EQUIPMENT OF ALL KIND ~Parts of railway or tramway locomotives…",
+                    "children": [
+                        {
+                            "hsn_code": "86071100",
+                            "description": "PARTS OF RAILWAY OR TRAMWAY LOCOMOTIVES OR ROLLING-STOCK – BOGIES, BISSEL-BOGIES, AXLES AND WHEELS, AND PARTS THEREOF : DRIVING BOGIES AND BISSEL-BOGIES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "860712",
+                    "description": "RAILWAY OR TRAMWAY LOCOMOTIVES, ROLLING-STOCK AND PARTS THEREOF; RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS AND PARTS THEREOF; MECHANICAL (INCLUDING ELECTRO-MECHANICAL) TRAFFIC SIGNALLING EQUIPMENT OF ALL KIND ~Parts of railway or tramway locomotives…",
+                    "children": [
+                        {
+                            "hsn_code": "86071200",
+                            "description": "PARTS OF RAILWAY OR TRAMWAY LOCOMOTIVES OR ROLLING-STOCK – BOGIES, BISSEL-BOGIES, AXLES AND WHEELS, AND PARTS THEREOF : OTHER BOGIES AND BISSEL-BOGIES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "860719",
+                    "description": "Other including parts",
+                    "children": [
+                        {
+                            "hsn_code": "86071910",
+                            "description": "PARTS OF RAILWAY OR TRAMWAY LOCOMOTIVES OR ROLLING-STOCK – BOGIES, BISSEL-BOGIES, AXLES AND WHEELS, AND PARTS THEREOF : OTHER INCLUDING PARTS : AXLES, WHEELS FOR COACHES, VAN AND WAGONS (ROLLING-STOCK)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "86071920",
+                            "description": "PARTS OF RAILWAY OR TRAMWAY LOCOMOTIVES OR ROLLING-STOCK – BOGIES, BISSEL-BOGIES, AXLES AND WHEELS, AND PARTS THEREOF : OTHER INCLUDING PARTS : AXLES AND WHEELS FOR LOCOMOTIVES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "86071930",
+                            "description": "PARTS OF RAILWAY OR TRAMWAY LOCOMOTIVES OR ROLLING-STOCK – BOGIES, BISSEL-BOGIES, AXLES AND WHEELS, AND PARTS THEREOF : OTHER INCLUDING PARTS : AXLE BOXES (LUBRICATING OR GREASE BOX)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "86071990",
+                            "description": "PARTS OF RAILWAY OR TRAMWAY LOCOMOTIVES OR ROLLING-STOCK – BOGIES, BISSEL-BOGIES, AXLES AND WHEELS, AND PARTS THEREOF : OTHER INCLUDING PARTS : OTHER PARTS OF AXLES AND WHEELS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "860721",
+                    "description": "RAILWAY OR TRAMWAY LOCOMOTIVES, ROLLING-STOCK AND PARTS THEREOF; RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS AND PARTS THEREOF; MECHANICAL (INCLUDING ELECTRO-MECHANICAL) TRAFFIC SIGNALLING EQUIPMENT OF ALL KIND ~Parts of railway or tramway locomotives…",
+                    "children": [
+                        {
+                            "hsn_code": "86072100",
+                            "description": "PARTS OF RAILWAY OR TRAMWAY LOCOMOTIVES OR ROLLING-STOCK – BRAKES AND PARTS THEREOF : AIR BRAKES AND PARTS THEREOF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "860729",
+                    "description": "RAILWAY OR TRAMWAY LOCOMOTIVES, ROLLING-STOCK AND PARTS THEREOF; RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS AND PARTS THEREOF; MECHANICAL (INCLUDING ELECTRO-MECHANICAL) TRAFFIC SIGNALLING EQUIPMENT OF ALL KIND ~Parts of railway or tramway locomotives…",
+                    "children": [
+                        {
+                            "hsn_code": "86072900",
+                            "description": "PARTS OF RAILWAY OR TRAMWAY LOCOMOTIVES OR ROLLING-STOCK – BRAKES AND PARTS THEREOF : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "860730",
+                    "description": "Hooks and other coupling devices, buffers and parts thereof",
+                    "children": [
+                        {
+                            "hsn_code": "86073010",
+                            "description": "PARTS OF RAILWAY OR TRAMWAY LOCOMOTIVES OR ROLLING-STOCK HOOKS AND OTHER COUPLING DEVICES, BUFFERS AND PARTS THEREOF: BUFFERS AND COUPLING DEVICES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "86073090",
+                            "description": "PARTS OF RAILWAY OR TRAMWAY LOCOMOTIVES OR ROLLING-STOCK HOOKS AND OTHER COUPLING DEVICES, BUFFERS AND PARTS THEREOF: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "860791",
+                    "description": "RAILWAY OR TRAMWAY LOCOMOTIVES, ROLLING-STOCK AND PARTS THEREOF; RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS AND PARTS THEREOF; MECHANICAL (INCLUDING ELECTRO-MECHANICAL) TRAFFIC SIGNALLING EQUIPMENT OF ALL KIND ~Parts of railway or tramway locomotives…",
+                    "children": [
+                        {
+                            "hsn_code": "86079100",
+                            "description": "PARTS OF RAILWAY OR TRAMWAY LOCOMOTIVES OR ROLLING-STOCK – OTHER : OF LOCOMOTIVES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "860799",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "86079910",
+                            "description": "PARTS OF RAILWAY OR TRAMWAY LOCOMOTIVES OR ROLLING-STOCK – OTHER : OTHER : PARTS OF COACH WORK OF RAILWAY RUNNING STOCK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "86079920",
+                            "description": "PARTS OF RAILWAY OR TRAMWAY LOCOMOTIVES OR ROLLING-STOCK – OTHER : OTHER : PARTS OF TRAMWAY, LOCOMOTIVES AND RUNNING STOCK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "86079930",
+                            "description": "PARTS OF RAILWAY OR TRAMWAY LOCOMOTIVES OR ROLLING-STOCK – OTHER : OTHER : HYDRAULIC SHOCK ABSORBERS FOR RAILWAY BOGIES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "86079990",
+                            "description": "PARTS OF RAILWAY OR TRAMWAY LOCOMOTIVES OR ROLLING-STOCK – OTHER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8608",
+            "description": "RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS; MECHANICAL (INCLUDING ELECTOMECHANICAL) SIGNALLING, SAFETY OR TRAFFIC CONTROL EQUIPMENT FOR RAILWAY, TRAMWAYS, ROADS, INLAND WATERWAYS, PARKING FACILITIES, PORT INSTALLATION OR AIR-FIELDS; PARTS OF THE FORE…",
+            "children": [
+                {
+                    "hsn_code": "860800",
+                    "description": "Railway or tramway track fixtures and fittings; mechanical (including electomechanical) signalling, safety or traffic control equipment for railway, tramways, roads, inland waterways, parking facilities, port installation or air-fields; parts of the fore…",
+                    "children": [
+                        {
+                            "hsn_code": "86080010",
+                            "description": "RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS; MECHANICAL (INCLUDING ELECTO-MECHANICAL) SIGNALLING, SAFETY OR TRAFFIC CONTROL EQUIPMENT FOR RAILWAY, TRAMWAYS, ROADS, INLAND WATERWAYS, PARKING FACILITIES, PORT INSTALLATION OR AIR-FIELDS; PARTS OF THE FOR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "86080020",
+                            "description": "RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS; MECHANICAL (INCLUDING ELECTO-MECHANICAL) SIGNALLING, SAFETY OR TRAFFIC CONTROL EQUIPMENT FOR RAILWAY, TRAMWAYS, ROADS, INLAND WATERWAYS, PARKING FACILITIES, PORT INSTALLATION OR AIR-FIELDS; PARTS OF THE FOR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "86080030",
+                            "description": "RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS; MECHANICAL (INCLUDING ELECTO-MECHANICAL) SIGNALLING, SAFETY OR TRAFFIC CONTROL EQUIPMENT FOR RAILWAY, TRAMWAYS, ROADS, INLAND WATERWAYS, PARKING FACILITIES, PORT INSTALLATION OR AIR-FIELDS; PARTS OF THE FOR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "86080040",
+                            "description": "RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS; MECHANICAL (INCLUDING ELECTO-MECHANICAL) SIGNALLING, SAFETY OR TRAFFIC CONTROL EQUIPMENT FOR RAILWAY, TRAMWAYS, ROADS, INLAND WATERWAYS, PARKING FACILITIES, PORT INSTALLATION OR AIR-FIELDS; PARTS OF THE FOR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "86080090",
+                            "description": "RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS; MECHANICAL (INCLUDING ELECTO-MECHANICAL) SIGNALLING, SAFETY OR TRAFFIC CONTROL EQUIPMENT FOR RAILWAY, TRAMWAYS, ROADS, INLAND WATERWAYS, PARKING FACILITIES, PORT INSTALLATION OR AIR-FIELDS; PARTS OF THE FOR…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8609",
+            "description": "CONTAINERS (INCLUDING CONTAINERS FOR THE TRANSPORT OF FLUIDS) SPECIALLY DESIGNED AND EQUIPPED FOR CARRIAGE BY ONE OR MORE MODES OF TRANSPORT",
+            "children": [
+                {
+                    "hsn_code": "860900",
+                    "description": "RAILWAY OR TRAMWAY LOCOMOTIVES, ROLLING-STOCK AND PARTS THEREOF; RAILWAY OR TRAMWAY TRACK FIXTURES AND FITTINGS AND PARTS THEREOF; MECHANICAL (INCLUDING ELECTRO-MECHANICAL) TRAFFIC SIGNALLING EQUIPMENT OF ALL KIND ~Containers (including containers for th…",
+                    "children": [
+                        {
+                            "hsn_code": "86090000",
+                            "description": "CONTAINERS (INCLUDING CONTAINERS FOR THE TRANSPORT OF FLUIDS) SPECIALLY DESIGNED AND EQUIPPED FOR CARRIAGE BY ONE OR MORE MODES OF TRANSPORT",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

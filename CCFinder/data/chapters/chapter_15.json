@@ -1,0 +1,1112 @@
+{
+    "chapter": "15",
+    "chapter_name": "Animal or Vegetable Oils, Their Cleavage Products, Waxes, and Prepared",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-15-animal-or-vegetable-oils-their-cleavage-products-waxes-and-prepared/",
+    "hsn_tree": [
+        {
+            "hsn_code": "1501",
+            "description": "PIG FATS (INCLUDING LARD) AND POULTRY FAT, OTHER THAN THAT OF HEADING 0209 OR 1503",
+            "children": [
+                {
+                    "hsn_code": "150110",
+                    "description": "Lard",
+                    "children": [
+                        {
+                            "hsn_code": "15011000",
+                            "description": "PIG FAT (INCLUDING LARD) AND POULTRY FAT, OTHER THAN THAT OF HEADING 0209 OR 1503 – LARD",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "150120",
+                    "description": "Other pig fat",
+                    "children": [
+                        {
+                            "hsn_code": "15012000",
+                            "description": "PIG FAT (INCLUDING LARD) AND POULTRY FAT, OTHER THAN THAT OF HEADING 0209 OR 1503-OTHER PIG FAT",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "150190",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "15019000",
+                            "description": "PIG FAT (INCLUDING LARD) AND POULTRY FAT, OTHER THAN THAT OF HEADING 0209 OR 1503-OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1502",
+            "description": "FATS OF BOVINE ANIMALS, SHEEP OR GOATS, OTHER THAN THOSE OF HEADING 1503",
+            "children": [
+                {
+                    "hsn_code": "150200",
+                    "description": "Fats of Bovine animals, Sheep or Goats, other than those of heading 1503",
+                    "children": []
+                },
+                {
+                    "hsn_code": "150210",
+                    "description": "Tallow",
+                    "children": [
+                        {
+                            "hsn_code": "15021010",
+                            "description": "FATS OF BOVINE ANIMALS, SHEEP OR GOATS, OTHER THAN THOSE OF HEADING 1503-TALLOW—MUTTON TALLOW",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15021090",
+                            "description": "FATS OF BOVINE ANIMALS, SHEEP OR GOATS, OTHER THAN THOSE OF HEADING 1503-TALLOW—OTHER THAN MUTTON TALLOW",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "150290",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "15029010",
+                            "description": "FATS OF BOVINE ANIMALS, SHEEP OR GOATS, OTHER THAN THOSE OF HEADING 1503-OTHER—UNRENDERED FATS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15029020",
+                            "description": "FATS OF BOVINE ANIMALS, SHEEP OR GOATS, OTHER THAN THOSE OF HEADING 1503-OTHER—RENDERED FATS OR SOLVENT EXTRACTION FATS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15029090",
+                            "description": "FATS OF BOVINE ANIMALS, SHEEP OR GOATS, OTHER THAN THOSE OF HEADING 1503-OTHER—OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1503",
+            "description": "LARD STEARIN, LARD OIL, OLEOSTEARIN, OLEO-OIL AND TALLOW OIL, NOT EMULSIFIED OR MIXED OR OTHERWISE PREPARED",
+            "children": [
+                {
+                    "hsn_code": "150300",
+                    "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Lard stearin, lard oil, oleostearin, oleo-oil and tallow oil, not emulsified or",
+                    "children": [
+                        {
+                            "hsn_code": "15030000",
+                            "description": "LARD STEARIN, LARD OIL, OLEOSTEARIN, OLEO-OIL AND TALLOW OIL, NOT EMULSIFIED OR MIXED OR OTHERWISE PREPARED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1504",
+            "description": "FATS AND OILS AND THEIR FRACTIONS, OF FISH OR MARINE MAMMALS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED",
+            "children": [
+                {
+                    "hsn_code": "150410",
+                    "description": "Fish liver oils and their fractions",
+                    "children": [
+                        {
+                            "hsn_code": "15041010",
+                            "description": "FATS AND OILS AND THEIR FRACTIONS, OF FISH OR MARINE MAMMALS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED FISH LIVER OILS AND THEIR FRACTIONS : COD LIVER OIL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15041091",
+                            "description": "FATS AND OILS AND THEIR FRACTIONS, OF FISH OR MARINE MAMMALS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED FISH LIVER OILS AND THEIR FRACTIONS : OTHER : SQUID LIVER OIL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15041099",
+                            "description": "FATS AND OILS AND THEIR FRACTIONS, OF FISH OR MARINE MAMMALS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED FISH LIVER OILS AND THEIR FRACTIONS : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "150420",
+                    "description": "Fats and oils and their fractions of fish, other than liver oils",
+                    "children": [
+                        {
+                            "hsn_code": "15042010",
+                            "description": "FATS AND OILS AND THEIR FRACTIONS, OF FISH OR MARINE MAMMALS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED FATS AND OILS AND THEIR FRACTIONS OF FISH, OTHER THAN LIVER OILS : FISH BODY OIL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15042020",
+                            "description": "FATS AND OILS AND THEIR FRACTIONS, OF FISH OR MARINE MAMMALS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED FATS AND OILS AND THEIR FRACTIONS OF FISH, OTHER THAN LIVER OILS : FISH LIPID OIL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15042030",
+                            "description": "FATS AND OILS AND THEIR FRACTIONS, OF FISH OR MARINE MAMMALS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED FATS AND OILS AND THEIR FRACTIONS OF FISH, OTHER THAN LIVER OILS : SPERM OIL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15042090",
+                            "description": "FATS AND OILS AND THEIR FRACTIONS, OF FISH OR MARINE MAMMALS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED FATS AND OILS AND THEIR FRACTIONS OF FISH, OTHER THAN LIVER OILS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "150430",
+                    "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Fats and oils and their fractions, of fish or marine mammals, whether or not refined, but not chemically modified~Fats and oils and …",
+                    "children": [
+                        {
+                            "hsn_code": "15043000",
+                            "description": "FATS AND OILS AND THEIR FRACTIONS, OF FISH OR MARINE MAMMALS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED FATS AND OILS AND THEIR FRACTIONS, OF MARINE MAMMALS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1505",
+            "description": "WOOL GREASE AND FATTY SUBSTANCES DERIVED THEREFROM (INCLUDING LANOLIN)",
+            "children": [
+                {
+                    "hsn_code": "150500",
+                    "description": "Wool grease and fatty substances derived therefrom (including lanolin)",
+                    "children": [
+                        {
+                            "hsn_code": "15050010",
+                            "description": "WOOL GREASE AND FATTY SUBSTANCES DERIVED THEREFROM (INCLUDING LANOLIN) WOOL GREASE AND FATTY SUBSTANCES DERIVED THEREFROM (INCLUDING LANOLIN) : WOOL ALCOHOL (INCLUDING LANOLIN ALCOHOL)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15050020",
+                            "description": "WOOL GREASE AND FATTY SUBSTANCES DERIVED THEREFROM (INCLUDING LANOLIN) WOOL GREASE AND FATTY SUBSTANCES DERIVED THEREFROM (INCLUDING LANOLIN) : WOOL GREASE, CRUDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15050090",
+                            "description": "WOOL GREASE AND FATTY SUBSTANCES DERIVED THEREFROM (INCLUDING LANOLIN) WOOL GREASE AND FATTY SUBSTANCES DERIVED THEREFROM (INCLUDING LANOLIN) : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1506",
+            "description": "OTHER ANIMAL FATS AND OILS AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED",
+            "children": [
+                {
+                    "hsn_code": "150600",
+                    "description": "Other animal fats and oils and their fractions, whether or not refined, but not chemically modified",
+                    "children": [
+                        {
+                            "hsn_code": "15060010",
+                            "description": "OTHER ANIMAL FATS AND OILS AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED OTHER ANIMAL FATS AND OILS AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED : NEATS FOOT OIL AND FATS FROM BONE OR WASTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15060090",
+                            "description": "OTHER ANIMAL FATS AND OILS AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED OTHER ANIMAL FATS AND OILS AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1507",
+            "description": "SOYA-BEAN OIL AND ITS FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED",
+            "children": [
+                {
+                    "hsn_code": "150710",
+                    "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Soya-bean oil and its fractions, whether",
+                    "children": [
+                        {
+                            "hsn_code": "15071000",
+                            "description": "SOYA-BEAN OIL AND ITS FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED CRUDE OIL, WHETHER OR NOT DEGUMMED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "150790",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "15079010",
+                            "description": "SOYA-BEAN OIL AND ITS FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED OTHER : EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15079090",
+                            "description": "SOYA-BEAN OIL AND ITS FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1508",
+            "description": "GROUND-NUT OIL AND ITS FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED",
+            "children": [
+                {
+                    "hsn_code": "150810",
+                    "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Ground-nut oil and its fractions, whether or not refined, but not chemically modified~Crude oil",
+                    "children": [
+                        {
+                            "hsn_code": "15081000",
+                            "description": "GROUND-NUT OIL AND ITS FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED CRUDE OIL",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "150890",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "15089010",
+                            "description": "GROUND-NUT OIL AND ITS FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED OTHER : DEODORIZED (SALAD OIL)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15089091",
+                            "description": "GROUND-NUT OIL AND ITS FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED OTHER : OTHER : EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15089099",
+                            "description": "GROUND-NUT OIL AND ITS FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED OTHER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1509",
+            "description": "OLIVE OIL AND ITS FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED",
+            "children": [
+                {
+                    "hsn_code": "150920",
+                    "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Olive oil and its fractions, whether or not refined, but not chemically modified~Extra virgin olive oil",
+                    "children": [
+                        {
+                            "hsn_code": "15092000",
+                            "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Olive oil and its fractions, whether or not refined, but not chemically modified~Extra virgin olive oil~Extra virgin olive oil",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "150930",
+                    "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Olive oil and its fractions, whether or not refined, but not chemically modified~Virgin olive oil",
+                    "children": [
+                        {
+                            "hsn_code": "15093000",
+                            "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Olive oil and its fractions, whether or not refined, but not chemically modified~Virgin olive oil~Virgin olive oil",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "150940",
+                    "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Olive oil and its fractions, whether or not refined, but not chemically modified~Other virgin olive oil",
+                    "children": [
+                        {
+                            "hsn_code": "15094000",
+                            "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Olive oil and its fractions, whether or not refined, but not chemically modified~Other virgin olive oil ~Other virgin olive oil",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "150990",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "15099010",
+                            "description": "OLIVE OIL AND ITS FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED OTHER : EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15099090",
+                            "description": "OLIVE OIL AND ITS FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1510",
+            "description": "OTHER OILS AND THEIR FRACTIONS, OBTAINED SOLELY FROM OLIVES, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED, INCLUDING BLENDS OF THESE OILS OR FRACTIONS WITH OILS OR FRACTIONS OF HEADING 1509",
+            "children": [
+                {
+                    "hsn_code": "151000",
+                    "description": "Other oils and their fractions obtained solely from olives, whether or not refined, but not chemically modified, including blends of these oils or fractions with oils or fractions of heading 1509",
+                    "children": [
+                        {
+                            "hsn_code": "15100010",
+                            "description": "OTHER OILS AND THEIR FRACTIONS OBTAINED SOLELY FROM OLIVES, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED, INCLUDING BLENDS OF THESE OILS OR FRACTIONS WITH OILS OR FRACTIONS OF HEADING 1509OTHER OILS AND THEIR FRACTIONS OBTAINED SOLELY FROM OLIVES,…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15100091",
+                            "description": "OTHER OILS AND THEIR FRACTIONS OBTAINED SOLELY FROM OLIVES, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED, INCLUDING BLENDS OF THESE OILS OR FRACTIONS WITH OILS OR FRACTIONS OF HEADING 1509 OTHER OILS AND THEIR FRACTIONS OBTAINED SOLELY FROM OLIVES…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15100099",
+                            "description": "OTHER OILS AND THEIR FRACTIONS OBTAINED SOLELY FROM OLIVES, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED, INCLUDING BLENDS OF THESE OILS OR FRACTIONS WITH OILS OR FRACTIONS OF HEADING 1509 OTHER OILS AND THEIR FRACTIONS OBTAINED SOLELY FROM OLIVES…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151010",
+                    "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Other oils and their fractions, obtained solely from olives, whether or not refined, but not chemically modified, including blends o…",
+                    "children": [
+                        {
+                            "hsn_code": "15101000",
+                            "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Other oils and their fractions, obtained solely from olives, whether or not refined, but not chemically modified, including blends o…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151090",
+                    "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Other oils and their fractions, obtained solely from olives, whether or not refined, but not chemically modified, including blends o…",
+                    "children": [
+                        {
+                            "hsn_code": "15109010",
+                            "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Other oils and their fractions, obtained solely from olives, whether or not refined, but not chemically modified, including blends o…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15109090",
+                            "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Other oils and their fractions, obtained solely from olives, whether or not refined, but not chemically modified, including blends o…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1511",
+            "description": "PALM OIL AND ITS FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED",
+            "children": [
+                {
+                    "hsn_code": "151110",
+                    "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Palm oil and its fractions, whether or not refined, but not chemically modified~Crude oil",
+                    "children": [
+                        {
+                            "hsn_code": "15111000",
+                            "description": "PALM OIL AND ITS FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED CRUDE OIL",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151190",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "15119010",
+                            "description": "PALM OIL AND ITS FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED OTHER : REFINED BLEACHED DEODORISED PALM OIL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15119020",
+                            "description": "PALM OIL AND ITS FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED OTHER : REFINED BLEACHED DEODORISED PALMOLEIN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15119030",
+                            "description": "Refinded bleached deodorised palm stearin",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15119090",
+                            "description": "PALM OIL AND ITS FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1512",
+            "description": "SUNFLOWER SEED, SAFFLOWER OR COTTON SEED OIL AND THEIR FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED",
+            "children": [
+                {
+                    "hsn_code": "151211",
+                    "description": "Crude oil",
+                    "children": [
+                        {
+                            "hsn_code": "15121110",
+                            "description": "SUNFLOWER SEED, SAFFLOWER OR COTTON SEED OIL AND FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED SUNFLOWER SEED OR SAFFLOWER OIL AND FRACTIONS THEREOF : CRUDE OIL : SUNFLOWER SEED OIL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15121120",
+                            "description": "SUNFLOWER SEED, SAFFLOWER OR COTTON SEED OIL AND FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED SUNFLOWER SEED OR SAFFLOWER OIL AND FRACTIONS THEREOF : CRUDE OIL : SAFFLOWER SEED OIL (KARDI SEED OIL)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151219",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "15121910",
+                            "description": "SUNFLOWER SEED, SAFFLOWER OR COTTON SEED OIL AND FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED SUNFLOWER SEED OR SAFFLOWER OIL AND FRACTIONS THEREOF : OTHER : SUNFLOWER OIL, EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15121920",
+                            "description": "SUNFLOWER SEED, SAFFLOWER OR COTTON SEED OIL AND FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED SUNFLOWER SEED OR SAFFLOWER OIL AND FRACTIONS THEREOF : OTHER : SUNFLOWER OIL, NON-EDIBLE GRADE (OTHER THAN CRUDE OIL)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15121930",
+                            "description": "SUNFLOWER SEED, SAFFLOWER OR COTTON SEED OIL AND FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED SUNFLOWER SEED OR SAFFLOWER OIL AND FRACTIONS THEREOF : OTHER : SAFFOLA OIL, EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15121940",
+                            "description": "SUNFLOWER SEED, SAFFLOWER OR COTTON SEED OIL AND FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED SUNFLOWER SEED OR SAFFLOWER OIL AND FRACTIONS THEREOF : OTHER : SAFFOLA OIL, NON-EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15121990",
+                            "description": "SUNFLOWER SEED, SAFFLOWER OR COTTON SEED OIL AND FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED SUNFLOWER SEED OR SAFFLOWER OIL AND FRACTIONS THEREOF : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151221",
+                    "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Sunflower seed, safflower or cotton seed oil and their fractions thereof, whether or not refined, but not chemically modified~Crude …",
+                    "children": [
+                        {
+                            "hsn_code": "15122100",
+                            "description": "SUNFLOWER SEED, SAFFLOWER OR COTTON SEED OIL AND FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED COTTON-SEED OIL AND ITS FRACTIONS : CRUDE OIL, WHETHER OR NOT GOSSYPOL HAS BEEN REMOVED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151229",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "15122910",
+                            "description": "SUNFLOWER SEED, SAFFLOWER OR COTTON SEED OIL AND FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED COTTON-SEED OIL AND ITS FRACTIONS : OTHER : EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15122990",
+                            "description": "SUNFLOWER SEED, SAFFLOWER OR COTTON SEED OIL AND FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED COTTON-SEED OIL AND ITS FRACTIONS : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1513",
+            "description": "COCONUT (COPRA), PALM KERNEL OR BABASSU OIL AND FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED",
+            "children": [
+                {
+                    "hsn_code": "151311",
+                    "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Coconut (copra), palm kernel or babassu",
+                    "children": [
+                        {
+                            "hsn_code": "15131100",
+                            "description": "COCONUT (COPRA), PALM KERNEL OR BABASSU OIL AND FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED COCONUT (COPRA) OIL AND ITS FRACTIONS : CRUDE OIL",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151319",
+                    "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Coconut (copra), palm kernel or babassu",
+                    "children": [
+                        {
+                            "hsn_code": "15131900",
+                            "description": "COCONUT (COPRA), PALM KERNEL OR BABASSU OIL AND FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED COCONUT (COPRA) OIL AND ITS FRACTIONS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151321",
+                    "description": "Crude Oil",
+                    "children": [
+                        {
+                            "hsn_code": "15132110",
+                            "description": "COCONUT (COPRA), PALM KERNEL OR BABASSU OIL AND FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED PALM KERNEL OR BABASSU OIL AND FRACTIONS THEREOF : CRUDE OIL : PALM KERNEL OIL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15132120",
+                            "description": "COCONUT (COPRA), PALM KERNEL OR BABASSU OIL AND FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED PALM KERNEL OR BABASSU OIL AND FRACTIONS THEREOF : CRUDE OIL : BABASSU OIL",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151329",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "15132910",
+                            "description": "COCONUT (COPRA), PALM KERNEL OR BABASSU OIL AND FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED PALM KERNEL OR BABASSU OIL AND FRACTIONS THEREOF : OTHER : PALM KERNEL OIL AND ITS FRACTIONS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15132920",
+                            "description": "COCONUT (COPRA), PALM KERNEL OR BABASSU OIL AND FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED PALM KERNEL OR BABASSU OIL AND FRACTIONS THEREOF : OTHER : BABASSU OIL AND ITS FRACTIONS EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15132930",
+                            "description": "COCONUT (COPRA), PALM KERNEL OR BABASSU OIL AND FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED PALM KERNEL OR BABASSU OIL AND FRACTIONS THEREOF : OTHER : BABASSU OIL AND ITS FRACTIONS, OTHER THAN EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15132990",
+                            "description": "COCONUT (COPRA), PALM KERNEL OR BABASSU OIL AND FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED PALM KERNEL OR BABASSU OIL AND FRACTIONS THEREOF : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1514",
+            "description": "RAPE, COLZA OR MUSTARD OIL AND ITS FRACTIONS THEREOF, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED",
+            "children": [
+                {
+                    "hsn_code": "151411",
+                    "description": "Crude oil",
+                    "children": [
+                        {
+                            "hsn_code": "15141110",
+                            "description": "RAPE, COLZA OR MUSTARD OIL AND THEIR FRACTIONS, WHETHER OR NOT REFINED , BUT NOT CHEMICALLY MODIFIED LOW ERUCIC ACID RAPE OR COLZA OIL AND ITS FRACTIONS : CRUDE OIL : COLZA OIL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15141120",
+                            "description": "RAPE, COLZA OR MUSTARD OIL AND THEIR FRACTIONS, WHETHER OR NOT REFINED , BUT NOT CHEMICALLY MODIFIED LOW ERUCIC ACID RAPE OR COLZA OIL AND ITS FRACTIONS : CRUDE OIL : RAPE OIL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15141190",
+                            "description": "RAPE, COLZA OR MUSTARD OIL AND THEIR FRACTIONS, WHETHER OR NOT REFINED , BUT NOT CHEMICALLY MODIFIED LOW ERUCIC ACID RAPE OR COLZA OIL AND ITS FRACTIONS : CRUDE OIL : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151419",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "15141910",
+                            "description": "RAPE, COLZA OR MUSTARD OIL AND THEIR FRACTIONS, WHETHER OR NOT REFINED , BUT NOT CHEMICALLY MODIFIED LOW ERUCIC ACID RAPE OR COLZA OIL AND ITS FRACTIONS : OTHER : REFINED COLZA OIL OF EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15141920",
+                            "description": "RAPE, COLZA OR MUSTARD OIL AND THEIR FRACTIONS, WHETHER OR NOT REFINED , BUT NOT CHEMICALLY MODIFIED LOW ERUCIC ACID RAPE OR COLZA OIL AND ITS FRACTIONS : OTHER : REFINED RAPESEED OIL OF EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15141990",
+                            "description": "RAPE, COLZA OR MUSTARD OIL AND THEIR FRACTIONS, WHETHER OR NOT REFINED , BUT NOT CHEMICALLY MODIFIED LOW ERUCIC ACID RAPE OR COLZA OIL AND ITS FRACTIONS : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151491",
+                    "description": "Crude oil",
+                    "children": [
+                        {
+                            "hsn_code": "15149110",
+                            "description": "RAPE, COLZA OR MUSTARD OIL AND THEIR FRACTIONS, WHETHER OR NOT REFINED , BUT NOT CHEMICALLY MODIFIED OTHER : CRUDE OIL : COLZA OIL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15149120",
+                            "description": "RAPE, COLZA OR MUSTARD OIL AND THEIR FRACTIONS, WHETHER OR NOT REFINED , BUT NOT CHEMICALLY MODIFIED OTHER : CRUDE OIL : MUSTARD OIL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15149190",
+                            "description": "RAPE, COLZA OR MUSTARD OIL AND THEIR FRACTIONS, WHETHER OR NOT REFINED , BUT NOT CHEMICALLY MODIFIED OTHER : CRUDE OIL : RAPESEED OIL",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151499",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "15149910",
+                            "description": "RAPE, COLZA OR MUSTARD OIL AND THEIR FRACTIONS, WHETHER OR NOT REFINED , BUT NOT CHEMICALLY MODIFIED OTHER : OTHER : REFINED COLZA OIL OF EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15149920",
+                            "description": "RAPE, COLZA OR MUSTARD OIL AND THEIR FRACTIONS, WHETHER OR NOT REFINED , BUT NOT CHEMICALLY MODIFIED OTHER : OTHER : REFINED MUSTARD OIL OF EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15149930",
+                            "description": "RAPE, COLZA OR MUSTARD OIL AND THEIR FRACTIONS, WHETHER OR NOT REFINED , BUT NOT CHEMICALLY MODIFIED OTHER : OTHER : REFINED RAPESEED OIL OF EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15149990",
+                            "description": "RAPE, COLZA OR MUSTARD OIL AND THEIR FRACTIONS, WHETHER OR NOT REFINED , BUT NOT CHEMICALLY MODIFIED OTHER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1515",
+            "description": "OTHER FIXED VEGETABLE OR MICROBIAL FATS AND OILS (INCLUDING JOJOBA OIL) AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED",
+            "children": [
+                {
+                    "hsn_code": "151511",
+                    "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Other fixed vegetable or microbial fats and oils (including jojoba oil) and their fractions, whether or not refined, but not chemica…",
+                    "children": [
+                        {
+                            "hsn_code": "15151100",
+                            "description": "OTHER FIXED VEGETABLE FATS AND OILS (INCLUDING JOJOBA OIL) AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED LINSEED OIL AND ITS FRACTIONS : CRUDE OIL",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151519",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "15151910",
+                            "description": "OTHER FIXED VEGETABLE FATS AND OILS (INCLUDING JOJOBA OIL) AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED LINSEED OIL AND ITS FRACTIONS : OTHER : EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15151990",
+                            "description": "OTHER FIXED VEGETABLE FATS AND OILS (INCLUDING JOJOBA OIL) AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED LINSEED OIL AND ITS FRACTIONS : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151521",
+                    "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Other fixed vegetable or microbial fats and oils (including jojoba oil) and their fractions, whether or not refined, but not chemica…",
+                    "children": [
+                        {
+                            "hsn_code": "15152100",
+                            "description": "OTHER FIXED VEGETABLE FATS AND OILS (INCLUDING JOJOBA OIL) AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED MAIZE (CORN) OIL AND ITS FRACTIONS : CRUDE OIL",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151529",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "15152910",
+                            "description": "OTHER FIXED VEGETABLE FATS AND OILS (INCLUDING JOJOBA OIL) AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED MAIZE (CORN) OIL AND ITS FRACTIONS : OTHER : EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15152990",
+                            "description": "OTHER FIXED VEGETABLE FATS AND OILS (INCLUDING JOJOBA OIL) AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED MAIZE (CORN) OIL AND ITS FRACTIONS : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151530",
+                    "description": "Castor oil and its fractions",
+                    "children": [
+                        {
+                            "hsn_code": "15153010",
+                            "description": "OTHER FIXED VEGETABLE FATS AND OILS (INCLUDING JOJOBA OIL) AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED CASTOR OIL AND ITS FRACTIONS : EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15153090",
+                            "description": "OTHER FIXED VEGETABLE FATS AND OILS (INCLUDING JOJOBA OIL) AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED CASTOR OIL AND ITS FRACTIONS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151550",
+                    "description": "Seasame oil and its fractions",
+                    "children": [
+                        {
+                            "hsn_code": "15155010",
+                            "description": "OTHER FIXED VEGETABLE FATS AND OILS (INCLUDING JOJOBA OIL) AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED SEASAME OIL AND ITS FRACTIONS : CRUDE OIL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15155091",
+                            "description": "OTHER FIXED VEGETABLE FATS AND OILS (INCLUDING JOJOBA OIL) AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED SEASAME OIL AND ITS FRACTIONS : OTHER : EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15155099",
+                            "description": "OTHER FIXED VEGETABLE FATS AND OILS (INCLUDING JOJOBA OIL) AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED SEASAME OIL AND ITS FRACTIONS : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151560",
+                    "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Other fixed vegetable or microbial fats and oils (including jojoba oil) and their fractions, whether or not refined, but not chemica…",
+                    "children": [
+                        {
+                            "hsn_code": "15156000",
+                            "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Other fixed vegetable or microbial fats and oils (including jojoba oil) and their fractions, whether or not refined, but not chemica…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151590",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "15159010",
+                            "description": "OTHER FIXED VEGETABLE FATS AND OILS (INCLUDING JOJOBA OIL) AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED OTHER : FIXED VEGETABLE OILS, NAMELY THE FOLLOWING : CHUL MOOGRA OIL, MAWRA OIL, KOKAM OIL,TOBACCO SEED OIL, SAL OIL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15159020",
+                            "description": "OTHER FIXED VEGETABLE FATS AND OILS (INCLUDING JOJOBA OIL) AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED OTHER : FIXED VEGETABLE OILS, NAMELY THE FOLLOWING : NEEM SEED OIL, KARANJ OIL, SILK COTTON SEED OIL,KHAKHON OIL, WATER ME…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15159030",
+                            "description": "OTHER FIXED VEGETABLE FATS AND OILS (INCLUDING JOJOBA OIL) AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED OTHER : FIXED VEGETABLE OILS, NAMELY THE FOLLOWING : CARDAMOM OIL, CHILLIES OR CAPSICUM OIL, TURMERICOIL, AJWAIN SEED OIL,…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15159040",
+                            "description": "OTHER FIXED VEGETABLE FATS AND OILS (INCLUDING JOJOBA OIL) AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED OTHER : FIXED VEGETABLE OILS OF EDIBLE GRADE NAMELY THE FOLLOWING : MANGO KERNEL OIL, MAHUA OIL, RICE BRAN OIL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15159091",
+                            "description": "OTHER FIXED VEGETABLE FATS AND OILS (INCLUDING JOJOBA OIL) AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED OTHER : OTHER : EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15159099",
+                            "description": "OTHER FIXED VEGETABLE FATS AND OILS (INCLUDING JOJOBA OIL) AND THEIR FRACTIONS, WHETHER OR NOT REFINED, BUT NOT CHEMICALLY MODIFIED OTHER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1516",
+            "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR FRACTIONS, PARTLY OR WHOLLY HYDROGENATED, INTER-ESTERIFIED, RE-ESTERIFIED OR ELAIDINISED, WHETHER OR NOT REFINED, BUT NOT FURTHER PREPARED",
+            "children": [
+                {
+                    "hsn_code": "151610",
+                    "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Animal, vegetable or microbial fats and oils and their fractions, partly or wholly hydrogenated, inter-esterified, re-esterified or …",
+                    "children": [
+                        {
+                            "hsn_code": "15161000",
+                            "description": "ANIMAL FATS AND OILS AND THEIR FRACTIONS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151620",
+                    "description": "Vegetable fats and oils and their fractions",
+                    "children": [
+                        {
+                            "hsn_code": "15162011",
+                            "description": "ANIMAL OR VEGETABLE FATS AND OILS AND THEIR FRACTIONS, PARTLY OR WHOLLY HYDROGENATED, INTER-ESTERIFIED, RE-ESTERIFIED OR ELAIDINISED, WHETHER OR NOT REFINED, BUT NOT FURTHER PREPARED VEGETABLE FATS AND OILS AND THEIR FRACTIONS : COTTON SEED OIL : EDIBLE …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15162019",
+                            "description": "ANIMAL OR VEGETABLE FATS AND OILS AND THEIR FRACTIONS, PARTLY OR WHOLLY HYDROGENATED, INTER-ESTERIFIED, RE-ESTERIFIED OR ELAIDINISED, WHETHER OR NOT REFINED, BUT NOT FURTHER PREPARED VEGETABLE FATS AND OILS AND THEIR FRACTIONS : COTTON SEED OIL : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15162021",
+                            "description": "ANIMAL OR VEGETABLE FATS AND OILS AND THEIR FRACTIONS, PARTLY OR WHOLLY HYDROGENATED, INTER-ESTERIFIED, RE-ESTERIFIED OR ELAIDINISED, WHETHER OR NOT REFINED, BUT NOT FURTHER PREPARED VEGETABLE FATS AND OILS AND THEIR FRACTIONS : GROUNDNUT OIL : EDIBLE GR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15162029",
+                            "description": "ANIMAL OR VEGETABLE FATS AND OILS AND THEIR FRACTIONS, PARTLY OR WHOLLY HYDROGENATED, INTER-ESTERIFIED, RE-ESTERIFIED OR ELAIDINISED, WHETHER OR NOT REFINED, BUT NOT FURTHER PREPARED VEGETABLE FATS AND OILS AND THEIR FRACTIONS : GROUNDNUT OIL : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15162031",
+                            "description": "ANIMAL OR VEGETABLE FATS AND OILS AND THEIR FRACTIONS, PARTLY OR WHOLLY HYDROGENATED, INTER-ESTERIFIED, RE-ESTERIFIED OR ELAIDINISED, WHETHER OR NOT REFINED, BUT NOT FURTHER PREPARED VEGETABLE FATS AND OILS AND THEIR FRACTIONS : HYDROGENATED CASTOR OIL (…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15162039",
+                            "description": "ANIMAL OR VEGETABLE FATS AND OILS AND THEIR FRACTIONS, PARTLY OR WHOLLY HYDROGENATED, INTER-ESTERIFIED, RE-ESTERIFIED OR ELAIDINISED, WHETHER OR NOT REFINED, BUT NOT FURTHER PREPARED VEGETABLE FATS AND OILS AND THEIR FRACTIONS : HYDROGENATED CASTOR OIL (…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15162091",
+                            "description": "ANIMAL OR VEGETABLE FATS AND OILS AND THEIR FRACTIONS, PARTLY OR WHOLLY HYDROGENATED, INTER-ESTERIFIED, RE-ESTERIFIED OR ELAIDINISED, WHETHER OR NOT REFINED, BUT NOT FURTHER PREPARED VEGETABLE FATS AND OILS AND THEIR FRACTIONS : OTHER : EDIBLE GRADE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15162099",
+                            "description": "ANIMAL OR VEGETABLE FATS AND OILS AND THEIR FRACTIONS, PARTLY OR WHOLLY HYDROGENATED, INTER-ESTERIFIED, RE-ESTERIFIED OR ELAIDINISED, WHETHER OR NOT REFINED, BUT NOT FURTHER PREPARED VEGETABLE FATS AND OILS AND THEIR FRACTIONS : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151630",
+                    "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Animal, vegetable or microbial fats and oils and their fractions, partly or wholly hydrogenated, inter-esterified, re-esterified or …",
+                    "children": [
+                        {
+                            "hsn_code": "15163000",
+                            "description": "MICROBIAL FATS AND OILS AND THEIR FRACTIONS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1517",
+            "description": "MARGARINE; EDIBLE MIXTURE OR PREPARATIONS OF ANIMAL, VEGETABLE O R M I C R O B I A L FATS OR OILS OR OF FRACTIONS OF DIFFERENT FATS OR OILS OF THIS CHAPTER, OTHER THAN EDIBLE FATS AND O I L S OR THEIR FRACTIONS OF HEADING 1516",
+            "children": [
+                {
+                    "hsn_code": "151710",
+                    "description": "Margarine, excluding liquid margarine",
+                    "children": [
+                        {
+                            "hsn_code": "15171010",
+                            "description": "MARGARINE; EDIBLE MIXTURE OR PREPARATIONS OF ANIMAL OR VEGETABLE FATS OR OILS OR OF FRACTIONS OF DIFFERENT FATS OR OILS OF THIS CHAPTER, OTHER THAN EDIBLE FATS OR OILS OR THEIR FRACTIONS OF HEADING 1516 MARGARINE, EXCLUDING LIQUID MARGARINE : OF ANIMAL O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15171021",
+                            "description": "MARGARINE; EDIBLE MIXTURE OR PREPARATIONS OF ANIMAL OR VEGETABLE FATS OR OILS OR OF FRACTIONS OF DIFFERENT FATS OR OILS OF THIS CHAPTER, OTHER THAN EDIBLE FATS OR OILS OR THEIR FRACTIONS OF HEADING 1516 MARGARINE, EXCLUDING LIQUID MARGARINE : OF VEGETABL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15171022",
+                            "description": "MARGARINE; EDIBLE MIXTURE OR PREPARATIONS OF ANIMAL OR VEGETABLE FATS OR OILS OR OF FRACTIONS OF DIFFERENT FATS OR OILS OF THIS CHAPTER, OTHER THAN EDIBLE FATS OR OILS OR THEIR FRACTIONS OF HEADING 1516 MARGARINE, EXCLUDING LIQUID MARGARINE : OF VEGETABL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15171029",
+                            "description": "MARGARINE; EDIBLE MIXTURE OR PREPARATIONS OF ANIMAL OR VEGETABLE FATS OR OILS OR OF FRACTIONS OF DIFFERENT FATS OR OILS OF THIS CHAPTER, OTHER THAN EDIBLE FATS OR OILS OR THEIR FRACTIONS OF HEADING 1516 MARGARINE, EXCLUDING LIQUID MARGARINE : OF VEGETABL…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "151790",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "15179010",
+                            "description": "MARGARINE; EDIBLE MIXTURE OR PREPARATIONS OF ANIMAL OR VEGETABLE FATS OR OILS OR OF FRACTIONS OF DIFFERENT FATS OR OILS OF THIS CHAPTER, OTHER THAN EDIBLE FATS OR OILS OR THEIR FRACTIONS OF HEADING 1516 OTHER : SAL FAT (PROCESSED OR REFINED)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15179030",
+                            "description": "MARGARINE; EDIBLE MIXTURE OR PREPARATIONS OF ANIMAL OR VEGETABLE FATS OR OILS OR OF FRACTIONS OF DIFFERENT FATS OR OILS OF THIS CHAPTER, OTHER THAN EDIBLE FATS OR OILS OR THEIR FRACTIONS OF HEADING 1516 OTHER : IMITATION LARD OF ANIMAL ORIGIN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15179040",
+                            "description": "MARGARINE; EDIBLE MIXTURE OR PREPARATIONS OF ANIMAL OR VEGETABLE FATS OR OILS OR OF FRACTIONS OF DIFFERENT FATS OR OILS OF THIS CHAPTER, OTHER THAN EDIBLE FATS OR OILS OR THEIR FRACTIONS OF HEADING 1516 OTHER : IMITATION LARD OF VEGETABLE ORIGIN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15179090",
+                            "description": "MARGARINE; EDIBLE MIXTURE OR PREPARATIONS OF ANIMAL OR VEGETABLE FATS OR OILS OR OF FRACTIONS OF DIFFERENT FATS OR OILS OF THIS CHAPTER, OTHER THAN EDIBLE FATS OR OILS OR THEIR FRACTIONS OF HEADING 1516 OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1518",
+            "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR FRACTIONS, BOILED, OXIDISED, DEHYDRATED, SULPHURISED, BLOWN, POLYMERISED BY HEAT IN VACUUM OR IN INERT GAS OR OTHERWISE CHEMICALLY MODIFIED, EXCLUDING THOSE OF HEADING 1516; INEDIBLE MIXTURES OR PREP…",
+            "children": [
+                {
+                    "hsn_code": "151800",
+                    "description": "Animal or vegetable fats and oils and their fractions, boiled, oxidised, dehydrated, sulphurised, blown, polymerised by heat in vacuum or in inert gas or otherwise chemically modified, excluding those of heading 1516 ; inedible mixtures or preparations o…",
+                    "children": [
+                        {
+                            "hsn_code": "15180011",
+                            "description": "ANIMAL OR VEGETABLE FATS AND OILS AND THEIR FRACTIONS, BOILED, OXIDISED, DEHYDRATED, SULPHURISED, BLOWN, POLYMERISED BY HEAT IN VACUUM OR IN INERT GAS OR OTHERWISE CHEMICALLY MODIFIED, EXCLUDING THOSE OF HEADING 1516 ; INEDIBLE MIXTURES OR PREPARATIONS O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15180019",
+                            "description": "ANIMAL OR VEGETABLE FATS AND OILS AND THEIR FRACTIONS, BOILED, OXIDISED, DEHYDRATED, SULPHURISED, BLOWN, POLYMERISED BY HEAT IN VACUUM OR IN INERT GAS OR OTHERWISE CHEMICALLY MODIFIED, EXCLUDING THOSE OF HEADING 1516 ; INEDIBLE MIXTURES OR PREPARATIONS O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15180021",
+                            "description": "ANIMAL OR VEGETABLE FATS AND OILS AND THEIR FRACTIONS, BOILED, OXIDISED, DEHYDRATED, SULPHURISED, BLOWN, POLYMERISED BY HEAT IN VACUUM OR IN INERT GAS OR OTHERWISE CHEMICALLY MODIFIED, EXCLUDING THOSE OF HEADING 1516 ; INEDIBLE MIXTURES OR PREPARATIONS O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15180029",
+                            "description": "ANIMAL OR VEGETABLE FATS AND OILS AND THEIR FRACTIONS, BOILED, OXIDISED, DEHYDRATED, SULPHURISED, BLOWN, POLYMERISED BY HEAT IN VACUUM OR IN INERT GAS OR OTHERWISE CHEMICALLY MODIFIED, EXCLUDING THOSE OF HEADING 1516 ; INEDIBLE MIXTURES OR PREPARATIONS O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15180031",
+                            "description": "ANIMAL OR VEGETABLE FATS AND OILS AND THEIR FRACTIONS, BOILED, OXIDISED, DEHYDRATED, SULPHURISED, BLOWN, POLYMERISED BY HEAT IN VACUUM OR IN INERT GAS OR OTHERWISE CHEMICALLY MODIFIED, EXCLUDING THOSE OF HEADING 1516 ; INEDIBLE MIXTURES OR PREPARATIONS O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15180039",
+                            "description": "ANIMAL OR VEGETABLE FATS AND OILS AND THEIR FRACTIONS, BOILED, OXIDISED, DEHYDRATED, SULPHURISED, BLOWN, POLYMERISED BY HEAT IN VACUUM OR IN INERT GAS OR OTHERWISE CHEMICALLY MODIFIED, EXCLUDING THOSE OF HEADING 1516 ; INEDIBLE MIXTURES OR PREPARATIONS O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15180040",
+                            "description": "ANIMAL OR VEGETABLE FATS AND OILS AND THEIR FRACTIONS, BOILED, OXIDISED, DEHYDRATED, SULPHURISED, BLOWN, POLYMERISED BY HEAT IN VACUUM OR IN INERT GAS OR OTHERWISE CHEMICALLY MODIFIED, EXCLUDING THOSE OF HEADING 1516 ; INEDIBLE MIXTURES OR PREPARATIONS O…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1519",
+            "description": "–",
+            "children": []
+        },
+        {
+            "hsn_code": "1520",
+            "description": "GLYCEROL, CRUDE; GLYCEROL WATERS AND GLYCEROL LYES",
+            "children": [
+                {
+                    "hsn_code": "152000",
+                    "description": "ANIMAL, VEGETABLE OR MICROBIAL FATS AND OILS AND THEIR CLEAVAGE PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES~Glycerol, crude; glycerol waters and",
+                    "children": [
+                        {
+                            "hsn_code": "15200000",
+                            "description": "GLYCEROL, CRUDE; GLYCEROL WATERS AND GLYCEROL LYES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1521",
+            "description": "VEGETABLE WAXES (OTHER THAN TRIGLYCERIDES), BEESWAX, OTHER INSECT WAXES AND SPERMACETI, WHETHER OR NOT REFINED OR COLOURED",
+            "children": [
+                {
+                    "hsn_code": "152110",
+                    "description": "Vegetable Waxes",
+                    "children": [
+                        {
+                            "hsn_code": "15211011",
+                            "description": "VEGETABLE WAXES (OTHER THAN TRIGLYCERIDES), BEESWAX, OTHER INSECT WAXES AND SPERMACETI, WHETHER OR NOT REFINED OR COLOURED VEGETABLE WAXES : CARNAUBA WAXES : EDIBLE WAX FOR WAXING FRESH FRUITS AND VEGETABLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15211019",
+                            "description": "VEGETABLE WAXES (OTHER THAN TRIGLYCERIDES), BEESWAX, OTHER INSECT WAXES AND SPERMACETI, WHETHER OR NOT REFINED OR COLOURED VEGETABLE WAXES : CARNAUBA WAXES : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15211090",
+                            "description": "VEGETABLE WAXES (OTHER THAN TRIGLYCERIDES), BEESWAX, OTHER INSECT WAXES AND SPERMACETI, WHETHER OR NOT REFINED OR COLOURED VEGETABLE WAXES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "152190",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "15219010",
+                            "description": "VEGETABLE WAXES (OTHER THAN TRIGLYCERIDES), BEESWAX, OTHER INSECT WAXES AND SPERMACETI, WHETHER OR NOT REFINED OR COLOURED OTHER : BEEWAX WHETHER OR NOT COLOURED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15219020",
+                            "description": "VEGETABLE WAXES (OTHER THAN TRIGLYCERIDES), BEESWAX, OTHER INSECT WAXES AND SPERMACETI, WHETHER OR NOT REFINED OR COLOURED OTHER : SHELLAC WAX WHETHER OR NOT COLOURED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15219090",
+                            "description": "VEGETABLE WAXES (OTHER THAN TRIGLYCERIDES), BEESWAX, OTHER INSECT WAXES AND SPERMACETI, WHETHER OR NOT REFINED OR COLOURED OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1522",
+            "description": "DEGRAS: RESIDUES RESULTING FROM THE TREATMENT OF FATTY SUBSTANCES OR ANIMAL OR VEGETABLE WAXES",
+            "children": [
+                {
+                    "hsn_code": "152200",
+                    "description": "Degras residues resulting from the treatment of fatty substances or animal or vegetable waxes :",
+                    "children": [
+                        {
+                            "hsn_code": "15220010",
+                            "description": "DEGRAS : RESIDUES RESULTING FROM THE TREATMENT OF FATTY SUBSTANCES OR ANIMAL OR VEGETABLE WAXES DEGRAS : RESIDUES RESULTING FROM THE TREATMENT OF FATTY SUBSTANCES OR ANIMAL OR VEGETABLE WAXES : DEGRAS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15220020",
+                            "description": "DEGRAS : RESIDUES RESULTING FROM THE TREATMENT OF FATTY SUBSTANCES OR ANIMAL OR VEGETABLE WAXES DEGRAS : RESIDUES RESULTING FROM THE TREATMENT OF FATTY SUBSTANCES OR ANIMAL OR VEGETABLE WAXES : SOAP STOCKS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "15220090",
+                            "description": "DEGRAS : RESIDUES RESULTING FROM THE TREATMENT OF FATTY SUBSTANCES OR ANIMAL OR VEGETABLE WAXES DEGRAS : RESIDUES RESULTING FROM THE TREATMENT OF FATTY SUBSTANCES OR ANIMAL OR VEGETABLE WAXES : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

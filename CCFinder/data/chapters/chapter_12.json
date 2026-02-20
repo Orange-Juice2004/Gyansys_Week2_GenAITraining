@@ -1,0 +1,1121 @@
+{
+    "chapter": "12",
+    "chapter_name": "Oilseeds and Oleaginous Fruits, Grains, Straw, Fodder, Seeds, and Fruits",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-12-oilseeds-and-oleaginous-fruits-grains-straw-fodder-seeds-and-fruits/",
+    "hsn_tree": [
+        {
+            "hsn_code": "1201",
+            "description": "SOYA BEANS, WHETHER OR NOT BROKEN",
+            "children": [
+                {
+                    "hsn_code": "120100",
+                    "description": "Soya beans, whether or not broken",
+                    "children": [
+                        {
+                            "hsn_code": "12010010",
+                            "description": "SOYA BEANS, WHETHER OR NOT BROKEN SOYA BEANS, WHETHER OR NOT BROKEN : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12010090",
+                            "description": "SOYA BEANS, WHETHER OR NOT BROKEN SOYA BEANS, WHETHER OR NOT BROKEN : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120110",
+                    "description": "seed",
+                    "children": [
+                        {
+                            "hsn_code": "12011000",
+                            "description": "seed",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120190",
+                    "description": "other",
+                    "children": [
+                        {
+                            "hsn_code": "12019000",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1202",
+            "description": "GROUND-NUTS, NOT ROASTED OR OTHERWISE COOKED, WHETHER OR NOT SHELLED OR BROKEN",
+            "children": [
+                {
+                    "hsn_code": "120210",
+                    "description": "In shell",
+                    "children": [
+                        {
+                            "hsn_code": "12021011",
+                            "description": "GROUND?NUTS, NOT ROASTED OR OTHERWISE COOKED, WHETHER OR NOT SHELLED OR BROKEN IN SHELL : H.P.S : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12021019",
+                            "description": "GROUND?NUTS, NOT ROASTED OR OTHERWISE COOKED, WHETHER OR NOT SHELLED OR BROKEN IN SHELL : H.P.S : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12021091",
+                            "description": "GROUND?NUTS, NOT ROASTED OR OTHERWISE COOKED, WHETHER OR NOT SHELLED OR BROKEN IN SHELL : OTHER : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12021099",
+                            "description": "GROUND?NUTS, NOT ROASTED OR OTHERWISE COOKED, WHETHER OR NOT SHELLED OR BROKEN IN SHELL : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120220",
+                    "description": "Shelled, whether or not broken",
+                    "children": [
+                        {
+                            "hsn_code": "12022010",
+                            "description": "GROUND?NUTS, NOT ROASTED OR OTHERWISE COOKED, WHETHER OR NOT SHELLED OR BROKEN SHELLED, WHETHER OR NOT BROKEN : KERNELS, H.P.S.",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12022090",
+                            "description": "GROUND?NUTS, NOT ROASTED OR OTHERWISE COOKED, WHETHER OR NOT SHELLED OR BROKEN SHELLED, WHETHER OR NOT BROKEN : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120230",
+                    "description": "seed",
+                    "children": [
+                        {
+                            "hsn_code": "12023010",
+                            "description": "H.P.S.",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12023090",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120241",
+                    "description": "In shell",
+                    "children": [
+                        {
+                            "hsn_code": "12024110",
+                            "description": "H.P.S.",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12024190",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120242",
+                    "description": "Shelled, whether or not broken",
+                    "children": [
+                        {
+                            "hsn_code": "12024210",
+                            "description": "Kernels, H.P.S",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12024220",
+                            "description": "Kernelgs, Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12024290",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1203",
+            "description": "COPRA",
+            "children": [
+                {
+                    "hsn_code": "120300",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Copra~Copra",
+                    "children": [
+                        {
+                            "hsn_code": "12030000",
+                            "description": "COPRA",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1204",
+            "description": "LINSEED, WHETHER OR NOT BROKEN",
+            "children": [
+                {
+                    "hsn_code": "120400",
+                    "description": "Linseed, whether or not broken",
+                    "children": [
+                        {
+                            "hsn_code": "12040010",
+                            "description": "LINSEED, WHETHER OR NOT BROKEN LINSEED, WHETHER OR NOT BROKEN : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12040090",
+                            "description": "LINSEED, WHETHER OR NOT BROKEN LINSEED, WHETHER OR NOT BROKEN : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1205",
+            "description": "RAPE OR COLZA SEEDS, WHETHER OR NOT BROKEN",
+            "children": [
+                {
+                    "hsn_code": "120510",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Rape or colza seeds, whether or not broken~Low erucic acid rape or colza seeds",
+                    "children": [
+                        {
+                            "hsn_code": "12051000",
+                            "description": "RAPE OR COLZA SEEDS, WHETHER OR NOT BROKEN LOW ERUCIC ACID RAPE OR COLZA SEEDS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120590",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Rape or colza seeds, whether or not broken~Other",
+                    "children": [
+                        {
+                            "hsn_code": "12059000",
+                            "description": "RAPE OR COLZA SEEDS, WHETHER OR NOT BROKEN OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1206",
+            "description": "SUNFLOWER SEEDS, WHETHER OR NOT BROKEN",
+            "children": [
+                {
+                    "hsn_code": "120600",
+                    "description": "Sunflower seeds, whether or not broken",
+                    "children": [
+                        {
+                            "hsn_code": "12060010",
+                            "description": "SUNFLOWER SEEDS, WHETHER OR NOT BROKEN SUNFLOWER SEEDS, WHETHER OR NOT BROKEN : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12060090",
+                            "description": "SUNFLOWER SEEDS, WHETHER OR NOT BROKEN SUNFLOWER SEEDS, WHETHER OR NOT BROKEN : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1207",
+            "description": "OTHER OIL SEEDS AND OLEAGINOUS FRUITS, WHETHER OR NOT BROKEN",
+            "children": [
+                {
+                    "hsn_code": "120710",
+                    "description": "Palm nuts and kernels",
+                    "children": [
+                        {
+                            "hsn_code": "12071010",
+                            "description": "OTHER OIL SEEDS AND OLEAGINOUS FRUITS, WHETHER OR NOT BROKEN PALM NUTS AND KERNELS : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12071090",
+                            "description": "OTHER OIL SEEDS AND OLEAGINOUS FRUITS, WHETHER OR NOT BROKEN PALM NUTS AND KERNELS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120720",
+                    "description": "Cotton seeds",
+                    "children": [
+                        {
+                            "hsn_code": "12072010",
+                            "description": "OTHER OIL SEEDS AND OLEAGINOUS FRUITS, WHETHER OR NOT BROKEN COTTON SEEDS : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12072090",
+                            "description": "OTHER OIL SEEDS AND OLEAGINOUS FRUITS, WHETHER OR NOT BROKEN COTTON SEEDS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120721",
+                    "description": "Cotton seeds",
+                    "children": [
+                        {
+                            "hsn_code": "12072100",
+                            "description": "Seed",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120729",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "12072900",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120730",
+                    "description": "Castor Oil seeds",
+                    "children": [
+                        {
+                            "hsn_code": "12073010",
+                            "description": "OTHER OIL SEEDS AND OLEAGINOUS FRUITS, WHETHER OR NOT BROKEN CASTOR OIL SEEDS : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12073090",
+                            "description": "OTHER OIL SEEDS AND OLEAGINOUS FRUITS, WHETHER OR NOT BROKEN CASTOR OIL SEEDS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120740",
+                    "description": "Sesamum seeds",
+                    "children": [
+                        {
+                            "hsn_code": "12074010",
+                            "description": "OTHER OIL SEEDS AND OLEAGINOUS FRUITS, WHETHER OR NOT BROKEN SESAMUM SEEDS : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12074090",
+                            "description": "OTHER OIL SEEDS AND OLEAGINOUS FRUITS, WHETHER OR NOT BROKEN SESAMUM SEEDS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120750",
+                    "description": "Mustard seeds",
+                    "children": [
+                        {
+                            "hsn_code": "12075010",
+                            "description": "OTHER OIL SEEDS AND OLEAGINOUS FRUITS, WHETHER OR NOT BROKEN MUSTARD SEEDS : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12075090",
+                            "description": "OTHER OIL SEEDS AND OLEAGINOUS FRUITS, WHETHER OR NOT BROKEN MUSTARD SEEDS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120760",
+                    "description": "Safflower (Carthamus tinctorius) seeds",
+                    "children": [
+                        {
+                            "hsn_code": "12076010",
+                            "description": "OTHER OIL SEEDS AND OLEAGINOUS FRUITS, WHETHER OR NOT BROKEN SAFFLOWER SEEDS : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12076090",
+                            "description": "OTHER OIL SEEDS AND OLEAGINOUS FRUITS, WHETHER OR NOT BROKEN SAFFLOWER SEEDS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120770",
+                    "description": "Melon seeds",
+                    "children": [
+                        {
+                            "hsn_code": "12077010",
+                            "description": "Of seed quality",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12077090",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120791",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Other oil seeds and oleaginous fruits,",
+                    "children": [
+                        {
+                            "hsn_code": "12079100",
+                            "description": "OTHER OIL SEEDS AND OLEAGINOUS FRUITS, WHETHER OR NOT BROKEN OTHER : POPPY SEEDS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120799",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "12079910",
+                            "description": "OTHER OIL SEEDS AND OLEAGINOUS FRUITS, WHETHER OR NOT BROKEN OTHER : OTHER : AJAMS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12079920",
+                            "description": "OTHER OIL SEEDS AND OLEAGINOUS FRUITS, WHETHER OR NOT BROKEN OTHER : OTHER : MANGO KERNEL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12079930",
+                            "description": "OTHER OIL SEEDS AND OLEAGINO FRUITS, WHETHER OR NOT BROKEN OTHER : OTHER : NIGER SEED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12079940",
+                            "description": "OTHER OIL SEEDS AND OLEAGINOUS FRUITS, WHETHER OR NOT BROKEN OTHER : OTHER : KOKAM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12079990",
+                            "description": "OTHER OIL SEEDS AND OLEAGINOUS FRUITS, WHETHER OR NOT BROKEN OTHER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1208",
+            "description": "FLOURS AND MEALS OF OIL SEEDS OR OLEAGINOUS FRUITS, OTHER THAN THOSE OF MUSTARD",
+            "children": [
+                {
+                    "hsn_code": "120810",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Flours and meals of oil seeds or oleaginous fruits, other than those of mustard~Of soya beans",
+                    "children": [
+                        {
+                            "hsn_code": "12081000",
+                            "description": "FLOURS AND MEALS OF OIL SEEDS OR OLEAGINOUS FRUITS, OTHER THAN THOSE OF MUSTARD OF SOYA BEANS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120890",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Flours and meals of oil seeds or oleaginous fruits, other than those of mustard~Other",
+                    "children": [
+                        {
+                            "hsn_code": "12089000",
+                            "description": "FLOURS AND MEALS OF OIL SEEDS OR OLEAGINOUS FRUITS, OTHER THAN THOSE OF MUSTARD OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1209",
+            "description": "SEEDS, FRUIT AND SPORES, OF A KIND USED FOR SOWING",
+            "children": [
+                {
+                    "hsn_code": "120910",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Seeds, fruit and spores, of a kind used for sowing~Sugar beet seeds",
+                    "children": [
+                        {
+                            "hsn_code": "12091000",
+                            "description": "SEEDS, FRUIT AND SPORES, OF A KIND USED FOR SOWING SUGAR BEET SEED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120921",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Seeds, fruit and spores, of a kind used for sowing~Lucerne (alfalfa) seeds",
+                    "children": [
+                        {
+                            "hsn_code": "12092100",
+                            "description": "SEEDS, FRUIT AND SPORES, OF A KIND USED FOR SOWING SEEDS OF FORAGE PLANTS : LUCERNE (ALFALFA) SEED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120922",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Seeds, fruit and spores, of a kind used for sowing~Clover ( Trifolium spp. ) seeds",
+                    "children": [
+                        {
+                            "hsn_code": "12092200",
+                            "description": "SEEDS, FRUIT AND SPORES, OF A KIND USED FOR SOWING SEEDS OF FORAGE PLANTS : CLOVER (TRIFOLIUM SPP.) SEED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120923",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Seeds, fruit and spores, of a kind used for sowing~Fescue seeds",
+                    "children": [
+                        {
+                            "hsn_code": "12092300",
+                            "description": "SEEDS, FRUIT AND SPORES, OF A KIND USED FOR SOWING SEEDS OF FORAGE PLANTS : FESCUE SEED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120924",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Seeds, fruit and spores, of a kind used for sowing~Kentucky blue grass ( Poa pratensis L. ) seeds",
+                    "children": [
+                        {
+                            "hsn_code": "12092400",
+                            "description": "SEEDS, FRUIT AND SPORES, OF A KIND USED FOR SOWING SEEDS OF FORAGE PLANTS : KENTUCKY BLUE GRASS (POA PRATENSIS L.) SEED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120925",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Seeds, fruit and spores, of a kind used for sowing~Rye grass ( Lolium multiflorum Lam., Lolium perenne L .) seeds",
+                    "children": [
+                        {
+                            "hsn_code": "12092500",
+                            "description": "SEEDS, FRUIT AND SPORES, OF A KIND USED FOR SOWING SEEDS OF FORAGE PLANTS : RYE GRASS (LOLIUM MULTIFLORUM LAM., LOLIUM PERENNE L.) SEED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120929",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "12092910",
+                            "description": "SEEDS, FRUIT AND SPORES, OF A KIND USED FOR SOWING SEEDS OF FORAGE PLANTS : OTHER : AUSTRALIAN LUPIN SEEDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12092990",
+                            "description": "SEEDS, FRUIT AND SPORES, OF A KIND USED FOR SOWING SEEDS OF FORAGE PLANTS : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120930",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Seeds, fruit and spores, of a kind used for sowing~Seeds of herbaceous plants cultivated principally for their flowers",
+                    "children": [
+                        {
+                            "hsn_code": "12093000",
+                            "description": "SEEDS, FRUIT AND SPORES, OF A KIND USED FOR SOWING SEEDS OF HERBACEOUS PLANTS CULTIVATED PRINCIPALLY FOR THEIR FLOWERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120991",
+                    "description": "Vegetable seeds",
+                    "children": [
+                        {
+                            "hsn_code": "12099110",
+                            "description": "SEEDS, FRUIT AND SPORES, OF A KIND USED FOR SOWING OTHER : VEGETABLE SEEDS : OF CABBAGE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12099120",
+                            "description": "SEEDS, FRUIT AND SPORES, OF A KIND USED FOR SOWING OTHER : VEGETABLE SEEDS OF CAULIFLOWER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12099130",
+                            "description": "SEEDS, FRUIT AND SPORES, OF A KIND USED FOR SOWING OTHER : VEGETABLE SEEDS : OF ONION",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12099140",
+                            "description": "SEEDS, FRUIT AND SPORES, OF A KIND USED FOR SOWING OTHER : VEGETABLE SEEDS : OF PEA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12099150",
+                            "description": "SEEDS, FRUIT AND SPORES, OF A KIND USED FOR SOWING OTHER : VEGETABLE SEEDS : OF RADISH",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12099160",
+                            "description": "SEEDS, FRUIT AND SPORES, OF A KIND USED FOR SOWING OTHER : VEGETABLE SEEDS : OF TOMATO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12099170",
+                            "description": "OF CHILLY OF GENUS CAPSICUM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12099190",
+                            "description": "SEEDS, FRUIT AND SPORES, OF A KIND USED FOR SOWING OTHER : VEGETABLE SEEDS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "120999",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "12099910",
+                            "description": "SEEDS, FRUIT AND SPORES, OF A KIND USED FOR SOWING OTHER : OTHER : FRUIT SEEDS FOR PLANTING OR SOWING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12099990",
+                            "description": "SEEDS, FRUIT AND SPORES, OF A KIND USED FOR SOWING OTHER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1210",
+            "description": "HOP CONES, FRESH OR DRIED, WHETHER OR NOT GROUND, POWDERED OR IN THE FORM OF PELLETS; LUPULIN",
+            "children": [
+                {
+                    "hsn_code": "121010",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Hop cones, fresh or dried, whether or not ground, powdered or in the form of pellets; lupulin~Hop cones, neither ground nor powdered …",
+                    "children": [
+                        {
+                            "hsn_code": "12101000",
+                            "description": "HOP CONES, FRESH OR DRIED, WHETHER OR NOT GROUND, POWDERED OR IN THE FORM OF PELLETS; LUPULIN HOP CONES, NEITHER GROUND NOR POWDERED NOR IN THE FORM OF PELLETS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "121020",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Hop cones, fresh or dried, whether or not ground, powdered or in the form of pellets; lupulin~Hop cones, ground, powdered or in the f…",
+                    "children": [
+                        {
+                            "hsn_code": "12102000",
+                            "description": "HOP CONES, FRESH OR DRIED, WHETHER OR NOT GROUND, POWDERED OR IN THE FORM OF PELLETS; LUPULIN HOP CONES, GROUND, POWDERED OR IN THE FORM OF PELLETS; LUPULIN",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1211",
+            "description": "PLANTS AND PARTS OF PLANTS (INCLUDING SEEDS AND FRUITS), OF A KIND USED PRIMARILY IN PERFUMERY, IN PHARMACY OR FOR INSECTICIDAL, FUNGICIDAL OR SIMILAR PURPOSE, FRESH OR DRIED, WHETHER OR NOT CUT, CRUSHED OR POWDERED",
+            "children": [
+                {
+                    "hsn_code": "121120",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungi…",
+                    "children": [
+                        {
+                            "hsn_code": "12112000",
+                            "description": "PLANTS AND PARTS OF PLANTS (INCLUDING SEEDS AND FRUITS), OF A KIND USED PRIMARILY IN PERFUMERY, IN PHARMACY OR FOR INSECTICIDAL, FUNGICIDAL OR SIMILAR PURPOSE, FRESH OR DRIED, WHETHER OR NOT CUT, CRUSHED OR POWDERED GINSENG ROOTS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "121130",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungi…",
+                    "children": [
+                        {
+                            "hsn_code": "12113000",
+                            "description": "PLANTS AND PARTS OF PLANTS (INCLUDING SEEDS AND FRUITS), OF A KIND USED PRIMARILY IN PERFUMERY, IN PHARMACY OR FOR INSECTICIDAL, FUNGICIDAL OR SIMILAR PURPOSE, FRESH OR DRIED, WHETHER OR NOT CUT, CRUSHED OR POWDERED COCA LEAF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "121140",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungi…",
+                    "children": [
+                        {
+                            "hsn_code": "12114000",
+                            "description": "PLANTS AND PARTS OF PLANTS (INCLUDING SEEDS AND FRUITS), OF A KIND USED PRIMARILY IN PERFUMERY, IN PHARMACY OR FOR INSECTICIDAL, FUNGICIDAL OR SIMILAR PURPOSE, FRESH OR DRIED, WHETHER OR NOT CUT, CRUSHED OR POWDERED POPPY STRAW",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "121150",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungi…",
+                    "children": [
+                        {
+                            "hsn_code": "12115000",
+                            "description": "Ephedra",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "121160",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungi…",
+                    "children": [
+                        {
+                            "hsn_code": "12116000",
+                            "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungi…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "121190",
+                    "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other",
+                    "children": [
+                        {
+                            "hsn_code": "12119011",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Seeds Kernel, Aril, Fruit, pericarp, Fruit rind, Endosperm, Mesocarp, Endocarp: Ambrette Seeds",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119012",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Seeds Kernel, Aril, Fruit, pericarp, Fruit rind, Endosperm, Mesocarp, Endocarp: Nuxvomica, Dried ripe seeds",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119013",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Seeds Kernel, Aril, Fruit, pericarp, Fruit rind, Endosperm, Mesocarp, Endocarp: Psyllium seeds (isobgul)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119014",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Seeds Kernel, Aril, Fruit, pericarp, Fruit rind, Endosperm, Mesocarp, Endocarp: Neem seeds",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119015",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Seeds Kernel, Aril, Fruit, pericarp, Fruit rind, Endosperm, Mesocarp, Endocarp: Jojoba Seeds",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119016",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Seeds Kernel, Aril, Fruit, pericarp, Fruit rind, Endosperm, Mesocarp, Endocarp: Garcinia",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119019",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Seeds Kernel, Aril, Fruit, pericarp, Fruit rind, Endosperm, Mesocarp, Endocarp: Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119021",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Leaves, Leaf Bud, galls, Flowers, Inflorescence, Spadix, Floer bud, Style and Stigma, Stamen and pods : belladona leaves",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119022",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Leaves, Leaf Bud, galls, Flowers, Inflorescence, Spadix, Floer bud, Style and Stigma, Stamen and pods : Senna leaves and pods",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119023",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Leaves, Leaf Bud, galls, Flowers, Inflorescence, Spadix, Floer bud, Style and Stigma, Stamen and pods : neem leaves",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119024",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Leaves, Leaf Bud, galls, Flowers, Inflorescence, Spadix, Floer bud, Style and Stigma, Stamen and pods : Gymnema",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119025",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Leaves, Leaf Bud, galls, Flowers, Inflorescence, Spadix, Floer bud, Style and Stigma, Stamen and pods : Cubeb",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119026",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Leaves, Leaf Bud, galls, Flowers, Inflorescence, Spadix, Floer bud, Style and Stigma, Stamen and pods : Pyrethrum",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119029",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Leaves, Leaf Bud, galls, Flowers, Inflorescence, Spadix, Floer bud, Style and Stigma, Stamen and pods : Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119031",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Bark, Husk and Rind: Cascara sagrade bark",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119032",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Bark, Husk and Rind: Psyllium husk (isobgol busk)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119033",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Bark, Husk and Rind: Gamboge fruit rind",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119034",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Bark, Husk and Rind: Ahoka (Saraca asoca)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119035",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Bark, Husk and Rind: Arjuna (Terminalia arjuna)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119039",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Bark, Husk and Rind: Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119041",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Roots, Root stalkm Corn, Tuber, Stolon and rhizome: Balladona roots",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119042",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Roots, Root stalkm Corn, Tuber, Stolon and rhizome: Galagal rhizomes and roots",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119043",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Roots, Root stalkm Corn, Tuber, Stolon and rhizome:Ipecac dried rhizome and roots",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119044",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Roots, Root stalkm Corn, Tuber, Stolon and rhizome: Serpentina roots (worralfia serpentina and other species of rowwalfias)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119045",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Roots, Root stalkm Corn, Tuber, Stolon and rhizome: Zedovary roots",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119046",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Roots, Root stalkm Corn, Tuber, Stolon and rhizome: Kuth root",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119047",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Roots, Root stalkm Corn, Tuber, Stolon and rhizome: Sarasaparilla roots",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119048",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Roots, Root stalkm Corn, Tuber, Stolon and rhizome: Sweet flag rhizomes",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119049",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Roots, Root stalkm Corn, Tuber, Stolon and rhizome: Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119050",
+                            "description": "PLANTS AND PARTS OF PLANTS (INCLUDING SEEDS AND FRUITS), OF A KIND USED PRIMARILY IN PERFUMERY, IN PHARMACY OR FOR INSECTICIDAL, FUNGICIDAL OR SIMILAR PURPOSE, FRESH OR DRIED, WHETHER OR NOT CUT, CRUSHED OR POWDERED OTHER : SANDALWOOD CHIPS AND DUST",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119051",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Whole Plant, Aerial Part, Stem, Shoot and Wood: Sandalwood chips and dust",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119052",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Whole Plant, Aerial Part, Stem, Shoot and Wood: Vinca rosea hearbs",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119053",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Whole Plant, Aerial Part, Stem, Shoot and Wood: Mint",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119054",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Whole Plant, Aerial Part, Stem, Shoot and Wood: Agarwood",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119055",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Whole Plant, Aerial Part, Stem, Shoot and Wood: Chirata",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119056",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Whole Plant, Aerial Part, Stem, Shoot and Wood: Basil, hyssop, rosemary, sage and savory",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119057",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Whole Plant, Aerial Part, Stem, Shoot and Wood:  Ashwagandha (Withania somnifera)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119058",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Whole Plant, Aerial Part, Stem, Shoot and Wood: Giloy (Tinospora cordifolia)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119059",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Whole Plant, Aerial Part, Stem, Shoot and Wood: Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119060",
+                            "description": "PLANTS AND PARTS OF PLANTS (INCLUDING SEEDS AND FRUITS), OF A KIND USED PRIMARILY IN PERFUMERY, IN PHARMACY OR FOR INSECTICIDAL, FUNGICIDAL OR SIMILAR PURPOSE, FRESH OR DRIED, WHETHER OR NOT CUT, CRUSHED OR POWDERED OTHER : VINCA ROSEA HERBS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119070",
+                            "description": "PLANTS AND PARTS OF PLANTS (INCLUDING SEEDS AND FRUITS), OF A KIND USED PRIMARILY IN PERFUMERY, IN PHARMACY OR FOR INSECTICIDAL, FUNGICIDAL OR SIMILAR PURPOSE, FRESH OR DRIED, WHETHER OR NOT CUT, CRUSHED OR POWDERED OTHER : MINT INCLUDING LEAVES (ALL SPE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119080",
+                            "description": "PLANTS AND PARTS OF PLANTS (INCLUDING SEEDS AND FRUITS), OF A KIND USED PRIMARILY IN PERFUMERY, IN PHARMACY OR FOR INSECTICIDAL, FUNGICIDAL OR SIMILAR PURPOSE, FRESH OR DRIED, WHETHER OR NOT CUT, CRUSHED OR POWDERED OTHER : AGARWOOD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119091",
+                            "description": "PLANTS AND PARTS OF PLANTS (INCLUDING SEEDS AND FRUITS), OF A KIND USED PRIMARILY IN PERFUMERY, IN PHARMACY OR FOR INSECTICIDAL, FUNGICIDAL OR SIMILAR PURPOSE, FRESH OR DRIED, WHETHER OR NOT CUT, CRUSHED OR POWDERED OTHER : OTHER : CHIRATA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119092",
+                            "description": "PLANTS AND PARTS OF PLANTS (INCLUDING SEEDS AND FRUITS), OF A KIND USED PRIMARILY IN PERFUMERY, IN PHARMACY OR FOR INSECTICIDAL, FUNGICIDAL OR SIMILAR PURPOSE, FRESH OR DRIED, WHETHER OR NOT CUT, CRUSHED OR POWDERED OTHER : OTHER : TUKMARIA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119093",
+                            "description": "PLANTS AND PARTS OF PLANTS (INCLUDING SEEDS AND FRUITS), OF A KIND USED PRIMARILY IN PERFUMERY, IN PHARMACY OR FOR INSECTICIDAL, FUNGICIDAL OR SIMILAR PURPOSE, FRESH OR DRIED, WHETHER OR NOT CUT, CRUSHED OR POWDERED OTHER : OTHER : UNAB (INDIAN JUJUBA OR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119094",
+                            "description": "PLANTS AND PARTS OF PLANTS (INCLUDING SEEDS AND FRUITS), OF A KIND USED PRIMARILY IN PERFUMERY, IN PHARMACY OR FOR INSECTICIDAL, FUNGICIDAL OR SIMILAR PURPOSE, FRESH OR DRIED, WHETHER OR NOT CUT, CRUSHED OR POWDERED OTHER : OTHER : BASIL, HYSSOP, ROSEMAR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119095",
+                            "description": "PLANTS AND PARTS OF PLANTS (INCLUDING SEEDS AND FRUITS), OF A KIND USED PRIMARILY IN PERFUMERY, IN PHARMACY OR FOR INSECTICIDAL, FUNGICIDAL OR SIMILAR PURPOSE, FRESH OR DRIED, WHETHER OR NOT CUT, CRUSHED OR POWDERED OTHER : OTHER : LOVAGE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119096",
+                            "description": "PLANTS AND PARTS OF PLANTS (INCLUDING SEEDS AND FRUITS), OF A KIND USED PRIMARILY IN PERFUMERY, IN PHARMACY OR FOR INSECTICIDAL, FUNGICIDAL OR SIMILAR PURPOSE, FRESH OR DRIED, WHETHER OR NOT CUT, CRUSHED OR POWDERED OTHER : OTHER : GARCENIA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119090",
+                            "description": "Plants and parts of plants(including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered-Other:Whole Plant, Aerial Part, Stem, Shoot and Wood: Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12119099",
+                            "description": "PLANTS AND PARTS OF PLANTS (INCLUDING SEEDS AND FRUITS), OF A KIND USED PRIMARILY IN PERFUMERY, IN PHARMACY OR FOR INSECTICIDAL, FUNGICIDAL OR SIMILAR PURPOSE, FRESH OR DRIED, WHETHER OR NOT CUT, CRUSHED OR POWDERED OTHER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1212",
+            "description": "LOCUST BEANS, SEAWEEDS AND OTHER ALGAE, SUGAR BEET AND SUGARCANE, FRESH, CHILLED, FROZEN OR DRIED, WHETHER OR NOT GROUND; FRUIT STONES AND KERNELS AND OTHER VEGETABLE PRODUCTS (INCLUDING UNROASTED CHICORY ROOTS OF THE VARIETY Ci-chorium intybus sativum) …",
+            "children": [
+                {
+                    "hsn_code": "121220",
+                    "description": "Seaweeds and other algae",
+                    "children": [
+                        {
+                            "hsn_code": "12122010",
+                            "description": "LOCUST BEANS, SEAWEEDS AND OTHER ALGAE, SUGAR BEET AND SUGARCANE, FRESH, CHILLED, FROZEN OR DRIED, WHETHER OR NOT GROUND; FRUIT STONES AND KERNELS AND OTHER VEGETABLE PRODUCTS (INCLUDING UNROASTED CHICORY ROOTS OF THE VARIETY CI-CHORIUM INTYBUS SATIVUM) …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12122090",
+                            "description": "LOCUST BEANS, SEAWEEDS AND OTHER ALGAE, SUGAR BEET AND SUGARCANE, FRESH, CHILLED, FROZEN OR DRIED, WHETHER OR NOT GROUND; FRUIT STONES AND KERNELS AND OTHER VEGETABLE PRODUCTS (INCLUDING UNROASTED CHICORY ROOTS OF THE VARIETY CI-CHORIUM INTYBUS SATIVUM) …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "121221",
+                    "description": "Seaweeds and other algae Fit for human consumption",
+                    "children": [
+                        {
+                            "hsn_code": "12122110",
+                            "description": "Seaweeds",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12122190",
+                            "description": "Other algae",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "121229",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "12122910",
+                            "description": "Seaweeds",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12122990",
+                            "description": "Other algae",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "121291",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Locust beans, seaweeds and other algae, sugar beet and sugarcane, fresh, chilled, Frozen or dried, whether or not ground; fruit stone…",
+                    "children": [
+                        {
+                            "hsn_code": "12129100",
+                            "description": "LOCUST BEANS, SEAWEEDS AND OTHER ALGAE, SUGAR BEET AND SUGARCANE, FRESH, CHILLED, FROZEN OR DRIED, WHETHER OR NOT GROUND; FRUIT STONES AND KERNELS AND OTHER VEGETABLE PRODUCTS (INCLUDING UNROASTED CHICORY ROOTS OF THE VARIETY CI-CHORIUM INTYBUS SATIVUM) …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "121292",
+                    "description": "Locust beans",
+                    "children": [
+                        {
+                            "hsn_code": "12129200",
+                            "description": "Locus beans",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "121293",
+                    "description": "Sugar cane",
+                    "children": [
+                        {
+                            "hsn_code": "12129300",
+                            "description": "Sugar cane",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "121294",
+                    "description": "Chicory roots",
+                    "children": [
+                        {
+                            "hsn_code": "12129400",
+                            "description": "Chicory roots",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "121299",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "12129910",
+                            "description": "LOCUST BEANS, SEAWEEDS AND OTHER ALGAE, SUGAR BEET AND SUGARCANE, FRESH, CHILLED, FROZEN OR DRIED, WHETHER OR NOT GROUND; FRUIT STONES AND KERNELS AND OTHER VEGETABLE PRODUCTS (INCLUDING UNROASTED CHICORY ROOTS OF THE VARIETY CI-CHORIUM INTYBUS SATIVUM) …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12129920",
+                            "description": "LOCUST BEANS, SEAWEEDS AND OTHER ALGAE, SUGAR BEET AND SUGARCANE, FRESH, CHILLED, FROZEN OR DRIED, WHETHER OR NOT GROUND; FRUIT STONES AND KERNELS AND OTHER VEGETABLE PRODUCTS (INCLUDING UNROASTED CHICORY ROOTS OF THE VARIETY CI-CHORIUM INTYBUS SATIVUM) …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "12129990",
+                            "description": "LOCUST BEANS, SEAWEEDS AND OTHER ALGAE, SUGAR BEET AND SUGARCANE, FRESH, CHILLED, FROZEN OR DRIED, WHETHER OR NOT GROUND; FRUIT STONES AND KERNELS AND OTHER VEGETABLE PRODUCTS (INCLUDING UNROASTED CHICORY ROOTS OF THE VARIETY CI-CHORIUM INTYBUS SATIVUM) …",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1213",
+            "description": "CEREAL STRAW AND HUSKS, UNPREPARED,WHETHER OR NOT CHOPPED, GROUND, PRESSED OR IN THE FORM OF PELLETS",
+            "children": [
+                {
+                    "hsn_code": "121300",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Cereal straw and husks, unprepared, whether or not chopped, ground, pressed or in the form of pellets~Cereal straw and husks, unprepa…",
+                    "children": [
+                        {
+                            "hsn_code": "12130000",
+                            "description": "CEREAL STRAW AND HUSKS, UNPREPARED, WHETHER OR NOT CHOPPED, GROUND, PRESSEDOR IN THE FORM OF PELLETS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1214",
+            "description": "SWEDES, MANGOLDS, FODDER ROOTS, HAY, LUCERNE (alfalfa), CLOVER, SAINFOIN, FORAGE KALE, LUPINES, VETCHES AND SIMILAR FORAGE PRODUCTS, WHETHER OR NOT IN THE FORM OF PELLETS",
+            "children": [
+                {
+                    "hsn_code": "121410",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Swedes, mangolds, fodder roots, hay, lucerne (alfalfa), clover, sainfoin, forage kale, lupines, vetches and similar forage products, …",
+                    "children": [
+                        {
+                            "hsn_code": "12141000",
+                            "description": "SWEDES, MANGOLDS, FODDER ROOTS, HAY, LUCERNE (ALFALFA), CLOVER, SAINFOIN, FORAGE KALE, LUPINES, VETCHES AND SIMILAR FORAGE PRODUCTS, WHETHER OR NOT IN THE FORM OF PELLETS LUCERNE (ALFALFA) MEAL AND PELLETS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "121490",
+                    "description": "OIL SEEDS AND OLEAGINOUS FRUITS, MISCELLANEOUS GRAINS, SEEDS AND FRUIT; INDUSTRIAL OR MEDICINAL PLANTS; STRAW AND FODDER~Swedes, mangolds, fodder roots, hay, lucerne (alfalfa), clover, sainfoin, forage kale, lupines, vetches and similar forage products, …",
+                    "children": [
+                        {
+                            "hsn_code": "12149000",
+                            "description": "SWEDES, MANGOLDS, FODDER ROOTS, HAY, LUCERNE (ALFALFA), CLOVER, SAINFOIN, FORAGE KALE, LUPINES, VETCHES AND SIMILAR FORAGE PRODUCTS, WHETHER OR NOT IN THE FORM OF PELLETS OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

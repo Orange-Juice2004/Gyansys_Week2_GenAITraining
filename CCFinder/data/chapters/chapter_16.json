@@ -1,0 +1,529 @@
+{
+    "chapter": "16",
+    "chapter_name": "Preparations of Meat, Fish, Crustaceans, Molluscs, or Other Aquatic Invertebrates",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-16-preparations-of-meat-fish-crustaceans-molluscs-or-other-aquatic/",
+    "hsn_tree": [
+        {
+            "hsn_code": "1601",
+            "description": "SAUSAGES AND SIMILAR PRODUCTS, OF MEAT, MEAT OFFAL OR BLOOD; FOOD PREPARATIONS BASED ON THESE PRODUCTS",
+            "children": [
+                {
+                    "hsn_code": "160100",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Sausages and similar products, of meat, meat offal, blood or insects; food preparations based on these products~Sausages and similar products, of meat, m…",
+                    "children": [
+                        {
+                            "hsn_code": "16010000",
+                            "description": "SAUSAGES AND SIMILAR PRODUCTS, OF MEAT, MEAT OFFAL, BLOOD OR INSECTS; FOOD PREPARATIONS BASED ON THESE PRODUCTS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1602",
+            "description": "OTHER PREPARED OR PRESERVED MEAT, MEAT OFFAL BLOOD OR INSECTS",
+            "children": [
+                {
+                    "hsn_code": "160210",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Other prepared or preserved meat, meat",
+                    "children": [
+                        {
+                            "hsn_code": "16021000",
+                            "description": "OTHER PREPARED OR PRESERVED MEAT, MEAT OFFAL OR BLOOD HOMOGENISED PREPARATIONS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160220",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Other prepared or preserved meat, meat",
+                    "children": [
+                        {
+                            "hsn_code": "16022000",
+                            "description": "OTHER PREPARED OR PRESERVED MEAT, MEAT OFFAL OR BLOOD OF LIVER OF ANY ANIMAL",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160231",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Other prepared or preserved meat, meat",
+                    "children": [
+                        {
+                            "hsn_code": "16023100",
+                            "description": "OTHER PREPARED OR PRESERVED MEAT, MEAT OFFAL OR BLOOD OF POULTRY OF HEADING 0105 : OF TURKEYS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160232",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Other prepared or preserved meat, meat",
+                    "children": [
+                        {
+                            "hsn_code": "16023200",
+                            "description": "OTHER PREPARED OR PRESERVED MEAT, MEAT OFFAL OR BLOOD OF POULTRY OF HEADING 0105 : OF FOWLS OF THE SPECIES GALLUS DOMESTICUS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160239",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Other prepared or preserved meat, meat",
+                    "children": [
+                        {
+                            "hsn_code": "16023900",
+                            "description": "OTHER PREPARED OR PRESERVED MEAT, MEAT OFFAL OR BLOOD OF POULTRY OF HEADING 0105 : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160241",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Other prepared or preserved meat, meat",
+                    "children": [
+                        {
+                            "hsn_code": "16024100",
+                            "description": "OTHER PREPARED OR PRESERVED MEAT, MEAT OFFAL OR BLOOD OF SWINE : HAMS AND CUTS THEREOF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160242",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Other prepared or preserved meat, meat",
+                    "children": [
+                        {
+                            "hsn_code": "16024200",
+                            "description": "OTHER PREPARED OR PRESERVED MEAT, MEAT OFFAL OR BLOOD OF SWINE : SHOULDERS AND CUTS THEREOF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160249",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Other prepared or preserved meat, meat",
+                    "children": [
+                        {
+                            "hsn_code": "16024900",
+                            "description": "OTHER PREPARED OR PRESERVED MEAT, MEAT OFFAL OR BLOOD OF SWINE : OTHER, INCLUDING MIXTURES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160250",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Other prepared or preserved meat, meat",
+                    "children": [
+                        {
+                            "hsn_code": "16025000",
+                            "description": "OTHER PREPARED OR PRESERVED MEAT, MEAT OFFAL OR BLOOD OF BOVINE ANIMALS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160290",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Other prepared or preserved meat, meat",
+                    "children": [
+                        {
+                            "hsn_code": "16029000",
+                            "description": "OTHER PREPARED OR PRESERVED MEAT, MEAT OFFAL OR BLOOD OTHER, INCLUDING PREPARATIONS OF BLOOD OF ANY ANIMAL",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1603",
+            "description": "EXTRACTS AND JUICES OF MEAT, FISH OR CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES",
+            "children": [
+                {
+                    "hsn_code": "160300",
+                    "description": "Extracts and juices of meat, fish or crustaceans, molluscs or other aquatic invertebrates",
+                    "children": [
+                        {
+                            "hsn_code": "16030010",
+                            "description": "EXTRACTS AND JUICES OF MEAT, FISH OR CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES EXTRACTS AND JUICES OF MEAT, FISH OR CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES : EXTRACTS AND JUICES OF MEAT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "16030020",
+                            "description": "EXTRACTS AND JUICES OF MEAT, FISH OR CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES EXTRACTS AND JUICES OF MEAT, FISH OR CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES : EXTRACTS OF FISH",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "16030090",
+                            "description": "EXTRACTS AND JUICES OF MEAT, FISH OR CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATESEXTRACTS AND JUICES OF MEAT, FISH OR CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1604",
+            "description": "PREPARED OR PRESERVED FISH; CAVIAR AND CAVIAR SUBSTITUTES PREPARED FROM FISH EGGS",
+            "children": [
+                {
+                    "hsn_code": "160411",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Prepared or preserved fish; caviar and",
+                    "children": [
+                        {
+                            "hsn_code": "16041100",
+                            "description": "PREPARED OR PRESERVED FISH; CAVIAR AND CAVIAR SUBSTITUTES PREPARED FROM FISH EGGS FISH, WHOLE OR IN PIECES, BUT NOT MINCED : SALMON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160412",
+                    "description": "Herrings",
+                    "children": [
+                        {
+                            "hsn_code": "16041210",
+                            "description": "PREPARED OR PRESERVED FISH; CAVIAR AND CAVIAR SUBSTITUTES PREPARED FROM FISH EGGS FISH, WHOLE OR IN PIECES, BUT NOT MINCED : HERRINGS : PICKLED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "16041290",
+                            "description": "PREPARED OR PRESERVED FISH; CAVIAR AND CAVIAR SUBSTITUTES PREPARED FROM FISH EGGS FISH, WHOLE OR IN PIECES, BUT NOT MINCED : HERRINGS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160413",
+                    "description": "Sardines, sardinella and brisling or sprats",
+                    "children": [
+                        {
+                            "hsn_code": "16041310",
+                            "description": "PREPARED OR PRESERVED FISH; CAVIAR AND CAVIAR SUBSTITUTES PREPARED FROM FISH EGGS FISH, WHOLE OR IN PIECES, BUT NOT MINCED : SARDINES, SARDINELLA AND BRISLING OR SPRATS : SARDINES, SARDINELLA AND BRISLING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "16041320",
+                            "description": "PREPARED OR PRESERVED FISH; CAVIAR AND CAVIAR SUBSTITUTES PREPARED FROM FISH EGGS FISH, WHOLE OR IN PIECES, BUT NOT MINCED : SARDINES, SARDINELLA AND BRISLING OR SPRATS : SPRATS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160414",
+                    "description": "TUNAS, SKIPJACK TUNA AND BONITO (SARDA SPP.):",
+                    "children": [
+                        {
+                            "hsn_code": "16041410",
+                            "description": "PREPARED OR PRESERVED FISH; CAVIAR AND CAVIAR SUBSTITUTES PREPARED FROM FISH EGGS FISH, WHOLE OR IN PIECES, BUT NOT MINCED : TUNAS, SKIPJACK AND BONITO (SARDA SPP.) : TUNAS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "16041490",
+                            "description": "PREPARED OR PRESERVED FISH; CAVIAR AND CAVIAR SUBSTITUTES PREPARED FROM FISH EGGS FISH, WHOLE OR IN PIECES, BUT NOT MINCED : TUNAS, SKIPJACK AND BONITO (SARDA SPP.) : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160415",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Prepared or preserved fish; caviar and",
+                    "children": [
+                        {
+                            "hsn_code": "16041500",
+                            "description": "PREPARED OR PRESERVED FISH; CAVIAR AND CAVIAR SUBSTITUTES PREPARED FROM FISH EGGS FISH, WHOLE OR IN PIECES, BUT NOT MINCED : MACKEREL",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160416",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Prepared or preserved fish; caviar and",
+                    "children": [
+                        {
+                            "hsn_code": "16041600",
+                            "description": "PREPARED OR PRESERVED FISH; CAVIAR AND CAVIAR SUBSTITUTES PREPARED FROM FISH EGGS FISH, WHOLE OR IN PIECES, BUT NOT MINCED : ANCHOVIES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160417",
+                    "description": "Eels",
+                    "children": [
+                        {
+                            "hsn_code": "16041700",
+                            "description": "PREPARED OR PRESERVED FISH; CAVIAR AND CAVIAR SUBSTITUTES PREPARED FROM FISH EGGS– Eels",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160418",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Prepared or preserved fish; caviar and",
+                    "children": [
+                        {
+                            "hsn_code": "16041800",
+                            "description": "Shark fins",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160419",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Prepared or preserved fish; caviar and",
+                    "children": [
+                        {
+                            "hsn_code": "16041900",
+                            "description": "PREPARED OR PRESERVED FISH; CAVIAR AND CAVIAR SUBSTITUTES PREPARED FROM FISH EGGS FISH, WHOLE OR IN PIECES, BUT NOT MINCED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160420",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Prepared or preserved fish; caviar and",
+                    "children": [
+                        {
+                            "hsn_code": "16042000",
+                            "description": "PREPARED OR PRESERVED FISH; CAVIAR AND CAVIAR SUBSTITUTES PREPARED FROM FISH EGGS OTHER PREPARED OR PRESERVED FISH",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160431",
+                    "description": "Caviar",
+                    "children": [
+                        {
+                            "hsn_code": "16043100",
+                            "description": "PREPARED OR PRESERVED FISH; CAVIAR AND CAVIAR SUBSTITUTES PREPARED FROM FISH EGGS-CAVIAR AND CAVIAR SUBSTITUTES — CAVIAR",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160432",
+                    "description": "caviar substitutes",
+                    "children": [
+                        {
+                            "hsn_code": "16043200",
+                            "description": "PREPARED OR PRESERVED FISH; CAVIAR AND CAVIAR SUBSTITUTES PREPARED FROM FISH EGGS- CAVIAR AND CAVIAR SUBSTITUTES — CAVIAR SUBSTITUTES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1605",
+            "description": "CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES, PREPARED OR PRESERVED",
+            "children": [
+                {
+                    "hsn_code": "160510",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Crustaceans, molluscs and other aquatic",
+                    "children": [
+                        {
+                            "hsn_code": "16051000",
+                            "description": "CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES, PREPARED OR PRESERVED CRAB",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160521",
+                    "description": "Shrimps and prawns Not in airtight container",
+                    "children": [
+                        {
+                            "hsn_code": "16052100",
+                            "description": "CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES, PREPARED OR PRESERVED SHRIMPS – SHRIMPS AND PRAWNS –NOT IN AIRTIGHT CONTAINER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160529",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "16052900",
+                            "description": "CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES, PREPARED OR PRESERVED SHRIMPS AND PRAWNS-SHRIMPTS AND PRAWNS — OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160530",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Crustaceans, molluscs and other aquatic",
+                    "children": [
+                        {
+                            "hsn_code": "16053000",
+                            "description": "CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES, PREPARED OR PRESERVED LOBSTER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160540",
+                    "description": "PREPARATIONS OF MEAT, OF FISH, OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES OR OF INSECTS~Crustaceans, molluscs and other aquatic",
+                    "children": [
+                        {
+                            "hsn_code": "16054000",
+                            "description": "CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES, PREPARED OR PRESERVED OTHER CRUSTACEANS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160551",
+                    "description": "Oysters",
+                    "children": [
+                        {
+                            "hsn_code": "16055100",
+                            "description": "CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES, PREPARED OR PRESERVED- MOLLUSCS — OYSTERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160552",
+                    "description": "Scallops, including queen scallops",
+                    "children": [
+                        {
+                            "hsn_code": "16055200",
+                            "description": "CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES, PREPARED OR PRESERVED- MOLLUSCS– SCALLOPS, INCLUDING QUEEN SCALLOPS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160553",
+                    "description": "Mussels",
+                    "children": [
+                        {
+                            "hsn_code": "16055300",
+                            "description": "CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES, PREPARED OR PRESERVED- MOLLUSCS–MUSSELS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160554",
+                    "description": "Cuttle fish and squid",
+                    "children": [
+                        {
+                            "hsn_code": "16055400",
+                            "description": "CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES, PREPARED OR PRESERVED- MOLLUSCS–CUTTLE FISH AND SQUID",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160555",
+                    "description": "Octopus",
+                    "children": [
+                        {
+                            "hsn_code": "16055500",
+                            "description": "CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES, PREPARED OR PRESERVED- MOLLUSCS- OCTOPUS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160556",
+                    "description": "clams, cockles and arkshells",
+                    "children": [
+                        {
+                            "hsn_code": "16055600",
+                            "description": "CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES, PREPARED OR PRESERVED- MOLLUSCS-CLAMS, COCKLES AND ARKSHELLS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160557",
+                    "description": "Abalone",
+                    "children": [
+                        {
+                            "hsn_code": "16055700",
+                            "description": "CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES, PREPARED OR PRESERVED- MOLLUSCS–ABALONE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160558",
+                    "description": "Snails, other than sea snails",
+                    "children": [
+                        {
+                            "hsn_code": "16055800",
+                            "description": "CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES, PREPARED OR PRESERVED- MOLLUSCS–SNAILS, OTHER THAN SEA SNAILS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160559",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "16055900",
+                            "description": "CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES, PREPARED OR PRESERVED- MOLLUSCS–OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160561",
+                    "description": "Sea cucumbers",
+                    "children": [
+                        {
+                            "hsn_code": "16056100",
+                            "description": "CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES, PREPARED OR PRESERVED-OTHER AQUATIC INVERTEBRATES–SEA CUCUMBERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160562",
+                    "description": "Sea urchins",
+                    "children": [
+                        {
+                            "hsn_code": "16056200",
+                            "description": "CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES, PREPARED OR PRESERVED-OTHER AQUATIC INVERTEBRATES– SEA URCHINS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160563",
+                    "description": "Jellyfish",
+                    "children": [
+                        {
+                            "hsn_code": "16056300",
+                            "description": "CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES, PREPARED OR PRESERVED-OTHER AQUATIC INVERTEBRATES–JELLYFISH",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160569",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "16056900",
+                            "description": "CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES, PREPARED OR PRESERVED-OTHER AQUATIC INVERTEBRATES–OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "160590",
+                    "description": "Other",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,248 @@
+{
+    "chapter": "50",
+    "chapter_name": "Silk and Silk Articles",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-50-silk-and-silk-articles/",
+    "hsn_tree": [
+        {
+            "hsn_code": "5001",
+            "description": "SILK-WORM COCOONS SUITABLE FOR REELING",
+            "children": [
+                {
+                    "hsn_code": "500100",
+                    "description": "SILK~Silk-worm cocoons suitable for reeling~Silk-worm cocoons suitable for reeling",
+                    "children": [
+                        {
+                            "hsn_code": "50010000",
+                            "description": "SILK-WORM COCOONS SUITABLE FOR REELING",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5002",
+            "description": "RAW SILK (NOT THROWN)",
+            "children": [
+                {
+                    "hsn_code": "500200",
+                    "description": "Raw silk (not thrown)",
+                    "children": [
+                        {
+                            "hsn_code": "50020010",
+                            "description": "RAW SILK (NOT THROWN) RAW SILK (NOT THROWN) MULBERRY RAW SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50020020",
+                            "description": "RAW SILK (NOT THROWN) RAW SILK (NOT THROWN) MULBERRY DUPION SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50020030",
+                            "description": "RAW SILK (NOT THROWN) RAW SILK (NOT THROWN) NON-MULBERRY SILK",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5003",
+            "description": "SILK WASTE (INCLUDING COCOONS UNSUITABLE FOR REELING, YARN WASTE AND GARNETTED STOCK)",
+            "children": [
+                {
+                    "hsn_code": "500300",
+                    "description": "Silk waste (including cocoons unsuitable for reeling, yarn waste and garneted stock)",
+                    "children": [
+                        {
+                            "hsn_code": "50030010",
+                            "description": "MULBERRY SILK WASTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50030020",
+                            "description": "TUSSAR SILK WASTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50030030",
+                            "description": "DRI WASTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50030040",
+                            "description": "MUNGA WASTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50030090",
+                            "description": "SILK WASTE – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5004",
+            "description": "SILK YARN (OTHER THAN YARN SPUN FROM SILK WASTE) NOT PUT UP FOR RETAIL SALE",
+            "children": [
+                {
+                    "hsn_code": "500400",
+                    "description": "Silk yarn (other than yarn spun from silk waste) not put up for retail sale",
+                    "children": [
+                        {
+                            "hsn_code": "50040010",
+                            "description": "(OTHER THAN YARN SPUN FROM SILK WASTE) NOT PUT UP FOR RETAIL SALE : 100 PERCENT MULBERRY DUPION SILK YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50040090",
+                            "description": "SILK YARN (OTHER THAN YARN SPUN FROM SILK WASTE) NOT PUT UP FOR RETAIL SALE SILK YARN (OTHER THAN YARN SPUN FROM SILK WASTE) NOT PUT UP FOR RETAIL SALE : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5005",
+            "description": "YARN SPUN FROM SILK WASTE, NOT PUT UP FOR RETAIL SALE",
+            "children": [
+                {
+                    "hsn_code": "500500",
+                    "description": "Yarn spun from silk waste, not put up for retail sale",
+                    "children": [
+                        {
+                            "hsn_code": "50050011",
+                            "description": "YARN SPUN FROM SILK WASTE, NOT PUT UP FOR RETAIL SALE YARN SPUN FROM SILK WASTE, NOT PUT UP FOR RETAIL SALE: – CONTAINING 85 PERCENT OR MORE BY WEIGHT OF SILK WASTE: OTHER THAN NOIL SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50050012",
+                            "description": "YARN SPUN FROM SILK WASTE, NOT PUT UP FOR RETAIL SALE YARN SPUN FROM SILK WASTE, NOT PUT UP FOR RETAIL SALE: – CONTAINING 85 PERCENT OR MORE BY WEIGHT OF SILK WASTE: FROM NOIL SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50050021",
+                            "description": "YARN SPUN FROM SILK WASTE, NOT PUT UP FOR RETAIL SALE YARN SPUN FROM SILK WASTE, NOT PUT UP FOR RETAIL SALE: – CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SILK : OTHER THAN NOIL SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50050022",
+                            "description": "YARN SPUN FROM SILK WASTE, NOT PUT UP FOR RETAIL SALE YARN SPUN FROM SILK WASTE, NOT PUT UP FOR RETAIL SALE: – CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SILK : FROM NOIL SILK",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5006",
+            "description": "SILK YARN AND YARN SPUN FROM SILK WASTE, PUT UP FOR RETAIL SALE; SILK-WORM GUT",
+            "children": [
+                {
+                    "hsn_code": "500600",
+                    "description": "Silk yarn and yarn spun from silk waste, put up for retail sale; silk worm gut",
+                    "children": [
+                        {
+                            "hsn_code": "50060011",
+                            "description": "SILK YARN AND YARN SPUN FROM SILK WASTE, PUT UP FOR RETAIL SALE; SILK-WORM GUT SILK YARN AND YARN SPUN FROM SILK WASTE, PUT UP FOR RETAIL SALE; SILK WORM GUT: – SILK YARN : SILK EMBROIDERY THREAD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50060019",
+                            "description": "SILK YARN AND YARN SPUN FROM SILK WASTE, PUT UP FOR RETAIL SALE; SILK-WORM GUT SILK YARN AND YARN SPUN FROM SILK WASTE, PUT UP FOR RETAIL SALE; SILK WORM GUT: – SILK YARN : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50060021",
+                            "description": "SILK YARN AND YARN SPUN FROM SILK WASTE, PUT UP FOR RETAIL SALE; SILK-WORM GUT SILK YARN AND YARN SPUN FROM SILK WASTE, PUT UP FOR RETAIL SALE; SILK WORM GUT: YARN SPUN FROM SILK WASTE CONTAINING 85 PERCENT OR MORE BY WEIGHT OF SILK : SILK EMBROIDERY THR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50060029",
+                            "description": "SILK YARN AND YARN SPUN FROM SILK WASTE, PUT UP FOR RETAIL SALE; SILK-WORM GUT SILK YARN AND YARN SPUN FROM SILK WASTE, PUT UP FOR RETAIL SALE; SILK WORM GUT: YARN SPUN FROM SILK WASTE CONTAINING 85 PERCENT OR MORE BY WEIGHT OF SILK : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50060031",
+                            "description": "SILK YARN AND YARN SPUN FROM SILK WASTE, PUT UP FOR RETAIL SALE; SILK-WORM GUT SILK YARN AND YARN SPUN FROM SILK WASTE, PUT UP FOR RETAIL SALE; SILK WORM GUT: – YARN SPUN FROM SILK WASTE CONTAINING 85 PERCENT OR LESS BY WEIGHT OF SILK : SPUN FROM SILK WA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50060032",
+                            "description": "SILK YARN AND YARN SPUN FROM SILK WASTE, PUT UP FOR RETAIL SALE; SILK-WORM GUT SILK YARN AND YARN SPUN FROM SILK WASTE, PUT UP FOR RETAIL SALE; SILK WORM GUT: – YARN SPUN FROM SILK WASTE CONTAINING 85 PERCENT OR LESS BY WEIGHT OF SILK : YARN SPUN FROM NO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50060033",
+                            "description": "SILK YARN AND YARN SPUN FROM SILK WASTE, PUT UP FOR RETAIL SALE; SILK-WORM GUT SILK YARN AND YARN SPUN FROM SILK WASTE, PUT UP FOR RETAIL SALE; SILK WORM GUT: – YARN SPUN FROM SILK WASTE CONTAINING 85 PERCENT OR LESS BY WEIGHT OF SILK : SILK EMBROIDERY T…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50060039",
+                            "description": "SILK YARN AND YARN SPUN FROM SILK WASTE, PUT UP FOR RETAIL SALE; SILK-WORM GUT SILK YARN AND YARN SPUN FROM SILK WASTE, PUT UP FOR RETAIL SALE; SILK WORM GUT: – YARN SPUN FROM SILK WASTE CONTAINING 85 PERCENT OR LESS BY WEIGHT OF SILK : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50060090",
+                            "description": "SILK YARN AND YARN SPUN FROM SILK WASTE, PUT UP FOR RETAIL SALE; SILK-WORM GUT SILK YARN AND YARN SPUN FROM SILK WASTE, PUT UP FOR RETAIL SALE; SILK WORM GUT: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5007",
+            "description": "WOVEN FABRICS OF SILK OR OF SILK WASTE",
+            "children": [
+                {
+                    "hsn_code": "500710",
+                    "description": "SILK~Woven fabrics of silk or of silk waste~Fabrics of noil silk",
+                    "children": [
+                        {
+                            "hsn_code": "50071000",
+                            "description": "WOVEN FABRICS OF SILK OR OF SILK WASTE FABRICS OF NOIL SILK",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "500720",
+                    "description": "Other fabrics, containing 85% or more by weight of silk or of silk waste other than noil silk",
+                    "children": [
+                        {
+                            "hsn_code": "50072010",
+                            "description": "WOVEN FABRICS OF SILK OR OF SILK WASTE OTHER FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF SILK OR OF SILK WASTE OTHER THAN NOIL SILK: SAREES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50072090",
+                            "description": "WOVEN FABRICS OF SILK OR OF SILK WASTE OTHER FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF SILK OR OF SILK WASTE OTHER THAN NOIL SILK: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "500790",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "50079010",
+                            "description": "OTHER HANDLOOM WOVEN FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "50079090",
+                            "description": "WOVEN FABRICS OF SILK OR OF SILK WASTE – OTHER FABRICS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

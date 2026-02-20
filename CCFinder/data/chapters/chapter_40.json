@@ -1,0 +1,1449 @@
+{
+    "chapter": "40",
+    "chapter_name": "Rubber and Rubber Articles",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-40-rubber-and-rubber-articles/",
+    "hsn_tree": [
+        {
+            "hsn_code": "4001",
+            "description": "NATURAL RUBBER, BALATA, GUTTA-PERCHA, GUAYULE, CHICLE AND SIMILAR NATURAL GUMS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP",
+            "children": [
+                {
+                    "hsn_code": "400110",
+                    "description": "Natural rubber latex, whether or not pre-vulcanised",
+                    "children": [
+                        {
+                            "hsn_code": "40011010",
+                            "description": "NATURAL RUBBER, BALATA, GUTTA-PERCHA, GUAYULE, CHICLE AND SIMILAR NATURAL GUMS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – NATURAL RUBBER LATEX, WHETHER OR NOT PREVULCANISED : PREVULCANISED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40011020",
+                            "description": "NATURAL RUBBER, BALATA, GUTTA-PERCHA, GUAYULE, CHICLE AND SIMILAR NATURAL GUMS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – NATURAL RUBBER LATEX, WHETHER OR NOT PREVULCANISED : OTHER THAN PREVULCANISED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400121",
+                    "description": "RUBBER AND ARTICLES THEREOF~Natural rubber, balata, gutta-percha, guayule, chicle and similar natural gums, in primary forms or in plates, sheets or strip~Smoked sheets",
+                    "children": [
+                        {
+                            "hsn_code": "40012100",
+                            "description": "NATURAL RUBBER, BALATA, GUTTA-PERCHA, GUAYULE, CHICLE AND SIMILAR NATURAL GUMS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – NATURAL RUBBER IN OTHER FORMS : SMOKED SHEETS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400122",
+                    "description": "RUBBER AND ARTICLES THEREOF~Natural rubber, balata, gutta-percha, guayule, chicle and similar natural gums, in primary forms or in plates, sheets or strip~Technically specified natural rubber (TSNR)",
+                    "children": [
+                        {
+                            "hsn_code": "40012200",
+                            "description": "NATURAL RUBBER, BALATA, GUTTA-PERCHA, GUAYULE, CHICLE AND SIMILAR NATURAL GUMS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – NATURAL RUBBER IN OTHER FORMS : TECHNICALLY SPECIFIED NATURAL RUBBER (TSNR)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400129",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "40012910",
+                            "description": "NATURAL RUBBER, BALATA, GUTTA-PERCHA, GUAYULE, CHICLE AND SIMILAR NATURAL GUMS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – NATURAL RUBBER IN OTHER FORMS : OTHER : HEVEA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40012920",
+                            "description": "NATURAL RUBBER, BALATA, GUTTA-PERCHA, GUAYULE, CHICLE AND SIMILAR NATURAL GUMS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – NATURAL RUBBER IN OTHER FORMS : OTHER : PALE CREPE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40012930",
+                            "description": "NATURAL RUBBER, BALATA, GUTTA-PERCHA, GUAYULE, CHICLE AND SIMILAR NATURAL GUMS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – NATURAL RUBBER IN OTHER FORMS : OTHER : ESTATE BROWN CREPE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40012940",
+                            "description": "NATURAL RUBBER, BALATA, GUTTA-PERCHA, GUAYULE, CHICLE AND SIMILAR NATURAL GUMS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – NATURAL RUBBER IN OTHER FORMS : OTHER : OIL EXTENDED NATURAL RUBBER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40012990",
+                            "description": "NATURAL RUBBER, BALATA, GUTTA-PERCHA, GUAYULE, CHICLE AND SIMILAR NATURAL GUMS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – NATURAL RUBBER IN OTHER FORMS : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400130",
+                    "description": "RUBBER AND ARTICLES THEREOF~Natural rubber, balata, gutta-percha, guayule, chicle and similar natural gums, in primary forms or in plates, sheets or strip~Balata, gutta-percha, guayule, chicle and similar natural gums",
+                    "children": [
+                        {
+                            "hsn_code": "40013000",
+                            "description": "NATURAL RUBBER, BALATA, GUTTA-PERCHA, GUAYULE, CHICLE AND SIMILAR NATURAL GUMS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP BALATA, GUTTA-PERCHA, GUAYULE, CHICLE AND SIMILAR NATURAL GUMS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4002",
+            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – Styrene-butadiene rubber (SBR); car…",
+            "children": [
+                {
+                    "hsn_code": "400211",
+                    "description": "RUBBER AND ARTICLES THEREOF~Synthetic rubber and factice derived form oils, in primary forms or in plates, sheets or strip; mixtures of any product of heading4001 with any product of this heading, in primary forms or in plates, sheets or strip~Latex",
+                    "children": [
+                        {
+                            "hsn_code": "40021100",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – STYRENE-BUTADIENE RUBBER (SBR); CAR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400219",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "40021910",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – STYRENE-BUTADIENE RUBBER (SBR); CAR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40021920",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – STYRENE-BUTADIENE RUBBER (SBR); CAR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40021930",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – STYRENE-BUTADIENE RUBBER (SBR); CAR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40021990",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – STYRENE-BUTADIENE RUBBER (SBR); CAR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400220",
+                    "description": "RUBBER AND ARTICLES THEREOF~Synthetic rubber and factice derived form oils, in primary forms or in plates, sheets or strip; mixtures of any product of heading4001 with any product of this heading, in primary forms or in plates, sheets or strip~Butadiene …",
+                    "children": [
+                        {
+                            "hsn_code": "40022000",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIPBUTADIENE RUBBER (BR)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400231",
+                    "description": "RUBBER AND ARTICLES THEREOF~Synthetic rubber and factice derived form oils, in primary forms or in plates, sheets or strip; mixtures of any product of heading4001 with any product of this heading, in primary forms or in plates, sheets or strip~Isobutene-…",
+                    "children": [
+                        {
+                            "hsn_code": "40023100",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP- ISOBUTENE-ISOPRENE (BUTYL) RUBBER (I…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400239",
+                    "description": "RUBBER AND ARTICLES THEREOF~Synthetic rubber and factice derived form oils, in primary forms or in plates, sheets or strip; mixtures of any product of heading4001 with any product of this heading, in primary forms or in plates, sheets or strip~Other",
+                    "children": [
+                        {
+                            "hsn_code": "40023900",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP- ISOBUTENE-ISOPRENE (BUTYL) RUBBER (I…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400241",
+                    "description": "RUBBER AND ARTICLES THEREOF~Synthetic rubber and factice derived form oils, in primary forms or in plates, sheets or strip; mixtures of any product of heading4001 with any product of this heading, in primary forms or in plates, sheets or strip~Latex",
+                    "children": [
+                        {
+                            "hsn_code": "40024100",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP- CHLORPRENE (CHLOROBUTADIENE) RUBBER …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400249",
+                    "description": "RUBBER AND ARTICLES THEREOF~Synthetic rubber and factice derived form oils, in primary forms or in plates, sheets or strip; mixtures of any product of heading4001 with any product of this heading, in primary forms or in plates, sheets or strip~Other",
+                    "children": [
+                        {
+                            "hsn_code": "40024900",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP- CHLORPRENE (CHLOROBUTADIENE) RUBBER …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400251",
+                    "description": "RUBBER AND ARTICLES THEREOF~Synthetic rubber and factice derived form oils, in primary forms or in plates, sheets or strip; mixtures of any product of heading4001 with any product of this heading, in primary forms or in plates, sheets or strip~Latex",
+                    "children": [
+                        {
+                            "hsn_code": "40025100",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP- ACRYLONITRILE-BUTADIENE RUBBER (NBR)…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400259",
+                    "description": "RUBBER AND ARTICLES THEREOF~Synthetic rubber and factice derived form oils, in primary forms or in plates, sheets or strip; mixtures of any product of heading4001 with any product of this heading, in primary forms or in plates, sheets or strip~Other",
+                    "children": [
+                        {
+                            "hsn_code": "40025900",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP- ACRYLONITRILE-BUTADIENE RUBBER (NBR)…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400260",
+                    "description": "RUBBER AND ARTICLES THEREOF~Synthetic rubber and factice derived form oils, in primary forms or in plates, sheets or strip; mixtures of any product of heading4001 with any product of this heading, in primary forms or in plates, sheets or strip~Isoprene r…",
+                    "children": [
+                        {
+                            "hsn_code": "40026000",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIPISOPRENE RUBBER (IR)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400270",
+                    "description": "RUBBER AND ARTICLES THEREOF~Synthetic rubber and factice derived form oils, in primary forms or in plates, sheets or strip; mixtures of any product of heading4001 with any product of this heading, in primary forms or in plates, sheets or strip~Ethylene-p…",
+                    "children": [
+                        {
+                            "hsn_code": "40027000",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIPETHYLENE-PROPYLENE-NON-CONJUGATED DIEN…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400280",
+                    "description": "Mixtures of any product of heading 40 01 with any product of this heading",
+                    "children": [
+                        {
+                            "hsn_code": "40028010",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP- MIXTURES OF ANY PRODUCT OF HEADING 4…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40028020",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP- MIXTURES OF ANY PRODUCT OF HEADING 4…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40028090",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP- MIXTURES OF ANY PRODUCT OF HEADING 4…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400291",
+                    "description": "RUBBER AND ARTICLES THEREOF~Synthetic rubber and factice derived form oils, in primary forms or in plates, sheets or strip; mixtures of any product of heading4001 with any product of this heading, in primary forms or in plates, sheets or strip~Latex",
+                    "children": [
+                        {
+                            "hsn_code": "40029100",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP- OTHER : LATEX",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400299",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "40029910",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP- OTHER : OTHER FACTICE (RUBBER SUBSTI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40029920",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP- OTHER : OTHERTREAD RUBBER COMPOUND, …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40029990",
+                            "description": "SYNTHETIC RUBBER AND FACTICE DERIVED FROM OILS, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP; MIXTURES OF ANY PRODUCT OF HEADING 4001 WITH ANY PRODUCT OF THIS HEADING, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP- OTHER : OTHEROTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4003",
+            "description": "RECLAIMED RUBBER IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP",
+            "children": [
+                {
+                    "hsn_code": "400300",
+                    "description": "RUBBER AND ARTICLES THEREOF~Reclaimed rubber in primary forms or in plates, sheets or strip~Reclaimed rubber in primary forms or in plates, sheets or strip",
+                    "children": [
+                        {
+                            "hsn_code": "40030000",
+                            "description": "RECLAIMED RUBBER IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4004",
+            "description": "WASTE, PARINGS AND SCRAP OF RUBBER (OTHER THAN HARD RUBBER) AND POWDERS AND GRANULES OBTAINED THEREFROM",
+            "children": [
+                {
+                    "hsn_code": "400400",
+                    "description": "RUBBER AND ARTICLES THEREOF~Waste, parings and scrap of rubber",
+                    "children": [
+                        {
+                            "hsn_code": "40040000",
+                            "description": "WASTE, PARINGS AND SCRAP OF RUBBER (OTHER THAN HARD RUBBER) AND POWDERS AND GRANULES OBTAINED THEREFROM",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4005",
+            "description": "COMPOUNDED RUBBER, UNVULCANISED, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP",
+            "children": [
+                {
+                    "hsn_code": "400510",
+                    "description": "RUBBER AND ARTICLES THEREOF~Compounded rubber, unvulcanised, in",
+                    "children": [
+                        {
+                            "hsn_code": "40051000",
+                            "description": "COMPOUNDED RUBBER, UNVULCANISED, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP COMPOUNDED WITH CARBON BLACK OR SILICA",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400520",
+                    "description": "Solutions; dispersions other than those of sub-heading 4005 10",
+                    "children": [
+                        {
+                            "hsn_code": "40052010",
+                            "description": "COMPOUNDED RUBBER, UNVULCANISED, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – SOLUTIONS; DISPERSIONS OTHER THAN THOSE OF SUB-HEADING 4005 10 : CAN SEALING COMPOUND",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40052090",
+                            "description": "COMPOUNDED RUBBER, UNVULCANISED, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – SOLUTIONS; DISPERSIONS OTHER THAN THOSE OF SUB-HEADING 4005 10 : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400591",
+                    "description": "Plates, sheets and strip",
+                    "children": [
+                        {
+                            "hsn_code": "40059110",
+                            "description": "COMPOUNDED RUBBER, UNVULCANISED, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – OTHER : PLATES, SHEETS AND STRIP : HOSPITAL SHEETING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40059190",
+                            "description": "COMPOUNDED RUBBER, UNVULCANISED, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – OTHER : PLATES, SHEETS AND STRIP : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400599",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "40059910",
+                            "description": "COMPOUNDED RUBBER, UNVULCANISED, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – OTHER : – OTHER : GRANULES OF UNVULCANISED NATURAL OR SYNTHETIC RUBBER, COMPOUNDED, READY FOR VULCANIZATION",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40059990",
+                            "description": "COMPOUNDED RUBBER, UNVULCANISED, IN PRIMARY FORMS OR IN PLATES, SHEETS OR STRIP – OTHER : – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4006",
+            "description": "OTHER FORMS (FOR EXAMPLE, RODS, TUBES AND PROFILE SHAPES) AND ARTICLES (FOR EXAMPLE, DISCS AND RINGS), OF UNVULCANISED RUBBER",
+            "children": [
+                {
+                    "hsn_code": "400610",
+                    "description": "RUBBER AND ARTICLES THEREOF~Other forms (for example, rods, tubes and profile shapes) and articles (for example, discs and rings), of unvulcanised rubber~“Camel-back” strips for retreading rubber tyres",
+                    "children": [
+                        {
+                            "hsn_code": "40061000",
+                            "description": "OTHER FORMS (FOR EXAMPLE, RODS, TUBES AND PROFILE SHAPES) AND ARTICLES (FOR EXAMPLE, DISCS AND RINGS), OF UNVULCANISED RUBBER STRIPS FOR RETREADING RUBBER TYRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400690",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "40069010",
+                            "description": "OTHER FORMS (FOR EXAMPLE, RODS, TUBES AND PROFILE SHAPES) AND ARTICLES (FOR EXAMPLE, DISCS AND RINGS), OF UNVULCANISED RUBBER – OTHER : THREAD, NOT COVERED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40069090",
+                            "description": "OTHER FORMS (FOR EXAMPLE, RODS, TUBES AND PROFILE SHAPES) AND ARTICLES (FOR EXAMPLE, DISCS AND RINGS), OF UNVULCANISED RUBBER – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4007",
+            "description": "VULCANISED RUBBER THREAD AND CORD",
+            "children": [
+                {
+                    "hsn_code": "400700",
+                    "description": "Vulcanised rubber thread and cord",
+                    "children": [
+                        {
+                            "hsn_code": "40070010",
+                            "description": "VULCANISED RUBBER THREAD AND CORD – VULCANISED RUBBER THREAD AND CORD : THREAD, NOT COVERED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40070020",
+                            "description": "VULCANISED RUBBER THREAD AND CORD – VULCANISED RUBBER THREAD AND CORD : CORD, NOT COVERED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40070090",
+                            "description": "VULCANISED RUBBER THREAD AND CORD – VULCANISED RUBBER THREAD AND CORD : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4008",
+            "description": "PLATES, SHEETS, STRIP, RODS AND PROFILE SHAPES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER – Of cellular rubber :",
+            "children": [
+                {
+                    "hsn_code": "400811",
+                    "description": "Plates, sheets and strip",
+                    "children": [
+                        {
+                            "hsn_code": "40081110",
+                            "description": "PLATES, SHEETS, STRIP, RODS AND PROFILE SHAPES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OF CELLULAR RUBBER : – PLATES, SHEETS AND STRIP : OF MICRO-CELLULAR RUBBER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40081190",
+                            "description": "PLATES, SHEETS, STRIP, RODS AND PROFILE SHAPES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OF CELLULAR RUBBER : – PLATES, SHEETS AND STRIP : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400819",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "40081910",
+                            "description": "PLATES, SHEETS, STRIP, RODS AND PROFILE SHAPES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OF CELLULAR RUBBER : – OTHER : BLOCKS OF MICRO-CELLULAR RUBBER BUT NOT OF LATEX FOAM SPONGE, USED IN THE MANUFACTURE OF SOLES, HEELS OR SOLES AND HEELS COMBINED…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40081990",
+                            "description": "PLATES, SHEETS, STRIP, RODS AND PROFILE SHAPES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OF CELLULAR RUBBER : – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400821",
+                    "description": "Plates, sheets and strip",
+                    "children": [
+                        {
+                            "hsn_code": "40082110",
+                            "description": "PLATES, SHEETS, STRIP, RODS AND PROFILE SHAPES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OF NON-CELLULAR RUBBER : PLATES, SHEETS AND STRIP : USED IN THE MANUFACTURE OF SOLES, HEELS OR SOLES AND HEELS COMBINED, FOR FOOTWEAR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40082120",
+                            "description": "PLATES, SHEETS, STRIP, RODS AND PROFILE SHAPES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OF NON-CELLULAR RUBBER : PLATES, SHEETS AND STRIP : FOR RESOLING OR REPAIRING OR RETREADING RUBBER TYRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40082190",
+                            "description": "PLATES, SHEETS, STRIP, RODS AND PROFILE SHAPES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OF NON-CELLULAR RUBBER : PLATES, SHEETS AND STRIP : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400829",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "40082910",
+                            "description": "PLATES, SHEETS, STRIP, RODS AND PROFILE SHAPES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OF NON-CELLULAR RUBBER : OTHER : RUBBER SHEETS AND RESIN RUBBER SHEETS FOR SOLES AND HEELS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40082920",
+                            "description": "PLATES, SHEETS, STRIP, RODS AND PROFILE SHAPES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OF NON-CELLULAR RUBBER : OTHER : BLOCKS USED IN THE MANUFACTURE OF SOLES, HEELS OR SOLES AND HEELS COMBINED, FOR FOOTWEAR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40082930",
+                            "description": "PLATES, SHEETS, STRIP, RODS AND PROFILE SHAPES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OF NON-CELLULAR RUBBER : OTHER : LATEX FOAM SPONGE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40082940",
+                            "description": "PLATES, SHEETS, STRIP, RODS AND PROFILE SHAPES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OF NON-CELLULAR RUBBER : OTHER : TREAD RUBBER AND TREAD PACKING STRIP FOR RESOLING OR REPAIRING OR RETREADING RUBBER TYRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40082990",
+                            "description": "PLATES, SHEETS, STRIP, RODS AND PROFILE SHAPES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OF NON-CELLULAR RUBBER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4009",
+            "description": "TUBES, PIPES AND HOSES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER, WITH OR WITHOUT THEIR FITTINGS (FOR EXAMPLE, JOINTS, ELBOWS, FLANGES) – Not reinforced or otherwise combined with other materials:",
+            "children": [
+                {
+                    "hsn_code": "400911",
+                    "description": "RUBBER AND ARTICLES THEREOF~Tubes, pipes and hoses, of vulcanised rubber other than hard rubber, with or without their fittings (for example, joints, elbows, flanges)",
+                    "children": [
+                        {
+                            "hsn_code": "40091100",
+                            "description": "TUBES, PIPES AND HOSES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER, WITH OR WITHOUT THEIR FITTINGS (FOR EXAMPLE, JOINTS, ELBOWS, FLANGES) – NOT REINFORCED OR OTHERWISE COMBINED WITH OTHER MATERIALS : WITHOUT FITTINGS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400912",
+                    "description": "RUBBER AND ARTICLES THEREOF~Tubes, pipes and hoses, of vulcanised rubber other than hard rubber, with or without their fittings (for example, joints, elbows, flanges)",
+                    "children": [
+                        {
+                            "hsn_code": "40091200",
+                            "description": "TUBES, PIPES AND HOSES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER, WITH OR WITHOUT THEIR FITTINGS (FOR EXAMPLE, JOINTS, ELBOWS, FLANGES) – NOT REINFORCED OR OTHERWISE COMBINED WITH OTHER MATERIALS : WITH FITTINGS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400921",
+                    "description": "RUBBER AND ARTICLES THEREOF~Tubes, pipes and hoses, of vulcanised rubber other than hard rubber, with or without their fittings (for example, joints, elbows, flanges)",
+                    "children": [
+                        {
+                            "hsn_code": "40092100",
+                            "description": "TUBES, PIPES AND HOSES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER, WITH OR WITHOUT THEIR FITTINGS (FOR EXAMPLE, JOINTS, ELBOWS, FLANGES) – REINFORCED OR OTHERWISE COMBINED ONLY WITH METAL : WITHOUT FITTINGS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400922",
+                    "description": "RUBBER AND ARTICLES THEREOF~Tubes, pipes and hoses, of vulcanised rubber other than hard rubber, with or without their fittings (for example, joints, elbows, flanges)",
+                    "children": [
+                        {
+                            "hsn_code": "40092200",
+                            "description": "TUBES, PIPES AND HOSES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER, WITH OR WITHOUT THEIR FITTINGS (FOR EXAMPLE, JOINTS, ELBOWS, FLANGES) – REINFORCED OR OTHERWISE COMBINED ONLY WITH METAL : WITH FITTINGS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400931",
+                    "description": "RUBBER AND ARTICLES THEREOF~Tubes, pipes and hoses, of vulcanised rubber other than hard rubber, with or without their fittings (for example, joints, elbows, flanges)",
+                    "children": [
+                        {
+                            "hsn_code": "40093100",
+                            "description": "TUBES, PIPES AND HOSES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER, WITH OR WITHOUT THEIR FITTINGS (FOR EXAMPLE, JOINTS, ELBOWS, FLANGES) – REINFORCED OR OTHERWISE COMBINED ONLY WITH TEXTILE MATERIALS : WITHOUT FITTINGS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400932",
+                    "description": "RUBBER AND ARTICLES THEREOF~Tubes, pipes and hoses, of vulcanised rubber other than hard rubber, with or without their fittings (for example, joints, elbows, flanges)",
+                    "children": [
+                        {
+                            "hsn_code": "40093200",
+                            "description": "TUBES, PIPES AND HOSES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER, WITH OR WITHOUT THEIR FITTINGS (FOR EXAMPLE, JOINTS, ELBOWS, FLANGES) – REINFORCED OR OTHERWISE COMBINED ONLY WITH TEXTILE MATERIALS : WITH FITTINGS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400941",
+                    "description": "RUBBER AND ARTICLES THEREOF~Tubes, pipes and hoses, of vulcanised rubber other than hard rubber, with or without their fittings (for example, joints, elbows, flanges)",
+                    "children": [
+                        {
+                            "hsn_code": "40094100",
+                            "description": "TUBES, PIPES AND HOSES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER, WITH OR WITHOUT THEIR FITTINGS (FOR EXAMPLE, JOINTS, ELBOWS, FLANGES) – REINFORCED OR OTHERWISE COMBINED WITH OTHER MATERIALS : WITHOUT FITTINGS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "400942",
+                    "description": "RUBBER AND ARTICLES THEREOF~Tubes, pipes and hoses, of vulcanised rubber other than hard rubber, with or without their fittings (for example, joints, elbows, flanges)",
+                    "children": [
+                        {
+                            "hsn_code": "40094200",
+                            "description": "TUBES, PIPES AND HOSES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER, WITH OR WITHOUT THEIR FITTINGS (FOR EXAMPLE, JOINTS, ELBOWS, FLANGES) – REINFORCED OR OTHERWISE COMBINED WITH OTHER MATERIALS : WITH FITTINGS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4010",
+            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – Conveyor belts or belting :",
+            "children": [
+                {
+                    "hsn_code": "401011",
+                    "description": "Reinforced only with metal",
+                    "children": [
+                        {
+                            "hsn_code": "40101110",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – CONVEYOR BELTS OR BELTING : – REINFORCED ONLY WITH METAL : WHERE THE RUBBER COMPOUND CONTENT IS LESS THAN 25% BY WEIGHT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40101190",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – CONVEYOR BELTS OR BELTING : – REINFORCED ONLY WITH METAL : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401012",
+                    "description": "Reinforced only with textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "40101210",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – CONVEYOR BELTS OR BELTING : – REINFORCED ONLY WITH TEXTILE MATERIALS : WHERE THE RUBBER COMPOUND CONTENT IS LESS THAN 25% BY WEIGHT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40101290",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – CONVEYOR BELTS OR BELTING : – REINFORCED ONLY WITH TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401019",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "40101910",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – CONVEYOR BELTS OR BELTING : – OTHER : WHERE THE RUBBER COMPOUND CONTENT IS LESS THAN 25% BY WEIGHT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40101990",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – CONVEYOR BELTS OR BELTING : – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401031",
+                    "description": "Endless transmission belts of trapezoidal cross-section (V-belts), V-ribbed, of an outside circumference exceeding 60 cm but not exceeding 180 cm",
+                    "children": [
+                        {
+                            "hsn_code": "40103110",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – TRANSMISSION BELTS OR BELTING : ENDLESS TRANSMISSION BELTS OF TRAPEZOIDAL CROSS-SECTION (V-BELTS), V-RIBBED, OF AN OUTSIDE CIRCUMFERENCE EXCEEDING 180 CM BUT NOT EXCEEDING 240 CM : WHERE TH…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40103190",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – TRANSMISSION BELTS OR BELTING : ENDLESS TRANSMISSION BELTS OF TRAPEZOIDAL CROSS-SECTION (V-BELTS), V-RIBBED, OF AN OUTSIDE CIRCUMFERENCE EXCEEDING 180 CM BUT NOT EXCEEDING 240 CM : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401032",
+                    "description": "Endless transmission belts of trapezoidal crosssection (V-belts), other than V-ribbed, of an outside circumference exceeding 60 cm but not exceeding 180 cm",
+                    "children": [
+                        {
+                            "hsn_code": "40103210",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – TRANSMISSION BELTS OR BELTING : ENDLESS TRANSMISSION BELTS OF TRAPEZOIDAL CROSS-SECTION (V-BELTS), OTHER THAN V-RIBBED, OF AN OUTSIDE CIRCUMFERENCE EXCEEDING 60 CM BUT NOT EXCEEDING 180 CM …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40103290",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – TRANSMISSION BELTS OR BELTING : ENDLESS TRANSMISSION BELTS OF TRAPEZOIDAL CROSS-SECTION (V-BELTS), OTHER THAN V-RIBBED, OF AN OUTSIDE CIRCUMFERENCE EXCEEDING 60 CM BUT NOT EXCEEDING 180 CM …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401033",
+                    "description": "Endless transmission belts of trapezoidal cross-section (V-belts), V-ribbed, of an outside circumference exceeding 180 cm but not exceeding 240 cm",
+                    "children": [
+                        {
+                            "hsn_code": "40103310",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – TRANSMISSION BELTS OR BELTING : ENDLESS TRANSMISSION BELTS OF TRAPEZOIDAL CROSS-SECTION (V-BELTS), V-RIBBED, OF AN OUTSIDE CIRCUMFERENCE EXCEEDING 60 CM BUT NOT EXCEEDING 180 CM : WHERE THE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40103390",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – TRANSMISSION BELTS OR BELTING : ENDLESS TRANSMISSION BELTS OF TRAPEZOIDAL CROSS-SECTION (V-BELTS), V-RIBBED, OF AN OUTSIDE CIRCUMFERENCE EXCEEDING 60 CM BUT NOT EXCEEDING 180 CM : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401034",
+                    "description": "Endless transmission belts of trapezoidal crosssection (V-belts), other than V-ribbed, of an outside circumference exceeding 180 cm but not exceeding 240 cm",
+                    "children": [
+                        {
+                            "hsn_code": "40103410",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – TRANSMISSION BELTS OR BELTING : ENDLESS TRANSMISSION BELTS OF TRAPEZOIDAL CROSS-SECTION (V-BELTS), OTHER THAN V-RIBBED, OF AN OUTSIDE CIRCUMFERENCE EXCEEDING 180 CM BUT NOT EXCEEDING 240 CM…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40103490",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – TRANSMISSION BELTS OR BELTING : ENDLESS TRANSMISSION BELTS OF TRAPEZOIDAL CROSS-SECTION (V-BELTS), OTHER THAN V-RIBBED, OF AN OUTSIDE CIRCUMFERENCE EXCEEDING 180 CM BUT NOT EXCEEDING 240 CM…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401035",
+                    "description": "Endless synchronous belts of an outside circumference exceeding 60 cm but not exceeding 150 cm",
+                    "children": [
+                        {
+                            "hsn_code": "40103510",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – TRANSMISSION BELTS OR BELTING : ENDLESS SYNCHRONOUS BELTS OF AN OUTSIDE CIRCUMFERENCE EXCEEDING 60 CM BUT NOT EXCEEDING 150 CM : WHERE THE RUBBER COMPOUND CONTENT IS LESS THAN 25% BY WEIGHT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40103590",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – TRANSMISSION BELTS OR BELTING : ENDLESS SYNCHRONOUS BELTS OF AN OUTSIDE CIRCUMFERENCE EXCEEDING 60 CM BUT NOT EXCEEDING 150 CM : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401036",
+                    "description": "Endless synchronous belts of an outside circumference exceeding 150 cm but not exceeding 198 cm",
+                    "children": [
+                        {
+                            "hsn_code": "40103610",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – TRANSMISSION BELTS OR BELTING : ENDLESS SYNCHRONOUS BELTS OF AN OUTSIDE CIRCUMFERENCE EXCEEDING 150 CM BUT NOT EXCEEDING 198 CM : WHERE THE RUBBER COMPOUND CONTENT IS LESS THAN 25% BY WEIGHT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40103690",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – TRANSMISSION BELTS OR BELTING : ENDLESS SYNCHRONOUS BELTS OF AN OUTSIDE CIRCUMFERENCE EXCEEDING 150 CM BUT NOT EXCEEDING 198 CM : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401039",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "40103911",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – TRANSMISSION BELTS OR BELTING : OTHER : WHERE THE RUBBER COMPOUND CONTENT IS LESS THAN 25% BY WEIGHT : ENDLESS FLAT BELT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40103912",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – TRANSMISSION BELTS OR BELTING : OTHER : WHERE THE RUBBER COMPOUND CONTENT IS LESS THAN 25% BY WEIGHT : PLY BELTING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40103919",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – TRANSMISSION BELTS OR BELTING : OTHER : WHERE THE RUBBER COMPOUND CONTENT IS LESS THAN 25% BY WEIGHT : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40103991",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – TRANSMISSION BELTS OR BELTING : OTHER : OTHER : ENDLESS FLAT BELT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40103992",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – TRANSMISSION BELTS OR BELTING : OTHER : OTHER : PLY BELTING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40103999",
+                            "description": "CONVEYOR OR TRANSMISSION BELTS OR BELTING OF VULCANISED RUBBER – TRANSMISSION BELTS OR BELTING : OTHER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4011",
+            "description": "NEW PNEUMATIC TYRES, OF RUBBER",
+            "children": [
+                {
+                    "hsn_code": "401110",
+                    "description": "Of a kind used on motor cars (including station wagons and racing cars)",
+                    "children": [
+                        {
+                            "hsn_code": "40111010",
+                            "description": "NEW PNEUMATIC TYRES, OF RUBBER – OF A KIND USED ON MOTOR CARS (INCLUDING STATION WAGONS AND RACING CARS) : RADIALS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40111090",
+                            "description": "NEW PNEUMATIC TYRES, OF RUBBER – OF A KIND USED ON MOTOR CARS (INCLUDING STATION WAGONS AND RACING CARS) : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401120",
+                    "description": "Of a kind used on buses or lorries",
+                    "children": [
+                        {
+                            "hsn_code": "40112010",
+                            "description": "NEW PNEUMATIC TYRES, OF RUBBER – OF A KIND USED ON BUSES OR LORRIES : RADIALS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40112090",
+                            "description": "NEW PNEUMATIC TYRES, OF RUBBER – OF A KIND USED ON BUSES OR LORRIES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401130",
+                    "description": "RUBBER AND ARTICLES THEREOF~New pneumatic tyres, of rubber~Of a kind used on aircraft",
+                    "children": [
+                        {
+                            "hsn_code": "40113000",
+                            "description": "NEW PNEUMATIC TYRES, OF RUBBER OF A KIND USED ON AIRCRAFT",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401140",
+                    "description": "Of a kind used on motor cycles",
+                    "children": [
+                        {
+                            "hsn_code": "40114010",
+                            "description": "NEW PNEUMATIC TYRES, OF RUBBER – OF A KIND USED ON MOTOR CYCLES : FOR MOTOR CYCLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40114020",
+                            "description": "NEW PNEUMATIC TYRES, OF RUBBER – OF A KIND USED ON MOTOR CYCLES : FOR MOTOR SCOOTERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40114090",
+                            "description": "NEW PNEUMATIC TYRES, OF RUBBER – OF A KIND USED ON MOTOR CYCLES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401150",
+                    "description": "Of a kind used on bicycles",
+                    "children": [
+                        {
+                            "hsn_code": "40115010",
+                            "description": "NEW PNEUMATIC TYRES, OF RUBBER – OF A KIND USED ON BICYCLES : MULTI-CELLULAR POLYURETHANE (MCP) TUBELESS TYRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40115090",
+                            "description": "NEW PNEUMATIC TYRES, OF RUBBER – OF A KIND USED ON BICYCLES : OTHER, HAVING A HERRING-BONE ORSIMILAR TREAD",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401170",
+                    "description": "RUBBER AND ARTICLES THEREOF~New pneumatic tyres, of rubber~Of a kind used on agricultural or forestry vehicles and machines",
+                    "children": [
+                        {
+                            "hsn_code": "40117000",
+                            "description": "Of a kind used on agricultural or forestry vehicles and machines",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401180",
+                    "description": "RUBBER AND ARTICLES THEREOF~New pneumatic tyres, of rubber~Of a kind used on construction, mining or industrial handling vehicles and machines",
+                    "children": [
+                        {
+                            "hsn_code": "40118000",
+                            "description": "Of a kind used on construction, mining or industrial handling vehicles and machines",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401190",
+                    "description": "RUBBER AND ARTICLES THEREOF~New pneumatic tyres, of rubber~Other",
+                    "children": [
+                        {
+                            "hsn_code": "40119000",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4012",
+            "description": "RETREADED OR USED PNEUMATIC TYRES OF RUBBER, SOLID OR CUSHION TYRES, TYRE TREADS AND TYRE FLAPS, OF RUBBER – Retreaded tyres :",
+            "children": [
+                {
+                    "hsn_code": "401211",
+                    "description": "RUBBER AND ARTICLES THEREOF~Retreaded or used pneumatic tyres of rubber, solid or cushion tyres, tyre treads and tyre flaps, of rubber~Of a kind used on motor cars (including station wagons and racing cars)",
+                    "children": [
+                        {
+                            "hsn_code": "40121100",
+                            "description": "RETREADED OR USED PNEUMATIC TYRES OF RUBBER, SOLID OR CUSHION TYRES, TYRE TREADS AND TYRE FLAPS, OF RUBBER – RETREADED TYRES : OF A KIND USED ON MOTOR CARS (INCLUDING STATION WAGONS AND RACING CARS)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401212",
+                    "description": "RUBBER AND ARTICLES THEREOF~Retreaded or used pneumatic tyres of rubber, solid or cushion tyres, tyre treads and tyre flaps, of rubber~Of a kind used on buses or lorries",
+                    "children": [
+                        {
+                            "hsn_code": "40121200",
+                            "description": "RETREADED OR USED PNEUMATIC TYRES OF RUBBER, SOLID OR CUSHION TYRES, TYRE TREADS AND TYRE FLAPS, OF RUBBER – RETREADED TYRES : OF A KIND USED ON BUSES OR LORRIES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401213",
+                    "description": "RUBBER AND ARTICLES THEREOF~Retreaded or used pneumatic tyres of rubber, solid or cushion tyres, tyre treads and tyre flaps, of rubber~Of a kind used on aircraft",
+                    "children": [
+                        {
+                            "hsn_code": "40121300",
+                            "description": "RETREADED OR USED PNEUMATIC TYRES OF RUBBER, SOLID OR CUSHION TYRES, TYRE TREADS AND TYRE FLAPS, OF RUBBER – RETREADED TYRES : OF A KIND USED ON AIRCRAFT",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401219",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "40121910",
+                            "description": "RETREADED OR USED PNEUMATIC TYRES OF RUBBER, SOLID OR CUSHION TYRES, TYRE TREADS AND TYRE FLAPS, OF RUBBER – RETREADED TYRES : – OTHER : FOR TWO WHEELERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40121990",
+                            "description": "RETREADED OR USED PNEUMATIC TYRES OF RUBBER, SOLID OR CUSHION TYRES, TYRE TREADS AND TYRE FLAPS, OF RUBBER – RETREADED TYRES : – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401220",
+                    "description": "Used pneumatic tyres",
+                    "children": [
+                        {
+                            "hsn_code": "40122010",
+                            "description": "RETREADED OR USED PNEUMATIC TYRES OF RUBBER, SOLID OR CUSHION TYRES, TYRE TREADS AND TYRE FLAPS, OF RUBBER – USED PNEUMATIC TYRES : FOR BUSES, LORRIES AND EARTH MOVING EQUIPMENTS INCLUDING LIGHT COMMERCIAL VEHICLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40122020",
+                            "description": "RETREADED OR USED PNEUMATIC TYRES OF RUBBER, SOLID OR CUSHION TYRES, TYRE TREADS AND TYRE FLAPS, OF RUBBER – USED PNEUMATIC TYRES : FOR PASSENGER AUTOMOBILE VEHICLES, INCLUDING TWO WHEELERS, THREE WHEELERS AND PERSONAL TYPE VEHICLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40122090",
+                            "description": "RETREADED OR USED PNEUMATIC TYRES OF RUBBER, SOLID OR CUSHION TYRES, TYRE TREADS AND TYRE FLAPS, OF RUBBER – USED PNEUMATIC TYRES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401290",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "40129010",
+                            "description": "RETREADED OR USED PNEUMATIC TYRES OF RUBBER, SOLID OR CUSHION TYRES, TYRE TREADS AND TYRE FLAPS, OF RUBBER – OTHER : SOLID RUBBER TYRES FOR MOTOR VEHICLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40129020",
+                            "description": "RETREADED OR USED PNEUMATIC TYRES OF RUBBER, SOLID OR CUSHION TYRES, TYRE TREADS AND TYRE FLAPS, OF RUBBER – OTHER : SOLID RUBBER TYRES FOR OTHER VEHICLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40129030",
+                            "description": "RETREADED OR USED PNEUMATIC TYRES OF RUBBER, SOLID OR CUSHION TYRES, TYRE TREADS AND TYRE FLAPS, OF RUBBER – OTHER : TYRES WITH METAL FRAMEWORK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40129041",
+                            "description": "RETREADED OR USED PNEUMATIC TYRES OF RUBBER, SOLID OR CUSHION TYRES, TYRE TREADS AND TYRE FLAPS, OF RUBBER – OTHER : – TYRE FLAPS : OF A KIND USED IN TWO-WHEELED AND THREE-WHEELED MOTOR VEHICLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40129049",
+                            "description": "RETREADED OR USED PNEUMATIC TYRES OF RUBBER, SOLID OR CUSHION TYRES, TYRE TREADS AND TYRE FLAPS, OF RUBBER – OTHER : – TYRE FLAPS : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40129050",
+                            "description": "T RETREADED OR USED PNEUMATIC TYRES OF RUBBER, SOLID OR CUSHION TYRES, TYRE TREADS AND TYRE FLAPS, OF RUBBER – OTHER : YRE TREADS, INTERCHANGEABLE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40129090",
+                            "description": "RETREADED OR USED PNEUMATIC TYRES OF RUBBER, SOLID OR CUSHION TYRES, TYRE TREADS AND TYRE FLAPS, OF RUBBER – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4013",
+            "description": "INNER TUBES, OF RUBBER",
+            "children": [
+                {
+                    "hsn_code": "401310",
+                    "description": "Of a kind used on motor cars (including station wagons and racing cars), buses or lorries",
+                    "children": [
+                        {
+                            "hsn_code": "40131010",
+                            "description": "INNER TUBES, OF RUBBER – OF A KIND USED ON MOTOR CARS (INCLUDING STATION WAGONS AND RACING CARS), BUSES OR LORRIES : FOR MOTOR CARS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40131020",
+                            "description": "INNER TUBES, OF RUBBER – OF A KIND USED ON MOTOR CARS (INCLUDING STATION WAGONS AND RACING CARS), BUSES OR LORRIES : FOR LORRIES AND BUSES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401320",
+                    "description": "RUBBER AND ARTICLES THEREOF~Inner tubes, of rubber~Of a kind used on bicycles",
+                    "children": [
+                        {
+                            "hsn_code": "40132000",
+                            "description": "INNER TUBES, OF RUBBER OF A KIND USED ON BICYCLES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401390",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "40139010",
+                            "description": "INNER TUBES, OF RUBBER – OTHER : FOR AIRCRAFT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40139020",
+                            "description": "INNER TUBES, OF RUBBER – OTHER : FOR MOTOR CYCLE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40139030",
+                            "description": "INNER TUBES, OF RUBBER – OTHER : FOR OFF THE ROAD VEHICLES, NOT ELSEWHERE SPECIFIED OR INCLUDED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40139041",
+                            "description": "INNER TUBES, OF RUBBER – OTHER : – FOR TRACTORS : REAR TYRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40139049",
+                            "description": "INNER TUBES, OF RUBBER – OTHER : – FOR TRACTORS : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40139050",
+                            "description": "INNER TUBES, OF RUBBER – OTHER : OF A KIND USED IN TYRES OF CYCLE RICKSHAWS AND THREE-WHEELED POWERED CYCLE-RICKSHAWS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40139090",
+                            "description": "INNER TUBES, OF RUBBER – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4014",
+            "description": "HYGIENIC OR PHARMACEUTICAL ARTICLES (INCLUDING TEATS), OF VULCANISED RUBBER OTHER THAN HARD RUBBER, WITH OR WITHOUT FITTINGS OF HARD RUBBER",
+            "children": [
+                {
+                    "hsn_code": "401410",
+                    "description": "Sheath contraceptives",
+                    "children": [
+                        {
+                            "hsn_code": "40141010",
+                            "description": "HYGIENIC OR PHARMACEUTICAL ARTICLES (INCLUDING TEATS), OF VULCANISED RUBBER OTHER THAN HARD RUBBER, WITH OR WITHOUT FITTINGS OF HARD RUBBER – SHEATH CONTRACEPTIVES : RUBBER CONTRACEPTIVES, MALE (CONDOMS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40141020",
+                            "description": "HYGIENIC OR PHARMACEUTICAL ARTICLES (INCLUDING TEATS), OF VULCANISED RUBBER OTHER THAN HARD RUBBER, WITH OR WITHOUT FITTINGS OF HARD RUBBER – SHEATH CONTRACEPTIVES : RUBBER CONTRACEPTIVES, FEMALE (DIAPHRAGMS), SUCH AS CERVICAL CAPS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401490",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "40149010",
+                            "description": "HYGIENIC OR PHARMACEUTICAL ARTICLES (INCLUDING TEATS), OF VULCANISED RUBBER OTHER THAN HARD RUBBER, WITH OR WITHOUT FITTINGS OF HARD RUBBER – OTHER : HOT WATER BOTTLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40149020",
+                            "description": "HYGIENIC OR PHARMACEUTICAL ARTICLES (INCLUDING TEATS), OF VULCANISED RUBBER OTHER THAN HARD RUBBER, WITH OR WITHOUT FITTINGS OF HARD RUBBER – OTHER : ICE BAGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40149030",
+                            "description": "HYGIENIC OR PHARMACEUTICAL ARTICLES (INCLUDING TEATS), OF VULCANISED RUBBER OTHER THAN HARD RUBBER, WITH OR WITHOUT FITTINGS OF HARD RUBBER – OTHER : FEEDING BOTTLE NIPPLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40149090",
+                            "description": "HYGIENIC OR PHARMACEUTICAL ARTICLES (INCLUDING TEATS), OF VULCANISED RUBBER OTHER THAN HARD RUBBER, WITH OR WITHOUT FITTINGS OF HARD RUBBER – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4015",
+            "description": "ARTICLES OF APPARELM AND CLOTHING ACCESSORIES (INCLUDING GLOVES , MITTENS AND MITTS ) FOR ALL PURPOSES , OF VULCANISED RUBBER OTHER THAN HARD RUBBER – Gloves, mittens and mitts:",
+            "children": [
+                {
+                    "hsn_code": "401512",
+                    "description": "RUBBER AND ARTICLES THEREOF~Articles of apparel and clothing accessories (including gloves, mittens and mitts) for all purposes, of vulcanised rubber other than hard rubber~Of a kind used for medical, surgical, dental or veterinary purposes",
+                    "children": [
+                        {
+                            "hsn_code": "40151200",
+                            "description": "RUBBER AND ARTICLES THEREOF~Articles of apparel and clothing accessories (including gloves, mittens and mitts) for all purposes, of vulcanised rubber other than hard rubber~Of a kind used for medical, surgical, dental or veterinary purposes~Of a kind use…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401519",
+                    "description": "RUBBER AND ARTICLES THEREOF~Articles of apparel and clothing accessories (including gloves, mittens and mitts) for all purposes, of vulcanised rubber other than hard rubber~Other",
+                    "children": [
+                        {
+                            "hsn_code": "40151900",
+                            "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES (INCLUDING GLOVES, MITTENS AND MITTS) FOR ALL PURPOSES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER – GLOVES, MITTENS AND MITTS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401590",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "40159010",
+                            "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES (INCLUDING GLOVES, MITTENS AND MITTS) FOR ALL PURPOSES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : RUBBER APRON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40159020",
+                            "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES (INCLUDING GLOVES, MITTENS AND MITTS) FOR ALL PURPOSES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : LABELS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40159030",
+                            "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES (INCLUDING GLOVES, MITTENS AND MITTS) FOR ALL PURPOSES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : INDUSTRIAL GLOVES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40159091",
+                            "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES (INCLUDING GLOVES, MITTENS AND MITTS) FOR ALL PURPOSES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : – OTHER : DIVING SUITS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40159099",
+                            "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES (INCLUDING GLOVES, MITTENS AND MITTS) FOR ALL PURPOSES, OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4016",
+            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER",
+            "children": [
+                {
+                    "hsn_code": "401610",
+                    "description": "RUBBER AND ARTICLES THEREOF~Other articles of vulcanised rubber other than hard rubber~Of cellular rubber",
+                    "children": [
+                        {
+                            "hsn_code": "40161000",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER OF CELLULAR RUBBER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401691",
+                    "description": "RUBBER AND ARTICLES THEREOF~Other articles of vulcanised rubber other than hard rubber~Floor coverings and mats",
+                    "children": [
+                        {
+                            "hsn_code": "40169100",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : FLOOR COVERINGS AND MATS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401692",
+                    "description": "RUBBER AND ARTICLES THEREOF~Other articles of vulcanised rubber other than hard rubber~Erasers",
+                    "children": [
+                        {
+                            "hsn_code": "40169200",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : ERASERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401693",
+                    "description": "Gaskets, washers and other seals",
+                    "children": [
+                        {
+                            "hsn_code": "40169310",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : GASKETS, WASHERS AND OTHER SEALS : PATCHES FOR PUNCTURE REPAIR OF SELF-VULCANISING RUBBER OR A RUBBER BACKING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40169320",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : GASKETS, WASHERS AND OTHER SEALS : RUBBER RINGS (O-RING)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40169330",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : GASKETS, WASHERS AND OTHER SEALS : RUBBER SEALS (OIL SEALS AND THE LIKE)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40169340",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : GASKETS, WASHERS AND OTHER SEALS : GASKETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40169350",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : GASKETS, WASHERS AND OTHER SEALS : WASHERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40169360",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : GASKETS, WASHERS AND OTHER SEALS : PLUGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40169390",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : GASKETS, WASHERS AND OTHER SEALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401694",
+                    "description": "RUBBER AND ARTICLES THEREOF~Other articles of vulcanised rubber other than hard rubber~Boat or dock fenders, whether or not inflatable",
+                    "children": [
+                        {
+                            "hsn_code": "40169400",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : BOAT OR DOCK FENDERS, WHETHER OR NOT INFLATABLE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401695",
+                    "description": "Other inflatable articles",
+                    "children": [
+                        {
+                            "hsn_code": "40169510",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : OTHER INFLATABLE ARTICLES : AIR MATTRESSES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40169590",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : OTHER INFLATABLE ARTICLES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "401699",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "40169910",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : OTHER : RUBBER COTS FOR TEXTILE INDUSTRY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40169920",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : OTHER : RUBBER BANDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40169930",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : OTHER : RUBBER THREADS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40169940",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : OTHER : RUBBER BLANKETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40169950",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : OTHER : RUBBER CUSHIONS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40169960",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : OTHER : RUBBER BUSHES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40169970",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : OTHER : EAR PLUG",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40169980",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : OTHER : STOPPERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40169990",
+                            "description": "OTHER ARTICLES OF VULCANISED RUBBER OTHER THAN HARD RUBBER – OTHER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4017",
+            "description": "HARD RUBBER (FOR EXAMPLE, EBONITE) IN ALL FORMS,INCLUDING WASTE AND SCRAP; ARTICLES OF HARD RUBBER",
+            "children": [
+                {
+                    "hsn_code": "401700",
+                    "description": "Hard rubber (for example, ebonite) in all forms, including waste and scrap; articles of hard rubber",
+                    "children": [
+                        {
+                            "hsn_code": "40170010",
+                            "description": "HARD RUBBER (FOR EXAMPLE, EBONITE) IN ALL FORMS, INCLUDING WASTE AND SCRAP; ARTICLES OF HARD RUBBER – HARD RUBBER (FOR EXAMPLE, EBONITE) IN ALL FORMS, INCLUDING WASTE AND SCRAP; ARTICLES OF HARD RUBBER : PLATES, SHEETS, RODS AND TUBES OF EBONITE AND VULC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40170020",
+                            "description": "HARD RUBBER (FOR EXAMPLE, EBONITE) IN ALL FORMS, INCLUDING WASTE AND SCRAP; ARTICLES OF HARD RUBBER – HARD RUBBER (FOR EXAMPLE, EBONITE) IN ALL FORMS, INCLUDING WASTE AND SCRAP; ARTICLES OF HARD RUBBER : SCRAP, WASTE AND POWDER OF HARDENED RUBBER (EBONIT…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40170030",
+                            "description": "HARD RUBBER (FOR EXAMPLE, EBONITE) IN ALL FORMS, INCLUDING WASTE AND SCRAP; ARTICLES OF HARD RUBBER – HARD RUBBER (FOR EXAMPLE, EBONITE) IN ALL FORMS, INCLUDING WASTE AND SCRAP; ARTICLES OF HARD RUBBER : PRINTERS ROLLERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40170040",
+                            "description": "HARD RUBBER (FOR EXAMPLE, EBONITE) IN ALL FORMS, INCLUDING WASTE AND SCRAP; ARTICLES OF HARD RUBBER – HARD RUBBER (FOR EXAMPLE, EBONITE) IN ALL FORMS, INCLUDING WASTE AND SCRAP; ARTICLES OF HARD RUBBER : TEXTILE ROLLERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40170050",
+                            "description": "HARD RUBBER (FOR EXAMPLE, EBONITE) IN ALL FORMS, INCLUDING WASTE AND SCRAP; ARTICLES OF HARD RUBBER – HARD RUBBER (FOR EXAMPLE, EBONITE) IN ALL FORMS, INCLUDING WASTE AND SCRAP; ARTICLES OF HARD RUBBER : TYPEWRITERS AND CYCLOSTYLING ROLLERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "40170090",
+                            "description": "HARD RUBBER (FOR EXAMPLE, EBONITE) IN ALL FORMS, INCLUDING WASTE AND SCRAP; ARTICLES OF HARD RUBBER – HARD RUBBER (FOR EXAMPLE, EBONITE) IN ALL FORMS, INCLUDING WASTE AND SCRAP; ARTICLES OF HARD RUBBER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4022",
+            "description": "In powder, granules or other solid forms, of a fat content, by weight not exceeding 1.5%",
+            "children": []
+        },
+        {
+            "hsn_code": "4081",
+            "description": "Egg yolks",
+            "children": []
+        },
+        {
+            "hsn_code": "4089",
+            "description": "Other",
+            "children": []
+        }
+    ]
+}

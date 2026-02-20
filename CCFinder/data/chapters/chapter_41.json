@@ -1,0 +1,545 @@
+{
+    "chapter": "41",
+    "chapter_name": "Raw hides and skins (other than furskins) and leather",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-41-raw-hides-and-skins-other-than-furskins-and-leather/",
+    "hsn_tree": [
+        {
+            "hsn_code": "4101",
+            "description": "RAW HIDES AND SKINS OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS (FRESH OR SALTED, DRIED , LIMED , PICKLED O R OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENTDRESSED OR FURTHER PREPARED), WHETHER OR NOT DEHAIRED OR SPLIT",
+            "children": [
+                {
+                    "hsn_code": "410120",
+                    "description": "Whole hides and skins of a weight per skin not exceeding 8 kg. when simply dried, 10 kg. when dry-salted, or 16 kg. when fresh, wet-salted or otherwise preserved",
+                    "children": [
+                        {
+                            "hsn_code": "41012010",
+                            "description": "RAW HIDES AND SKINS OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS (FRESH OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT DEHAIRED OR SPLIT – WHOLE HIDES AND SKINS OF A WEIG…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "41012020",
+                            "description": "RAW HIDES AND SKINS OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS (FRESH OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT DEHAIRED OR SPLIT – WHOLE HIDES AND SKINS OF A WEIG…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "41012090",
+                            "description": "RAW HIDES AND SKINS OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS (FRESH OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT DEHAIRED OR SPLIT – WHOLE HIDES AND SKINS OF A WEIG…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410150",
+                    "description": "Whole hides and skins, of a weight exceeding 16 kg.",
+                    "children": [
+                        {
+                            "hsn_code": "41015010",
+                            "description": "RAW HIDES AND SKINS OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS (FRESH OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT DEHAIRED OR SPLIT – WHOLE HIDES AND SKINS, OF A WEI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "41015020",
+                            "description": "RAW HIDES AND SKINS OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS (FRESH OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT DEHAIRED OR SPLIT – WHOLE HIDES AND SKINS, OF A WEI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "41015090",
+                            "description": "RAW HIDES AND SKINS OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS (FRESH OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT DEHAIRED OR SPLIT – WHOLE HIDES AND SKINS, OF A WEI…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410190",
+                    "description": "Other, including butts, bends and bellies",
+                    "children": [
+                        {
+                            "hsn_code": "41019010",
+                            "description": "RAW HIDES AND SKINS OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS (FRESH OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT DEHAIRED OR SPLIT – OTHER, INCLUDING BUTTS, BENDS A…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "41019020",
+                            "description": "RAW HIDES AND SKINS OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS (FRESH OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT DEHAIRED OR SPLIT – OTHER, INCLUDING BUTTS, BENDS A…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "41019090",
+                            "description": "RAW HIDES AND SKINS OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS (FRESH OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT DEHAIRED OR SPLIT – OTHER, INCLUDING BUTTS, BENDS A…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4102",
+            "description": "RAW SKINS OF SHEEP OR LAMBS (FRESH, OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENTDRESSED OR FURTHER PREPARED), WHETHER OR NOT WITH WOOL ON OR SPLIT, OTHER THAN THOSE EXCLUDED BY NOTE 1 ( C ) TO THIS CHAPTER",
+            "children": [
+                {
+                    "hsn_code": "410210",
+                    "description": "With wool on",
+                    "children": [
+                        {
+                            "hsn_code": "41021010",
+                            "description": "RAW SKINS OF SHEEP OR LAMBS (FRESH, OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT WITH WOOL ON OR SPLIT, OTHER THAN THOSE EXCLUDED BY NOTE 1 ( C ) TO THIS CHAPTER- WITH WOO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "41021020",
+                            "description": "RAW SKINS OF SHEEP OR LAMBS (FRESH, OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT WITH WOOL ON OR SPLIT, OTHER THAN THOSE EXCLUDED BY NOTE 1 ( C ) TO THIS CHAPTER- WITH WOO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "41021030",
+                            "description": "RAW SKINS OF SHEEP OR LAMBS (FRESH, OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT WITH WOOL ON OR SPLIT, OTHER THAN THOSE EXCLUDED BY NOTE 1 ( C ) TO THIS CHAPTER- WITH WOO…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410221",
+                    "description": "Pickled",
+                    "children": [
+                        {
+                            "hsn_code": "41022110",
+                            "description": "RAW SKINS OF SHEEP OR LAMBS (FRESH, OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT WITH WOOL ON OR SPLIT, OTHER THAN THOSE EXCLUDED BY NOTE 1 ( C ) TO THIS CHAPTER- WITHOUT …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "41022120",
+                            "description": "RAW SKINS OF SHEEP OR LAMBS (FRESH, OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT WITH WOOL ON OR SPLIT, OTHER THAN THOSE EXCLUDED BY NOTE 1 ( C ) TO THIS CHAPTER- WITHOUT …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "41022130",
+                            "description": "RAW SKINS OF SHEEP OR LAMBS (FRESH, OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT WITH WOOL ON OR SPLIT, OTHER THAN THOSE EXCLUDED BY NOTE 1 ( C ) TO THIS CHAPTER- WITHOUT …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410229",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "41022910",
+                            "description": "RAW SKINS OF SHEEP OR LAMBS (FRESH, OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT WITH WOOL ON OR SPLIT, OTHER THAN THOSE EXCLUDED BY NOTE 1 ( C ) TO THIS CHAPTER- WITHOUT …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "41022920",
+                            "description": "RAW SKINS OF SHEEP OR LAMBS (FRESH, OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT WITH WOOL ON OR SPLIT, OTHER THAN THOSE EXCLUDED BY NOTE 1 ( C ) TO THIS CHAPTER- WITHOUT …",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4103",
+            "description": "OTHER RAW HIDES AND SKINS (FRESH, OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENTDRESSED OR FURTHER PREPARED), WHETHER OR NOT DEHAIRED OR SPLIT, OTHER THAN THOSE EXCLUDED BY NOTE 1(B) OR 1(C) TO THIS CHAPTER",
+            "children": [
+                {
+                    "hsn_code": "410320",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Other raw hides and skins (fresh, or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment- dressed or further prepared), whether or not dehaired or split, other than those e…",
+                    "children": [
+                        {
+                            "hsn_code": "41032000",
+                            "description": "OTHER RAW HIDES AND SKINS (FRESH, OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT DEHAIRED OR SPLIT, OTHER THAN THOSE EXCLUDED BY NOTE 1(B) OR 1(C) TO THIS CHAPTER – OF REPTI…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410330",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Other raw hides and skins (fresh, or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment- dressed or further prepared), whether or not dehaired or split, other than those e…",
+                    "children": [
+                        {
+                            "hsn_code": "41033000",
+                            "description": "OTHER RAW HIDES AND SKINS (FRESH, OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT DEHAIRED OR SPLIT, OTHER THAN THOSE EXCLUDED BY NOTE 1(B) OR 1(C) TO THIS CHAPTER – OF SWINE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410390",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Other raw hides and skins (fresh, or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment- dressed or further prepared), whether or not dehaired or split, other than those e…",
+                    "children": [
+                        {
+                            "hsn_code": "41039000",
+                            "description": "OTHER RAW HIDES AND SKINS (FRESH, OR SALTED, DRIED, LIMED, PICKLED OR OTHERWISE PRESERVED, BUT NOT TANNED, PARCHMENT-DRESSED OR FURTHER PREPARED), WHETHER OR NOT DEHAIRED OR SPLIT, OTHER THAN THOSE EXCLUDED BY NOTE 1(B) OR 1(C) TO THIS CHAPTER – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4104",
+            "description": "TANNED OR CRUST HIDES AND SKINS OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS, WITHOUT HAIR ON, WHETHER OR NOT SPLIT, BUT NOT FURTHER PREPARED",
+            "children": [
+                {
+                    "hsn_code": "410411",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Tanned or crust hides and skins of bovine (including buffalo) or equine animals, without hair on, whether or not split,",
+                    "children": [
+                        {
+                            "hsn_code": "41041100",
+                            "description": "TANNED OR CRUST HIDES AND SKINS OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS, WITHOUT HAIR ON, WHETHER OR NOT SPLIT, BUT NOT FURTHER PREPARED – IN THE WET STATE (INCLUDING WET-BLUE): FULL GRAINS, UNSPLIT; GRAIN SPLITS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410419",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Tanned or crust hides and skins of bovine (including buffalo) or equine animals, without hair on, whether or not split,",
+                    "children": [
+                        {
+                            "hsn_code": "41041900",
+                            "description": "TANNED OR CRUST HIDES AND SKINS OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS, WITHOUT HAIR ON, WHETHER OR NOT SPLIT, BUT NOT FURTHER PREPARED – IN THE WET STATE (INCLUDING WET-BLUE): OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410441",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Tanned or crust hides and skins of bovine (including buffalo) or equine animals, without hair on, whether or not split,",
+                    "children": [
+                        {
+                            "hsn_code": "41044100",
+                            "description": "TANNED OR CRUST HIDES AND SKINS OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS, WITHOUT HAIR ON, WHETHER OR NOT SPLIT, BUT NOT FURTHER PREPARED – IN THE DRY STATE (CRUST): FULL GRAINS, UNSPLIT; GRAIN SPLITS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410449",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Tanned or crust hides and skins of bovine (including buffalo) or equine animals, without hair on, whether or not split,",
+                    "children": [
+                        {
+                            "hsn_code": "41044900",
+                            "description": "TANNED OR CRUST HIDES AND SKINS OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS, WITHOUT HAIR ON, WHETHER OR NOT SPLIT, BUT NOT FURTHER PREPARED – IN THE DRY STATE (CRUST): OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4105",
+            "description": "TANNED OR CRUST SKINS OF SHEEP OR LAMBS, WITHOUT WOOL ON, WHETHER OR NOT SPLIT, BUT NOT FURTHER PREPARED",
+            "children": [
+                {
+                    "hsn_code": "410510",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Tanned or crust skins of sheep or lambs, without wool on, whether or not split, but not further prepared.~In the wet state (including wet-blue)",
+                    "children": [
+                        {
+                            "hsn_code": "41051000",
+                            "description": "TANNED OR CRUST SKINS OF SHEEP OR LAMBS, WITHOUT WOOL ON, WHETHER OR NOT SPLIT, BUT NOT FURTHER PREPARED – IN THE WET STATE (INCLUDING WET-BLUE)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410530",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Tanned or crust skins of sheep or lambs, without wool on, whether or not split, but not further prepared.~In the dry state (crust)",
+                    "children": [
+                        {
+                            "hsn_code": "41053000",
+                            "description": "TANNED OR CRUST SKINS OF SHEEP OR LAMBS, WITHOUT WOOL ON, WHETHER OR NOT SPLIT, BUT NOT FURTHER PREPARED – IN THE DRY STATE (CRUST)",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4106",
+            "description": "TANNED OR CRUST HIDES AND SKINS OF OTHER ANIMALS, WITHOUT WOOL OR HAIR ON, WHETHER OR NOT SPLIT BUT NOT FURTHER PREPARED – Of goats or kids:",
+            "children": [
+                {
+                    "hsn_code": "410621",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Tanned or crust hides and skins of other animals, without wool or hair on, whether or not split but not further prepared~In the wet state (including wet-blue)",
+                    "children": [
+                        {
+                            "hsn_code": "41062100",
+                            "description": "TANNED OR CRUST HIDES AND SKINS OF OTHER ANIMALS, WITHOUT WOOL OR HAIR ON, WHETHER OR NOT SPLIT BUT NOT FURTHER PREPARED – OF GOATS OR KIDS: IN THE WET STATE (INCLUDING WET-BLUE)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410622",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Tanned or crust hides and skins of other animals, without wool or hair on, whether or not split but not further prepared~In the dry state (crust)",
+                    "children": [
+                        {
+                            "hsn_code": "41062200",
+                            "description": "TANNED OR CRUST HIDES AND SKINS OF OTHER ANIMALS, WITHOUT WOOL OR HAIR ON, WHETHER OR NOT SPLIT BUT NOT FURTHER PREPARED – OF GOATS OR KIDS: IN THE DRY STATE (CRUST)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410631",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Tanned or crust hides and skins of other animals, without wool or hair on, whether or not split but not further prepared~In the wet state (including wet-blue)",
+                    "children": [
+                        {
+                            "hsn_code": "41063100",
+                            "description": "TANNED OR CRUST HIDES AND SKINS OF OTHER ANIMALS, WITHOUT WOOL OR HAIR ON, WHETHER OR NOT SPLIT BUT NOT FURTHER PREPARED – OF SWINE: IN THE WET STATE (INCLUDING WET-BLUE)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410632",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Tanned or crust hides and skins of other animals, without wool or hair on, whether or not split but not further prepared~In the dry state (crust)",
+                    "children": [
+                        {
+                            "hsn_code": "41063200",
+                            "description": "TANNED OR CRUST HIDES AND SKINS OF OTHER ANIMALS, WITHOUT WOOL OR HAIR ON, WHETHER OR NOT SPLIT BUT NOT FURTHER PREPARED – OF SWINE: IN THE DRY STATE (CRUST)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410640",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Tanned or crust hides and skins of other animals, without wool or hair on, whether or not split but not further prepared~Of reptiles",
+                    "children": [
+                        {
+                            "hsn_code": "41064000",
+                            "description": "TANNED OR CRUST HIDES AND SKINS OF OTHER ANIMALS, WITHOUT WOOL OR HAIR ON, WHETHER OR NOT SPLIT BUT NOT FURTHER PREPARED – OF REPTILES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410691",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Tanned or crust hides and skins of other animals, without wool or hair on, whether or not split but not further prepared~In the wet state (including wet-blue)",
+                    "children": [
+                        {
+                            "hsn_code": "41069100",
+                            "description": "TANNED OR CRUST HIDES AND SKINS OF OTHER ANIMALS, WITHOUT WOOL OR HAIR ON, WHETHER OR NOT SPLIT BUT NOT FURTHER PREPARED – OTHER: IN THE WET STATE (INCLUDING WET-BLUE)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410692",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Tanned or crust hides and skins of other animals, without wool or hair on, whether or not split but not further prepared~In the dry state (crust)",
+                    "children": [
+                        {
+                            "hsn_code": "41069200",
+                            "description": "TANNED OR CRUST HIDES AND SKINS OF OTHER ANIMALS, WITHOUT WOOL OR HAIR ON, WHETHER OR NOT SPLIT BUT NOT FURTHER PREPARED – OTHER: IN THE DRY STATE (CRUST)",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4107",
+            "description": "LEATHER FURTHER PREPARED AFTER TANNING OR CRUSTING, INCLUDING PARCHMENT-DRESSED LEATHER, OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS, WITHOUT HAIR ON, WHETHER OR NOT SPLIT, OTHER THAN LEATHER OF HEADING 4114- Whole hides and skins:",
+            "children": [
+                {
+                    "hsn_code": "410711",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Leather further prepared after tanning or crusting, including parchment-dressed leather, of bovine (including buffalo) or equine animals, without hair on, whether or not split, other than leather of h…",
+                    "children": [
+                        {
+                            "hsn_code": "41071100",
+                            "description": "LEATHER FURTHER PREPARED AFTER TANNING OR CRUSTING, INCLUDING PARCHMENT-DRESSED LEATHER, OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS, WITHOUT HAIR ON, WHETHER OR NOT SPLIT, OTHER THAN LEATHER OF HEADING 4114 – WHOLE HIDES AND SKINS: FULL GRAINS, UNSP…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410712",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Leather further prepared after tanning or crusting, including parchment-dressed leather, of bovine (including buffalo) or equine animals, without hair on, whether or not split, other than leather of h…",
+                    "children": [
+                        {
+                            "hsn_code": "41071200",
+                            "description": "LEATHER FURTHER PREPARED AFTER TANNING OR CRUSTING, INCLUDING PARCHMENT-DRESSED LEATHER, OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS, WITHOUT HAIR ON, WHETHER OR NOT SPLIT, OTHER THAN LEATHER OF HEADING 4114 – WHOLE HIDES AND SKINS: GRAIN SPLITS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410719",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Leather further prepared after tanning or crusting, including parchment-dressed leather, of bovine (including buffalo) or equine animals, without hair on, whether or not split, other than leather of h…",
+                    "children": [
+                        {
+                            "hsn_code": "41071900",
+                            "description": "LEATHER FURTHER PREPARED AFTER TANNING OR CRUSTING, INCLUDING PARCHMENT-DRESSED LEATHER, OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS, WITHOUT HAIR ON, WHETHER OR NOT SPLIT, OTHER THAN LEATHER OF HEADING 4114 – WHOLE HIDES AND SKINS: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410791",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Leather further prepared after tanning or crusting, including parchment-dressed leather, of bovine (including buffalo) or equine animals, without hair on, whether or not split, other than leather of h…",
+                    "children": [
+                        {
+                            "hsn_code": "41079100",
+                            "description": "LEATHER FURTHER PREPARED AFTER TANNING OR CRUSTING, INCLUDING PARCHMENT-DRESSED LEATHER, OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS, WITHOUT HAIR ON, WHETHER OR NOT SPLIT, OTHER THAN LEATHER OF HEADING 4114 – OTHER, INCLUDING SIDES: FULL GRAINS, UNS…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410792",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Leather further prepared after tanning or crusting, including parchment-dressed leather, of bovine (including buffalo) or equine animals, without hair on, whether or not split, other than leather of h…",
+                    "children": [
+                        {
+                            "hsn_code": "41079200",
+                            "description": "LEATHER FURTHER PREPARED AFTER TANNING OR CRUSTING, INCLUDING PARCHMENT-DRESSED LEATHER, OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS, WITHOUT HAIR ON, WHETHER OR NOT SPLIT, OTHER THAN LEATHER OF HEADING 4114 – OTHER, INCLUDING SIDES: GRAIN SPLITS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "410799",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Leather further prepared after tanning or crusting, including parchment-dressed leather, of bovine (including buffalo) or equine animals, without hair on, whether or not split, other than leather of h…",
+                    "children": [
+                        {
+                            "hsn_code": "41079900",
+                            "description": "LEATHER FURTHER PREPARED AFTER TANNING OR CRUSTING, INCLUDING PARCHMENT-DRESSED LEATHER, OF BOVINE (INCLUDING BUFFALO) OR EQUINE ANIMALS, WITHOUT HAIR ON, WHETHER OR NOT SPLIT, OTHER THAN LEATHER OF HEADING 4114 – OTHER, INCLUDING SIDES: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4112",
+            "description": "LEATHER FURTHER PREPARED AFTER TANNING OR CRUSTING, INCLUDING PARCHMENT-DRESSED LEATHER, OF SHEEP OR LAMB, WITHOUT WOOL ON, WHETHER OR NOT SPLIT, OTHER THAN LEATHER OF HEADING 4114",
+            "children": [
+                {
+                    "hsn_code": "411200",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Leather further prepared after tanning or crusting, including parchment-dressed",
+                    "children": [
+                        {
+                            "hsn_code": "41120000",
+                            "description": "LEATHER FURTHER PREPARED AFTER TANNING OR CRUSTING, INCLUDING PARCHMENT-DRESSED LEATHER, OF SHEEP OR LAMB, WITHOUT WOOL ON, WHETHER OR NOT SPLIT, OTHER THAN LEATHER OF HEADING 4114",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4113",
+            "description": "LEATHER FURTHER PREPARED AFTER TANNING OR CRUSTING, INCLUDING PARCHMENT-DRESSED LEATHER, OF OTHER ANIMALS, WITHOUT WOOL OR HAIR ON, WHETHER OR NOT SPLIT, OTHER THAN LEATHER OF HEADING 4114",
+            "children": [
+                {
+                    "hsn_code": "411310",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Leather further prepared after tanning or crusting, including parchment-dressed leather, of other animals, without wool or hair on, whether or not split, other than leather of heading 4114~Of goats or…",
+                    "children": [
+                        {
+                            "hsn_code": "41131000",
+                            "description": "LEATHER FURTHER PREPARED AFTER TANNING OR CRUSTING, INCLUDING PARCHMENT-DRESSED LEATHER, OF OTHER ANIMALS, WITHOUT WOOL OR HAIR ON, WHETHER OR NOT SPLIT, OTHER THAN LEATHER OF HEADING 4114 – OF GOATS OR KIDS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "411320",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Leather further prepared after tanning or crusting, including parchment-dressed leather, of other animals, without wool or hair on, whether or not split, other than leather of heading 4114~Of swine",
+                    "children": [
+                        {
+                            "hsn_code": "41132000",
+                            "description": "LEATHER FURTHER PREPARED AFTER TANNING OR CRUSTING, INCLUDING PARCHMENT-DRESSED LEATHER, OF OTHER ANIMALS, WITHOUT WOOL OR HAIR ON, WHETHER OR NOT SPLIT, OTHER THAN LEATHER OF HEADING 4114 – OF SWINE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "411330",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Leather further prepared after tanning or crusting, including parchment-dressed leather, of other animals, without wool or hair on, whether or not split, other than leather of heading 4114~Of reptiles",
+                    "children": [
+                        {
+                            "hsn_code": "41133000",
+                            "description": "LEATHER FURTHER PREPARED AFTER TANNING OR CRUSTING, INCLUDING PARCHMENT-DRESSED LEATHER, OF OTHER ANIMALS, WITHOUT WOOL OR HAIR ON, WHETHER OR NOT SPLIT, OTHER THAN LEATHER OF HEADING 4114 – OF REPTILES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "411390",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Leather further prepared after tanning or crusting, including parchment-dressed leather, of other animals, without wool or hair on, whether or not split, other than leather of heading 4114~Other",
+                    "children": [
+                        {
+                            "hsn_code": "41139000",
+                            "description": "LEATHER FURTHER PREPARED AFTER TANNING OR CRUSTING, INCLUDING PARCHMENT-DRESSED LEATHER, OF OTHER ANIMALS, WITHOUT WOOL OR HAIR ON, WHETHER OR NOT SPLIT, OTHER THAN LEATHER OF HEADING 4114 – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4114",
+            "description": "CHAMOIS (INCLUDING COMBINATION CHAMOIS) LEATHER; PATENT LEATHER AND PATENT LAMINATED LEATHER ; METALLISED LEATHER",
+            "children": [
+                {
+                    "hsn_code": "411410",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Chamois (including combination chamois) leather; patent leather and patent laminated leather ; metallised leather~Chamois (including combination chamois) leather",
+                    "children": [
+                        {
+                            "hsn_code": "41141000",
+                            "description": "CHAMOIS (INCLUDING COMBINATION CHAMOIS) LEATHER; PATENT LEATHER AND PATENT LAMINATED LEATHER ; METALLISED LEATHER – CHAMOIS (INCLUDING COMBINATION CHAMOIS) LEATHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "411420",
+                    "description": "Patent leather and patent laminated leather; metallised leather",
+                    "children": [
+                        {
+                            "hsn_code": "41142010",
+                            "description": "CHAMOIS (INCLUDING COMBINATION CHAMOIS) LEATHER; PATENT LEATHER AND PATENT LAMINATED LEATHER ; METALLISED LEATHER – PATENT LEATHER AND PATENT LAMINATED LEATHER; METALLISED LEATHER :PATENT LEATHER AND PATENT LAMINATED LEATHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "41142020",
+                            "description": "CHAMOIS (INCLUDING COMBINATION CHAMOIS) LEATHER; PATENT LEATHER AND PATENT LAMINATED LEATHER ; METALLISED LEATHER – PATENT LEATHER AND PATENT LAMINATED LEATHER; METALLISED LEATHER :METALLISED LEATHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4115",
+            "description": "COMPOSITION LEATHER WITH A BASIS OF LEATHER OR LEATHER FIBER, IN SLABS, SHEETS OR STRIP, WHETHER OR NOT IN ROLLS; PARINGS AND OTHER WASTE OF LEATHER OR OF COMPOSITION LEATHER, NOT SUITABLE FOR THE MANUFACTURE OF LEATHER ARTICLES; LEATHER DUST, POWDER AND…",
+            "children": [
+                {
+                    "hsn_code": "411510",
+                    "description": "RAW HIDES AND SKINS (OTHER THAN FURSKINS) AND LEATHER~Composition leather with a basis of leather or leather fiber, in slabs, sheets or strip, whether or not in rolls; parings and other waste of leather or of composition leather, not suitable for the man…",
+                    "children": [
+                        {
+                            "hsn_code": "41151000",
+                            "description": "COMPOSITION LEATHER WITH A BASIS OF LEATHER OR LEATHER FIBER, IN SLABS, SHEETS OR STRIP, WHETHER OR NOT IN ROLLS; PARINGS AND OTHER WASTE OF LEATHER OR OF COMPOSITION LEATHER, NOT SUITABLE FOR THE MANUFACTURE OF LEATHER ARTICLES; LEATHER DUST, POWDER AND…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "411520",
+                    "description": "Parings and other waste of leather or of composition leather, not suitable for the manufacture of leather articles ; leather dust, powder and flour",
+                    "children": [
+                        {
+                            "hsn_code": "41152010",
+                            "description": "COMPOSITION LEATHER WITH A BASIS OF LEATHER OR LEATHER FIBER, IN SLABS, SHEETS OR STRIP, WHETHER OR NOT IN ROLLS; PARINGS AND OTHER WASTE OF LEATHER OR OF COMPOSITION LEATHER, NOT SUITABLE FOR THE MANUFACTURE OF LEATHER ARTICLES; LEATHER DUST, POWDER AND…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "41152090",
+                            "description": "COMPOSITION LEATHER WITH A BASIS OF LEATHER OR LEATHER FIBER, IN SLABS, SHEETS OR STRIP, WHETHER OR NOT IN ROLLS; PARINGS AND OTHER WASTE OF LEATHER OR OF COMPOSITION LEATHER, NOT SUITABLE FOR THE MANUFACTURE OF LEATHER ARTICLES; LEATHER DUST, POWDER AND…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

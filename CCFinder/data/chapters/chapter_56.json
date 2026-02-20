@@ -1,0 +1,531 @@
+{
+    "chapter": "56",
+    "chapter_name": "Wadding, Felt, Nonwovens, Special Yarns, Twine, Cordage, Ropes, Cables, and Related Articles",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-56-wadding-felt-nonwovens-special-yarns-twine-cordage-ropes-cables-and-related-articles/",
+    "hsn_tree": [
+        {
+            "hsn_code": "5601",
+            "description": "WADDING OF TEXTILE MATERIALS AND ARTICLES THEREOF; TEXTILE FIBRES, NOT EXCEEDING 5 MM IN LENGTH (FLOCK), TEXTILE DUST AND MILL NEPS —- Wadding; other articles of wadding",
+            "children": [
+                {
+                    "hsn_code": "560121",
+                    "description": "Of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "56012110",
+                            "description": "WADDING OF TEXTILE MATERIALS AND ARTICLES THEREOF; TEXTILE FIBRES, NOT EXCEEDING 5 MM IN LENGTH (FLOCK), TEXTILE DUST AND MILL NEPS – WADDING; OTHER ARTICLES OF WADDING : OF COTTON : ABSORBENT COTTON WOOL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56012190",
+                            "description": "WADDING OF TEXTILE MATERIALS AND ARTICLES THEREOF; TEXTILE FIBRES, NOT EXCEEDING 5 MM IN LENGTH (FLOCK), TEXTILE DUST AND MILL NEPS – WADDING; OTHER ARTICLES OF WADDING : OF COTTON : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560122",
+                    "description": "WADDING, FELT AND NONWOVENS; SPECIAL YARNS; TWINE, CORDAGE, ROPES AND CABLES AND ARTICLES THEREOF~Wadding of textile materials and articles thereof; textile fibres, not exceeding 5",
+                    "children": [
+                        {
+                            "hsn_code": "56012200",
+                            "description": "WADDING OF TEXTILE MATERIALS AND ARTICLES THEREOF; TEXTILE FIBRES, NOT EXCEEDING 5 MM IN LENGTH (FLOCK), TEXTILE DUST AND MILL NEPS – WADDING; OTHER ARTICLES OF WADDING : OF MAN-MADE FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560129",
+                    "description": "WADDING, FELT AND NONWOVENS; SPECIAL YARNS; TWINE, CORDAGE, ROPES AND CABLES AND ARTICLES THEREOF~Wadding of textile materials and articles thereof; textile fibres, not exceeding 5",
+                    "children": [
+                        {
+                            "hsn_code": "56012900",
+                            "description": "WADDING OF TEXTILE MATERIALS AND ARTICLES THEREOF; TEXTILE FIBRES, NOT EXCEEDING 5 MM IN LENGTH (FLOCK), TEXTILE DUST AND MILL NEPS – WADDING; OTHER ARTICLES OF WADDING : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560130",
+                    "description": "WADDING, FELT AND NONWOVENS; SPECIAL YARNS; TWINE, CORDAGE, ROPES AND CABLES AND ARTICLES THEREOF~Wadding of textile materials and articles thereof; textile fibres, not exceeding 5",
+                    "children": [
+                        {
+                            "hsn_code": "56013000",
+                            "description": "WADDING OF TEXTILE MATERIALS AND ARTICLES THEREOF; TEXTILE FIBRES, NOT EXCEEDING 5 MM IN LENGTH (FLOCK), TEXTILE DUST AND MILL NEPS TEXTILE FLOCK AND DUST AND MILL NEPS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5602",
+            "description": "FELT, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED",
+            "children": [
+                {
+                    "hsn_code": "560210",
+                    "description": "WADDING, FELT AND NONWOVENS; SPECIAL YARNS; TWINE, CORDAGE, ROPES AND CABLES AND ARTICLES THEREOF~Felt, whether or not impregnated, coated, covered or laminated~Needleloom felt and stitch-bonded fibre fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "56021000",
+                            "description": "FELT, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED NEEDLELOOM FELT AND STITCH-BONDED FIBRE FABRICS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560221",
+                    "description": "WADDING, FELT AND NONWOVENS; SPECIAL YARNS; TWINE, CORDAGE, ROPES AND CABLES AND ARTICLES THEREOF~Felt, whether or not impregnated, coated, covered or laminated~Of wool or fine animal hair",
+                    "children": [
+                        {
+                            "hsn_code": "56022100",
+                            "description": "FELT, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED – OTHER FELT, NOT IMPREGNATED, COATED, COVERED OR LAMINATED : OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560229",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "56022910",
+                            "description": "FELT, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED – OTHER FELT, NOT IMPREGNATED, COATED, COVERED OR LAMINATED : – OF OTHER TEXTILE MATERIALS : FOR MACHINES OTHER THAN COTTON MACHINERY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56022920",
+                            "description": "FELT, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED – OTHER FELT, NOT IMPREGNATED, COATED, COVERED OR LAMINATED : – OF OTHER TEXTILE MATERIALS : OF JUTE (INCLUDING BLENDED OR UNION JUTE), OTHER THAN FOR MACHINERY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56022990",
+                            "description": "FELT, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED – OTHER FELT, NOT IMPREGNATED, COATED, COVERED OR LAMINATED : – OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560290",
+                    "description": "WADDING, FELT AND NONWOVENS; SPECIAL YARNS; TWINE, CORDAGE, ROPES AND CABLES AND ARTICLES THEREOF~Felt, whether or not impregnated, coated, covered or laminated~Other",
+                    "children": [
+                        {
+                            "hsn_code": "56029010",
+                            "description": "FELT,WHETHER OR NOT IMPREGNATED, COATED,COVERED OR LAMINATED -OTHER -OF RUBBERISED COIR NEEDLED FELT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56029090",
+                            "description": "FELT,WHETHER OR NOT IMPREGNATED, COATED,COVERED OR LAMINATED -OTHER – – – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5603",
+            "description": "NONWOVENS, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED – Of man-made filaments",
+            "children": [
+                {
+                    "hsn_code": "560311",
+                    "description": "Weighing not more than 25 g/m2 :",
+                    "children": [
+                        {
+                            "hsn_code": "56031100",
+                            "description": "NONWOVENS, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED – OF MAN-MADE FILAMENTS : WEIGHING NOT MORE THAN 25 G/M2",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56031110",
+                            "description": "Crop covers, conforming to IS 16366",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56031190",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560312",
+                    "description": "WADDING, FELT AND NONWOVENS; SPECIAL YARNS; TWINE, CORDAGE, ROPES AND CABLES AND ARTICLES THEREOF~Nonwovens, whether or not impregnated, coated, covered or laminated~Weighing more than 25 g/m2 but not more than 70 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "56031200",
+                            "description": "NONWOVENS, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED – OF MAN-MADE FILAMENTS : WEIGHING MORE THAN 25 G/M2 BUT NOT MORE THAN 70 G/M2",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560313",
+                    "description": "WADDING, FELT AND NONWOVENS; SPECIAL YARNS; TWINE, CORDAGE, ROPES AND CABLES AND ARTICLES THEREOF~Nonwovens, whether or not impregnated, coated, covered or laminated~Weighing more than 70 g/m2 but not more than 150 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "56031300",
+                            "description": "NONWOVENS, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED – OF MAN-MADE FILAMENTS : WEIGHING MORE THAN 70 G/M2 BUT NOT MORE THAN 150 G/M2",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560314",
+                    "description": "WADDING, FELT AND NONWOVENS; SPECIAL YARNS; TWINE, CORDAGE, ROPES AND CABLES AND ARTICLES THEREOF~Nonwovens, whether or not impregnated, coated, covered or laminated~Weighing more than 150 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "56031400",
+                            "description": "NONWOVENS, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED – OF MAN-MADE FILAMENTS : WEIGHING MORE THAN 150 G/M2",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560391",
+                    "description": "WADDING, FELT AND NONWOVENS; SPECIAL YARNS; TWINE, CORDAGE, ROPES AND CABLES AND ARTICLES THEREOF~Nonwovens, whether or not impregnated, coated, covered or laminated~Weighing not more than 25 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "56039100",
+                            "description": "NONWOVENS, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED – OTHER : WEIGHING NOT MORE THAN 25 G/M2",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560392",
+                    "description": "WADDING, FELT AND NONWOVENS; SPECIAL YARNS; TWINE, CORDAGE, ROPES AND CABLES AND ARTICLES THEREOF~Nonwovens, whether or not impregnated, coated, covered or laminated~Weighing more than 25 g/m2 but not more than 70 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "56039200",
+                            "description": "NONWOVENS, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED – OTHER : WEIGHING MORE THAN 25 G/M2 BUT NOT MORE THAN 70 G/M2",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560393",
+                    "description": "Weighing more than 70 g/m2 but not more than 150 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "56039300",
+                            "description": "NONWOVENS, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED – OTHER : WEIGHING MORE THAN 70 G/M2 BUT NOT MORE THAN 150 G/M2",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56039310",
+                            "description": "Mulch Mats, conforming to IS 17355",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56039390",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560394",
+                    "description": "Weighing more than 150 g/m2 :",
+                    "children": [
+                        {
+                            "hsn_code": "56039400",
+                            "description": "NONWOVENS, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED – OTHER : WEIGHING MORE THAN 150 G/M2",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56039410",
+                            "description": "Non-woven Geotextile and articles thereof, Conforming to IS 16391, IS 16392",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56039420",
+                            "description": "Mulch Mats, conforming to IS 17355",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56039490",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5604",
+            "description": "RUBBER THREAD AND CORD, TEXTILE COVERED; TEXTILE YARN, AND STRIP AND THE LIKE OF HEADING 5404 OR 5405, IMPREGNATED, COATED, COVERED OR SHEATHED WITH RUBBER OR PLASTICS",
+            "children": [
+                {
+                    "hsn_code": "560410",
+                    "description": "WADDING, FELT AND NONWOVENS; SPECIAL YARNS; TWINE, CORDAGE, ROPES AND CABLES AND ARTICLES THEREOF~Rubber thread and cord, textile covered; textile yarn, and strip and the like of heading 5404 or 5405, impregnated, coated, covered or sheathed with rubber …",
+                    "children": [
+                        {
+                            "hsn_code": "56041000",
+                            "description": "RUBBER THREAD AND CORD, TEXTILE COVERED; TEXTILE YARN, AND STRIP AND THE LIKE OF HEADING 5404 OR 5405, IMPREGNATED, COATED, COVERED OR SHEATHED WITH RUBBER OR PLASTICS – RUBBER THREAD AND CORD, TEXTILE COVERED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560490",
+                    "description": "WADDING, FELT AND NONWOVENS; SPECIAL YARNS; TWINE, CORDAGE, ROPES AND CABLES AND ARTICLES THEREOF~Rubber thread and cord, textile covered; textile yarn, and strip and the like of heading 5404 or 5405, impregnated, coated, covered or sheathed with rubber …",
+                    "children": [
+                        {
+                            "hsn_code": "56049000",
+                            "description": "RUBBER THREAD AND CORD, TEXTILE COVERED; TEXTILE YARN, AND STRIP AND THE LIKE OF HEADING 5404 OR 5405, IMPREGNATED, COATED, COVERED OR SHEATHED WITH RUBBER OR PLASTICS – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5605",
+            "description": "METALLISED YARN, WHETHER OR NOT GIMPED BEING TEXTILE YARN, OR STRIP OR THE LIKE OF HEADING 5404 OR 5405, COMBINED WITH METAL IN THE FORM OF THREAD, STRIP OR POWDER OR COVERED WITH METAL",
+            "children": [
+                {
+                    "hsn_code": "560500",
+                    "description": "Metallised yarn, whether or not gimped, being textile yarn, or strip or the like of heading 5404 or 5405, combined with metal in the form of thread, strip or powder or covered with metal",
+                    "children": [
+                        {
+                            "hsn_code": "56050010",
+                            "description": "METALLISED YARN, WHETHER OR NOT GIMPED BEING TEXTILE YARN, OR STRIP OR THE LIKE OF HEADING 5404 OR 5405, COMBINED WITH METAL IN THE FORM OF THREAD, STRIP OR POWDER OR COVERED WITH METAL – METALLISED YARN, WHETHER OR NOT GIMPED, BEING TEXTILE YARN, OR STR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56050020",
+                            "description": "METALLISED YARN, WHETHER OR NOT GIMPED BEING TEXTILE YARN, OR STRIP OR THE LIKE OF HEADING 5404 OR 5405, COMBINED WITH METAL IN THE FORM OF THREAD, STRIP OR POWDER OR COVERED WITH METAL – METALLISED YARN, WHETHER OR NOT GIMPED, BEING TEXTILE YARN, OR STR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56050090",
+                            "description": "METALLISED YARN, WHETHER OR NOT GIMPED BEING TEXTILE YARN, OR STRIP OR THE LIKE OF HEADING 5404 OR 5405, COMBINED WITH METAL IN THE FORM OF THREAD, STRIP OR POWDER OR COVERED WITH METAL – METALLISED YARN, WHETHER OR NOT GIMPED, BEING TEXTILE YARN, OR STR…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5606",
+            "description": "GIMPED YARN, AND STRIP AND THE LIKE  OF HEADING 5404 OR 5405, GIMPED (OTHER THAN THOSE OF HEADING 5605 AND GIMPED HORSEHAIR YARN); CHENILLE YARN (INCLUDING FLOCK CHENILLE YARN); LOOP WALE-YARN",
+            "children": [
+                {
+                    "hsn_code": "560600",
+                    "description": "Gimped yarn, and strip and the like of heading 5404 or 5405, gimped (other than those of heading 5605 and gimped horsehair yarn); chenille yarn (including flock chenille yarn); loop wale-yarn",
+                    "children": [
+                        {
+                            "hsn_code": "56060010",
+                            "description": "GIMPED YARN, AND STRIP AND THE LIKE OF HEADING 5404 OR 5405, GIMPED (OTHER THAN THOSE OF HEADING 5605 AND GIMPED HORSEHAIR YARN); CHENILLE YARN (INCLUDING FLOCK CHENILLE YARN); LOOP WALE-YARN – GIMPED YARN, AND STRIP AND THE LIKE OF HEADING 5404 OR 5405,…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56060020",
+                            "description": "GIMPED YARN, AND STRIP AND THE LIKE OF HEADING 5404 OR 5405, GIMPED (OTHER THAN THOSE OF HEADING 5605 AND GIMPED HORSEHAIR YARN); CHENILLE YARN (INCLUDING FLOCK CHENILLE YARN); LOOP WALE-YARN – GIMPED YARN, AND STRIP AND THE LIKE OF HEADING 5404 OR 5405,…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56060030",
+                            "description": "GIMPED YARN, AND STRIP AND THE LIKE OF HEADING 5404 OR 5405, GIMPED (OTHER THAN THOSE OF HEADING 5605 AND GIMPED HORSEHAIR YARN); CHENILLE YARN (INCLUDING FLOCK CHENILLE YARN); LOOP WALE-YARN – GIMPED YARN, AND STRIP AND THE LIKE OF HEADING 5404 OR 5405,…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56060090",
+                            "description": "GIMPED YARN, AND STRIP AND THE LIKE OF HEADING 5404 OR 5405, GIMPED (OTHER THAN THOSE OF HEADING 5605 AND GIMPED HORSEHAIR YARN); CHENILLE YARN (INCLUDING FLOCK CHENILLE YARN); LOOP WALE-YARN – GIMPED YARN, AND STRIP AND THE LIKE OF HEADING 5404 OR 5405,…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5607",
+            "description": "TWINE, CORDAGE, ROPES AND CABLES, WHETHER OR NOT PLAITED OR BRAIDED AND WHETHER OR NOT IMPREGNATED, COATED, COVERED OR SHEATHED WITH RUBBER OR PLASTICS – Of sisal or other textile fibres of the genus Agave",
+            "children": [
+                {
+                    "hsn_code": "560721",
+                    "description": "WADDING, FELT AND NONWOVENS; SPECIAL YARNS; TWINE, CORDAGE, ROPES AND CABLES AND ARTICLES THEREOF~Twine, cordage, ropes and cables, whether or not plaited or braided and whether or not impregnated, coated, covered or sheathed with rubber or plastics~Bind…",
+                    "children": [
+                        {
+                            "hsn_code": "56072100",
+                            "description": "TWINE, CORDAGE, ROPES AND CABLES, WHETHER OR NOT PLAITED OR BRAIDED AND WHETHER OR NOT IMPREGNATED, COATED, COVERED OR SHEATHED WITH RUBBER OR PLASTICS – OF SISAL OR OTHER TEXTILE FIBRES OF THE GENUS AGAVE : BINDER OR BALER TWINE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560729",
+                    "description": "WADDING, FELT AND NONWOVENS; SPECIAL YARNS; TWINE, CORDAGE, ROPES AND CABLES AND ARTICLES THEREOF~Twine, cordage, ropes and cables, whether or not plaited or braided and whether or not impregnated, coated, covered or sheathed with rubber or plastics~Other",
+                    "children": [
+                        {
+                            "hsn_code": "56072900",
+                            "description": "TWINE, CORDAGE, ROPES AND CABLES, WHETHER OR NOT PLAITED OR BRAIDED AND WHETHER OR NOT IMPREGNATED, COATED, COVERED OR SHEATHED WITH RUBBER OR PLASTICS – OF SISAL OR OTHER TEXTILE FIBRES OF THE GENUS AGAVE : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560741",
+                    "description": "WADDING, FELT AND NONWOVENS; SPECIAL YARNS; TWINE, CORDAGE, ROPES AND CABLES AND ARTICLES THEREOF~Twine, cordage, ropes and cables, whether or not plaited or braided and whether or not impregnated, coated, covered or sheathed with rubber or plastics~Bind…",
+                    "children": [
+                        {
+                            "hsn_code": "56074100",
+                            "description": "TWINE, CORDAGE, ROPES AND CABLES, WHETHER OR NOT PLAITED OR BRAIDED AND WHETHER OR NOT IMPREGNATED, COATED, COVERED OR SHEATHED WITH RUBBER OR PLASTICS – OF POLYETHYLENE OR POLYPROPYLENE : BINDER OR BALER TWINE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560749",
+                    "description": "WADDING, FELT AND NONWOVENS; SPECIAL YARNS; TWINE, CORDAGE, ROPES AND CABLES AND ARTICLES THEREOF~Twine, cordage, ropes and cables, whether or not plaited or braided and whether or not impregnated, coated, covered or sheathed with rubber or plastics~Other",
+                    "children": [
+                        {
+                            "hsn_code": "56074900",
+                            "description": "TWINE, CORDAGE, ROPES AND CABLES, WHETHER OR NOT PLAITED OR BRAIDED AND WHETHER OR NOT IMPREGNATED, COATED, COVERED OR SHEATHED WITH RUBBER OR PLASTICS – OF POLYETHYLENE OR POLYPROPYLENE : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560750",
+                    "description": "Of other synthetic fibres",
+                    "children": [
+                        {
+                            "hsn_code": "56075010",
+                            "description": "TWINE, CORDAGE, ROPES AND CABLES, WHETHER OR NOT PLAITED OR BRAIDED AND WHETHER OR NOT IMPREGNATED, COATED, COVERED OR SHEATHED WITH RUBBER OR PLASTICS – OF OTHER SYNTHETIC FIBRES : NYLON FISH NET TWINE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56075020",
+                            "description": "TWINE, CORDAGE, ROPES AND CABLES, WHETHER OR NOT PLAITED OR BRAIDED AND WHETHER OR NOT IMPREGNATED, COATED, COVERED OR SHEATHED WITH RUBBER OR PLASTICS – OF OTHER SYNTHETIC FIBRES : NYLON TYRE CORD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56075030",
+                            "description": "TWINE, CORDAGE, ROPES AND CABLES, WHETHER OR NOT PLAITED OR BRAIDED AND WHETHER OR NOT IMPREGNATED, COATED, COVERED OR SHEATHED WITH RUBBER OR PLASTICS – OF OTHER SYNTHETIC FIBRES : VISCOSE TYRE CORD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56075040",
+                            "description": "TWINE, CORDAGE, ROPES AND CABLES, WHETHER OR NOT PLAITED OR BRAIDED AND WHETHER OR NOT IMPREGNATED, COATED, COVERED OR SHEATHED WITH RUBBER OR PLASTICS – OF OTHER SYNTHETIC FIBRES : NYLON ROPE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56075090",
+                            "description": "TWINE, CORDAGE, ROPES AND CABLES, WHETHER OR NOT PLAITED OR BRAIDED AND WHETHER OR NOT IMPREGNATED, COATED, COVERED OR SHEATHED WITH RUBBER OR PLASTICS – OF OTHER SYNTHETIC FIBRES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560790",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "56079010",
+                            "description": "TWINE, CORDAGE, ROPES AND CABLES, WHETHER OR NOT PLAITED OR BRAIDED AND WHETHER OR NOT IMPREGNATED, COATED, COVERED OR SHEATHED WITH RUBBER OR PLASTICS – OTHER : COIR, CORDAGE AND ROPES, OTHER THAN OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56079020",
+                            "description": "TWINE, CORDAGE, ROPES AND CABLES, WHETHER OR NOT PLAITED OR BRAIDED AND WHETHER OR NOT IMPREGNATED, COATED, COVERED OR SHEATHED WITH RUBBER OR PLASTICS – OTHER : CORDAGE, CABLE, ROPES AND TWINE, OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56079090",
+                            "description": "TWINE, CORDAGE, ROPES AND CABLES, WHETHER OR NOT PLAITED OR BRAIDED AND WHETHER OR NOT IMPREGNATED, COATED, COVERED OR SHEATHED WITH RUBBER OR PLASTICS – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5608",
+            "description": "KNOTTED NETTING OF TWINE, CORDAGE OR ROPE; MADE UP FISHING NETS AND OTHER MADE UP NETS, OF TEXTILE MATERIALS – Of man-made textile materials",
+            "children": [
+                {
+                    "hsn_code": "560811",
+                    "description": "Made up fishing nets",
+                    "children": [
+                        {
+                            "hsn_code": "56081110",
+                            "description": "KNOTTED NETTING OF TWINE, CORDAGE OR ROPE; MADE UP FISHING NETS AND OTHER MADE UP NETS, OF TEXTILE MATERIALS – OF MAN-MADE TEXTILE MATERIALS : – MADE UP FISHING NETS : MADE UP FISHING NETS OF NYLON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56081190",
+                            "description": "KNOTTED NETTING OF TWINE, CORDAGE OR ROPE; MADE UP FISHING NETS AND OTHER MADE UP NETS, OF TEXTILE MATERIALS – OF MAN-MADE TEXTILE MATERIALS : – MADE UP FISHING NETS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560819",
+                    "description": "WADDING, FELT AND NONWOVENS; SPECIAL YARNS; TWINE, CORDAGE, ROPES AND CABLES AND ARTICLES THEREOF~Knotted  netting of twine, cordage or   rope; made up fishing  nets and other made up nets, of textile materials~Other",
+                    "children": [
+                        {
+                            "hsn_code": "56081900",
+                            "description": "KNOTTED NETTING OF TWINE, CORDAGE OR ROPE; MADE UP FISHING NETS AND OTHER MADE UP NETS, OF TEXTILE MATERIALS – OF MAN-MADE TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "560890",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "56089010",
+                            "description": "KNOTTED NETTING OF TWINE, CORDAGE OR ROPE; MADE UP FISHING NETS AND OTHER MADE UP NETS, OF TEXTILE MATERIALS – OTHER : OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56089020",
+                            "description": "KNOTTED NETTING OF TWINE, CORDAGE OR ROPE; MADE UP FISHING NETS AND OTHER MADE UP NETS, OF TEXTILE MATERIALS – OTHER : OF JUTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56089090",
+                            "description": "KNOTTED NETTING OF TWINE, CORDAGE OR ROPE; MADE UP FISHING NETS AND OTHER MADE UP NETS, OF TEXTILE MATERIALS – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5609",
+            "description": "ARTICLES OF YARN, STRIP OR THE LIKE OF HEADING 5404 OR 5405, TWINE, CORDAGE, ROPE OR CABLES, NOT ELSEWHERE SPECIFIED OR INCLUDED",
+            "children": [
+                {
+                    "hsn_code": "560900",
+                    "description": "Articles of yarn, strip or the like of heading 5404 or 5405, twine, cordage, rope or cables, not elsewhere specified or included",
+                    "children": [
+                        {
+                            "hsn_code": "56090010",
+                            "description": "ARTICLES OF YARN, STRIP OR THE LIKE OF HEADING 5404 OR 5405, TWINE, CORDAGE, ROPE OR CABLES, NOT ELSEWHERE SPECIFIED OR INCLUDED – ARTICLES OF YARN, STRIP OR THE LIKE OF HEADING 5404 OR 5405, TWINE, CORDAGE, ROPE OR CABLES, NOT ELSEWHERE SPECIFIED OR INC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56090020",
+                            "description": "ARTICLES OF YARN, STRIP OR THE LIKE OF HEADING 5404 OR 5405, TWINE, CORDAGE, ROPE OR CABLES, NOT ELSEWHERE SPECIFIED OR INCLUDED – ARTICLES OF YARN, STRIP OR THE LIKE OF HEADING 5404 OR 5405, TWINE, CORDAGE, ROPE OR CABLES, NOT ELSEWHERE SPECIFIED OR INC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56090030",
+                            "description": "ARTICLES OF YARN, STRIP OR THE LIKE OF HEADING 5404 OR 5405, TWINE, CORDAGE, ROPE OR CABLES, NOT ELSEWHERE SPECIFIED OR INCLUDED – ARTICLES OF YARN, STRIP OR THE LIKE OF HEADING 5404 OR 5405, TWINE, CORDAGE, ROPE OR CABLES, NOT ELSEWHERE SPECIFIED OR INC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "56090090",
+                            "description": "ARTICLES OF YARN, STRIP OR THE LIKE OF HEADING 5404 OR 5405, TWINE, CORDAGE, ROPE OR CABLES, NOT ELSEWHERE SPECIFIED OR INCLUDED – ARTICLES OF YARN, STRIP OR THE LIKE OF HEADING 5404 OR 5405, TWINE, CORDAGE, ROPE OR CABLES, NOT ELSEWHERE SPECIFIED OR INC…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

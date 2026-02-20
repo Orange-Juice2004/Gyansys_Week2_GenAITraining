@@ -1,0 +1,1843 @@
+{
+    "chapter": "30",
+    "chapter_name": "Pharmaceutical Products",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-30-pharmaceutical-products/",
+    "hsn_tree": [
+        {
+            "hsn_code": "3001",
+            "description": "GLANDS AND OTHER ORGANS FOR ORGANO-THERAPEUTIC USES, DRIED, WHETHER OR NOT POWDERED; EXTRACTS OF GLANDS OR OTHER ORGANS OR OF THEIR SECRETIONS FOR ORGANO-THERAPEUTIC USES; HEPARIN AND ITS SALTS; OTHER HUMAN OR ANIMAL SUBSTANCES PREPARED FOR THERAPEUTIC O…",
+            "children": [
+                {
+                    "hsn_code": "300120",
+                    "description": "Extracts of glands or other organs or of their secretions",
+                    "children": [
+                        {
+                            "hsn_code": "30012010",
+                            "description": "GLANDS AND OTHER ORGANS FOR ORGANO-THERAPEUTIC USES, DRIED, WHETHER OR NOT POWDERED; EXTRACTS OF GLANDS OR OTHER ORGANS OR OF THEIR SECRETIONS FOR ORGANO-THERAPEUTIC USES; HEPARIN AND ITS SALTS; OTHER HUMAN OR ANIMAL SUBSTANCES PREPARED FOR THERAPEUTIC O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30012020",
+                            "description": "GLANDS AND OTHER ORGANS FOR ORGANO-THERAPEUTIC USES, DRIED, WHETHER OR NOT POWDERED; EXTRACTS OF GLANDS OR OTHER ORGANS OR OF THEIR SECRETIONS FOR ORGANO-THERAPEUTIC USES; HEPARIN AND ITS SALTS; OTHER HUMAN OR ANIMAL SUBSTANCES PREPARED FOR THERAPEUTIC O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30012030",
+                            "description": "GLANDS AND OTHER ORGANS FOR ORGANO-THERAPEUTIC USES, DRIED, WHETHER OR NOT POWDERED; EXTRACTS OF GLANDS OR OTHER ORGANS OR OF THEIR SECRETIONS FOR ORGANO-THERAPEUTIC USES; HEPARIN AND ITS SALTS; OTHER HUMAN OR ANIMAL SUBSTANCES PREPARED FOR THERAPEUTIC O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30012090",
+                            "description": "GLANDS AND OTHER ORGANS FOR ORGANO-THERAPEUTIC USES, DRIED, WHETHER OR NOT POWDERED; EXTRACTS OF GLANDS OR OTHER ORGANS OR OF THEIR SECRETIONS FOR ORGANO-THERAPEUTIC USES; HEPARIN AND ITS SALTS; OTHER HUMAN OR ANIMAL SUBSTANCES PREPARED FOR THERAPEUTIC O…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300190",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "30019010",
+                            "description": "GLANDS AND OTHER ORGANS FOR ORGANO-THERAPEUTIC USES, DRIED, WHETHER OR NOT POWDERED; EXTRACTS OF GLANDS OR OTHER ORGANS OR OF THEIR SECRETIONS FOR ORGANO-THERAPEUTIC USES; HEPARIN AND ITS SALTS; OTHER HUMAN OR ANIMAL SUBSTANCES PREPARED FOR THERAPEUTIC O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30019091",
+                            "description": "GLANDS AND OTHER ORGANS FOR ORGANO-THERAPEUTIC USES, DRIED, WHETHER OR NOT POWDERED; EXTRACTS OF GLANDS OR OTHER ORGANS OR OF THEIR SECRETIONS FOR ORGANO-THERAPEUTIC USES; HEPARIN AND ITS SALTS; OTHER HUMAN OR ANIMAL SUBSTANCES PREPARED FOR THERAPEUTIC O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30019099",
+                            "description": "GLANDS AND OTHER ORGANS FOR ORGANO-THERAPEUTIC USES, DRIED, WHETHER OR NOT POWDERED; EXTRACTS OF GLANDS OR OTHER ORGANS OR OF THEIR SECRETIONS FOR ORGANO-THERAPEUTIC USES; HEPARIN AND ITS SALTS; OTHER HUMAN OR ANIMAL SUBSTANCES PREPARED FOR THERAPEUTIC O…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "3002",
+            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FORTHERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA, OTHER BLOOD FRACTIONS AND IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT MODIFIED OR OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES,TOXINS, CULTURES OF MICRO…",
+            "children": [
+                {
+                    "hsn_code": "300210",
+                    "description": "Antisera, other blood fractions and immunological products, whether or not modified or obtained by biotechnological processes",
+                    "children": [
+                        {
+                            "hsn_code": "30021011",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30021012",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30021013",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30021014",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30021019",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30021020",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30021091",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30021099",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300212",
+                    "description": "Antisera and other blood fractions",
+                    "children": [
+                        {
+                            "hsn_code": "30021210",
+                            "description": "For diphtheria",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30021220",
+                            "description": "For tetanus",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30021230",
+                            "description": "For rabies",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30021240",
+                            "description": "For snake venom",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30021290",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300213",
+                    "description": "Immunological products, unmixed, not put up in measured doses or in forms or packings for retail sale",
+                    "children": [
+                        {
+                            "hsn_code": "30021300",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30021310",
+                            "description": "Immunological products, unmixed, not put up in measured doses or in forms or packings for retail sale",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300214",
+                    "description": "Immunological products, mixed, not put up in measured doses or in forms or packings for retail sale",
+                    "children": [
+                        {
+                            "hsn_code": "30021400",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30021410",
+                            "description": "Immunological products, mixed, not put up in measured doses or in forms or packings for retail sale",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300215",
+                    "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                    "children": [
+                        {
+                            "hsn_code": "30021500",
+                            "description": "Immunological products, put up in measured doses or in forms or packings for retail sale",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300220",
+                    "description": "Vaccines for human medicine",
+                    "children": [
+                        {
+                            "hsn_code": "30022011",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30022012",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30022013",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30022014",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30022015",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30022016",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30022017",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30022018",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30022019",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30022021",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30022022",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30022023",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30022024",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30022029",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300241",
+                    "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                    "children": [
+                        {
+                            "hsn_code": "30024111",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30024112",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30024113",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30024114",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30024115",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30024116",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30024117",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30024118",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30024119",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30024121",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30024122",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30024123",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30024124",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30024125",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30024129",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300242",
+                    "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                    "children": [
+                        {
+                            "hsn_code": "30024200",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300249",
+                    "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                    "children": [
+                        {
+                            "hsn_code": "30024910",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30024920",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30024990",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300251",
+                    "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                    "children": [
+                        {
+                            "hsn_code": "30025100",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300259",
+                    "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                    "children": [
+                        {
+                            "hsn_code": "30025900",
+                            "description": "PHARMACEUTICAL PRODUCTS~Human blood; animal blood prepared fortherapeutic, prophylactic or diagnostic uses; antisera, other blood fractions and immunological products, whether or not modified or obtained by means of biotechnological processes; vaccines,t…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300290",
+                    "description": "OTHER:",
+                    "children": [
+                        {
+                            "hsn_code": "30029010",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FORTHERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA, OTHER BLOOD FRACTIONS AND IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT MODIFIED OR OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES,TOXINS, CULTURES OF MICRO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30029020",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FORTHERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA, OTHER BLOOD FRACTIONS AND IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT MODIFIED OR OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES,TOXINS, CULTURES OF MICRO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30029030",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30029040",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FOR THERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA AND OTHER BLOOD FRACTIONS AND MODIFIED IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES, TOXINS, CULTURES OF MIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30029090",
+                            "description": "HUMAN BLOOD; ANIMAL BLOOD PREPARED FORTHERAPEUTIC, PROPHYLACTIC OR DIAGNOSTIC USES; ANTISERA, OTHER BLOOD FRACTIONS AND IMMUNOLOGICAL PRODUCTS, WHETHER OR NOT MODIFIED OR OBTAINED BY MEANS OF BIOTECHNOLOGICAL PROCESSES; VACCINES,TOXINS, CULTURES OF MICRO…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "3003",
+            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF TWO OR MORE CONSTITUENTS WHICH HAVE BEEN MIXED TOGETHER FOR THERAPEUTIC OR PROPHYLACTIC USES, NOT PUT UP IN MEASURED DOSES OR IN FORMS OR PACKINGS FOR RETAIL SALE",
+            "children": [
+                {
+                    "hsn_code": "300310",
+                    "description": "PHARMACEUTICAL PRODUCTS~Medicaments (excluding goods of heading 3002, 3005 or 3006) consisting of two or more constituents which have been mixed together for therapeutic or prophylactic uses, not put up in measured doses or in forms or packings for retai…",
+                    "children": [
+                        {
+                            "hsn_code": "30031000",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF TWO OR MORE CONSTITUENTS WHICH HAVE BEEN MIXED TOGETHER FOR THERAPEUTIC OR PROPHYLACTIC USES, NOT PUT UP IN MEASURED DOSES OR IN FORMS OR PACKINGS FOR RETAIL SALE CONTAINING PENICI…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300320",
+                    "description": "PHARMACEUTICAL PRODUCTS~Medicaments (excluding goods of heading 3002, 3005 or 3006) consisting of two or more constituents which have been mixed together for therapeutic or prophylactic uses, not put up in measured doses or in forms or packings for retai…",
+                    "children": [
+                        {
+                            "hsn_code": "30032000",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF TWO OR MORE CONSTITUENTS WHICH HAVE BEEN MIXED TOGETHER FOR THERAPEUTIC OR PROPHYLACTIC USES, NOT PUT UP IN MEASURED DOSES OR IN FORMS OR PACKINGS FOR RETAIL SALE CONTAINING OTHER …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300331",
+                    "description": "PHARMACEUTICAL PRODUCTS~Medicaments (excluding goods of heading 3002, 3005 or 3006) consisting of two or more constituents which have been mixed together for therapeutic or prophylactic uses, not put up in measured doses or in forms or packings for retai…",
+                    "children": [
+                        {
+                            "hsn_code": "30033100",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF TWO OR MORE CONSTITUENTS WHICH HAVE BEEN MIXED TOGETHER FOR THERAPEUTIC OR PROPHYLACTIC USES, NOT PUT UP IN MEASURED DOSES OR IN FORMS OR PACKINGS FOR RETAIL SALE CONTAINING HORMON…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300339",
+                    "description": "PHARMACEUTICAL PRODUCTS~Medicaments (excluding goods of heading 3002, 3005 or 3006) consisting of two or more constituents which have been mixed together for therapeutic or prophylactic uses, not put up in measured doses or in forms or packings for retai…",
+                    "children": [
+                        {
+                            "hsn_code": "30033900",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF TWO OR MORE CONSTITUENTS WHICH HAVE BEEN MIXED TOGETHER FOR THERAPEUTIC OR PROPHYLACTIC USES, NOT PUT UP IN MEASURED DOSES OR IN FORMS OR PACKINGS FOR RETAIL SALE CONTAINING HORMON…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300341",
+                    "description": "PHARMACEUTICAL PRODUCTS~Medicaments (excluding goods of heading 3002, 3005 or 3006) consisting of two or more constituents which have been mixed together for therapeutic or prophylactic uses, not put up in measured doses or in forms or packings for retai…",
+                    "children": [
+                        {
+                            "hsn_code": "30034100",
+                            "description": "Containing ephedrine or its salts",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300342",
+                    "description": "PHARMACEUTICAL PRODUCTS~Medicaments (excluding goods of heading 3002, 3005 or 3006) consisting of two or more constituents which have been mixed together for therapeutic or prophylactic uses, not put up in measured doses or in forms or packings for retai…",
+                    "children": [
+                        {
+                            "hsn_code": "30034200",
+                            "description": "Containing pseudoephedrine (INN) or its salts",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300343",
+                    "description": "PHARMACEUTICAL PRODUCTS~Medicaments (excluding goods of heading 3002, 3005 or 3006) consisting of two or more constituents which have been mixed together for therapeutic or prophylactic uses, not put up in measured doses or in forms or packings for retai…",
+                    "children": [
+                        {
+                            "hsn_code": "30034300",
+                            "description": "Containing norephedrine or its salts",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300349",
+                    "description": "PHARMACEUTICAL PRODUCTS~Medicaments (excluding goods of heading 3002, 3005 or 3006) consisting of two or more constituents which have been mixed together for therapeutic or prophylactic uses, not put up in measured doses or in forms or packings for retai…",
+                    "children": [
+                        {
+                            "hsn_code": "30034900",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300360",
+                    "description": "PHARMACEUTICAL PRODUCTS~Medicaments (excluding goods of heading 3002, 3005 or 3006) consisting of two or more constituents which have been mixed together for therapeutic or prophylactic uses, not put up in measured doses or in forms or packings for retai…",
+                    "children": [
+                        {
+                            "hsn_code": "30036000",
+                            "description": "Other, containing antimalarial active principles described in Sub-heading Note 2 to this Chapter",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300390",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "30039011",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF TWO OR MORE CONSTITUENTS WHICH HAVE BEEN MIXED TOGETHER FOR THERAPEUTIC OR PROPHYLACTIC USES, NOT PUT UP IN MEASURED DOSES OR IN FORMS OR PACKINGS FOR RETAIL SALE OTHER : AYURVEDIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30039012",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF TWO OR MORE CONSTITUENTS WHICH HAVE BEEN MIXED TOGETHER FOR THERAPEUTIC OR PROPHYLACTIC USES, NOT PUT UP IN MEASURED DOSES OR IN FORMS OR PACKINGS FOR RETAIL SALE OTHER : AYURVEDIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30039013",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF TWO OR MORE CONSTITUENTS WHICH HAVE BEEN MIXED TOGETHER FOR THERAPEUTIC OR PROPHYLACTIC USES, NOT PUT UP IN MEASURED DOSES OR IN FORMS OR PACKINGS FOR RETAIL SALE OTHER : AYURVEDIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30039014",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF TWO OR MORE CONSTITUENTS WHICH HAVE BEEN MIXED TOGETHER FOR THERAPEUTIC OR PROPHYLACTIC USES, NOT PUT UP IN MEASURED DOSES OR IN FORMS OR PACKINGS FOR RETAIL SALE OTHER : AYURVEDIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30039015",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF TWO OR MORE CONSTITUENTS WHICH HAVE BEEN MIXED TOGETHER FOR THERAPEUTIC OR PROPHYLACTIC USES, NOT PUT UP IN MEASURED DOSES OR IN FORMS OR PACKINGS FOR RETAIL SALE OTHER : AYURVEDIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30039021",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF TWO OR MORE CONSTITUENTS WHICH HAVE BEEN MIXED TOGETHER FOR THERAPEUTIC OR PROPHYLACTIC USES, NOT PUT UP IN MEASURED DOSES OR IN FORMS OR PACKINGS FOR RETAIL SALE OTHER : MENTHOL C…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30039022",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF TWO OR MORE CONSTITUENTS WHICH HAVE BEEN MIXED TOGETHER FOR THERAPEUTIC OR PROPHYLACTIC USES, NOT PUT UP IN MEASURED DOSES OR IN FORMS OR PACKINGS FOR RETAIL SALEOTHER : MENTHOL CR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30039031",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF TWO OR MORE CONSTITUENTS WHICH HAVE BEEN MIXED TOGETHER FOR THERAPEUTIC OR PROPHYLACTIC USES, NOT PUT UP IN MEASURED DOSES OR IN FORMS OR PACKINGS FOR RETAIL SALE OTHER : BOVINE AL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30039032",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF TWO OR MORE CONSTITUENTS WHICH HAVE BEEN MIXED TOGETHER FOR THERAPEUTIC OR PROPHYLACTIC USES, NOT PUT UP IN MEASURED DOSES OR IN FORMS OR PACKINGS FOR RETAIL SALE OTHER : BOVINE AL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30039033",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF TWO OR MORE CONSTITUENTS WHICH HAVE BEEN MIXED TOGETHER FOR THERAPEUTIC OR PROPHYLACTIC USES, NOT PUT UP IN MEASURED DOSES OR IN FORMS OR PACKINGS FOR RETAIL SALE OTHER : BOVINE AL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30039034",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF TWO OR MORE CONSTITUENTS WHICH HAVE BEEN MIXED TOGETHER FOR THERAPEUTIC OR PROPHYLACTIC USES, NOT PUT UP IN MEASURED DOSES OR IN FORMS OR PACKINGS FOR RETAIL SALE OTHER : BOVINE AL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30039035",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF TWO OR MORE CONSTITUENTS WHICH HAVE BEEN MIXED TOGETHER FOR THERAPEUTIC OR PROPHYLACTIC USES, NOT PUT UP IN MEASURED DOSES OR IN FORMS OR PACKINGS FOR RETAIL SALE OTHER : BOVINE AL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30039036",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF TWO OR MORE CONSTITUENTS WHICH HAVE BEEN MIXED TOGETHER FOR THERAPEUTIC OR PROPHYLACTIC USES, NOT PUT UP IN MEASURED DOSES OR IN FORMS OR PACKINGS FOR RETAIL SALE OTHER : — BOVIN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30039090",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF TWO OR MORE CONSTITUENTS WHICH HAVE BEEN MIXED TOGETHER FOR THERAPEUTIC OR PROPHYLACTIC USES, NOT PUT UP IN MEASURED DOSES OR IN FORMS OR PACKINGS FOR RETAIL SALE OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "3004",
+            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+            "children": [
+                {
+                    "hsn_code": "300410",
+                    "description": "Containing penicillins or derivatives thereof, with a penicillanic acid structure, or streptomycins or their derivatives",
+                    "children": [
+                        {
+                            "hsn_code": "30041010",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30041020",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30041030",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30041040",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30041050",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30041060",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30041070",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30041090",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300420",
+                    "description": "Other, containing antibiotics",
+                    "children": [
+                        {
+                            "hsn_code": "30042011",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042012",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042013",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042014",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042019",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042020",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042031",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042032",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042033",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042034",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042039",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042041",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042042",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042049",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042050",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042061",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042062",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042063",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042064",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042069",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042070",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042091",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042092",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042093",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042094",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042095",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042096",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042097",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30042099",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300431",
+                    "description": "Containing insulin",
+                    "children": [
+                        {
+                            "hsn_code": "30043110",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30043190",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300432",
+                    "description": "PHARMACEUTICAL PRODUCTS~Medicaments (excluding goods of heading 3002, 3005 or 3006) consisting of mixed or unmixed products for therapeutic or prophylactic uses, put up in measured doses (including those in the form of transdermal administration systems)…",
+                    "children": [
+                        {
+                            "hsn_code": "30043200",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300439",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "30043911",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30043912",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30043913",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30043914",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30043919",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30043921",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30043922",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30043990",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300440",
+                    "description": "Containing alkaloids or derivatives thereof but not containing hormones, other products of heading 2937 or antibiotics",
+                    "children": [
+                        {
+                            "hsn_code": "30044010",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30044020",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30044030",
+                            "description": "CODEINE AND ITS DERIVATIVES, WITH OR WITHOUT EPHEDRINE HYDROCHLORIDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30044040",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30044050",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30044060",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30044070",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30044090",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300441",
+                    "description": "PHARMACEUTICAL PRODUCTS~Medicaments (excluding goods of heading 3002, 3005 or 3006) consisting of mixed or unmixed products for therapeutic or prophylactic uses, put up in measured doses (including those in the form of transdermal administration systems)…",
+                    "children": [
+                        {
+                            "hsn_code": "30044100",
+                            "description": "Containing ephedrine or its salts",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300442",
+                    "description": "PHARMACEUTICAL PRODUCTS~Medicaments (excluding goods of heading 3002, 3005 or 3006) consisting of mixed or unmixed products for therapeutic or prophylactic uses, put up in measured doses (including those in the form of transdermal administration systems)…",
+                    "children": [
+                        {
+                            "hsn_code": "30044200",
+                            "description": "Containing pseudoephedrine (INN) or its salts",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300443",
+                    "description": "PHARMACEUTICAL PRODUCTS~Medicaments (excluding goods of heading 3002, 3005 or 3006) consisting of mixed or unmixed products for therapeutic or prophylactic uses, put up in measured doses (including those in the form of transdermal administration systems)…",
+                    "children": [
+                        {
+                            "hsn_code": "30044300",
+                            "description": "Containing norephedrine or its salts",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300449",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "30044910",
+                            "description": "Atropin and salts thereof",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30044920",
+                            "description": "Caffein and salts thereof",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30044930",
+                            "description": "Codeine and derivatives, with or without ephidrine hydrochloride",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30044940",
+                            "description": "Ergot preparations, ergotamine and salts thereof",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30044950",
+                            "description": "Papavarine hydrochloride",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30044960",
+                            "description": "Bromohexin and solbutamol",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30044970",
+                            "description": "Theophylline and salts thereof",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30044990",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300450",
+                    "description": "Other, containing vitamins or other products of heading 2936",
+                    "children": [
+                        {
+                            "hsn_code": "30045010",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30045020",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30045031",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30045032",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30045033",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30045034",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30045035",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30045036",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30045037",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30045039",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30045090",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300460",
+                    "description": "PHARMACEUTICAL PRODUCTS~Medicaments (excluding goods of heading 3002, 3005 or 3006) consisting of mixed or unmixed products for therapeutic or prophylactic uses, put up in measured doses (including those in the form of transdermal administration systems)…",
+                    "children": [
+                        {
+                            "hsn_code": "30046000",
+                            "description": "Other, containing antimalarial active principles described in Sub-heading Note 2 to this Chapter",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300490",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "30049011",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049012",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049013",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049014",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049015",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049021",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049022",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049023",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049024",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049025",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049026",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049027",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049029",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049031",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049032",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049033",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049034",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049035",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049036",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049039",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049041",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049042",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049043",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049044",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049045",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049046",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049047",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049048",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049049",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049051",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049052",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049053",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049054",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049055",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049056",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049057",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049058",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049059",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049061",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049062",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049063",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049064",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049065",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049066",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049067",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049069",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049071",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049072",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049073",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049074",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049075",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049076",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049077",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049079",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049081",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049082",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049083",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049084",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049085",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049086",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049087",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049088",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049089",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049091",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049092",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049093",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049094",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049095",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049096",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30049099",
+                            "description": "MEDICAMENTS (EXCLUDING GOODS OF HEADING 3002, 3005 OR 3006) CONSISTING OF MIXED OR UNMIXED PRODUCTS FOR THERAPEUTIC OR PROPHYLACTIC USES, PUT UP IN MEASURED DOSES (INCLUDING THOSE IN THE FORM OF TRANSDERMAL ADMINISTRATION SYSTEMS) OR IN FORMS OR PACKINGS…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "3005",
+            "description": "WADDING, GAUZE, BANDAGES AND SIMILAR ARTICLES (FOR EXAMPLE, DRESSINGS, ADHESIVE PLASTERS, POULTICES), IMPREGNATED OR COATED WITH PHARMACEUTICAL SUBSTANCES OR PUT UP IN FORMS OR PACKINGS FOR RETAIL SALE FOR MEDICAL, SURGICAL, DENTAL OR VETERINARY PURPOSES",
+            "children": [
+                {
+                    "hsn_code": "300510",
+                    "description": "Adhesive dressings and other articles having an adhesive layer",
+                    "children": [
+                        {
+                            "hsn_code": "30051010",
+                            "description": "WADDING, GAUZE, BANDAGES AND SIMILAR ARTICLES (FOR EXAMPLE, DRESSINGS, ADHESIVE PLASTERS, POULTICES), IMPREGNATED OR COATED WITH PHARMACEUTICAL SUBSTANCES OR PUT UP IN FORMS OR PACKINGS FOR RETAIL SALE FOR MEDICAL, SURGICAL,DENTAL OR VETERINARY PURPOSES …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30051020",
+                            "description": "WADDING, GAUZE, BANDAGES AND SIMILAR ARTICLES (FOR EXAMPLE, DRESSINGS, ADHESIVE PLASTERS, POULTICES), IMPREGNATED OR COATED WITH PHARMACEUTICAL SUBSTANCES OR PUT UP IN FORMS OR PACKINGS FOR RETAIL SALE FOR MEDICAL, SURGICAL,DENTAL OR VETERINARY PURPOSES …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30051090",
+                            "description": "WADDING, GAUZE, BANDAGES AND SIMILAR ARTICLES (FOR EXAMPLE, DRESSINGS, ADHESIVE PLASTERS, POULTICES), IMPREGNATED OR COATED WITH PHARMACEUTICAL SUBSTANCES OR PUT UP IN FORMS OR PACKINGS FOR RETAIL SALE FOR MEDICAL, SURGICAL,DENTAL OR VETERINARY PURPOSES …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300590",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "30059010",
+                            "description": "WADDING, GAUZE, BANDAGES AND SIMILAR ARTICLES (FOR EXAMPLE, DRESSINGS, ADHESIVE PLASTERS, POULTICES), IMPREGNATED OR COATED WITH PHARMACEUTICAL SUBSTANCES OR PUT UP IN FORMS OR PACKINGS FOR RETAIL SALE FOR MEDICAL, SURGICAL,DENTAL OR VETERINARY PURPOSES …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30059020",
+                            "description": "WADDING, GAUZE, BANDAGES AND SIMILAR ARTICLES (FOR EXAMPLE, DRESSINGS, ADHESIVE PLASTERS, POULTICES), IMPREGNATED OR COATED WITH PHARMACEUTICAL SUBSTANCES OR PUT UP IN FORMS OR PACKINGS FOR RETAIL SALE FOR MEDICAL, SURGICAL,DENTAL OR VETERINARY PURPOSES …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30059030",
+                            "description": "WADDING, GAUZE, BANDAGES AND SIMILAR ARTICLES (FOR EXAMPLE, DRESSINGS, ADHESIVE PLASTERS, POULTICES), IMPREGNATED OR COATED WITH PHARMACEUTICAL SUBSTANCES OR PUT UP IN FORMS OR PACKINGS FOR RETAIL SALE FOR MEDICAL, SURGICAL,DENTAL OR VETERINARY PURPOSES …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30059040",
+                            "description": "WADDING, GAUZE, BANDAGES AND SIMILAR ARTICLES (FOR EXAMPLE, DRESSINGS, ADHESIVE PLASTERS, POULTICES), IMPREGNATED OR COATED WITH PHARMACEUTICAL SUBSTANCES OR PUT UP IN FORMS OR PACKINGS FOR RETAIL SALE FOR MEDICAL, SURGICAL,DENTAL OR VETERINARY PURPOSES …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30059050",
+                            "description": "WADDING, GAUZE, BANDAGES AND SIMILAR ARTICLES (FOR EXAMPLE, DRESSINGS, ADHESIVE PLASTERS, POULTICES), IMPREGNATED OR COATED WITH PHARMACEUTICAL SUBSTANCES OR PUT UP IN FORMS OR PACKINGS FOR RETAIL SALE FOR MEDICAL, SURGICAL,DENTAL OR VETERINARY PURPOSES …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30059060",
+                            "description": "WADDING, GAUZE, BANDAGES AND SIMILAR ARTICLES (FOR EXAMPLE, DRESSINGS, ADHESIVE PLASTERS, POULTICES), IMPREGNATED OR COATED WITH PHARMACEUTICAL SUBSTANCES OR PUT UP IN FORMS OR PACKINGS FOR RETAIL SALE FOR MEDICAL, SURGICAL,DENTAL OR VETERINARY PURPOSES …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30059070",
+                            "description": "WADDING, GAUZE, BANDAGES AND SIMILAR ARTICLES (FOR EXAMPLE, DRESSINGS, ADHESIVE PLASTERS, POULTICES), IMPREGNATED OR COATED WITH PHARMACEUTICAL SUBSTANCES OR PUT UP IN FORMS OR PACKINGS FOR RETAIL SALE FOR MEDICAL, SURGICAL,DENTAL OR VETERINARY PURPOSES …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30059090",
+                            "description": "WADDING, GAUZE, BANDAGES AND SIMILAR ARTICLES (FOR EXAMPLE, DRESSINGS, ADHESIVE PLASTERS, POULTICES), IMPREGNATED OR COATED WITH PHARMACEUTICAL SUBSTANCES OR PUT UP IN FORMS OR PACKINGS FOR RETAIL SALE FOR MEDICAL, SURGICAL,DENTAL OR VETERINARY PURPOSES …",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "3006",
+            "description": "PHARMACEUTICAL GOODS SPECIFIED IN NOTE 4 TO THIS CHAPTER",
+            "children": [
+                {
+                    "hsn_code": "300610",
+                    "description": "Sterile surgical catgut, similar sterile suture materials (including sterile absorbable surgical or dental yarns) and sterile tissue adhesives for surgical wound closure; sterile laminaria and sterile laminaria tents; sterile absorbable surgical or denta…",
+                    "children": [
+                        {
+                            "hsn_code": "30061010",
+                            "description": "PHARMACEUTICAL GOODS SPECIFIED IN NOTE 4 TO THIS CHAPTER STERILE SURGICAL CATGUT, SIMILAR STERILE SUTURE MATERIALS (INCLUDING STERILE ABSORBABALE SURGICAL OR DENTAL YARNS)AND STERILE TISSUE ADHESIVES FOR SURGICAL WOUND CLOSURE; STERILE LAMINARIA AND STER…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30061020",
+                            "description": "PHARMACEUTICAL GOODS SPECIFIED IN NOTE 4 TO THIS CHAPTER STERILE SURGICAL CATGUT, SIMILAR STERILE SUTURE MATERIALS (INCLUDING STERILE ABSORBABALE SURGICAL OR DENTAL YARNS)AND STERILE TISSUE ADHESIVES FOR SURGICAL WOUND CLOSURE; STERILE LAMINARIA AND STER…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300630",
+                    "description": "PHARMACEUTICAL PRODUCTS~Pharmaceutical goods specified in note 4 to this chapter~Opacifying preprations for X-ray examinations;",
+                    "children": [
+                        {
+                            "hsn_code": "30063000",
+                            "description": "PHARMACEUTICAL GOODS SPECIFIED IN NOTE 4 TO THIS CHAPTER OPACIFYING PREPRATIONS FOR X-RAY EXAMINATIONS; DIAGNOSTIC REAGENTS DESIGNED TO BE ADMINISTERED TO THE PATIENT",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300640",
+                    "description": "PHARMACEUTICAL PRODUCTS~Pharmaceutical goods specified in note 4 to this chapter~Dental cements and other dental fillings; bone reconstruction cements",
+                    "children": [
+                        {
+                            "hsn_code": "30064000",
+                            "description": "PHARMACEUTICAL GOODS SPECIFIED IN NOTE 4 TO THIS CHAPTER DENTAL CEMENTS AND OTHER DENTAL FILLINGS;BONE RECONSTRUCTION CEMENTS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300650",
+                    "description": "PHARMACEUTICAL PRODUCTS~Pharmaceutical goods specified in note 4 to this chapter~First-aid boxes and kits",
+                    "children": [
+                        {
+                            "hsn_code": "30065000",
+                            "description": "PHARMACEUTICAL GOODS SPECIFIED IN NOTE 4 TO THIS CHAPTER FIRST-AID BOXES AND KITS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300660",
+                    "description": "Chemical contraceptive preparations based on hormones, on other products of heading 2937 or on spermicides",
+                    "children": [
+                        {
+                            "hsn_code": "30066010",
+                            "description": "PHARMACEUTICAL GOODS SPECIFIED IN NOTE 4 TO THIS CHAPTER CHEMICAL CONTRACEPTIVE PREPARATIONS BASED ON HORMONES, OR OTHER PRODUCTS OF HEADING 2937 OR ON SPERMICIDES :BASED ON HORMONES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30066020",
+                            "description": "PHARMACEUTICAL GOODS SPECIFIED IN NOTE 4 TO THIS CHAPTER CHEMICAL CONTRACEPTIVE PREPARATIONS BASED ON HORMONES, OR OTHER PRODUCTS OF HEADING 2937 OR ON SPERMICIDES :BASED ON OTHER PRODUCTS OF HEADING 2937",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "30066030",
+                            "description": "PHARMACEUTICAL GOODS SPECIFIED IN NOTE 4 TO THIS CHAPTER CHEMICAL CONTRACEPTIVE PREPARATIONS BASED ON HORMONES, OR OTHER PRODUCTS OF HEADING 2937 OR ON SPERMICIDES :BASED ON SPERMICIDES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300670",
+                    "description": "PHARMACEUTICAL PRODUCTS~Pharmaceutical goods specified in note 4 to this chapter~Gel preparations designed to be used in human or veterinary medicine as a lubricant for parts of the body for surgical operations or physical examinations or as a coupling a…",
+                    "children": [
+                        {
+                            "hsn_code": "30067000",
+                            "description": "PHARMACEUTICAL GOODS SPECIFIED IN NOTE 4 TO THIS CHAPTER GEL PREPARATIONS DESIGNED TO BE USED IN HUMAN OR VETERINARY MEDICINE AS A LUBRICANT FOR PARTS OF THE BODY FOR SURGICAL OPERATIONS OR PHYSICAL EXAMINATIONS OR AS A COUPLING AGENT BETWEEN THE BODY AN…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300691",
+                    "description": "PHARMACEUTICAL PRODUCTS~Pharmaceutical goods specified in note 4 to this chapter~Appliances identifiable for ostomy use",
+                    "children": [
+                        {
+                            "hsn_code": "30069100",
+                            "description": "APLLIANCES IDENTIFIED FOR OSOTOMY USE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300692",
+                    "description": "PHARMACEUTICAL PRODUCTS~Pharmaceutical goods specified in note 4 to this chapter~Waste pharmaceuticals",
+                    "children": [
+                        {
+                            "hsn_code": "30069200",
+                            "description": "WASTE PHARMACEUTICALS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "300693",
+                    "description": "PHARMACEUTICAL PRODUCTS~Pharmaceutical goods specified in note 4 to this chapter~Placebos and blinded (or double-blinded) clinical trial kits for a recognised clinical trial, put up in measured doses",
+                    "children": [
+                        {
+                            "hsn_code": "30069300",
+                            "description": "PLACEBOS AND BLINDED (OR DOUBLE-BLINDED) CLINICAL TRIAL KITS FOR A RECOGNISED CLINICAL TRIAL, PUT UP IN MEASURED DOSES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "3011",
+            "description": "Ornamental fish",
+            "children": []
+        },
+        {
+            "hsn_code": "3019",
+            "description": "Other Live Fish",
+            "children": []
+        },
+        {
+            "hsn_code": "3021",
+            "description": "Salmonidae, excluding livers and roes",
+            "children": []
+        },
+        {
+            "hsn_code": "3022",
+            "description": "Flat fish (Pleutronectidae, Bothidae, Cynoglossidae, Soleidae, Scophthalmidae and Citharidae), excluding livers and roes",
+            "children": []
+        },
+        {
+            "hsn_code": "3023",
+            "description": "Tunas (of the genus Thunnus), skipjack or stripe-bellied bonito [Euthynnus (Katsuwonus pelamis), excluding livers and roes",
+            "children": []
+        },
+        {
+            "hsn_code": "3024",
+            "description": "Herrings (Clupea harengus, Clupea pallasii), anchovies (Engraulis spp), sardines (Sardina pilchardus, Sardinops spp), sardinella (Sardinella spp.), brisling or sprats (Sprattus sprattus), mackerel (Scomber scombrus, Scomber australascicus, scomber japoni…",
+            "children": []
+        },
+        {
+            "hsn_code": "3025",
+            "description": "Fish of the families Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merluccidae, Moridae and Muraenolepididae, excluding livers and roes",
+            "children": []
+        },
+        {
+            "hsn_code": "3026",
+            "description": "Other fish, excluding livers and roes",
+            "children": []
+        },
+        {
+            "hsn_code": "3027",
+            "description": "Tilapias (Oreochromis spp.), catfish (Pangasius spp. Silurus spp., Clarias spp., Ictalurus spp.) carp (Cyprinus carpio, Carassius carassius, Ctenopharyngodon idellus, Hypophthalmichthys spp. Cirrhinus spp. Mylopharyngodon piceus), eels (Anguila spp.), Ni…",
+            "children": []
+        },
+        {
+            "hsn_code": "3028",
+            "description": "Other fish exculding edible fish offal of sub-headings 0302 91 to 0302 99",
+            "children": []
+        },
+        {
+            "hsn_code": "3029",
+            "description": "Livers, roes, milt, fish fins, heads, tails, maws and other edible fish offal",
+            "children": []
+        },
+        {
+            "hsn_code": "3031",
+            "description": "Pacific salmon (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha. Oncorhynchus kisutch, Oncorhynchus masou and Oncorhynchus rhodurus, excluding livers and roes",
+            "children": []
+        },
+        {
+            "hsn_code": "3032",
+            "description": "Other salmonidae, excluding livers and roes",
+            "children": []
+        },
+        {
+            "hsn_code": "3033",
+            "description": "Flat fish (Pleutronectidae, Bothidae, Cynoglossidae, Soleidae, Scophthalmidae and Citharidae), excluding livers and roes",
+            "children": []
+        },
+        {
+            "hsn_code": "3034",
+            "description": "Tunas (of the genus Thunnus), skipjack or stripe-bellied bonito [Euthynnus (Katsuwonus) pelamis], excluding livers and roes",
+            "children": []
+        },
+        {
+            "hsn_code": "3035",
+            "description": "Herrings (Clupea harengus, Culpea pallasii) and Cod (Gadus morhua, Gadus ogac, Gadus macrocephalus), excluding livers and roes",
+            "children": []
+        },
+        {
+            "hsn_code": "3036",
+            "description": "Fish of the families Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae and Muraenolepididae, excluding edible fish offal of sub-headings 0303 91 to 0303 99",
+            "children": []
+        },
+        {
+            "hsn_code": "3037",
+            "description": "Other fish, excluding livers and roes",
+            "children": [
+                {
+                    "hsn_code": "303799",
+                    "description": "Other",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "hsn_code": "3038",
+            "description": "Other fish, excluding edible fish offal of sub-headings 0303 91 to 0303 99",
+            "children": []
+        },
+        {
+            "hsn_code": "3039",
+            "description": "Livers, roes, milt, fish fins, heads, tails, maws and other edible fish offal",
+            "children": []
+        },
+        {
+            "hsn_code": "3041",
+            "description": "Fresh or chilled",
+            "children": []
+        },
+        {
+            "hsn_code": "3042",
+            "description": "Frozen fillets",
+            "children": []
+        },
+        {
+            "hsn_code": "3045",
+            "description": "Other, fresh or chilled",
+            "children": []
+        },
+        {
+            "hsn_code": "3046",
+            "description": "Frozen fillets of tilapias (Oreochromis spp.), catfish (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.), carp (Cyprinus spp., Carassius spp., Ctenopharyngodon idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla cat…",
+            "children": []
+        },
+        {
+            "hsn_code": "3047",
+            "description": "Frozen fillets of fish of Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae and Muraenolepididae",
+            "children": []
+        },
+        {
+            "hsn_code": "3048",
+            "description": "Frozen fillets of other fish",
+            "children": []
+        },
+        {
+            "hsn_code": "3049",
+            "description": "Other",
+            "children": []
+        },
+        {
+            "hsn_code": "3054",
+            "description": "Smoked fish, including fillets",
+            "children": []
+        },
+        {
+            "hsn_code": "3055",
+            "description": "Dried fish, whether or not suited but not smoked",
+            "children": []
+        },
+        {
+            "hsn_code": "3056",
+            "description": "Fish, salted but not dried or smoked and fish in brine",
+            "children": []
+        },
+        {
+            "hsn_code": "3061",
+            "description": "Frozen",
+            "children": [
+                {
+                    "hsn_code": "306131",
+                    "description": "macrobactium",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "hsn_code": "3062",
+            "description": "Not frozen",
+            "children": []
+        },
+        {
+            "hsn_code": "3069",
+            "description": "Other",
+            "children": []
+        },
+        {
+            "hsn_code": "3072",
+            "description": "Scallops, including queen scallops, of the genera Pecten, Chlamys or Placopecten",
+            "children": []
+        },
+        {
+            "hsn_code": "3073",
+            "description": "Mussels (Mytilus spp., Perna spp.)",
+            "children": []
+        },
+        {
+            "hsn_code": "3074",
+            "description": "Cuttle fish and squid",
+            "children": []
+        },
+        {
+            "hsn_code": "3075",
+            "description": "Octopus (Octopus spp.)",
+            "children": []
+        },
+        {
+            "hsn_code": "3078",
+            "description": "Abalone (Haliotis Spp.) and stromboid conchs (Strombus spp.)",
+            "children": []
+        },
+        {
+            "hsn_code": "3079",
+            "description": "Other, including flours, meals and pellets, of aquatic invertebrates other than crustaceans, fit for human consumption",
+            "children": []
+        },
+        {
+            "hsn_code": "3082",
+            "description": "Sea urchins (Strongylocentrotus spp., Paracentrotus lividus, Loxechinus albus, Echinus esculentus)",
+            "children": []
+        }
+    ]
+}

@@ -1,0 +1,638 @@
+{
+    "chapter": "10",
+    "chapter_name": "Cereals",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-10-cereals/",
+    "hsn_tree": [
+        {
+            "hsn_code": "1001",
+            "description": "WHEAT AND MESLIN – Durum wheat :",
+            "children": [
+                {
+                    "hsn_code": "100110",
+                    "description": "Durum wheat",
+                    "children": [
+                        {
+                            "hsn_code": "10011010",
+                            "description": "WHEAT AND MESLIN DURUM WHEAT : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10011090",
+                            "description": "WHEAT AND MESLIN DURUM WHEAT : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100111",
+                    "description": "Durum Wheat",
+                    "children": [
+                        {
+                            "hsn_code": "10011100",
+                            "description": "seed",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100119",
+                    "description": "other",
+                    "children": [
+                        {
+                            "hsn_code": "10011900",
+                            "description": "other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100190",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "10019010",
+                            "description": "WHEAT AND MESLIN OTHER : WHEAT OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10019020",
+                            "description": "WHEAT AND MESLIN OTHER : OTHER WHEAT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10019031",
+                            "description": "WHEAT AND MESLIN OTHER : MESLIN : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10019039",
+                            "description": "WHEAT AND MESLIN OTHER : MESLIN : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100191",
+                    "description": "other",
+                    "children": [
+                        {
+                            "hsn_code": "10019100",
+                            "description": "seed",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100199",
+                    "description": "other",
+                    "children": [
+                        {
+                            "hsn_code": "10019910",
+                            "description": "wheat",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10019920",
+                            "description": "Meslin",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1002",
+            "description": "RYE",
+            "children": [
+                {
+                    "hsn_code": "100200",
+                    "description": "Rye",
+                    "children": [
+                        {
+                            "hsn_code": "10020010",
+                            "description": "RYE RYE : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10020090",
+                            "description": "RYE RYE : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100210",
+                    "description": "rye seed",
+                    "children": [
+                        {
+                            "hsn_code": "10021000",
+                            "description": "Seed",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100290",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "10029000",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1003",
+            "description": "BARLEY",
+            "children": [
+                {
+                    "hsn_code": "100300",
+                    "description": "Barley",
+                    "children": [
+                        {
+                            "hsn_code": "10030010",
+                            "description": "BARLEY BARLEY : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10030090",
+                            "description": "BARLEY BARLEY : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100310",
+                    "description": "seed",
+                    "children": [
+                        {
+                            "hsn_code": "10031000",
+                            "description": "Seed",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100390",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "10039000",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1004",
+            "description": "OATS",
+            "children": [
+                {
+                    "hsn_code": "100400",
+                    "description": "Oats",
+                    "children": [
+                        {
+                            "hsn_code": "10040010",
+                            "description": "OATS OATS : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10040090",
+                            "description": "OATS OATS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100410",
+                    "description": "Oats seed",
+                    "children": [
+                        {
+                            "hsn_code": "10041000",
+                            "description": "Seed",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100490",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "10049000",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1005",
+            "description": "MAIZE (CORN)",
+            "children": [
+                {
+                    "hsn_code": "100510",
+                    "description": "CEREALS~Maize (corn)~Seed",
+                    "children": [
+                        {
+                            "hsn_code": "10051000",
+                            "description": "MAIZE (CORN) SEED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100590",
+                    "description": "other",
+                    "children": [
+                        {
+                            "hsn_code": "10059000",
+                            "description": "MAIZE (CORN)OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10059011",
+                            "description": "Yellow",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10059019",
+                            "description": "other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10059020",
+                            "description": "Flint corn (Zeamays var. Indurata)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10059030",
+                            "description": "Popcorn (Zea mays ver,everta)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10059090",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1006",
+            "description": "RICE",
+            "children": [
+                {
+                    "hsn_code": "100610",
+                    "description": "Rice in the husk (paddy or rough)",
+                    "children": [
+                        {
+                            "hsn_code": "10061010",
+                            "description": "RICE RICE IN THE HUSK (PADDY OR ROUGH) : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10061090",
+                            "description": "RICE RICE IN THE HUSK (PADDY OR ROUGH) : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100620",
+                    "description": "CEREALS~Rice~Husked (brown) rice",
+                    "children": [
+                        {
+                            "hsn_code": "10062000",
+                            "description": "RICE HUSKED (BROWN) RICE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100630",
+                    "description": "Semi-milled or wholly-milled rice, whether or not polished or glazed",
+                    "children": [
+                        {
+                            "hsn_code": "10063010",
+                            "description": "RICE SEM-MILLED OR WHOLLY-MILLED RICE, WHETHER OR NOT POLISHED OR GLAZED : RICE, PARBOILED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10063020",
+                            "description": "RICE SEMI-MILLED OR WHOLLY-MILLED RICE, WHETHER OR NOT POLISHED OR GLAZED : BASMATI RICE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10063090",
+                            "description": "RICE SEMI-MILLED OR WHOLLY-MILLED RICE, WHETHER OR NOT POLISHED OR GLAZED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100640",
+                    "description": "CEREALS~Rice~Broken rice",
+                    "children": [
+                        {
+                            "hsn_code": "10064000",
+                            "description": "RICE BROKEN RICE",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1007",
+            "description": "GRAIN SORGHUM",
+            "children": [
+                {
+                    "hsn_code": "100700",
+                    "description": "Grain sorghum",
+                    "children": [
+                        {
+                            "hsn_code": "10070010",
+                            "description": "GRAIN SORGHUM GRAIN SORGHUM : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10070090",
+                            "description": "GRAIN SORGHUM GRAIN SORGHUM : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100710",
+                    "description": "Seed",
+                    "children": [
+                        {
+                            "hsn_code": "10071000",
+                            "description": "Seed",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100790",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "10079000",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1008",
+            "description": "BUCKWHEAT, MILLET AND CANARY SEED; OTHER CEREALS",
+            "children": [
+                {
+                    "hsn_code": "100810",
+                    "description": "Buckwheat",
+                    "children": [
+                        {
+                            "hsn_code": "10081010",
+                            "description": "BUCKWHEAT, MILLET AND CANARY SEED; OTHER CEREALS BUCKWHEAT : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10081090",
+                            "description": "BUCKWHEAT, MILLET AND CANARY SEED; OTHER CEREALS BUCKWHEAT : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100820",
+                    "description": "Millet",
+                    "children": [
+                        {
+                            "hsn_code": "10082011",
+                            "description": "BUCKWHEAT, MILLET AND CANARY SEED; OTHER CEREALS MILLET : JAWAR : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082019",
+                            "description": "BUCKWHEAT, MILLET AND CANARY SEED; OTHER CEREALS MILLET : JAWAR : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082021",
+                            "description": "BUCKWHEAT, MILLET AND CANARY SEED; OTHER CEREALS MILLET : BAJRA : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082029",
+                            "description": "BUCKWHEAT, MILLET AND CANARY SEED; OTHER CEREALS MILLET : BAJRA : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082031",
+                            "description": "BUCKWHEAT, MILLET AND CANARY SEED; OTHER CEREALS MILLET : RAGI (FINGER MILLET) : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082039",
+                            "description": "BUCKWHEAT, MILLET AND CANARY SEED; OTHER CEREALS MILLET : RAGI (FINGER MILLET) : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100821",
+                    "description": "Millet Seed",
+                    "children": [
+                        {
+                            "hsn_code": "10082110",
+                            "description": "Jawar",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082120",
+                            "description": "Bajra",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082130",
+                            "description": "Ragi",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082140",
+                            "description": "Buckwheat, millet and canary seeds; other cereals-Millet : Seed : Barnyard (Echinochloa esculenta (L.))",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082150",
+                            "description": "Buckwheat, millet and canary seeds; other cereals-Millet : Seed : Proso (Panicum miliaceum (L.))",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082160",
+                            "description": "Buckwheat, millet and canary seeds; other cereals-Millet : Seed : Foxtail (Setaria italica (L.))",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082170",
+                            "description": "Buckwheat, millet and canary seeds; other cereals-Millet : Seed : Kodo (Paspalum scrobiculatum (L.))",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082180",
+                            "description": "Buckwheat, millet and canary seeds; other cereals-Millet : Seed : Little (Panicum sumatrense (L.))",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082191",
+                            "description": "Buckwheat, millet and canary seeds; other cereals-Millet : Seed : Other:Amaranth (Amaranthus (L.))",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082199",
+                            "description": "Buckwheat, millet and canary seeds; other cereals-Millet : Seed : Other:Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100829",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "10082910",
+                            "description": "Jawar",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082920",
+                            "description": "Bajra",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082930",
+                            "description": "Ragi",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082940",
+                            "description": "Buckwheat, millet and canary seeds; other cereals-Millet : Other:Barnyard (Echinochloa esculenta (L.))",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082950",
+                            "description": "Buckwheat, millet and canary seeds; other cereals-Millet : Other:Proso (Panicum miliaceum (L.))",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082960",
+                            "description": "Buckwheat, millet and canary seeds; other cereals-Millet : Other: Foxtail (Setaria italica (L.))",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082970",
+                            "description": "Buckwheat, millet and canary seeds; other cereals-Millet : Other:  Kodo(Paspalum scrobiculatum (L.))",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082980",
+                            "description": "Buckwheat, millet and canary seeds; other cereals-Millet : Other:Little (Panicum sumatrense (L.))",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082991",
+                            "description": "Buckwheat, millet and canary seeds; other cereals-Millet : Other: Other:Amaranth (Amaranthus (L.))",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10082999",
+                            "description": "Buckwheat, millet and canary seeds; other cereals-Millet : Other: other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100830",
+                    "description": "Canary seed",
+                    "children": [
+                        {
+                            "hsn_code": "10083010",
+                            "description": "BUCKWHEAT, MILLET AND CANARY SEED; OTHER CEREALS CANARY SEED : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10083090",
+                            "description": "BUCKWHEAT, MILLET AND CANARY SEED; OTHER CEREALS CANARY SEED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100840",
+                    "description": "Fonio",
+                    "children": [
+                        {
+                            "hsn_code": "10084000",
+                            "description": "Fonio",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100850",
+                    "description": "Quinoa",
+                    "children": [
+                        {
+                            "hsn_code": "10085000",
+                            "description": "Quinoa (Chenopodium quinoa)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100860",
+                    "description": "Triticale",
+                    "children": [
+                        {
+                            "hsn_code": "10086000",
+                            "description": "Triticale",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "100890",
+                    "description": "Other cereals",
+                    "children": [
+                        {
+                            "hsn_code": "10089010",
+                            "description": "BUCKWHEAT, MILLET AND CANARY SEED; OTHER CEREALS OTHER CEREALS : OF SEED QUALITY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "10089090",
+                            "description": "BUCKWHEAT, MILLET AND CANARY SEED; OTHER CEREALS OTHER CEREALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1009",
+            "description": "other",
+            "children": []
+        }
+    ]
+}

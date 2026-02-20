@@ -1,0 +1,954 @@
+{
+    "chapter": "74",
+    "chapter_name": "Copper Products and Articles",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-74-copper-products-and-articles/",
+    "hsn_tree": [
+        {
+            "hsn_code": "7401",
+            "description": "COPPER MATTES; CEMENT COPPER (PRECIPITATED COPPER)",
+            "children": [
+                {
+                    "hsn_code": "740100",
+                    "description": "Copper mattes; Cement copper (precipitated copper)",
+                    "children": [
+                        {
+                            "hsn_code": "74010010",
+                            "description": "COPPER MATTES; CEMENT COPPER (PRECIPITATED COPPER) – COPPER MATTES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74010090",
+                            "description": "COPPER MATTES; CEMENT COPPER (PRECIPITATED COPPER) – CEMENT COPPER (PRECIPITATED COPPER)",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7402",
+            "description": "UNREFINED COPPER; COPPER ANODES FOR ELECTROLYTIC REFINING",
+            "children": [
+                {
+                    "hsn_code": "740200",
+                    "description": "Unrefined copper; copper anodes for electrolytic refining",
+                    "children": [
+                        {
+                            "hsn_code": "74020010",
+                            "description": "UNREFINED COPPER; COPPER ANODES FOR ELECTROLYTIC REFINING – UNREFINED COPPER; COPPER ANODES FOR ELECTROLYTIC REFINING : BLISTER COPPER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74020090",
+                            "description": "UNREFINED COPPER; COPPER ANODES FOR ELECTROLYTIC REFINING – UNREFINED COPPER; COPPER ANODES FOR ELECTROLYTIC REFINING : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7403",
+            "description": "REFINED COPPER AND COPPER ALLOYS, UNWROUGHT – Refined copper",
+            "children": [
+                {
+                    "hsn_code": "740311",
+                    "description": "COPPER AND ARTICLES THEREOF~Refined copper and copper alloys, unwrought~Cathodes and sections of cathodes",
+                    "children": [
+                        {
+                            "hsn_code": "74031100",
+                            "description": "REFINED COPPER AND COPPER ALLOYS, UNWROUGHT – REFINED COPPER : CATHODES AND SECTIONS OF CATHODES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740312",
+                    "description": "COPPER AND ARTICLES THEREOF~Refined copper and copper alloys, unwrought~Wire-bars",
+                    "children": [
+                        {
+                            "hsn_code": "74031200",
+                            "description": "REFINED COPPER AND COPPER ALLOYS, UNWROUGHT – REFINED COPPER : WIRE-BARS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740313",
+                    "description": "COPPER AND ARTICLES THEREOF~Refined copper and copper alloys, unwrought~Billets",
+                    "children": [
+                        {
+                            "hsn_code": "74031300",
+                            "description": "REFINED COPPER AND COPPER ALLOYS, UNWROUGHT – REFINED COPPER : BILLETS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740319",
+                    "description": "COPPER AND ARTICLES THEREOF~Refined copper and copper alloys, unwrought~Other",
+                    "children": [
+                        {
+                            "hsn_code": "74031900",
+                            "description": "REFINED COPPER AND COPPER ALLOYS, UNWROUGHT – REFINED COPPER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740321",
+                    "description": "COPPER AND ARTICLES THEREOF~Refined copper and copper alloys, unwrought~Copper-zinc base alloys (brass)",
+                    "children": [
+                        {
+                            "hsn_code": "74032100",
+                            "description": "REFINED COPPER AND COPPER ALLOYS, UNWROUGHT – COPPER ALLOYS : COPPER-ZINC BASE ALLOYS (BRASS)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740322",
+                    "description": "Copper-tin base alloys (bronze)",
+                    "children": [
+                        {
+                            "hsn_code": "74032210",
+                            "description": "REFINED COPPER AND COPPER ALLOYS, UNWROUGHT – COPPER ALLOYS : COPPER-TIN BASE ALLOYS (BRONZE) : PHOSPHOR BRONZE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74032290",
+                            "description": "REFINED COPPER AND COPPER ALLOYS, UNWROUGHT – COPPER ALLOYS : COPPER-TIN BASE ALLOYS (BRONZE) : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740329",
+                    "description": "COPPER AND ARTICLES THEREOF~Refined copper and copper alloys, unwrought~Other copper alloys (other than master alloys of heading 7405)",
+                    "children": [
+                        {
+                            "hsn_code": "74032900",
+                            "description": "REFINED COPPER AND COPPER ALLOYS, UNWROUGHT – COPPER ALLOYS : OTHER COPPER ALLOYS (OTHER THAN MASTER ALLOYS OF HEADING 7405)",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7404",
+            "description": "COPPER WASTE AND SCRAP",
+            "children": [
+                {
+                    "hsn_code": "740400",
+                    "description": "Copper waste and scrap",
+                    "children": [
+                        {
+                            "hsn_code": "74040011",
+                            "description": "COPPER WASTE AND SCRAP – COPPER WASTE AND SCRAP: OF COPPER : EMPTY OR DISCHARGED CARTRIDGES OF ALL BORES AND SIZES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74040012",
+                            "description": "COPPER WASTE AND SCRAP – COPPER WASTE AND SCRAP: OF COPPER :COPPER SCRAP, NAMELY THE FOLLOWING : COPPER WIRE SCRAP COVERED BY ISRI CODE WORDS BARLEY, BERRY AND BIRCH; HEAVY COPPER SCRAP COVERED BY ISRI CODE WORD CANDY; UNALLOYED COPPER SCRAP COVERED BY I…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74040019",
+                            "description": "COPPER WASTE AND SCRAP – COPPER WASTE AND SCRAP: OF COPPER :OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74040021",
+                            "description": "COPPER WASTE AND SCRAP – COPPER WASTE AND SCRAP: OF COPPER ALLOYS : EMPTY OR DISCHARGED CARTRIDGES OF ALL BORES AND SIZES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74040022",
+                            "description": "COPPER WASTE AND SCRAP – COPPER WASTE AND SCRAP: OF COPPER ALLOYS : BRASS SCRAP, NAMELY THE FOLLOWING : REFINERY BRASS SCRAP COVERED BY ISRI CODE WORD DRINK; COMPOSITION OF RED BRASS SCRAP COVERED BY ISRI CODE WORD EBONY; RED BRASS COMPOSITION TURNINGS S…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74040023",
+                            "description": "COPPER WASTE AND SCRAP – COPPER WASTE AND SCRAP— OF COPPER ALLOYS —-NICKEL SILVER SCRAP NAMELY THE FOLLOWING: MIXED NEW NICKEL SILVER CLIPPINGS COVERED BY ISRI CODE WORD ‘MAIZE’, NEW NICKEL SILVER CLIPPINGS COVERED BY ISRI CODE WORD ‘MAJOR’, NEW SEGR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74040024",
+                            "description": "Bronze scrap, including the following:manganese bronze soilds covered ISRI code word Parch;High lead bronze solids and borings covered by ISRI code word Elias",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74040025",
+                            "description": "Copper nickel scrap, including the following: new cupro nickel clips and solids covered by ISRI code word Dandy; cupro nickel solids covered by ISRI code word Daunt; soldered cupro-nickel solids covered by ISRI code word Delta; cupro nickel spinnings, tu…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74040029",
+                            "description": "COPPER WASTE AND SCRAP – COPPER WASTE AND SCRAP: OF COPPER ALLOYS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7405",
+            "description": "MASTER ALLOYS OF COPPER",
+            "children": [
+                {
+                    "hsn_code": "740500",
+                    "description": "COPPER AND ARTICLES THEREOF~Master alloys of copper~Master alloys of copper",
+                    "children": [
+                        {
+                            "hsn_code": "74050000",
+                            "description": "MASTER ALLOYS OF COPPER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7406",
+            "description": "COPPER POWDERS AND FLAKES",
+            "children": [
+                {
+                    "hsn_code": "740610",
+                    "description": "COPPER AND ARTICLES THEREOF~Copper powders and flakes~Powders of non-lamellar structure",
+                    "children": [
+                        {
+                            "hsn_code": "74061000",
+                            "description": "COPPER POWDERS AND FLAKES – POWDERS OF NON-LAMELLAR STRUCTURE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740620",
+                    "description": "COPPER AND ARTICLES THEREOF~Copper powders and flakes~Powders of lamellar structure; flakes",
+                    "children": [
+                        {
+                            "hsn_code": "74062000",
+                            "description": "COPPER POWDERS AND FLAKES – POWDERS OF LAMELLAR STRUCTURE; FLAKES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7407",
+            "description": "COPPER BARS, RODS AND PROFILES",
+            "children": [
+                {
+                    "hsn_code": "740710",
+                    "description": "Of refined copper",
+                    "children": [
+                        {
+                            "hsn_code": "74071010",
+                            "description": "COPPER BARS, RODS AND PROFILES – OF REFINED COPPER :ELECTROLYTIC COPPER RODS OR BLACK COPPER RODS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74071020",
+                            "description": "COPPER BARS, RODS AND PROFILES – OF REFINED COPPER :OTHER COPPER RODS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74071030",
+                            "description": "COPPER BARS, RODS AND PROFILES – OF REFINED COPPER : COPPER BARS (EXCLUDING HOLLOW BARS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74071040",
+                            "description": "COPPER BARS, RODS AND PROFILES – OF REFINED COPPER :HOLLOW BARS OF COPPER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74071051",
+                            "description": "COPPER BARS, RODS AND PROFILES – OF REFINED COPPER : PROFILES : HOLLOW PROFILES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74071059",
+                            "description": "COPPER BARS, RODS AND PROFILES – OF REFINED COPPER : PROFILES : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74071090",
+                            "description": "COPPER BARS, RODS AND PROFILES – OF REFINED COPPER :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740721",
+                    "description": "Of copper-zinc base alloys (brass)",
+                    "children": [
+                        {
+                            "hsn_code": "74072110",
+                            "description": "COPPER BARS, RODS AND PROFILES – OF COPPER ALLOYS : OF COPPER-ZINC BASE ALLOYS (BRASS) : BARS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74072120",
+                            "description": "COPPER BARS, RODS AND PROFILES – OF COPPER ALLOYS : OF COPPER-ZINC BASE ALLOYS (BRASS) : RODS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74072130",
+                            "description": "COPPER BARS, RODS AND PROFILES – OF COPPER ALLOYS : OF COPPER-ZINC BASE ALLOYS (BRASS) : HOLLOW BARS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74072190",
+                            "description": "COPPER BARS, RODS AND PROFILES – OF COPPER ALLOYS : OF COPPER-ZINC BASE ALLOYS (BRASS) : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740729",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "74072910",
+                            "description": "COPPER BARS, RODS AND PROFILES – OF COPPER ALLOYS : OTHER : RODS OF BRONZE AND SIMILAR ALLOYS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74072921",
+                            "description": "COPPER BARS, RODS AND PROFILES – OF COPPER ALLOYS : OTHER : PROFILES : HOLLOW",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74072929",
+                            "description": "COPPER BARS, RODS AND PROFILES – OF COPPER ALLOYS : OTHER : PROFILES : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74072990",
+                            "description": "COPPER BARS, RODS AND PROFILES – OF COPPER ALLOYS : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7408",
+            "description": "COPPER WIRE – Of refined copper",
+            "children": [
+                {
+                    "hsn_code": "740811",
+                    "description": "Of which the maximum cross-sectional dimension exceeds 6 mm",
+                    "children": [
+                        {
+                            "hsn_code": "74081110",
+                            "description": "COPPER WIRE – OF REFINED COPPER : OF WHICH THE MAXIMUM CROSS-SECTIONAL DIMENSION EXCEEDS 6 MM : COPPER WELD WIRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74081190",
+                            "description": "COPPER WIRE – OF REFINED COPPER : OF WHICH THE MAXIMUM CROSS-SECTIONAL DIMENSION EXCEEDS 6 MM : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740819",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "74081910",
+                            "description": "COPPER WIRE – OF REFINED COPPER : OTHER : COPPER WELD WIRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74081920",
+                            "description": "COPPER WIRE – OF REFINED COPPER : OTHER : WELDING WIRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74081990",
+                            "description": "COPPER WIRE – OF REFINED COPPER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740821",
+                    "description": "Of copper-zinc base alloys (brass)",
+                    "children": [
+                        {
+                            "hsn_code": "74082110",
+                            "description": "COPPER WIRE – OF COPPER ALLOYS : OF COPPER-ZINC BASE ALLOYS (BRASS) : OF WHICH THE MAXIMUM CROSS-SECTIONAL DIMENSION EXCEEDS 6 MM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74082190",
+                            "description": "COPPER WIRE – OF COPPER ALLOYS : OF COPPER-ZINC BASE ALLOYS (BRASS) : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740822",
+                    "description": "Of copper-nickel base alloys (cupro-nickel) or copper-nickel-zinc base alloys (nickel silver)",
+                    "children": [
+                        {
+                            "hsn_code": "74082210",
+                            "description": "COPPER WIRE – OF COPPER ALLOYS : OF COPPER-NICKEL BASE ALLOYS (CUPRO-NICKEL) OR COPPER-NICKEL-ZINC BASE ALLOYS (NICKEL SILVER) : SILVER PLATED FLATTENED WIRE OF COPPER (LAMETTA)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74082220",
+                            "description": "COPPER WIRE – OF COPPER ALLOYS : OF COPPER-NICKEL BASE ALLOYS (CUPRO-NICKEL) OR COPPER-NICKEL-ZINC BASE ALLOYS (NICKEL SILVER) : OTHER OF WHICH THE MAXIMUM CROSS-SECTIONAL DIMENSION EXCEEDS 6 MM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74082290",
+                            "description": "COPPER WIRE – OF COPPER ALLOYS : OF COPPER-NICKEL BASE ALLOYS (CUPRO-NICKEL) OR COPPER-NICKEL-ZINC BASE ALLOYS (NICKEL SILVER) : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740829",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "74082910",
+                            "description": "COPPER WIRE – OF COPPER ALLOYS : OTHER : WIRE OF BRONZE AND SIMILAR ALLOYS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74082990",
+                            "description": "COPPER WIRE – OF COPPER ALLOYS : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7409",
+            "description": "COPPER PLATES, SHEETS AND STRIP, OF A THICKNESS EXCEEDING 0.12.5 MM – Of refined copper",
+            "children": [
+                {
+                    "hsn_code": "740911",
+                    "description": "COPPER AND ARTICLES THEREOF~Copper plates, sheets and strip, of a thickness exceeding 0.12.5 mm~In coils",
+                    "children": [
+                        {
+                            "hsn_code": "74091100",
+                            "description": "COPPER PLATES, SHEETS AND STRIP, OF A THICKNESS EXCEEDING 0.15 MM – OF REFINED COPPER IN COILS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740919",
+                    "description": "COPPER AND ARTICLES THEREOF~Copper plates, sheets and strip, of a thickness exceeding 0.12.5 mm~Other",
+                    "children": [
+                        {
+                            "hsn_code": "74091900",
+                            "description": "COPPER PLATES, SHEETS AND STRIP, OF A THICKNESS EXCEEDING 0.15 MM – OF REFINED COPPER OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740921",
+                    "description": "COPPER AND ARTICLES THEREOF~Copper plates, sheets and strip, of a thickness exceeding 0.12.5 mm~In coils",
+                    "children": [
+                        {
+                            "hsn_code": "74092100",
+                            "description": "COPPER PLATES, SHEETS AND STRIP, OF A THICKNESS EXCEEDING 0.15 MM – OF COPPER-ZINC BASE ALLOYS (BRASS) : IN COILS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740929",
+                    "description": "COPPER AND ARTICLES THEREOF~Copper plates, sheets and strip, of a thickness exceeding 0.12.5 mm~Other",
+                    "children": [
+                        {
+                            "hsn_code": "74092900",
+                            "description": "COPPER PLATES, SHEETS AND STRIP, OF A THICKNESS EXCEEDING 0.15 MM – OF COPPER-ZINC BASE ALLOYS (BRASS) : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740931",
+                    "description": "COPPER AND ARTICLES THEREOF~Copper plates, sheets and strip, of a thickness exceeding 0.12.5 mm~In coils",
+                    "children": [
+                        {
+                            "hsn_code": "74093100",
+                            "description": "COPPER PLATES, SHEETS AND STRIP, OF A THICKNESS EXCEEDING 0.15 MM – OF COPPER-TIN BASE ALLOYS (BRONZE) : IN COILS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740939",
+                    "description": "COPPER AND ARTICLES THEREOF~Copper plates, sheets and strip, of a thickness exceeding 0.12.5 mm~Other",
+                    "children": [
+                        {
+                            "hsn_code": "74093900",
+                            "description": "COPPER PLATES, SHEETS AND STRIP, OF A THICKNESS EXCEEDING 0.15 MM – OF COPPER-TIN BASE ALLOYS (BRONZE) : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740940",
+                    "description": "COPPER AND ARTICLES THEREOF~Copper plates, sheets and strip, of a thickness exceeding 0.12.5 mm~Of copper-nickel base alloys (cupro-nickel) or copper-nickel-zinc base alloys (nickel silver)",
+                    "children": [
+                        {
+                            "hsn_code": "74094000",
+                            "description": "COPPER PLATES, SHEETS AND STRIP, OF A THICKNESS EXCEEDING 0.15 MM – OF COPPER-NICKEL BASE ALLOYS (CUPRO-NICKEL) OR COPPER-NICKEL-ZINC BASE ALLOYS (NICKEL SILVER)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "740990",
+                    "description": "COPPER AND ARTICLES THEREOF~Copper plates, sheets and strip, of a thickness exceeding 0.12.5 mm~Of other copper alloys",
+                    "children": [
+                        {
+                            "hsn_code": "74099000",
+                            "description": "COPPER PLATES, SHEETS AND STRIP, OF A THICKNESS EXCEEDING 0.15 MM – OF OTHER COPPER ALLOYS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7410",
+            "description": "COPPER FOIL (WHETHER OR NOT PRINTED OR BACKED WITH PAPER, PAPERBOARD, PLASTICS OR SIMILAR BACKING MATERIALS) OF A THICKNESS (EXCLUDING ANY BACKING) NOT EXCEEDING 0.12.5 MM – Not backed",
+            "children": [
+                {
+                    "hsn_code": "741011",
+                    "description": "COPPER AND ARTICLES THEREOF~Copper foil (whether or not printed or backed with paper, paperboard, plastics or similar backing materials) of a thickness (excluding any backing) not exceeding 0.12.5 mm~   Of refined copper",
+                    "children": [
+                        {
+                            "hsn_code": "74101100",
+                            "description": "COPPER FOIL (WHETHER OR NOT PRINTED OR BACKED WITH PAPER, PAPERBOARD, PLASTICS OR SIMILAR BACKING MATERIALS) OF A THICKNESS (EXCLUDING ANY BACKING) NOT EXCEEDING 0.15 MM – NOT BACKED : OF REFINED COPPER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "741012",
+                    "description": "COPPER AND ARTICLES THEREOF~Copper foil (whether or not printed or backed with paper, paperboard, plastics or similar backing materials) of a thickness (excluding any backing) not exceeding 0.12.5 mm~   Of copper alloys",
+                    "children": [
+                        {
+                            "hsn_code": "74101200",
+                            "description": "COPPER FOIL (WHETHER OR NOT PRINTED OR BACKED WITH PAPER, PAPERBOARD, PLASTICS OR SIMILAR BACKING MATERIALS) OF A THICKNESS (EXCLUDING ANY BACKING) NOT EXCEEDING 0.15 MM – NOT BACKED : OF COPPER ALLOYS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "741021",
+                    "description": "COPPER AND ARTICLES THEREOF~Copper foil (whether or not printed or backed with paper, paperboard, plastics or similar backing materials) of a thickness (excluding any backing) not exceeding 0.12.5 mm~   Of refined copper",
+                    "children": [
+                        {
+                            "hsn_code": "74102100",
+                            "description": "COPPER FOIL (WHETHER OR NOT PRINTED OR BACKED WITH PAPER, PAPERBOARD, PLASTICS OR SIMILAR BACKING MATERIALS) OF A THICKNESS (EXCLUDING ANY BACKING) NOT EXCEEDING 0.15 MM – BACKED : OF REFINED COPPER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "741022",
+                    "description": "COPPER AND ARTICLES THEREOF~Copper foil (whether or not printed or backed with paper, paperboard, plastics or similar backing materials) of a thickness (excluding any backing) not exceeding 0.12.5 mm~   Of copper alloys",
+                    "children": [
+                        {
+                            "hsn_code": "74102200",
+                            "description": "COPPER FOIL (WHETHER OR NOT PRINTED OR BACKED WITH PAPER, PAPERBOARD, PLASTICS OR SIMILAR BACKING MATERIALS) OF A THICKNESS (EXCLUDING ANY BACKING) NOT EXCEEDING 0.15 MM – BACKED : OF COPPER ALLOYS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7411",
+            "description": "COPPER TUBES AND PIPES",
+            "children": [
+                {
+                    "hsn_code": "741110",
+                    "description": "COPPER AND ARTICLES THEREOF~Copper tubes and pipes~   Of refined copper",
+                    "children": [
+                        {
+                            "hsn_code": "74111000",
+                            "description": "COPPER TUBES AND PIPES – OF REFINED COPPER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "741121",
+                    "description": "COPPER AND ARTICLES THEREOF~Copper tubes and pipes~   Of copperzinc base alloys (brass)",
+                    "children": [
+                        {
+                            "hsn_code": "74112100",
+                            "description": "COPPER TUBES AND PIPES – OF COPPER ALLOYS : OF COPPER-ZINC BASE ALLOYS (BRASS)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "741122",
+                    "description": "COPPER AND ARTICLES THEREOF~Copper tubes and pipes~   Of coppernickel base alloys (cupronickel) orcopper-nickel-zinc base alloys (nickel silver)",
+                    "children": [
+                        {
+                            "hsn_code": "74112200",
+                            "description": "COPPER TUBES AND PIPES – OF COPPER ALLOYS : OF COPPER-NICKEL BASE ALLOYS (CUPRO-NICKEL) OR COPPER-NICKEL-ZINC BASE ALLOYS (NICKEL SILVER)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "741129",
+                    "description": "COPPER AND ARTICLES THEREOF~Copper tubes and pipes~   Other",
+                    "children": [
+                        {
+                            "hsn_code": "74112900",
+                            "description": "COPPER TUBES AND PIPES – OF COPPER ALLOYS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7412",
+            "description": "COPPER TUBE OR PIPE FITTINGS (FOR EXAMPLE, COUPLINGS, ELBOWS, SLEEVES)",
+            "children": [
+                {
+                    "hsn_code": "741210",
+                    "description": "COPPER AND ARTICLES THEREOF~Copper tube or pipe fittings (for example,",
+                    "children": [
+                        {
+                            "hsn_code": "74121000",
+                            "description": "COPPER TUBE OR PIPE FITTINGS (FOR EXAMPLE, COUPLINGS, ELBOWS, SLEEVES) OF REFINED COPPER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "741220",
+                    "description": "Of copper alloys",
+                    "children": [
+                        {
+                            "hsn_code": "74122011",
+                            "description": "COPPER TUBE OR PIPE FITTINGS (FOR EXAMPLE, COUPLINGS, ELBOWS, SLEEVES) – OF COPPER ALLOYS : BRASS : TUBE-WELL STRAINER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74122012",
+                            "description": "COPPER TUBE OR PIPE FITTINGS (FOR EXAMPLE, COUPLINGS, ELBOWS, SLEEVES) – OF COPPER ALLOYS : BRASS : HOSE CONNECTORS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74122019",
+                            "description": "COPPER TUBE OR PIPE FITTINGS (FOR EXAMPLE, COUPLINGS, ELBOWS, SLEEVES) – OF COPPER ALLOYS : BRASS : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74122090",
+                            "description": "COPPER TUBE OR PIPE FITTINGS (FOR EXAMPLE, COUPLINGS, ELBOWS, SLEEVES) – OF COPPER ALLOYS : FITTINGS OF BRONZE OR OTHER ALLOYS OF COPPER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7413",
+            "description": "STRANDED WIRE, CABLES, PLATED BANDS AND THE LIKE, OF COPPER, NOT ELECTRICALLY INSULATED",
+            "children": [
+                {
+                    "hsn_code": "741300",
+                    "description": "COPPER AND ARTICLES THEREOF~Stranded wire, cables, plated bands and the",
+                    "children": [
+                        {
+                            "hsn_code": "74130000",
+                            "description": "STRANDED WIRE, CABLES, PLATED BANDS AND THE LIKE, OF COPPER, NOT ELECTRICALLY INSULATED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7414",
+            "description": "OMITTED",
+            "children": []
+        },
+        {
+            "hsn_code": "7415",
+            "description": "NAILS, TACKS, DRAWING PINS, STAPLES (OTHER THAN THOSE OF HEADING 8305) AND SIMILAR ARTICLES, OF COPPER OR OF IRON OR STEEL WITH HEADS OF COPPER; SCREWS, BOLTS, NUTS, SCREW HOOKS, RIVETS, COTTERS, COTTER-PINS, WASHERS (INCLUDING SPRING WASHERS) AND SIMILA…",
+            "children": [
+                {
+                    "hsn_code": "741510",
+                    "description": "COPPER AND ARTICLES THEREOF~Nails, tacks, drawing pins, staples (other than those of heading 8305) and similar articles, of copper or of iron or steel with heads of copper; screws, bolts, nuts, screw hooks, rivets, cotters, cotter-pins, washers (includin…",
+                    "children": [
+                        {
+                            "hsn_code": "74151000",
+                            "description": "NAILS, TACKS, DRAWING PINS, STAPLES (OTHER THAN THOSE OF HEADING 8305) AND SIMILAR ARTICLES, OF COPPER OR OF IRON OR STEEL WITH HEADS OF COPPER; SCREWS, BOLTS, NUTS, SCREW HOOKS, RIVETS, COTTERS, COTTERPINS, WASHERS (INCLUDING SPRING WASHERS) AND SIMILAR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "741521",
+                    "description": "COPPER AND ARTICLES THEREOF~Nails, tacks, drawing pins, staples (other than those of heading 8305) and similar articles, of copper or of iron or steel with heads of copper; screws, bolts, nuts, screw hooks, rivets, cotters, cotter-pins, washers (includin…",
+                    "children": [
+                        {
+                            "hsn_code": "74152100",
+                            "description": "NAILS, TACKS, DRAWING PINS, STAPLES (OTHER THAN THOSE OF HEADING 8305) AND SIMILAR ARTICLES, OF COPPER OR OF IRON OR STEEL WITH HEADS OF COPPER; SCREWS, BOLTS, NUTS, SCREW HOOKS, RIVETS, COTTERS, COTTERPINS, WASHERS (INCLUDING SPRING WASHERS) AND SIMILAR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "741529",
+                    "description": "COPPER AND ARTICLES THEREOF~Nails, tacks, drawing pins, staples (other than those of heading 8305) and similar articles, of copper or of iron or steel with heads of copper; screws, bolts, nuts, screw hooks, rivets, cotters, cotter-pins, washers (includin…",
+                    "children": [
+                        {
+                            "hsn_code": "74152900",
+                            "description": "NAILS, TACKS, DRAWING PINS, STAPLES (OTHER THAN THOSE OF HEADING 8305) AND SIMILAR ARTICLES, OF COPPER OR OF IRON OR STEEL WITH HEADS OF COPPER; SCREWS, BOLTS, NUTS, SCREW HOOKS, RIVETS, COTTERS, COTTERPINS, WASHERS (INCLUDING SPRING WASHERS) AND SIMILAR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "741533",
+                    "description": "Screws; bolts and nuts",
+                    "children": [
+                        {
+                            "hsn_code": "74153310",
+                            "description": "NAILS, TACKS, DRAWING PINS, STAPLES (OTHER THAN THOSE OF HEADING 8305) AND SIMILAR ARTICLES, OF COPPER OR OF IRON OR STEEL WITH HEADS OF COPPER; SCREWS, BOLTS, NUTS, SCREW HOOKS, RIVETS, COTTERS, COTTERPINS, WASHERS (INCLUDING SPRING WASHERS) AND SIMILAR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74153390",
+                            "description": "NAILS, TACKS, DRAWING PINS, STAPLES (OTHER THAN THOSE OF HEADING 8305) AND SIMILAR ARTICLES, OF COPPER OR OF IRON OR STEEL WITH HEADS OF COPPER; SCREWS, BOLTS, NUTS, SCREW HOOKS, RIVETS, COTTERS, COTTERPINS, WASHERS (INCLUDING SPRING WASHERS) AND SIMILAR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "741539",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "74153910",
+                            "description": "NAILS, TACKS, DRAWING PINS, STAPLES (OTHER THAN THOSE OF HEADING 8305) AND SIMILAR ARTICLES, OF COPPER OR OF IRON OR STEEL WITH HEADS OF COPPER; SCREWS, BOLTS, NUTS, SCREW HOOKS, RIVETS, COTTERS, COTTERPINS, WASHERS (INCLUDING SPRING WASHERS) AND SIMILAR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74153990",
+                            "description": "NAILS, TACKS, DRAWING PINS, STAPLES (OTHER THAN THOSE OF HEADING 8305) AND SIMILAR ARTICLES, OF COPPER OR OF IRON OR STEEL WITH HEADS OF COPPER; SCREWS, BOLTS, NUTS, SCREW HOOKS, RIVETS, COTTERS, COTTERPINS, WASHERS (INCLUDING SPRING WASHERS) AND SIMILAR…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7416",
+            "description": "COPPER SPRINGS",
+            "children": []
+        },
+        {
+            "hsn_code": "7417",
+            "description": "OMITTED",
+            "children": []
+        },
+        {
+            "hsn_code": "7418",
+            "description": "TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREOF, OF COPPER; POT SCOURERS AND SCOURING OR POLISHING PADS, GLOVES AND THE LIKE, OF COPPER; SANITARY WARE AND PARTS THEREOF, OF COPPER",
+            "children": [
+                {
+                    "hsn_code": "741810",
+                    "description": "Table, kitcehn or other house hold articles and parts thereof Pot scourers and scouring orpolishing pads, gloves and the like",
+                    "children": [
+                        {
+                            "hsn_code": "74181010",
+                            "description": "TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREOF, OF COPPER; POT SCOURERS AND SCOURING OR POLISHING PADS, GLOVES AND THE LIKE, OF COPPER; SANITARY WARE AND PARTS THEREOF, OF COPPER – TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74181021",
+                            "description": "TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREOF, OF COPPER; POT SCOURERS AND SCOURING OR POLISHING PADS, GLOVES AND THE LIKE, OF COPPER; SANITARY WARE AND PARTS THEREOF, OF COPPER – TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74181022",
+                            "description": "TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREOF, OF COPPER; POT SCOURERS AND SCOURING OR POLISHING PADS, GLOVES AND THE LIKE, OF COPPER; SANITARY WARE AND PARTS THEREOF, OF COPPER – TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74181023",
+                            "description": "TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREOF, OF COPPER; POT SCOURERS AND SCOURING OR POLISHING PADS, GLOVES AND THE LIKE, OF COPPER; SANITARY WARE AND PARTS THEREOF, OF COPPER – TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74181024",
+                            "description": "TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREOF, OF COPPER; POT SCOURERS AND SCOURING OR POLISHING PADS, GLOVES AND THE LIKE, OF COPPER; SANITARY WARE AND PARTS THEREOF, OF COPPER – TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74181031",
+                            "description": "TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREOF, OF COPPER; POT SCOURERS AND SCOURING OR POLISHING PADS, GLOVES AND THE LIKE, OF COPPER; SANITARY WARE AND PARTS THEREOF, OF COPPER – TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74181039",
+                            "description": "TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREOF, OF COPPER; POT SCOURERS AND SCOURING OR POLISHING PADS, GLOVES AND THE LIKE, OF COPPER; SANITARY WARE AND PARTS THEREOF, OF COPPER – TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74181090",
+                            "description": "TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREOF, OF COPPER; POT SCOURERS AND SCOURING OR POLISHING PADS, GLOVES AND THE LIKE, OF COPPER; SANITARY WARE AND PARTS THEREOF, OF COPPER – TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREO…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "741819",
+                    "description": "Other",
+                    "children": []
+                },
+                {
+                    "hsn_code": "741820",
+                    "description": "Sanitary ware and parts thereof",
+                    "children": [
+                        {
+                            "hsn_code": "74182010",
+                            "description": "TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREOF, OF COPPER; POT SCOURERS AND SCOURING OR POLISHING PADS, GLOVES AND THE LIKE, OF COPPER; SANITARY WARE AND PARTS THEREOF, OF COPPER – SANITARY WARE AND PARTS THEREOF : SANITARY WARE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74182020",
+                            "description": "TABLE, KITCHEN OR OTHER HOUSEHOLD ARTICLES AND PARTS THEREOF, OF COPPER; POT SCOURERS AND SCOURING OR POLISHING PADS, GLOVES AND THE LIKE, OF COPPER; SANITARY WARE AND PARTS THEREOF, OF COPPER – SANITARY WARE AND PARTS THEREOF : PARTS OF SANITARY WARE",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7419",
+            "description": "OTHER ARTICLES OF COPPER",
+            "children": [
+                {
+                    "hsn_code": "741910",
+                    "description": "Chain and parts thereof",
+                    "children": [
+                        {
+                            "hsn_code": "74191010",
+                            "description": "OTHER ARTICLES OF COPPER – CHAIN AND PARTS THEREOF : CHAIN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74191021",
+                            "description": "OTHER ARTICLES OF COPPER – CHAIN AND PARTS THEREOF : PARTS : OF COPPER CHAINS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74191029",
+                            "description": "OTHER ARTICLES OF COPPER – CHAIN AND PARTS THEREOF : PARTS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "741920",
+                    "description": "COPPER AND ARTICLES THEREOF~Other articles of copper~      Cast, moulded, stamped or forged, but not further worked",
+                    "children": [
+                        {
+                            "hsn_code": "74192000",
+                            "description": "COPPER AND ARTICLES THEREOF~Other articles of copper~      Cast, moulded, stamped or forged, but not further worked~      Cast, moulded, stamped or forged, but not further worked",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "741980",
+                    "description": "COPPER AND ARTICLES THEREOF~Other articles of copper~Other",
+                    "children": [
+                        {
+                            "hsn_code": "74198010",
+                            "description": "COPPER AND ARTICLES THEREOF~Other articles of copper~Other~    Reservoirs, tanks, vats and similar containers",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74198020",
+                            "description": "COPPER AND ARTICLES THEREOF~Other articles of copper~Other~Articles of Copper alloys electroplated with nickel silver",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74198030",
+                            "description": "COPPER AND ARTICLES THEREOF~Other articles of copper~Other~    Articles of brass",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74198040",
+                            "description": "COPPER AND ARTICLES THEREOF~Other articles of copper~Other~Copper worked articles",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74198050",
+                            "description": "COPPER AND ARTICLES THEREOF~Other articles of copper~Other~Copper chain",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74198090",
+                            "description": "COPPER AND ARTICLES THEREOF~Other articles of copper~Other~Other articles of copper",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "741999",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "74199910",
+                            "description": "OTHER ARTICLES OF COPPER – OTHER : OTHER :RESERVOIRS, TANKS, VATS AND SIMILAR CONTAINERS OF A CAPCITY ABOVE 300 L",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74199920",
+                            "description": "OTHER ARTICLES OF COPPER – OTHER : OTHER :ARTICLES OF COPPER ALLOYS ELECTRO-PLATED WITH NICKEL-SILVER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74199930",
+                            "description": "OTHER ARTICLES OF COPPER – OTHER : OTHER :ARTICLES OF BRASS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74199940",
+                            "description": "OTHER ARTICLES OF COPPER – OTHER : OTHER :COPPER WORKED ARTICLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "74199990",
+                            "description": "OTHER ARTICLES OF COPPER – OTHER : OTHER : OTHER ARTICLES OF COPPER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

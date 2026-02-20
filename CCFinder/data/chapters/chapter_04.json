@@ -1,0 +1,562 @@
+{
+    "chapter": "04",
+    "chapter_name": "Dairy Produce, Birds Eggs, Honey, and Unspecified Edible Animal Products",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-4-dairy-produce-birds-eggs-honey-and-unspecified-edible-animal-products/",
+    "hsn_tree": [
+        {
+            "hsn_code": "0401",
+            "description": "MILK AND CREAM, NOT CONCENTRATED NOR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER",
+            "children": [
+                {
+                    "hsn_code": "040110",
+                    "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                    "children": [
+                        {
+                            "hsn_code": "04011000",
+                            "description": "MILK AND CREAM-FAT CONTENT, BY WEIGHT, <= 1%",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040120",
+                    "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                    "children": [
+                        {
+                            "hsn_code": "04012000",
+                            "description": "MILK AND CREAM-FAT CONTENT, BY WEIGHT >1% <= 6%",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040140",
+                    "description": "of a fat content, by weight",
+                    "children": [
+                        {
+                            "hsn_code": "04014000",
+                            "description": "Milk and cream, not concentrated nor containing added sugar or other sweetening matter – Of a fat content, by weight, exceeding 6% but not exceeding 10%",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040150",
+                    "description": "of a fact content",
+                    "children": [
+                        {
+                            "hsn_code": "04015000",
+                            "description": "Milk and cream, not concentrated nor containing added sugar or other sweetening matter – Of a fat content, by weight, exceeding 10%",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0402",
+            "description": "MILK AND CREAM, CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER",
+            "children": [
+                {
+                    "hsn_code": "040210",
+                    "description": "In powder, granules or other solid forms, of a fat content, by weight not exceeding 1.5%",
+                    "children": [
+                        {
+                            "hsn_code": "04021010",
+                            "description": "MILK AND CREAM, CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER SKIMMED IN POWDER, GRANULES OR OTHER SOLID FORMS, OF A FAT CONTENT, BY WEIGHT NOT EXCEEDING 1.5% : SKIMMED MILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04021020",
+                            "description": "MILK AND CREAM, CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER IN POWDER, GRANULES OR OTHER SOLID FORMS, OF A FAT CONTENT, BY WEIGHT NOT EXCEEDING 1.5% : MILK FOOD FOR BABIES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04021090",
+                            "description": "MILK AND CREAM, CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER IN POWDER, GRANULES OR OTHER SOLID FORMS, OF A FAT CONTENT, BY WEIGHT NOT EXCEEDING 1.5% : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040221",
+                    "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                    "children": [
+                        {
+                            "hsn_code": "04022100",
+                            "description": "MILK AND CREAM, CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER IN POWDER, GRANULES OR OTHER SOLID FORMS, OF A FAT CONTENT, BY WEIGHT EXCEEDING 1.5% : NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER.",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040229",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "04022910",
+                            "description": "MILK AND CREAM, CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER WHOLE MILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04022920",
+                            "description": "MILK AND CREAM, CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER MILK FOR BABIES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04022990",
+                            "description": "MILK AND CREAM, CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040291",
+                    "description": "Not containing added sugar or other sweetening matter",
+                    "children": [
+                        {
+                            "hsn_code": "04029110",
+                            "description": "MILK AND CREAM, CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER   OTHER : NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER : CONDENSED MILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04029120",
+                            "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04029190",
+                            "description": "MILK AND CREAM, CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER   OTHER : NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040299",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "04029910",
+                            "description": "MILK AND CREAM, CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER   OTHER : OTHER : WHOLE MILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04029920",
+                            "description": "MILK AND CREAM, CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER   OTHER : OTHER : CONDENSED MILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04029990",
+                            "description": "MILK AND CREAM, CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER   OTHER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0403",
+            "description": "YOGURT; BUTTERMILK, CURDLED MILK AND CREAM, KEPHIR AND OTHER FERMENTED OR ACIDIFIED MILK AND CREAM, WHETHER OR NOT CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER OR FLAVOURED OR CONTAINING ADDED FRUIT, NUTS OR COCOA",
+            "children": [
+                {
+                    "hsn_code": "040320",
+                    "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                    "children": [
+                        {
+                            "hsn_code": "04032000",
+                            "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040390",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "04039010",
+                            "description": "BUTTERMILK, CURDLED MILK AND CREAM, YOGURT, KEPHIR AND OTHER FERMENTED OR ACIDIFIED MILK AND CREAM, WHETHER OR NOT CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER OR FLAVOURED OR CONTAINING ADDED FRUIT, NUTS OR COCOA OTHER BUTTER MILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04039090",
+                            "description": "BUTTERMILK, CURDLED MILK AND CREAM, YOGURT, KEPHIR AND OTHER FERMENTED OR ACIDIFIED MILK AND CREAM, WHETHER OR NOT CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER OR FLAVOURED OR CONTAINING ADDED FRUIT, NUTS OR COCOA OTHER  OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0404",
+            "description": "WHEY, WHETHER OR NOT CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER; PRODUCTS CONSISTING OF NATURAL MILK CONSTITUENTS, WHETHER OR NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER, NOT ELSEWHERE SPECIFIED OR INCLUDED",
+            "children": [
+                {
+                    "hsn_code": "040410",
+                    "description": "Whey and modified whey, whether or not concentrated or containing added sugar or other sweetening matter",
+                    "children": [
+                        {
+                            "hsn_code": "04041010",
+                            "description": "WHEY, WHETHER OR NOT CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER; PRODUCTS CONSISTING OF NATURAL MILK CONSTITUENTS, WHETHER OR NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER, NOT ELSEWHERE SPECIFIED OR INCLUDED WHEY AND MODIF…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04041020",
+                            "description": "WHEY, WHETHER OR NOT CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER; PRODUCTS CONSISTING OF NATURAL MILK CONSTITUENTS, WHETHER OR NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER, NOT ELSEWHERE SPECIFIED OR INCLUDED WHEY AND MODIF…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04041090",
+                            "description": "WHEY, WHETHER OR NOT CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER; PRODUCTS CONSISTING OF NATURAL MILK CONSTITUENTS, WHETHER OR NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER, NOT ELSEWHERE SPECIFIED OR INCLUDED WHEY AND MODIF…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040490",
+                    "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                    "children": [
+                        {
+                            "hsn_code": "04049000",
+                            "description": "WHEY, WHETHER OR NOT CONCENTRATED OR CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER; PRODUCTS CONSISTING OF NATURAL MILK CONSTITUENTS, WHETHER OR NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER, NOT ELSEWHERE SPECIFIED OR INCLUDED WHEY AND MODIF…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0405",
+            "description": "BUTTER AND OTHER FATS AND OILS DERIVED FROM MILK; DAIRY SPREADS",
+            "children": [
+                {
+                    "hsn_code": "040510",
+                    "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                    "children": [
+                        {
+                            "hsn_code": "04051000",
+                            "description": "BUTTER AND OTHER FATS AND OILS DERIVED FROM MILK; DAIRY SPREADS BUTTER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040520",
+                    "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                    "children": [
+                        {
+                            "hsn_code": "04052000",
+                            "description": "BUTTER AND OTHER FATS AND OILS DERIVED FROM MILK; DAIRY SPREADS DAIRY SPREADS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040590",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "04059010",
+                            "description": "BUTTER AND OTHER FATS AND OILS DERIVED FROM MILK; DAIRY SPREADS OTHER : BUTTER OIL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04059020",
+                            "description": "BUTTER AND OTHER FATS AND OILS DERIVED FROM MILK; DAIRY SPREADS OTHER GHEE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04059090",
+                            "description": "BUTTER AND OTHER FATS AND OILS DERIVED FROM MILK; DAIRY SPREADS OTHER OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0406",
+            "description": "CHEESE AND CURD",
+            "children": [
+                {
+                    "hsn_code": "040610",
+                    "description": "Fresh (unripened or uncured) cheese, including whey cheese, and curd",
+                    "children": [
+                        {
+                            "hsn_code": "04061000",
+                            "description": "CHEESE AND CURD FRESH (UNRIPENED OR UNCURED) CHEESE, INCLUDING WHEY CHEESE AND CURD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04061010",
+                            "description": "Cheese and curd -Fresh (unripened or uncured) cheese, including whey cheese, and curd:Mozzarella Cheese",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04061090",
+                            "description": "Cheese and curd -Fresh (unripened or uncured) cheese, including whey cheese, and curd:Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040620",
+                    "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                    "children": [
+                        {
+                            "hsn_code": "04062000",
+                            "description": "CHEESE AND CURD GRATED OR POWDERED CHEESE, OF ALL KINDS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040630",
+                    "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                    "children": [
+                        {
+                            "hsn_code": "04063000",
+                            "description": "CHEESE AND CURD PROCESSED CHEESE NOT GRATED OR POWDERED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040640",
+                    "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                    "children": [
+                        {
+                            "hsn_code": "04064000",
+                            "description": "CHEESE AND CURD BLUE-VEINED CHEESE AND OTHER CHEESE CONTAINING VEINS PRODUCED BY PENICILLIUM ROQUEFORTI",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040690",
+                    "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                    "children": [
+                        {
+                            "hsn_code": "04069000",
+                            "description": "CHEESE AND CURD  OTHER CHEESE",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0407",
+            "description": "BIRDS’ EGGS, IN SHELL, FRESH, PRESERVED OR COOKED",
+            "children": [
+                {
+                    "hsn_code": "040700",
+                    "description": "Birds eggs, in shell, fresh, preserved or cooked",
+                    "children": [
+                        {
+                            "hsn_code": "04070090",
+                            "description": "others and Other fresh eggs",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040711",
+                    "description": "of fowls of the species",
+                    "children": [
+                        {
+                            "hsn_code": "04071100",
+                            "description": "OF FOWLS OF THE SPECIES GALLUS DOMESTICUS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040719",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "04071910",
+                            "description": "OF DUCKS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04071990",
+                            "description": "OTHER OTHER FRESH EGGS :",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040721",
+                    "description": "Other fresh eggs",
+                    "children": [
+                        {
+                            "hsn_code": "04072100",
+                            "description": "OF FOWLS OF THE SPECIES GALLUS DOMESTICUS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040729",
+                    "description": "other",
+                    "children": [
+                        {
+                            "hsn_code": "04072900",
+                            "description": "OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040790",
+                    "description": "other",
+                    "children": [
+                        {
+                            "hsn_code": "04079000",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0408",
+            "description": "BIRDS’ EGGS, NOT IN SHELL, AND EGG YOLKS, FRESH, DRIED, COOKED BY STEAMING OR BY BOILING IN WATER, MOULDED, FROZEN OR OTHERWISE PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER – Egg yolks :",
+            "children": [
+                {
+                    "hsn_code": "040811",
+                    "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                    "children": [
+                        {
+                            "hsn_code": "04081100",
+                            "description": "BIRDS EGGS, NOT IN SHELL, AND EGG YOLKS, FRESH, DRIED, COOKED BY STEAMING OR BY BOILING IN WATER, MOULDED, FROZEN OR OTHERWISE PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER   EGG YOLKS : DRIED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040819",
+                    "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                    "children": [
+                        {
+                            "hsn_code": "04081900",
+                            "description": "BIRDS EGGS, NOT IN SHELL, AND EGG YOLKS, FRESH, DRIED, COOKED BY STEAMING OR BY BOILING IN WATER, MOULDED, FROZEN OR OTHERWISE PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER EGG YOLKS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040891",
+                    "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                    "children": [
+                        {
+                            "hsn_code": "04089100",
+                            "description": "BIRDS EGGS, NOT IN SHELL, AND EGG YOLKS, FRESH, DRIED, COOKED BY STEAMING OR BY BOILING IN WATER, MOULDED, FROZEN OR OTHERWISE PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER OTHER : DRIED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "040899",
+                    "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                    "children": [
+                        {
+                            "hsn_code": "04089900",
+                            "description": "BIRDS EGGS, NOT IN SHELL, AND EGG YOLKS, FRESH, DRIED, COOKED BY STEAMING OR BY BOILING IN WATER, MOULDED, FROZEN OR OTHERWISE PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0409",
+            "description": "NATURAL HONEY",
+            "children": [
+                {
+                    "hsn_code": "040900",
+                    "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                    "children": [
+                        {
+                            "hsn_code": "04090000",
+                            "description": "NATURAL HONEY",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0410",
+            "description": "INSECTS AND OTHER EDIBLE PRODUCTS OF ANIMAL ORIGIN, NOT ELSEWHERE SPECIFIED OR INCLUDED",
+            "children": [
+                {
+                    "hsn_code": "041000",
+                    "description": "Edible products of animal origin, not",
+                    "children": [
+                        {
+                            "hsn_code": "04100010",
+                            "description": "EDIBLE PRODUCTS OF ANIMAL ORIGIN, NOT ELSEWHERE SPECIFIED OR INCLUDED EDIBLE PRODUCTS OF ANIMAL ORIGIN, NOT ELSEWHERE SPECIFIED OR INCLUDED : OF WILD ANIMALS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04100020",
+                            "description": "EDIBLE PRODUCTS OF ANIMAL ORIGIN, NOT ELSEWHERE SPECIFIED OR INCLUDED EDIBLE PRODUCTS OF ANIMAL ORIGIN, NOT ELSEWHERE SPECIFIED OR INCLUDED : OF WILD ANIMALS TURTLE EGGS AND SALANGANES NESTS (BIRDS NESTS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04100090",
+                            "description": "EDIBLE PRODUCTS OF ANIMAL ORIGIN, NOT ELSEWHERE SPECIFIED OR INCLUDED EDIBLE PRODUCTS OF ANIMAL ORIGIN, NOT ELSEWHERE SPECIFIED OR INCLUDED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "041010",
+                    "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                    "children": [
+                        {
+                            "hsn_code": "04101010",
+                            "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04101020",
+                            "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04101090",
+                            "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "041090",
+                    "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                    "children": [
+                        {
+                            "hsn_code": "04109010",
+                            "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04109020",
+                            "description": "TURTLE EGGS AND SALANGANES’ NESTS (“BIRDS’ NESTS”)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "04109090",
+                            "description": "DAIRY PRODUCE; BIRDS’ EGGS; NATURAL HONEY; EDIBLE PRODUCTS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

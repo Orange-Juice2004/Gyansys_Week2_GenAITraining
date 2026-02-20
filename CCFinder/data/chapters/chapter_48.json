@@ -1,0 +1,1840 @@
+{
+    "chapter": "48",
+    "chapter_name": "Paper and paperboard, articles made of paper pulp, or articles made ofpaper or paperboard.",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-48-paper-and-paperboard-articles-made-of-paper-pulp-or-articles-made-of-paper-or-paperboard/",
+    "hsn_tree": [
+        {
+            "hsn_code": "4801",
+            "description": "NEWSPRINT, IN ROLLS OR SHEETS",
+            "children": [
+                {
+                    "hsn_code": "480100",
+                    "description": "Newsprint, in rolls or sheets",
+                    "children": [
+                        {
+                            "hsn_code": "48010010",
+                            "description": "NEWSPRINT, IN ROLLS OR SHEETS – NEWSPRINT, IN ROLLS OR SHEETS :GLAZED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48010090",
+                            "description": "NEWSPRINT, IN ROLLS OR SHEETS – NEWSPRINT, IN ROLLS OR SHEETS :OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4802",
+            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+            "children": [
+                {
+                    "hsn_code": "480210",
+                    "description": "Hand-made paper and paperboard",
+                    "children": [
+                        {
+                            "hsn_code": "48021010",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48021020",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480220",
+                    "description": "Paper and paperboard of a kind used as a base for photo-sensitive, heat-sensitive or electro-sensitive paper or paperboard",
+                    "children": [
+                        {
+                            "hsn_code": "48022010",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48022090",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480240",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Uncoated paper and paperboard, of a kind used f or wri ting, p rinting or o ther grap hic purposes, and non-perforated punch card and punch tape paper, in rolls or rectangular (inclu…",
+                    "children": [
+                        {
+                            "hsn_code": "48024000",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480254",
+                    "description": "Weighing less than 40 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "48025410",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025420",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025430",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025440",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025450",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025490",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480255",
+                    "description": "Wieghing 40 g/m2 or more but less than 150 g/m2, in rolls",
+                    "children": [
+                        {
+                            "hsn_code": "48025510",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025520",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025530",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025540",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025550",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025560",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025570",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025590",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480256",
+                    "description": "Weighing 40 g/m2 or more but not more than 150 g/m2, in sheets with one side not exceeding 435 mm and the other side not exceeding 297 mm in the unfolded state",
+                    "children": [
+                        {
+                            "hsn_code": "48025610",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025620",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025630",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025640",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025650",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025660",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025670",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025690",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480257",
+                    "description": "Other, weighing 40 g/m2 or more but not more than 150 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "48025710",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025720",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025730",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025740",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025750",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025760",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025770",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025790",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480258",
+                    "description": "Weighing more than 150 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "48025810",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025820",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025830",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025840",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025850",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48025890",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480261",
+                    "description": "In rolls",
+                    "children": [
+                        {
+                            "hsn_code": "48026110",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48026120",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48026130",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48026140",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48026150",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48026160",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48026190",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480262",
+                    "description": "In sheets with one side not exceeding 435 mm and the other side not exceeding 297 mm in the unfolded state",
+                    "children": [
+                        {
+                            "hsn_code": "48026210",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48026220",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48026230",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48026240",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48026250",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48026260",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48026290",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480269",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "48026910",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48026920",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48026930",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48026940",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48026950",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48026960",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48026990",
+                            "description": "UNCOATED PAPER AND PAPERBOARD, OF A KIND USED FOR WRITING, PRINTING OR OTHER GRAPHIC PURPOSES, AND NON-PERFORATED PUNCH CARD AND PUNCH TAPE PAPER, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS OF ANY SIZE, OTHER THAN PAPER OF HEADING 4801 OR 4803; HA…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4803",
+            "description": "TOILET OR FACIAL TISSUE STOCK, TOWEL OR NAPKIN STOCK AND SIMILAR PAPER OF A KIND USED FOR HOUSEHOLD OR SANITARY PURPOSES, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, WHETHER OR NOT CREPED, CRINKLED, EMBOSSED,PERFORATED, SURFACE-COLOURED, SURFACEDECOR…",
+            "children": [
+                {
+                    "hsn_code": "480300",
+                    "description": "Toilet or facial tissue stock, towel or napkin stock and similar paper of a kind used for household or sanitary purposes, cellulose wadding and webs of cellulose fibres, whether or not creped, crinkled, embossed, perforated, surface-coloured, surface-dec…",
+                    "children": [
+                        {
+                            "hsn_code": "48030010",
+                            "description": "TOILET OR FACIAL TISSUE STOCK, TOWEL OR NAPKIN STOCK AND SIMILAR PAPER OF A KIND USED FOR HOUSEHOLD OR SANITARY PURPOSES, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, WHETHER OR NOT CREPED, CRINKLED, EMBOSSED, PERFORATED, SURFACE-COLOURED, SURFACE-DEC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48030090",
+                            "description": "TOILET OR FACIAL TISSUE STOCK, TOWEL OR NAPKIN STOCK AND SIMILAR PAPER OF A KIND USED FOR HOUSEHOLD OR SANITARY PURPOSES, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, WHETHER OR NOT CREPED, CRINKLED, EMBOSSED, PERFORATED, SURFACE-COLOURED, SURFACE-DEC…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4804",
+            "description": "UNCOATED KRAFT PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, OTHER THAN THAT OF HEADING 4802 OR 4803 – Kraftliner :",
+            "children": [
+                {
+                    "hsn_code": "480411",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Uncoated kraft paper and paperboard, in rolls or sheets, other than that of heading",
+                    "children": [
+                        {
+                            "hsn_code": "48041100",
+                            "description": "UNCOATED KRAFT PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, OTHER THAN THAT OF HEADING 4802 OR 4803 – KRAFTLINER : UNBLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480419",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Uncoated kraft paper and paperboard, in rolls or sheets, other than that of heading",
+                    "children": [
+                        {
+                            "hsn_code": "48041900",
+                            "description": "UNCOATED KRAFT PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, OTHER THAN THAT OF HEADING 4802 OR 4803 – KRAFTLINER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480421",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Uncoated kraft paper and paperboard, in rolls or sheets, other than that of heading",
+                    "children": [
+                        {
+                            "hsn_code": "48042100",
+                            "description": "UNCOATED KRAFT PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, OTHER THAN THAT OF HEADING 4802 OR 4803 – SACK KRAFT PAPER : UNBLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480429",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Uncoated kraft paper and paperboard, in rolls or sheets, other than that of heading",
+                    "children": [
+                        {
+                            "hsn_code": "48042900",
+                            "description": "UNCOATED KRAFT PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, OTHER THAN THAT OF HEADING 4802 OR 4803 – SACK KRAFT PAPER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480431",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Uncoated kraft paper and paperboard, in rolls or sheets, other than that of heading",
+                    "children": [
+                        {
+                            "hsn_code": "48043100",
+                            "description": "UNCOATED KRAFT PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, OTHER THAN THAT OF HEADING 4802 OR 4803 – OTHER KRAFT PAPER AND PAPERBOARD WEIGHING 150 G/M2OR LESS: UNBLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480439",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Uncoated kraft paper and paperboard, in rolls or sheets, other than that of heading",
+                    "children": [
+                        {
+                            "hsn_code": "48043900",
+                            "description": "UNCOATED KRAFT PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, OTHER THAN THAT OF HEADING 4802 OR 4803 – OTHER KRAFT PAPER AND PAPERBOARD WEIGHING 150 G/M2OR LESS: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480441",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Uncoated kraft paper and paperboard, in rolls or sheets, other than that of heading",
+                    "children": [
+                        {
+                            "hsn_code": "48044100",
+                            "description": "UNCOATED KRAFT PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, OTHER THAN THAT OF HEADING 4802 OR 4803 – OTHER KRAFT PAPER AND PAPERBOARD WEIGHING MORE THAN 150 G/M2BUT LESS THAN 225 G/M2: UNBLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480442",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Uncoated kraft paper and paperboard, in rolls or sheets, other than that of heading",
+                    "children": [
+                        {
+                            "hsn_code": "48044200",
+                            "description": "UNCOATED KRAFT PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, OTHER THAN THAT OF HEADING 4802 OR 4803 – OTHER KRAFT PAPER AND PAPERBOARD WEIGHING MORE THAN 150 G/M2BUT LESS THAN 225 G/M2: BLEACHED UNIFORMLY THROUGHOUT THE MASS AND OF WHICH MORE THAN 95% BY WE…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480449",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Uncoated kraft paper and paperboard, in rolls or sheets, other than that of heading",
+                    "children": [
+                        {
+                            "hsn_code": "48044900",
+                            "description": "UNCOATED KRAFT PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, OTHER THAN THAT OF HEADING 4802 OR 4803 – OTHER KRAFT PAPER AND PAPERBOARD WEIGHING MORE THAN 150 G/M2BUT LESS THAN 225 G/M2: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480451",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Uncoated kraft paper and paperboard, in rolls or sheets, other than that of heading",
+                    "children": [
+                        {
+                            "hsn_code": "48045100",
+                            "description": "UNCOATED KRAFT PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, OTHER THAN THAT OF HEADING 4802 OR 4803 – OTHER KRAFT PAPER AND PAPERBOARD WEIGHING 225 G/M2OR MORE UNBLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480452",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Uncoated kraft paper and paperboard, in rolls or sheets, other than that of heading",
+                    "children": [
+                        {
+                            "hsn_code": "48045200",
+                            "description": "UNCOATED KRAFT PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, OTHER THAN THAT OF HEADING 4802 OR 4803 – OTHER KRAFT PAPER AND PAPERBOARD WEIGHING 225 G/M2OR MORE BLEACHED UNIFORMLY THROUGHOUT THE MASS AND OF WHICH MORE THAN 95% BY WEIGHT OF THE TOTAL FIBRE CO…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480459",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Uncoated kraft paper and paperboard, in rolls or sheets, other than that of heading",
+                    "children": [
+                        {
+                            "hsn_code": "48045900",
+                            "description": "UNCOATED KRAFT PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, OTHER THAN THAT OF HEADING 4802 OR 4803 – OTHER KRAFT PAPER AND PAPERBOARD WEIGHING 225 G/M2OR MORE OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4805",
+            "description": "OTHER UNCOATED PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, NOT FURTHER WORKED OR PROCESSED THAN AS SPECIFIED IN NOTE 3 TO THIS CHAPTER – Fluting paper :",
+            "children": [
+                {
+                    "hsn_code": "480511",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Other uncoated paper and paperboard, in rolls or sheets, not further worked or",
+                    "children": [
+                        {
+                            "hsn_code": "48051100",
+                            "description": "OTHER UNCOATED PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, NOT FURTHER WORKED OR PROCESSED THAN AS SPECIFIED IN NOTE 3 TO THIS CHAPTER – FLUTING PAPER : SEMI-CHEMICAL FLUTING PAPER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480512",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Other uncoated paper and paperboard, in rolls or sheets, not further worked or",
+                    "children": [
+                        {
+                            "hsn_code": "48051200",
+                            "description": "OTHER UNCOATED PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, NOT FURTHER WORKED OR PROCESSED THAN AS SPECIFIED IN NOTE 3 TO THIS CHAPTER – FLUTING PAPER : STRAW FLUTING PAPER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480519",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Other uncoated paper and paperboard, in rolls or sheets, not further worked or",
+                    "children": [
+                        {
+                            "hsn_code": "48051900",
+                            "description": "OTHER UNCOATED PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, NOT FURTHER WORKED OR PROCESSED THAN AS SPECIFIED IN NOTE 3 TO THIS CHAPTER – FLUTING PAPER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480524",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Other uncoated paper and paperboard, in rolls or sheets, not further worked or",
+                    "children": [
+                        {
+                            "hsn_code": "48052400",
+                            "description": "OTHER UNCOATED PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, NOT FURTHER WORKED OR PROCESSED THAN AS SPECIFIED IN NOTE 3 TO THIS CHAPTER – TESTLINER (RECYCLED LINER BOARD) : WEIGHING 150 G/M2OR LESS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480525",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Other uncoated paper and paperboard, in rolls or sheets, not further worked or",
+                    "children": [
+                        {
+                            "hsn_code": "48052500",
+                            "description": "OTHER UNCOATED PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, NOT FURTHER WORKED OR PROCESSED THAN AS SPECIFIED IN NOTE 3 TO THIS CHAPTER – TESTLINER (RECYCLED LINER BOARD) : WEIGHING MORE THAN 150 G/M2",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480530",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Other uncoated paper and paperboard, in rolls or sheets, not further worked or",
+                    "children": [
+                        {
+                            "hsn_code": "48053000",
+                            "description": "OTHER UNCOATED PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, NOT FURTHER WORKED OR PROCESSED THAN AS SPECIFIED IN NOTE 3 TO THIS CHAPTER – TESTLINER (RECYCLED LINER BOARD) : SULPHITE WRAPPING PAPER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480540",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Other uncoated paper and paperboard, in rolls or sheets, not further worked or",
+                    "children": [
+                        {
+                            "hsn_code": "48054000",
+                            "description": "OTHER UNCOATED PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, NOT FURTHER WORKED OR PROCESSED THAN AS SPECIFIED IN NOTE 3 TO THIS CHAPTER – TESTLINER (RECYCLED LINER BOARD) : FILTER PAPER AND PAPERBOARD",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480550",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Other uncoated paper and paperboard, in rolls or sheets, not further worked or",
+                    "children": [
+                        {
+                            "hsn_code": "48055000",
+                            "description": "OTHER UNCOATED PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, NOT FURTHER WORKED OR PROCESSED THAN AS SPECIFIED IN NOTE 3 TO THIS CHAPTER – TESTLINER (RECYCLED LINER BOARD) : FELT PAPER AND PAPERBOARD",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480591",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Other uncoated paper and paperboard, in rolls or sheets, not further worked or",
+                    "children": [
+                        {
+                            "hsn_code": "48059100",
+                            "description": "OTHER UNCOATED PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, NOT FURTHER WORKED OR PROCESSED THAN AS SPECIFIED IN NOTE 3 TO THIS CHAPTER – OTHER : WEIGHING 150 G/M2OR LESS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480592",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Other uncoated paper and paperboard, in rolls or sheets, not further worked or",
+                    "children": [
+                        {
+                            "hsn_code": "48059200",
+                            "description": "OTHER UNCOATED PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, NOT FURTHER WORKED OR PROCESSED THAN AS SPECIFIED IN NOTE 3 TO THIS CHAPTER – OTHER : WEIGHING MORE THAN 150 G/M2BUT LESS THAN 225 G/M2",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480593",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Other uncoated paper and paperboard, in rolls or sheets, not further worked or",
+                    "children": [
+                        {
+                            "hsn_code": "48059300",
+                            "description": "OTHER UNCOATED PAPER AND PAPERBOARD, IN ROLLS OR SHEETS, NOT FURTHER WORKED OR PROCESSED THAN AS SPECIFIED IN NOTE 3 TO THIS CHAPTER – OTHER : WEIGHING 225 G/M2OR MORE",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4806",
+            "description": "VEGETABLE PARCHMENT, GREASEPROOF PAPERS, TRACING PAPERS AND GLASSINE AND OTHER GLAZED TRANSPARENT OR TRANSLUCENT PAPERS, IN ROLLS OR SHEETS",
+            "children": [
+                {
+                    "hsn_code": "480610",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Vegetable parchment, greaseproof papers, tracing papers and glassine and other glazed transparent or translucent papers, in rolls or sheets ~Vegetable parchment",
+                    "children": [
+                        {
+                            "hsn_code": "48061000",
+                            "description": "VEGETABLE PARCHMENT, GREASEPROOF PAPERS, TRACING PAPERS AND GLASSINE AND OTHER GLAZED TRANSPARENT OR TRANSLUCENT PAPERS, IN ROLLS OR SHEETS VEGETABLE PARCHMENT",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480620",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Vegetable parchment, greaseproof papers, tracing papers and glassine and other glazed transparent or translucent papers, in rolls or sheets ~Greaseproof papers",
+                    "children": [
+                        {
+                            "hsn_code": "48062000",
+                            "description": "VEGETABLE PARCHMENT, GREASEPROOF PAPERS, TRACING PAPERS AND GLASSINE AND OTHER GLAZED TRANSPARENT OR TRANSLUCENT PAPERS, IN ROLLS OR SHEETS GREASEPROOF PAPERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480630",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Vegetable parchment, greaseproof papers, tracing papers and glassine and other glazed transparent or translucent papers, in rolls or sheets ~Tracing papers",
+                    "children": [
+                        {
+                            "hsn_code": "48063000",
+                            "description": "VEGETABLE PARCHMENT, GREASEPROOF PAPERS, TRACING PAPERS AND GLASSINE AND OTHER GLAZED TRANSPARENT OR TRANSLUCENT PAPERS, IN ROLLS OR SHEETS TRACING PAPERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480640",
+                    "description": "Glassine and other glazed transparent or translucent papers",
+                    "children": [
+                        {
+                            "hsn_code": "48064010",
+                            "description": "VEGETABLE PARCHMENT, GREASEPROOF PAPERS, TRACING PAPERS AND GLASSINE AND OTHER GLAZED TRANSPARENT OR TRANSLUCENT PAPERS, IN ROLLS OR SHEETS – GLASSINE AND OTHER GLAZED TRANSPARENT OR TRANSLUCENT PAPERS : GLASSINE PAPERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48064090",
+                            "description": "VEGETABLE PARCHMENT, GREASEPROOF PAPERS, TRACING PAPERS AND GLASSINE AND OTHER GLAZED TRANSPARENT OR TRANSLUCENT PAPERS, IN ROLLS OR SHEETS – GLASSINE AND OTHER GLAZED TRANSPARENT OR TRANSLUCENT PAPERS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4807",
+            "description": "COMPOSITE PAPER AND PAPERBOARD (MADE BY STICKING FLAT LAYERS OF PAPER OR PAPERBOARD TOGETHER WITH AN ADHESIVE), NOT SURFACECOATED OR IMPREGNATED, WHETHER OR NOT INTERNALLY REINFORCED, IN ROLLS OR SHEETS",
+            "children": [
+                {
+                    "hsn_code": "480700",
+                    "description": "Composite paper and paperboard (made by sticking flat layers of paper or paperboard together with an adhesive), not surface-coated or impregnated, whether or not internally reinforced, in rolls or sheets",
+                    "children": [
+                        {
+                            "hsn_code": "48070010",
+                            "description": "COMPOSITE PAPER AND PAPERBOARD (MADE BY STICKING FLAT LAYERS OF PAPER OR PAPERBOARD TOGETHER WITH AN ADHESIVE), NOT SURFACE-COATED OR IMPREGNATED, WHETHER OR NOT INTERNALLY REINFORCED, IN ROLLS OR SHEETS- COMPOSITE PAPER AND PAPERBOARD (MADE BY STICKING …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48070090",
+                            "description": "COMPOSITE PAPER AND PAPERBOARD (MADE BY STICKING FLAT LAYERS OF PAPER OR PAPERBOARD TOGETHER WITH AN ADHESIVE), NOT SURFACE-COATED OR IMPREGNATED, WHETHER OR NOT INTERNALLY REINFORCED, IN ROLLS OR SHEETS- COMPOSITE PAPER AND PAPERBOARD (MADE BY STICKING …",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4808",
+            "description": "PAPER AND PAPERBOARD, CORRUGATED (WITH OR WITHOUT GLUED FLAT SURFACE SHEETS), CREPED, CRINKLED, EMBOSSED OR PERFORATED, IN ROLLS OR SHEETS, OTHER THAN PAPER OF THE KIND DESCRIBED IN HEADING 4803",
+            "children": [
+                {
+                    "hsn_code": "480810",
+                    "description": "Kraft paper, creped or crinkled, whether or not embossed or Perforated",
+                    "children": [
+                        {
+                            "hsn_code": "48081000",
+                            "description": "PAPER AND PAPERBOARD, CORRUGATED (WITH OR WITHOUT GLUED FLAT SURFACE SHEETS), CREPED, CRINKLED, EMBOSSED OR PERFORATED, IN ROLLS OR SHEETS, OTHER THAN PAPER OF THE KIND DESCRIBED IN HEADING 4803 – CORRUGATED PAPER AND PAPERBOARD, WHETHER OR NOT PERFORATE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480840",
+                    "description": "Kraft paper, creped or crinkled, whether or not embossed or perforated",
+                    "children": [
+                        {
+                            "hsn_code": "48084010",
+                            "description": "PAPER AND PAPERBOARD, CORRUGATED (WITH OR WITHOUT GLUED FLAT SURFACE SHEETS), CREPED, CRINKLED, EMBOSSED OR PERFORATED, IN ROLLS OR SHEETS, OTHER THAN PAPER OF THE KIND DESCRIBED IN HEADING 4803 -KRAFT PAPER, CREPED OR CRINKLED, WHETHER OR NOT EMBOSSED O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48084090",
+                            "description": "PAPER AND PAPERBOARD, CORRUGATED (WITH OR WITHOUT GLUED FLAT SURFACE SHEETS), CREPED, CRINKLED, EMBOSSED OR PERFORATED, IN ROLLS OR SHEETS, OTHER THAN PAPER OF THE KIND DESCRIBED IN HEADING 4803 -KRAFT PAPER, CREPED OR CRINKLED, WHETHER OR NOT EMBOSSED O…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480890",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Paper and paperboard, corrugated (with or without glued flat surface sheets), creped, crinkled, embossed or perforated, in rolls or sheets, other than paper of the kind described in …",
+                    "children": [
+                        {
+                            "hsn_code": "48089000",
+                            "description": "PAPER AND PAPERBOARD, CORRUGATED (WITH OR WITHOUT GLUED FLAT SURFACE SHEETS), CREPED, CRINKLED, EMBOSSED OR PERFORATED, IN ROLLS OR SHEETS, OTHER THAN PAPER OF THE KIND DESCRIBED IN HEADING 4803 – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4809",
+            "description": "CARBON PAPER, SELF-COPY PAPER AND OTHER COPYING OR TRANSFER PAPERS (INCLUDING COATED OR IMPREGNATED PAPER FOR DUPLICATOR STENCILS OR OFFSET PLATES), WHETHER OR NOT PRINTED, IN ROLLS OR SHEETS",
+            "children": [
+                {
+                    "hsn_code": "480920",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Carbon paper, self-copy paper and other copying or transfer papers (including coated or impregnated paper for duplicator stencils or offset plates), whether or not printed, in rolls …",
+                    "children": [
+                        {
+                            "hsn_code": "48092000",
+                            "description": "CARBON PAPER, SELF-COPY PAPER AND OTHER COPYING OR TRANSFER PAPERS (INCLUDING COATED OR IMPREGNATED PAPER FOR DUPLICATOR STENCILS OR OFFSET PLATES), WHETHER OR NOT PRINTED, IN ROLLS OR SHEETS SELF-COPY PAPER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "480990",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Carbon paper, self-copy paper and other copying or transfer papers (including coated or impregnated paper for duplicator stencils or offset plates), whether or not printed, in rolls …",
+                    "children": [
+                        {
+                            "hsn_code": "48099000",
+                            "description": "CARBON PAPER, SELF-COPY PAPER AND OTHER COPYING OR TRANSFER PAPERS (INCLUDING COATED OR IMPREGNATED PAPER FOR DUPLICATOR STENCILS OR OFFSET PLATES), WHETHER OR NOT PRINTED, IN ROLLS OR SHEETS OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4810",
+            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+            "children": [
+                {
+                    "hsn_code": "481013",
+                    "description": "In rolls",
+                    "children": [
+                        {
+                            "hsn_code": "48101310",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48101320",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48101330",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48101390",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481014",
+                    "description": "In sheets with one side not exceeding 435 mm and the other side not exceeding 297 mm in the unfolded state",
+                    "children": [
+                        {
+                            "hsn_code": "48101410",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48101420",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48101430",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48101490",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481019",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "48101910",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48101920",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48101930",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48101990",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481022",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Paper and paperboard, coated on one or both sides with kaolin (china clay) or other inorganic substances, with or without a binder, and with no other coating, whether or not surface …",
+                    "children": [
+                        {
+                            "hsn_code": "48102200",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481029",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Paper and paperboard, coated on one or both sides with kaolin (china clay) or other inorganic substances, with or without a binder, and with no other coating, whether or not surface …",
+                    "children": [
+                        {
+                            "hsn_code": "48102900",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481031",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Paper and paperboard, coated on one or both sides with kaolin (china clay) or other inorganic substances, with or without a binder, and with no other coating, whether or not surface …",
+                    "children": [
+                        {
+                            "hsn_code": "48103100",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481032",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Paper and paperboard, coated on one or both sides with kaolin (china clay) or other inorganic substances, with or without a binder, and with no other coating, whether or not surface …",
+                    "children": [
+                        {
+                            "hsn_code": "48103200",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481039",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "48103910",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48103920",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48103930",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48103990",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481092",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Paper and paperboard, coated on one or both sides with kaolin (china clay) or other inorganic substances, with or without a binder, and with no other coating, whether or not surface …",
+                    "children": [
+                        {
+                            "hsn_code": "48109200",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481099",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Paper and paperboard, coated on one or both sides with kaolin (china clay) or other inorganic substances, with or without a binder, and with no other coating, whether or not surface …",
+                    "children": [
+                        {
+                            "hsn_code": "48109900",
+                            "description": "PAPER AND PAPERBOARD, COATED ON ONE OR BOTH SIDES WITH KAOLIN (CHINA CLAY) OR OTHER INORGANIC SUBSTANCES, WITH OR WITHOUT A BINDER, AND WITH NO OTHER COATING, WHETHER OR NOT SURFACE – COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLU…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4811",
+            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACEDECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEAD…",
+            "children": [
+                {
+                    "hsn_code": "481110",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Paper, paperboard, cellulose wadding and webs of cellulose fibres, coated, impregnated, covered, surface – coloured , surface -decorated or printed, in rolls or rectangular (includin…",
+                    "children": [
+                        {
+                            "hsn_code": "48111000",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481141",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Paper, paperboard, cellulose wadding and webs of cellulose fibres, coated, impregnated, covered, surface – coloured , surface -decorated or printed, in rolls or rectangular (includin…",
+                    "children": [
+                        {
+                            "hsn_code": "48114100",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481149",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Paper, paperboard, cellulose wadding and webs of cellulose fibres, coated, impregnated, covered, surface – coloured , surface -decorated or printed, in rolls or rectangular (includin…",
+                    "children": [
+                        {
+                            "hsn_code": "48114900",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481151",
+                    "description": "Bleached weighing more than 150 g/sqm",
+                    "children": [
+                        {
+                            "hsn_code": "48115110",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48115190",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481159",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "48115910",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48115990",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481160",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Paper, paperboard, cellulose wadding and webs of cellulose fibres, coated, impregnated, covered, surface – coloured , surface -decorated or printed, in rolls or rectangular (includin…",
+                    "children": [
+                        {
+                            "hsn_code": "48116000",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481190",
+                    "description": "Other paper, paperboard, cellulose wadding and webs of cellulose fibres",
+                    "children": [
+                        {
+                            "hsn_code": "48119011",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48119012",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48119013",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48119014",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48119015",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48119016",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48119017",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48119018",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48119091",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48119093",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48119094",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48119095",
+                            "description": "Paper, paperboard, cellulose wadding and webs of cellulose fibres, coated, impregnated, covered, surface-coloured, surface-decorated or printed, in rolls or rectangular (including square) sheets, of any size, other than goods of the kind described in heading 4803, 4809 or 4810-  Other paper, paperboard, cellulose wadding and webs of cellulose fibres : Other: Thermal paper in jumbo rolls (of size 1 m and above in width and less than 5,000 m in length)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48119096",
+                            "description": "Paper, paperboard, cellulose wadding and webs of cellulose fibres, coated, impregnated, covered, surface-coloured, surface-decorated or printed, in rolls or rectangular (including square) sheets, of any size, other than goods of the kind described in heading 4803, 4809 or 4810-  Other paper, paperboard, cellulose wadding and webs of cellulose fibres : Other: Thermal paper in rolls of size less than 1 m in width",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48119099",
+                            "description": "PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, COATED, IMPREGNATED, COVERED, SURFACE-COLOURED, SURFACE-DECORATED OR PRINTED, IN ROLLS OR RECTANGULAR (INCLUDING SQUARE) SHEETS, OF ANY SIZE, OTHER THAN GOODS OF THE KIND DESCRIBED IN HEA…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4812",
+            "description": "FILTER BLOCKS, SLABS AND PLATES, OF PAPER PULP",
+            "children": [
+                {
+                    "hsn_code": "481200",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Filter blocks, slabs and plates, of paper pulp~Filter blocks, slabs and plates, of paper pulp",
+                    "children": [
+                        {
+                            "hsn_code": "48120000",
+                            "description": "FILTER BLOCKS, SLABS AND PLATES, OF PAPER PULP",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4813",
+            "description": "CIGARETTE PAPER, WHETHER OR NOT CUT TO SIZE OR IN THE FORM OF BOOKLETS OR TUBES",
+            "children": [
+                {
+                    "hsn_code": "481310",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Cigarette paper, whether or not cut to size",
+                    "children": [
+                        {
+                            "hsn_code": "48131000",
+                            "description": "CIGARETTE PAPER, WHETHER OR NOT CUT TO SIZE OR IN THE FORM OF BOOKLETS OR TUBES IN THE FORM OF BOOKLETS OR TUBES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481320",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Cigarette paper, whether or not cut to size",
+                    "children": [
+                        {
+                            "hsn_code": "48132000",
+                            "description": "CIGARETTE PAPER, WHETHER OR NOT CUT TO SIZE OR IN THE FORM OF BOOKLETS OR TUBES IN ROLLS OF A WIDTH NOT EXCEEDING 5 CM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481390",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "48139010",
+                            "description": "CIGARETTE PAPER, WHETHER OR NOT CUT TO SIZE OR IN THE FORM OF BOOKLETS OR TUBES – OTHER : CIGARETTE PAPER IN BULK, OR IN SHEETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48139090",
+                            "description": "CIGARETTE PAPER, WHETHER OR NOT CUT TO SIZE OR IN THE FORM OF BOOKLETS OR TUBES – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4814",
+            "description": "WALLPAPER AND SIMILAR WALL COVERINGS; WINDOW TRANSPARENCIES OF PAPER",
+            "children": [
+                {
+                    "hsn_code": "481420",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Wallpaper and similar wall coverings; window transparencies of paper~Wallpaper and similar wall coverings, consisting of paper coated or covered, on the face side, with a grained, em…",
+                    "children": [
+                        {
+                            "hsn_code": "48142000",
+                            "description": "WALLPAPER AND SIMILAR WALL COVERINGS; WINDOW TRANSPARENCIES OF PAPER – WALLPAPER AND SIMILAR WALL COVERINGS, CONSISTING OF PAPER COATED OR COVERED, ON THE FACE SIDE, WITH A GRAINED, EMBOSSED, COLOURED, DESIGN-PRINTED OR OTHERWISE DECORATED LAYER OF PLAST…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481490",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Wallpaper and similar wall coverings; window transparencies of paper~Other",
+                    "children": [
+                        {
+                            "hsn_code": "48149000",
+                            "description": "WALLPAPER AND SIMILAR WALL COVERINGS; WINDOW TRANSPARENCIES OF PAPER – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4815",
+            "description": "OMITTED",
+            "children": []
+        },
+        {
+            "hsn_code": "4816",
+            "description": "CARBON-PAPER, SELF-COPY PAPER AND OTHER COPYING OR TRANSFER PAPERS (OTHER THAN THOSE OF HEADING 4809), DUPLICATOR STENCILS AND OFFSET PLATES, OF PAPER, WHETHER OR NOT PUT UP IN BOXES",
+            "children": [
+                {
+                    "hsn_code": "481620",
+                    "description": "Self-copy paper",
+                    "children": [
+                        {
+                            "hsn_code": "48162010",
+                            "description": "CARBON-PAPER, SELF-COPY PAPER AND OTHER COPYING OR TRANSFER PAPERS (OTHER THAN THOSE OF HEADING 4809), DUPLICATOR STENCILS AND OFFSET PLATES, OF PAPER, WHETHER OR NOT PUT UP IN BOXES – SELF-COPY PAPER : DUPLICATING PAPER, CUT TO SIZE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48162020",
+                            "description": "CARBON-PAPER, SELF-COPY PAPER AND OTHER COPYING OR TRANSFER PAPERS (OTHER THAN THOSE OF HEADING 4809), DUPLICATOR STENCILS AND OFFSET PLATES, OF PAPER, WHETHER OR NOT PUT UP IN BOXES – SELF-COPY PAPER : PAPER FOR FAX MACHINE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48162090",
+                            "description": "CARBON-PAPER, SELF-COPY PAPER AND OTHER COPYING OR TRANSFER PAPERS (OTHER THAN THOSE OF HEADING 4809), DUPLICATOR STENCILS AND OFFSET PLATES, OF PAPER, WHETHER OR NOT PUT UP IN BOXES – SELF-COPY PAPER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481690",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "48169010",
+                            "description": "CARBON-PAPER, SELF-COPY PAPER AND OTHER COPYING OR TRANSFER PAPERS (OTHER THAN THOSE OF HEADING 4809), DUPLICATOR STENCILS AND OFFSET PLATES, OF PAPER, WHETHER OR NOT PUT UP IN BOXES – OTHER : OTHER COPYING OR TRANSFER PAPERS (EXCLUDING PRINTED TRANSFER)…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48169020",
+                            "description": "CARBON-PAPER, SELF-COPY PAPER AND OTHER COPYING OR TRANSFER PAPERS (OTHER THAN THOSE OF HEADING 4809), DUPLICATOR STENCILS AND OFFSET PLATES, OF PAPER, WHETHER OR NOT PUT UP IN BOXES – OTHER : CALCULATING MACHINE PAPER IN ROLLS AND STRIPS NOT EXCEEDING 1…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48169090",
+                            "description": "CARBON-PAPER, SELF-COPY PAPER AND OTHER COPYING OR TRANSFER PAPERS (OTHER THAN THOSE OF HEADING 4809), DUPLICATOR STENCILS AND OFFSET PLATES, OF PAPER, WHETHER OR NOT PUT UP IN BOXES – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4817",
+            "description": "ENVELOPES, LETTER CARDS, PLAIN POSTCARDS AND CORRESPONDENCE CARDS, OF PAPER OR PAPERBOARD; BOXES, POUCHES, WALLETS AND WRITING COMPENDIUMS, OF PAPER OR PAPERBOARD, CONTAINING AN ASSORTMENT OF PAPER STATIONERY",
+            "children": [
+                {
+                    "hsn_code": "481710",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Envelopes, letter cards, plain postcards and c or re s p on d enc e c ar ds, o f pa pe r o r paperboard; boxes, pouches, wallets and writing compendiums, of paper or paperboard, cont…",
+                    "children": [
+                        {
+                            "hsn_code": "48171000",
+                            "description": "ENVELOPES, LETTER CARDS, PLAIN POSTCARDS AND CORRESPONDENCE CARDS, OF PAPER OR PAPERBOARD; BOXES, POUCHES, WALLETS AND WRITING COMPENDIUMS, OF PAPER OR PAPERBOARD, CONTAINING AN ASSORTMENT OF PAPER STATIONERY – ENVELOPES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481720",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Envelopes, letter cards, plain postcards and c or re s p on d enc e c ar ds, o f pa pe r o r paperboard; boxes, pouches, wallets and writing compendiums, of paper or paperboard, cont…",
+                    "children": [
+                        {
+                            "hsn_code": "48172000",
+                            "description": "ENVELOPES, LETTER CARDS, PLAIN POSTCARDS AND CORRESPONDENCE CARDS, OF PAPER OR PAPERBOARD; BOXES, POUCHES, WALLETS AND WRITING COMPENDIUMS, OF PAPER OR PAPERBOARD, CONTAINING AN ASSORTMENT OF PAPER STATIONERY – LETTER CARDS, PLAIN POSTCARDS AND CORRESPON…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481730",
+                    "description": "Boxes, pouches, wallets and writing compendiums, of paper or paperboard, containing an assortment of paper stationery",
+                    "children": [
+                        {
+                            "hsn_code": "48173010",
+                            "description": "ENVELOPES, LETTER CARDS, PLAIN POSTCARDS AND CORRESPONDENCE CARDS, OF PAPER OR PAPERBOARD; BOXES, POUCHES, WALLETS AND WRITING COMPENDIUMS, OF PAPER OR PAPERBOARD, CONTAINING AN ASSORTMENT OF PAPER STATIONERY – BOXES, POUCHES, WALLETS AND WRITING COMPEND…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48173090",
+                            "description": "ENVELOPES, LETTER CARDS, PLAIN POSTCARDS AND CORRESPONDENCE CARDS, OF PAPER OR PAPERBOARD; BOXES, POUCHES, WALLETS AND WRITING COMPENDIUMS, OF PAPER OR PAPERBOARD, CONTAINING AN ASSORTMENT OF PAPER STATIONERY – BOXES, POUCHES, WALLETS AND WRITING COMPEND…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4818",
+            "description": "TOILET PAPER AND SIMILAR PAPER, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES, OF A KIND USED FOR HOUSEHOLD OR SANITARY PURPOSES, IN ROLLS OF A WIDTH NOT EXCEEDING 36 CM, OR CUT TO SIZE OR SHAPE; HANDKERCHIEFS, CLEANSING TISSUES, TOWELS, TABLE CLOTHS, SE…",
+            "children": [
+                {
+                    "hsn_code": "481810",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Toilet paper and similar paper, cellulose wadding or webs of cellulose fibres, of a kind used for household or sanitary purposes, in rolls of a width not exceeding 36 cm, or cut to s…",
+                    "children": [
+                        {
+                            "hsn_code": "48181000",
+                            "description": "TOILET PAPER AND SIMILAR PAPER, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES, OF A KIND USED FOR HOUSEHOLD OR SANITARY PURPOSES, IN ROLLS OF A WIDTH NOT EXCEEDING 36 CM, OR CUT TO SIZE OR SHAPE; HANDKERCHIEFS, CLEANSING TISSUES, TOWELS, TABLE CLOTHS, SE…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481820",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Toilet paper and similar paper, cellulose wadding or webs of cellulose fibres, of a kind used for household or sanitary purposes, in rolls of a width not exceeding 36 cm, or cut to s…",
+                    "children": [
+                        {
+                            "hsn_code": "48182000",
+                            "description": "TOILET PAPER AND SIMILAR PAPER, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES, OF A KIND USED FOR HOUSEHOLD OR SANITARY PURPOSES, IN ROLLS OF A WIDTH NOT EXCEEDING 36 CM, OR CUT TO SIZE OR SHAPE; HANDKERCHIEFS, CLEANSING TISSUES, TOWELS, TABLE CLOTHS, SE…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481830",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Toilet paper and similar paper, cellulose wadding or webs of cellulose fibres, of a kind used for household or sanitary purposes, in rolls of a width not exceeding 36 cm, or cut to s…",
+                    "children": [
+                        {
+                            "hsn_code": "48183000",
+                            "description": "TOILET PAPER AND SIMILAR PAPER, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES, OF A KIND USED FOR HOUSEHOLD OR SANITARY PURPOSES, IN ROLLS OF A WIDTH NOT EXCEEDING 36 CM, OR CUT TO SIZE OR SHAPE; HANDKERCHIEFS, CLEANSING TISSUES, TOWELS, TABLE CLOTHS, SE…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481840",
+                    "description": "Sanitary towels and tampons, napkins and napkin liners for babies and similar sanitary articles",
+                    "children": []
+                },
+                {
+                    "hsn_code": "481850",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Toilet paper and similar paper, cellulose wadding or webs of cellulose fibres, of a kind used for household or sanitary purposes, in rolls of a width not exceeding 36 cm, or cut to s…",
+                    "children": [
+                        {
+                            "hsn_code": "48185000",
+                            "description": "TOILET PAPER AND SIMILAR PAPER, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES, OF A KIND USED FOR HOUSEHOLD OR SANITARY PURPOSES, IN ROLLS OF A WIDTH NOT EXCEEDING 36 CM, OR CUT TO SIZE OR SHAPE; HANDKERCHIEFS, CLEANSING TISSUES, TOWELS, TABLE CLOTHS, SE…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481890",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Toilet paper and similar paper, cellulose wadding or webs of cellulose fibres, of a kind used for household or sanitary purposes, in rolls of a width not exceeding 36 cm, or cut to s…",
+                    "children": [
+                        {
+                            "hsn_code": "48189000",
+                            "description": "TOILET PAPER AND SIMILAR PAPER, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES, OF A KIND USED FOR HOUSEHOLD OR SANITARY PURPOSES, IN ROLLS OF A WIDTH NOT EXCEEDING 36 CM, OR CUT TO SIZE OR SHAPE; HANDKERCHIEFS, CLEANSING TISSUES, TOWELS, TABLE CLOTHS, SE…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4819",
+            "description": "CARTONS, BOXES, CASES, BAGS AND OTHER PACKING CONTAINERS, OF PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES; BOX FILES, LETTER TRAYS, AND SIMILAR ARTICLES, OF PAPER OR PAPERBOARD OF A KIND USED IN OFFICES, SHOPS OR THE LIKE",
+            "children": [
+                {
+                    "hsn_code": "481910",
+                    "description": "Cartons, boxes and cases, of corrugated paper or paperboard",
+                    "children": [
+                        {
+                            "hsn_code": "48191010",
+                            "description": "CARTONS, BOXES, CASES, BAGS AND OTHER PACKING CONTAINERS, OF PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES; BOX FILES, LETTER TRAYS, AND SIMILAR ARTICLES, OF PAPER OR PAPERBOARD OF A KIND USED IN OFFICES, SHOPS OR THE LIKE 4819 10 CART…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48191090",
+                            "description": "CARTONS, BOXES, CASES, BAGS AND OTHER PACKING CONTAINERS, OF PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES; BOX FILES, LETTER TRAYS, AND SIMILAR ARTICLES, OF PAPER OR PAPERBOARD OF A KIND USED IN OFFICES, SHOPS OR THE LIKE 4819 10 CART…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481920",
+                    "description": "Folding cartons, boxes and cases, of non-corrugated paper and paperboard",
+                    "children": [
+                        {
+                            "hsn_code": "48192010",
+                            "description": "CARTONS, BOXES, CASES, BAGS AND OTHER PACKING CONTAINERS, OF PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES; BOX FILES, LETTER TRAYS, AND SIMILAR ARTICLES, OF PAPER OR PAPERBOARD OF A KIND USED IN OFFICES, SHOPS OR THE LIKE- FOLDING CAR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48192020",
+                            "description": "CARTONS, BOXES, CASES, BAGS AND OTHER PACKING CONTAINERS, OF PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES; BOX FILES, LETTER TRAYS, AND SIMILAR ARTICLES, OF PAPER OR PAPERBOARD OF A KIND USED IN OFFICES, SHOPS OR THE LIKE- FOLDING CAR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48192090",
+                            "description": "CARTONS, BOXES, CASES, BAGS AND OTHER PACKING CONTAINERS, OF PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES; BOX FILES, LETTER TRAYS, AND SIMILAR ARTICLES, OF PAPER OR PAPERBOARD OF A KIND USED IN OFFICES, SHOPS OR THE LIKE- FOLDING CAR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481930",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Cartons, boxes, cases, bags and other packing containers, of paper, paperboard, cellulose wadding or webs of cellulose fibres; box files, letter trays, and similar articles, of paper…",
+                    "children": [
+                        {
+                            "hsn_code": "48193000",
+                            "description": "CARTONS, BOXES, CASES, BAGS AND OTHER PACKING CONTAINERS, OF PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES; BOX FILES, LETTER TRAYS, AND SIMILAR ARTICLES, OF PAPER OR PAPERBOARD OF A KIND USED IN OFFICES, SHOPS OR THE LIKE – SACKS AND …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481940",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Cartons, boxes, cases, bags and other packing containers, of paper, paperboard, cellulose wadding or webs of cellulose fibres; box files, letter trays, and similar articles, of paper…",
+                    "children": [
+                        {
+                            "hsn_code": "48194000",
+                            "description": "CARTONS, BOXES, CASES, BAGS AND OTHER PACKING CONTAINERS, OF PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES; BOX FILES, LETTER TRAYS, AND SIMILAR ARTICLES, OF PAPER OR PAPERBOARD OF A KIND USED IN OFFICES, SHOPS OR THE LIKE – OTHER SACK…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481950",
+                    "description": "Other packing containers, including record sleeves",
+                    "children": [
+                        {
+                            "hsn_code": "48195010",
+                            "description": "CARTONS, BOXES, CASES, BAGS AND OTHER PACKING CONTAINERS, OF PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES; BOX FILES, LETTER TRAYS, AND SIMILAR ARTICLES, OF PAPER OR PAPERBOARD OF A KIND USED IN OFFICES, SHOPS OR THE LIKE – OTHER PACK…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48195090",
+                            "description": "CARTONS, BOXES, CASES, BAGS AND OTHER PACKING CONTAINERS, OF PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES; BOX FILES, LETTER TRAYS, AND SIMILAR ARTICLES, OF PAPER OR PAPERBOARD OF A KIND USED IN OFFICES, SHOPS OR THE LIKE – OTHER PACK…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "481960",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Cartons, boxes, cases, bags and other packing containers, of paper, paperboard, cellulose wadding or webs of cellulose fibres; box files, letter trays, and similar articles, of paper…",
+                    "children": [
+                        {
+                            "hsn_code": "48196000",
+                            "description": "CARTONS, BOXES, CASES, BAGS AND OTHER PACKING CONTAINERS, OF PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES; BOX FILES, LETTER TRAYS, AND SIMILAR ARTICLES, OF PAPER OR PAPERBOARD OF A KIND USED IN OFFICES, SHOPS OR THE LIKE – BOX FILES,…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4820",
+            "description": "REGISTERS, ACCOUNT BOOKS, NOTE BOOKS, ORDER BOOKS, RECEIPT BOOKS, LETTER PADS, MEMORANDUM PADS, DIARIES AND SIMILAR ARTICLES, EXCISE BOOKS, BLOTTING-PADS, BINDERS (LOOSELEAF OR OTHER), FOLDERS, FILE COVERS, MANIFOLD BUSINESS FORMS, INTERLEAVED CARBON SET…",
+            "children": [
+                {
+                    "hsn_code": "482010",
+                    "description": "Registers, account books, note books, order books, receipt books, letter pads, memorandum pads, diaries and similar articles",
+                    "children": [
+                        {
+                            "hsn_code": "48201010",
+                            "description": "REGISTERS, ACCOUNT BOOKS, NOTE BOOKS, ORDER BOOKS, RECEIPT BOOKS, LETTER PADS, MEMORANDUM PADS, DIARIES AND SIMILAR ARTICLES, EXCISE BOOKS, BLOTTING-PADS, BINDERS (LOOSE-LEAF OR OTHER), FOLDERS, FILE COVERS, MANIFOLD BUSINESS FORMS, INTERLEAVED CARBON SE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48201020",
+                            "description": "REGISTERS, ACCOUNT BOOKS, NOTE BOOKS, ORDER BOOKS, RECEIPT BOOKS, LETTER PADS, MEMORANDUM PADS, DIARIES AND SIMILAR ARTICLES, EXCISE BOOKS, BLOTTING-PADS, BINDERS (LOOSE-LEAF OR OTHER), FOLDERS, FILE COVERS, MANIFOLD BUSINESS FORMS, INTERLEAVED CARBON SE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48201090",
+                            "description": "REGISTERS, ACCOUNT BOOKS, NOTE BOOKS, ORDER BOOKS, RECEIPT BOOKS, LETTER PADS, MEMORANDUM PADS, DIARIES AND SIMILAR ARTICLES, EXCISE BOOKS, BLOTTING-PADS, BINDERS (LOOSE-LEAF OR OTHER), FOLDERS, FILE COVERS, MANIFOLD BUSINESS FORMS, INTERLEAVED CARBON SE…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "482020",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Registers, account books, note books, order books, receipt books , letter pads ,memorandum pads, diaries and similar articles, exercise books, blotting-pads, binders (loose- leaf or …",
+                    "children": [
+                        {
+                            "hsn_code": "48202000",
+                            "description": "REGISTERS, ACCOUNT BOOKS, NOTE BOOKS, ORDER BOOKS, RECEIPT BOOKS, LETTER PADS, MEMORANDUM PADS, DIARIES AND SIMILAR ARTICLES, EXCISE BOOKS, BLOTTING-PADS, BINDERS (LOOSE-LEAF OR OTHER), FOLDERS, FILE COVERS, MANIFOLD BUSINESS FORMS, INTERLEAVED CARBON SE…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "482030",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Registers, account books, note books, order books, receipt books , letter pads ,memorandum pads, diaries and similar articles, exercise books, blotting-pads, binders (loose- leaf or …",
+                    "children": [
+                        {
+                            "hsn_code": "48203000",
+                            "description": "REGISTERS, ACCOUNT BOOKS, NOTE BOOKS, ORDER BOOKS, RECEIPT BOOKS, LETTER PADS, MEMORANDUM PADS, DIARIES AND SIMILAR ARTICLES, EXCISE BOOKS, BLOTTING-PADS, BINDERS (LOOSE-LEAF OR OTHER), FOLDERS, FILE COVERS, MANIFOLD BUSINESS FORMS, INTERLEAVED CARBON SE…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "482040",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Registers, account books, note books, order books, receipt books , letter pads ,memorandum pads, diaries and similar articles, exercise books, blotting-pads, binders (loose- leaf or …",
+                    "children": [
+                        {
+                            "hsn_code": "48204000",
+                            "description": "REGISTERS, ACCOUNT BOOKS, NOTE BOOKS, ORDER BOOKS, RECEIPT BOOKS, LETTER PADS, MEMORANDUM PADS, DIARIES AND SIMILAR ARTICLES, EXCISE BOOKS, BLOTTING-PADS, BINDERS (LOOSE-LEAF OR OTHER), FOLDERS, FILE COVERS, MANIFOLD BUSINESS FORMS, INTERLEAVED CARBON SE…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "482050",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Registers, account books, note books, order books, receipt books , letter pads ,memorandum pads, diaries and similar articles, exercise books, blotting-pads, binders (loose- leaf or …",
+                    "children": [
+                        {
+                            "hsn_code": "48205000",
+                            "description": "REGISTERS, ACCOUNT BOOKS, NOTE BOOKS, ORDER BOOKS, RECEIPT BOOKS, LETTER PADS, MEMORANDUM PADS, DIARIES AND SIMILAR ARTICLES, EXCISE BOOKS, BLOTTING-PADS, BINDERS (LOOSE-LEAF OR OTHER), FOLDERS, FILE COVERS, MANIFOLD BUSINESS FORMS, INTERLEAVED CARBON SE…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "482090",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "48209010",
+                            "description": "REGISTERS, ACCOUNT BOOKS, NOTE BOOKS, ORDER BOOKS, RECEIPT BOOKS, LETTER PADS, MEMORANDUM PADS, DIARIES AND SIMILAR ARTICLES, EXCISE BOOKS, BLOTTING-PADS, BINDERS (LOOSE-LEAF OR OTHER), FOLDERS, FILE COVERS, MANIFOLD BUSINESS FORMS, INTERLEAVED CARBON SE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48209090",
+                            "description": "REGISTERS, ACCOUNT BOOKS, NOTE BOOKS, ORDER BOOKS, RECEIPT BOOKS, LETTER PADS, MEMORANDUM PADS, DIARIES AND SIMILAR ARTICLES, EXCISE BOOKS, BLOTTING-PADS, BINDERS (LOOSE-LEAF OR OTHER), FOLDERS, FILE COVERS, MANIFOLD BUSINESS FORMS, INTERLEAVED CARBON SE…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4821",
+            "description": "PAPER OR PAPERBOARD LABELS OF ALL KINDS, WHETHER OR NOT PRINTED",
+            "children": [
+                {
+                    "hsn_code": "482110",
+                    "description": "Printed",
+                    "children": [
+                        {
+                            "hsn_code": "48211010",
+                            "description": "PAPER OR PAPERBOARD LABELS OF ALL KINDS, WHETHER OR NOT PRINTED – PRINTED : PAPER TAGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48211020",
+                            "description": "PAPER OR PAPERBOARD LABELS OF ALL KINDS, WHETHER OR NOT PRINTED – PRINTED : LABELS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48211090",
+                            "description": "PAPER OR PAPERBOARD LABELS OF ALL KINDS, WHETHER OR NOT PRINTED – PRINTED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "482190",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "48219010",
+                            "description": "PAPER OR PAPERBOARD LABELS OF ALL KINDS, WHETHER OR NOT PRINTED – OTHER: LABELS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48219090",
+                            "description": "PAPER OR PAPERBOARD LABELS OF ALL KINDS, WHETHER OR NOT PRINTED – OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4822",
+            "description": "BOBBINS, SPOOLS, COPS AND SIMILAR SUPPORTS OF PAPER PULP, PAPER OR PAPERBOARD (WHETHER OR NOT PERFORATED OR HARDENED)",
+            "children": [
+                {
+                    "hsn_code": "482210",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Bobbins, spools, cops and similar supports of paper pulp, paper or paperboard (whether or not perforated or hardened)~Of a kind used for winding textile yarn",
+                    "children": [
+                        {
+                            "hsn_code": "48221000",
+                            "description": "BOBBINS, SPOOLS, COPS AND SIMILAR SUPPORTS OF PAPER PULP, PAPER OR PAPERBOARD (WHETHER OR NOT PERFORATED OR HARDENED) – OF A KIND USED FOR WINDING TEXTILE YARN",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "482290",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "48229010",
+                            "description": "BOBBINS, SPOOLS, COPS AND SIMILAR SUPPORTS OF PAPER PULP, PAPER OR PAPERBOARD (WHETHER OR NOT PERFORATED OR HARDENED) – OTHER : PAPER TUBES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48229090",
+                            "description": "BOBBINS, SPOOLS, COPS AND SIMILAR SUPPORTS OF PAPER PULP, PAPER OR PAPERBOARD (WHETHER OR NOT PERFORATED OR HARDENED) – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4823",
+            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBERS, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPERPULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBERS",
+            "children": [
+                {
+                    "hsn_code": "482320",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Other paper, paperboard, cellulose wadding and webs of cellulose fibers, cut to size or shape; other articles of  paperpulp, paper, paperboard, cellulose wadding or webs of cellulose…",
+                    "children": [
+                        {
+                            "hsn_code": "48232000",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – FILTER PAPER AND PAPERBOARD",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "482340",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Other paper, paperboard, cellulose wadding and webs of cellulose fibers, cut to size or shape; other articles of  paperpulp, paper, paperboard, cellulose wadding or webs of cellulose…",
+                    "children": [
+                        {
+                            "hsn_code": "48234000",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – ROLLS, SHEETS AND DIALS, PRINTED FOR SELF-RECORDING APPARATUS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "482361",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Other paper, paperboard, cellulose wadding and webs of cellulose fibers, cut to size or shape; other articles of  paperpulp, paper, paperboard, cellulose wadding or webs of cellulose…",
+                    "children": [
+                        {
+                            "hsn_code": "48236100",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – TRAYS,DISHES,PLATES, CUPS AND THE LIKE, OF PAPER OR PAPERBOARD…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "482369",
+                    "description": "PAPER AND PAPERBOARD; ARTICLES OF PAPER PULP, OF PAPER OR OF PAPERBOARD~Other paper, paperboard, cellulose wadding and webs of cellulose fibers, cut to size or shape; other articles of  paperpulp, paper, paperboard, cellulose wadding or webs of cellulose…",
+                    "children": [
+                        {
+                            "hsn_code": "48236900",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – TRAYS,DISHES,PLATES, CUPS AND THE LIKE, OF PAPER OR PAPERBOARD…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "482370",
+                    "description": "Moulded or pressed article of paper pulp",
+                    "children": [
+                        {
+                            "hsn_code": "48237010",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – MOULDED OR PRESSED ARTICLE OF PAPER PULP : PAPER PULP MOULDED …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48237020",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – MOULDED OR PRESSED ARTICLE OF PAPER PULP : WOOD PULP BOARD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48237030",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – MOULDED OR PRESSED ARTICLE OF PAPER PULP : ARTICLES MADE OF PA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48237090",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – MOULDED OR PRESSED ARTICLE OF PAPER PULP : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "482390",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "48239011",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – OTHER : BRAILLE PAPER, CELLULOSE IN SOLE BOARD OR SHEET; PACKI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48239012",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – OTHER : BRAILLE PAPER, CELLULOSE IN SOLE BOARD OR SHEET; PACKI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48239013",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – OTHER : BRAILLE PAPER, CELLULOSE IN SOLE BOARD OR SHEET; PACKI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48239014",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – OTHER : BRAILLE PAPER, CELLULOSE IN SOLE BOARD OR SHEET; PACKI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48239015",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – OTHER : BRAILLE PAPER, CELLULOSE IN SOLE BOARD OR SHEET; PACKI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48239016",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – OTHER : BRAILLE PAPER, CELLULOSE IN SOLE BOARD OR SHEET; PACKI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48239017",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – OTHER : BRAILLE PAPER, CELLULOSE IN SOLE BOARD OR SHEET; PACKI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48239018",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – OTHER : BRAILLE PAPER, CELLULOSE IN SOLE BOARD OR SHEET; PACKI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48239019",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – OTHER : BRAILLE PAPER, CELLULOSE IN SOLE BOARD OR SHEET; PACKI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48239021",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – OTHER : PRE-PUNCHED CARDS; MONOTYPE AND NEWSTAPE PAPER IN STRI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48239022",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – OTHER : PRE-PUNCHED CARDS; MONOTYPE AND NEWSTAPE PAPER IN STRI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48239023",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – OTHER : PRE-PUNCHED CARDS; MONOTYPE AND NEWSTAPE PAPER IN STRI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48239030",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – OTHER : PLAIN OR EMBOSSED SEALS MADE OF PAPER, LAMINATED PAPER…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "48239090",
+                            "description": "OTHER PAPER, PAPERBOARD, CELLULOSE WADDING AND WEBS OF CELLULOSE FIBRES, CUT TO SIZE OR SHAPE; OTHER ARTICLES OF PAPER PULP, PAPER, PAPERBOARD, CELLULOSE WADDING OR WEBS OF CELLULOSE FIBRES – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

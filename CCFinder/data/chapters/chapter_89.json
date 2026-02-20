@@ -1,0 +1,370 @@
+{
+    "chapter": "89",
+    "chapter_name": "Ships, Boats, and Floating Structures",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-89-ships-boats-and-floating-structures/",
+    "hsn_tree": [
+        {
+            "hsn_code": "8901",
+            "description": "CRUISE SHIPS, EXCURSION BOATS , FERRY-BOATS, CARGO SHIPS, BARGES AND SIMILAR VESSELS FOR THE TRANSPORT OF PERSONS OR GOODS",
+            "children": [
+                {
+                    "hsn_code": "890110",
+                    "description": "Cruise ships, excursion boats and similar vessels principally designed for the transport of persons; ferryboats of all kinds",
+                    "children": [
+                        {
+                            "hsn_code": "89011010",
+                            "description": "CRUISE SHIPS, EXCURSION BOATS , FERRY-BOATS, CARGO SHIPS, BARGES AND SIMILAR VESSELS FOR THE TRANSPORT OF PERSONS OR GOODS – CRUISE SHIPS, EXCURSION BOATS AND SIMILAR VESSELS PRINCIPALLY DESIGNED FOR THE TRANSPORT OF PERSONS; FERRY-BOATS OF ALL KINDS: SH…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "89011020",
+                            "description": "CRUISE SHIPS, EXCURSION BOATS , FERRY-BOATS, CARGO SHIPS, BARGES AND SIMILAR VESSELS FOR THE TRANSPORT OF PERSONS OR GOODS – CRUISE SHIPS, EXCURSION BOATS AND SIMILAR VESSELS PRINCIPALLY DESIGNED FOR THE TRANSPORT OF PERSONS; FERRY-BOATS OF ALL KINDS: LA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "89011030",
+                            "description": "CRUISE SHIPS, EXCURSION BOATS , FERRY-BOATS, CARGO SHIPS, BARGES AND SIMILAR VESSELS FOR THE TRANSPORT OF PERSONS OR GOODS – CRUISE SHIPS, EXCURSION BOATS AND SIMILAR VESSELS PRINCIPALLY DESIGNED FOR THE TRANSPORT OF PERSONS; FERRY-BOATS OF ALL KINDS: BO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "89011040",
+                            "description": "CRUISE SHIPS, EXCURSION BOATS , FERRY-BOATS, CARGO SHIPS, BARGES AND SIMILAR VESSELS FOR THE TRANSPORT OF PERSONS OR GOODS – CRUISE SHIPS, EXCURSION BOATS AND SIMILAR VESSELS PRINCIPALLY DESIGNED FOR THE TRANSPORT OF PERSONS; FERRY-BOATS OF ALL KINDS: BA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "89011090",
+                            "description": "CRUISE SHIPS, EXCURSION BOATS , FERRY-BOATS, CARGO SHIPS, BARGES AND SIMILAR VESSELS FOR THE TRANSPORT OF PERSONS OR GOODS – CRUISE SHIPS, EXCURSION BOATS AND SIMILAR VESSELS PRINCIPALLY DESIGNED FOR THE TRANSPORT OF PERSONS; FERRY-BOATS OF ALL KINDS: OT…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "890120",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Cruise ships, excursion boats , ferry-boats, cargo ships, barges and similar vessels for the transport of persons or goods~Tankers",
+                    "children": [
+                        {
+                            "hsn_code": "89012000",
+                            "description": "CRUISE SHIPS, EXCURSION BOATS , FERRY-BOATS, CARGO SHIPS, BARGES AND SIMILAR VESSELS FOR THE TRANSPORT OF PERSONS OR GOODS – TANKERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "890130",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Cruise ships, excursion boats , ferry-boats, cargo ships, barges and similar vessels for the transport of persons or goods~Refrigerated vessels, other than those of Sub-heading 8901 20",
+                    "children": [
+                        {
+                            "hsn_code": "89013000",
+                            "description": "CRUISE SHIPS, EXCURSION BOATS , FERRY-BOATS, CARGO SHIPS, BARGES AND SIMILAR VESSELS FOR THE TRANSPORT OF PERSONS OR GOODS – REFRIGERATED VESSELS, OTHER THAN THOSE OF SUB-HEADING 8901 20",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "890190",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Cruise ships, excursion boats , ferry-boats, cargo ships, barges and similar vessels for the transport of persons or goods~Other vessels for transport of the goods and other vessels for the transport of both persons a…",
+                    "children": [
+                        {
+                            "hsn_code": "89019000",
+                            "description": "CRUISE SHIPS, EXCURSION BOATS , FERRY-BOATS, CARGO SHIPS, BARGES AND SIMILAR VESSELS FOR THE TRANSPORT OF PERSONS OR GOODS – OTHER VESSELS FOR TRANSPORT OF THE GOODS AND OTHER VESSELS FOR THE TRANSPORT OF BOTH PERSONS AND GOODS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8902",
+            "description": "FISHING VESSELS; FACTORY SHIPS AND OTHER VESSELS FOR PROCESSING OR PRESERVING FISHERY PRODUCTS",
+            "children": [
+                {
+                    "hsn_code": "890200",
+                    "description": "Fishing vessels; factory ships and other vessels for processing or preserving fishery products",
+                    "children": [
+                        {
+                            "hsn_code": "89020010",
+                            "description": "FISHING VESSELS; FACTORY SHIPS AND OTHER VESSELS FOR PROCESSING OR PRESERVING FISHERY PRODUCTS 8902 00 – FISHING VESSELS; FACTORY SHIPS AND OTHER VESSELS FOR PROCESSING OR PRESERVING FISHERY PRODUCTS : TRAWLERS AND OTHER FISHING VESSELS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "89020090",
+                            "description": "FISHING VESSELS; FACTORY SHIPS AND OTHER VESSELS FOR PROCESSING OR PRESERVING FISHERY PRODUCTS 8902 00 – FISHING VESSELS; FACTORY SHIPS AND OTHER VESSELS FOR PROCESSING OR PRESERVING FISHERY PRODUCTS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8903",
+            "description": "YACHTS AND OTHER VESSELS FOR PLEASURE OR SPORTS; ROWING BOATS AND CANOES",
+            "children": [
+                {
+                    "hsn_code": "890311",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Fitted or designed to be fitted with a motor, unladen (net) weight (excluding the motor) not exceeding 100 kg",
+                    "children": [
+                        {
+                            "hsn_code": "89031100",
+                            "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Fitted or designed to be fitted with a motor, unladen (net) weight (excluding the motor) not exceeding 100 kg~Fitted or designed to be fitted wi…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "890312",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Not designed for use with a motor and unladen (net) weight not exceeding 100 kg",
+                    "children": [
+                        {
+                            "hsn_code": "89031200",
+                            "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Not designed for use with a motor and unladen (net) weight not exceeding 100 kg~Not designed for use with a motor and unladen (net) weight not e…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "890319",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Other",
+                    "children": [
+                        {
+                            "hsn_code": "89031900",
+                            "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Other ~Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "890321",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Of a length not exceeding 7.5 m",
+                    "children": [
+                        {
+                            "hsn_code": "89032100",
+                            "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Of a length not exceeding 7.5 m~Of a length not exceeding 7.5 m",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "890322",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Of a length exceeding 7.5 m but not exceeding 24m",
+                    "children": [
+                        {
+                            "hsn_code": "89032200",
+                            "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Of a length exceeding 7.5 m but not exceeding 24m~Of a length exceeding 7.5 m but not exceeding 24m",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "890323",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Of a length exceeding 24 m",
+                    "children": [
+                        {
+                            "hsn_code": "89032300",
+                            "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Of a length exceeding 24 m~Of a length exceeding 24 m",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "890331",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Of a length not exceeding 7.5 m",
+                    "children": [
+                        {
+                            "hsn_code": "89033100",
+                            "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Of a length not exceeding 7.5 m~Of a length not exceeding 7.5 m",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "890332",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Of a length exceeding 7.5 m but not exceeding 24 m",
+                    "children": [
+                        {
+                            "hsn_code": "89033200",
+                            "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Of a length exceeding 7.5 m but not exceeding 24 m~Of a length exceeding 7.5 m but not exceeding 24 m",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "890333",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Of a length exceeding 24 m",
+                    "children": [
+                        {
+                            "hsn_code": "89033300",
+                            "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Of a length exceeding 24 m~Of a length exceeding 24 m",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "890393",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Of a length not exceeding 7.5 m",
+                    "children": [
+                        {
+                            "hsn_code": "89039300",
+                            "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Of a length not exceeding 7.5 m~Of a length not exceeding 7.5 m",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "890399",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "89039900",
+                            "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Yachts and other vessels for pleasure or sports; rowing boats and canoes~Other~Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "89039910",
+                            "description": "YACHTS AND OTHER VESSELS FOR PLEASURE OR SPORTS; ROWING BOATS AND CANOES – OTHER : – OTHER : CANOES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "89039990",
+                            "description": "YACHTS AND OTHER VESSELS FOR PLEASURE OR SPORTS; ROWING BOATS AND CANOES – OTHER : – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8904",
+            "description": "TUGS AND PUSHER CRAFT",
+            "children": [
+                {
+                    "hsn_code": "890400",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Tugs and pusher craft~Tugs and pusher craft",
+                    "children": [
+                        {
+                            "hsn_code": "89040000",
+                            "description": "TUGS AND PUSHER CRAFT",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8905",
+            "description": "LIGHT-VESSELS, FIRE-FLOATS, DREDGERS, FLOATING CRANES, AND OTHER VESSELS THE NAVIGABILITY OF WHICH IS SUBSIDIARY TO THEIR MAIN FUNCTION; FLOATING DOCKS; FLOATING OR SUBMERSIBLE DRILLING OR PRODUCTION PLATFORMS",
+            "children": [
+                {
+                    "hsn_code": "890510",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Light-vessels, fire-floats, dredgers, floating cranes, and other vessels the navigability of which is subsidiary to their main function; floating docks; floating or submersible drilling or production platform~Dredgers",
+                    "children": [
+                        {
+                            "hsn_code": "89051000",
+                            "description": "LIGHT-VESSELS, FIRE-FLOATS, DREDGERS, FLOATING CRANES, AND OTHER VESSELS THE NAVIGABILITY OF WHICH IS SUBSIDIARY TO THEIR MAIN FUNCTION; FLOATING DOCKS; FLOATING OR SUBMERSIBLE DRILLING OR PRODUCTION PLATFORMS DREDGERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "890520",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Light-vessels, fire-floats, dredgers, floating cranes, and other vessels the navigability of which is subsidiary to their main function; floating docks; floating or submersible drilling or production platform~Floating…",
+                    "children": [
+                        {
+                            "hsn_code": "89052000",
+                            "description": "LIGHT-VESSELS, FIRE-FLOATS, DREDGERS, FLOATING CRANES, AND OTHER VESSELS THE NAVIGABILITY OF WHICH IS SUBSIDIARY TO THEIR MAIN FUNCTION; FLOATING DOCKS; FLOATING OR SUBMERSIBLE DRILLING OR PRODUCTION PLATFORMS FLOATING OR SUBMERSIBLE DRILLING OR PRODUCTI…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "890590",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "89059010",
+                            "description": "LIGHT-VESSELS, FIRE-FLOATS, DREDGERS, FLOATING CRANES, AND OTHER VESSELS THE NAVIGABILITY OF WHICH IS SUBSIDIARY TO THEIR MAIN FUNCTION; FLOATING DOCKS; FLOATING OR SUBMERSIBLE DRILLING OR PRODUCTION PLATFORMS – OTHER : FLOATING DOCKS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "89059090",
+                            "description": "LIGHT-VESSELS, FIRE-FLOATS, DREDGERS, FLOATING CRANES, AND OTHER VESSELS THE NAVIGABILITY OF WHICH IS SUBSIDIARY TO THEIR MAIN FUNCTION; FLOATING DOCKS; FLOATING OR SUBMERSIBLE DRILLING OR PRODUCTION PLATFORMS – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8906",
+            "description": "OTHER VESSELS, INCLUDING WARSHIPS AND LIFEBOATS OTHER THAN ROWING BOATS",
+            "children": [
+                {
+                    "hsn_code": "890610",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Other vessels, including warships and lifeboats other than rowing boats~Warships",
+                    "children": [
+                        {
+                            "hsn_code": "89061000",
+                            "description": "OTHER VESSELS, INCLUDING WARSHIPS AND LIFEBOATS OTHER THAN ROWING BOATS WARSHIPS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "890690",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Other vessels, including warships and lifeboats other than rowing boats~Other",
+                    "children": [
+                        {
+                            "hsn_code": "89069000",
+                            "description": "OTHER VESSELS, INCLUDING WARSHIPS AND LIFEBOATS OTHER THAN ROWING BOATS OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8907",
+            "description": "OTHER FLOATING STRUCTURES ( FOR EXAMPLE, RAFTS, TANKS, COFFER-DAMS, LANDING-STAGES, BUOYS AND BEACONS)",
+            "children": [
+                {
+                    "hsn_code": "890710",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Other floating structures ( for example, rafts, tanks, coffer-dams, landing-stages, buoys and beacons)~Inflatable rafts",
+                    "children": [
+                        {
+                            "hsn_code": "89071000",
+                            "description": "OTHER FLOATING STRUCTURES ( FOR EXAMPLE, RAFTS, TANKS, COFFER-DAMS, LANDING-STAGES, BUOYS AND BEACONS) INFLATABLE RAFTS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "890790",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Other floating structures ( for example, rafts, tanks, coffer-dams, landing-stages, buoys and beacons)~Other",
+                    "children": [
+                        {
+                            "hsn_code": "89079000",
+                            "description": "OTHER FLOATING STRUCTURES ( FOR EXAMPLE, RAFTS, TANKS, COFFER-DAMS, LANDING-STAGES, BUOYS AND BEACONS) OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "8908",
+            "description": "VESSELS AND OTHER FLOATING STRUCTURES FOR BREAKING UP",
+            "children": [
+                {
+                    "hsn_code": "890800",
+                    "description": "SHIPS, BOATS AND FLOATING STRUCTURES~Vessels and other floating structures for",
+                    "children": [
+                        {
+                            "hsn_code": "89080000",
+                            "description": "VESSELS AND OTHER FLOATING STRUCTURES FOR BREAKING UP",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

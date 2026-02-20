@@ -1,0 +1,360 @@
+{
+    "chapter": "13",
+    "chapter_name": "Lac, Gum, Resin, and Other Saps and Extracts",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-13-lac-gum-resin-and-other-saps-and-extracts/",
+    "hsn_tree": [
+        {
+            "hsn_code": "1301",
+            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)",
+            "children": [
+                {
+                    "hsn_code": "130120",
+                    "description": "LAC; GUMS, RESINS AND OTHER VEGETABLE SAPS AND EXTRACTS~Lac; natural gums, resins, gum-resins",
+                    "children": [
+                        {
+                            "hsn_code": "13012000",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS) GUM ARABIC",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "130190",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "13019011",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : NATURAL GUMS : ASIAN GUM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019012",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : NATURAL GUMS : AFRICAN GUM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019013",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : NATURAL GUMS : ASAFOETIDA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019014",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : NATURAL GUMS : BENJAMIN RAS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019015",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : NATURAL GUMS : BENJAMIN COWRIE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019016",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : NATURAL GUMS : KARAYA GUM (INDIAN TRAGACANTH) HASTAB",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019017",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : NATURAL GUMS : TRAGACANTH (ADRAGANTH)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019018",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : NATURAL GUMS : STORAX",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019019",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : NATURAL GUMS : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019021",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : RESINS : COPAL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019022",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : RESINS : DAMMAR BATU",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019029",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : RESINS : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019031",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : GUM RESINS : MYRRH",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019032",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : GUM RESINS : OILBANUM OR FRANKINCENSE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019033",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : GUM RESINS : MASTIC GUM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019034",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : GUM RESINS : XANTHIUM GUM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019039",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : GUM RESINS : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019041",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : OLEORESINS : OF SEEDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019042",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : OLEORESINS : OF FRUITS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019043",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : OLEORESINS : OF LEAVES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019044",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : OLEORESINS : OF SPICES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019045",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : OLEORESINS : OF FLOWERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019046",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : OLEORESINS : OF ROOTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019049",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS)OTHER : OLEORESINS : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13019099",
+                            "description": "LAC; NATURAL GUMS, RESINS, GUM-RESINS AND OLEORESINS (FOR EXAMPLE, BALSAMS) -OTHER : — OTHER: —- OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1302",
+            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS",
+            "children": [
+                {
+                    "hsn_code": "130211",
+                    "description": "LAC; GUMS, RESINS AND OTHER VEGETABLE SAPS AND EXTRACTS~Vegetable saps and extracts; pectic substances, pectinates and pectates; agar-agar and other mucilages and thickeners, whether or not modified,",
+                    "children": [
+                        {
+                            "hsn_code": "13021100",
+                            "description": "Opium",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "130212",
+                    "description": "LAC; GUMS, RESINS AND OTHER VEGETABLE SAPS AND EXTRACTS~Vegetable saps and extracts; pectic substances, pectinates and pectates; agar-agar and other mucilages and thickeners, whether or not modified,",
+                    "children": [
+                        {
+                            "hsn_code": "13021200",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS VEGETABLE SAPS AND EXTRACTS : OF LIQUORICE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "130213",
+                    "description": "LAC; GUMS, RESINS AND OTHER VEGETABLE SAPS AND EXTRACTS~Vegetable saps and extracts; pectic substances, pectinates and pectates; agar-agar and other mucilages and thickeners, whether or not modified,",
+                    "children": [
+                        {
+                            "hsn_code": "13021300",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS VEGETABLE SAPS AND EXTRACTS : OF HOPS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "130214",
+                    "description": "LAC; GUMS, RESINS AND OTHER VEGETABLE SAPS AND EXTRACTS~Vegetable saps and extracts; pectic substances, pectinates and pectates; agar-agar and other mucilages and thickeners, whether or not modified,",
+                    "children": [
+                        {
+                            "hsn_code": "13021400",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS VEGETABLE SAPS AND EXTRACTS : OF PYRETHRUM OR OF THE ROOTS OF PLANTS CONTAININ…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "130219",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "13021911",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS VEGETABLE SAPS AND EXTRACTS : OTHER : EXTRACTS : OF BELLADONA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13021912",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS VEGETABLE SAPS AND EXTRACTS : OTHER : EXTRACTS : OF CASCARA SAGRADA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13021913",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS VEGETABLE SAPS AND EXTRACTS : OTHER : EXTRACTS : OF NUXVOMICA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13021914",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS VEGETABLE SAPS AND EXTRACTS : OTHER : EXTRACTS : OF GINSENG (INCLUDING POWDER)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13021915",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS VEGETABLE SAPS AND EXTRACTS : OTHER : EXTRACTS : OF AGAROSE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13021916",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS VEGETABLE SAPS AND EXTRACTS : OTHER : EXTRACTS : OF NEEM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13021917",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS VEGETABLE SAPS AND EXTRACTS : OTHER : EXTRACTS : OF GYMNEMA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13021918",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS VEGETABLE SAPS AND EXTRACTS : OTHER : EXTRACTS : OF GARACENIA OR GAMBODGE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13021919",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS VEGETABLE SAPS AND EXTRACTS : OTHER : EXTRACTS : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13021920",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS VEGETABLE SAPS AND EXTRACTS : OTHER : CASHEW SHELL LIQUID (CNSL), CRUDE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13021930",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS VEGETABLE SAPS AND EXTRACTS : OTHER : PURIFIED AND DISTILLED CNSL (CARDANOL)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13021990",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS VEGETABLE SAPS AND EXTRACTS : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "130220",
+                    "description": "LAC; GUMS, RESINS AND OTHER VEGETABLE SAPS AND EXTRACTS~Vegetable saps and extracts; pectic substances, pectinates and pectates; agar-agar and other mucilages and thickeners, whether or not modified,",
+                    "children": [
+                        {
+                            "hsn_code": "13022000",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS PECTIC SUBSTANCES, PECTINATES AND PECTATES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "130231",
+                    "description": "LAC; GUMS, RESINS AND OTHER VEGETABLE SAPS AND EXTRACTS~Vegetable saps and extracts; pectic substances, pectinates and pectates; agar-agar and other mucilages and thickeners, whether or not modified,",
+                    "children": [
+                        {
+                            "hsn_code": "13023100",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PROD…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "130232",
+                    "description": "Mucilages and thickeners, whether or not modified, derived from locust beans, locust bean seeds or guar seeds",
+                    "children": [
+                        {
+                            "hsn_code": "13023210",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PROD…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13023220",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PROD…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13023230",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PROD…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13023231",
+                            "description": "Vegetable saps and extracts; pectic substances, pectinates and pectates; agar-agar and other mucilages and thickeners, whether or not modified, derived from vegetable products -Mucilages and thickeners, whether or not modified, derived from vegetable products: Mucilages and thickeners, whether or not modified, derived from locust beans, locust bean seeds or guar seeds : Guargum: Chemically treated",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13023239",
+                            "description": "Vegetable saps and extracts; pectic substances, pectinates and pectates; agar-agar and other mucilages and thickeners, whether or not modified, derived from vegetable products  Mucilages and thickeners, whether or not modified, derived from vegetable products : Mucilages and thickeners, whether or not modified, derived from locust beans, locust bean seeds or guar seeds : Guargum:Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13023240",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PROD…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13023290",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PROD…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "130239",
+                    "description": "Vegetable saps and extracts; pectic substances, pectinates and pectates; agar-agar and other mucilages and thickeners, whether or not modified, derived from vegetable products -Mucilages and thickeners, whether or not modified, derived from vegetable products: Other",
+                    "children": [
+                        {
+                            "hsn_code": "13023910",
+                            "description": "Vegetable saps and extracts; pectic substances, pectinates and pectates; agar-agar and other mucilages and thickeners, whether or not modified, derived from vegetable products- Mucilages and thickeners, whether or not modified, derived from vegetable products : Other: Tamarind Kernel Powder",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13023920",
+                            "description": "Vegetable saps and extracts; pectic substances, pectinates and pectates; agar-agar and other mucilages and thickeners, whether or not modified, derived from vegetable products– Mucilages and thickeners, whether or not modified, derived from vegetable products : Other: Kappa carrageenan",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13023900",
+                            "description": "VEGETABLE SAPS AND EXTRACTS; PECTIC SUBSTANCES, PECTINATES AND PECTATES; AGAR-AGAR AND OTHER MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PRODUCTS MUCILAGES AND THICKENERS, WHETHER OR NOT MODIFIED, DERIVED FROM VEGETABLE PROD…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "13023990",
+                            "description": "Vegetable saps and extracts; pectic substances, pectinates and pectates; agar-agar and other mucilages and thickeners, whether or not modified, derived from vegetable products- Mucilages and thickeners, whether or not modified, derived from vegetable products : Other: Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,184 @@
+{
+    "chapter": "18",
+    "chapter_name": "Cocoa and Cocoa Preparations",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-18-cocoa-and-cocoa-preparations/",
+    "hsn_tree": [
+        {
+            "hsn_code": "1801",
+            "description": "COCOA BEANS, WHOLE OR BROKEN, RAW OR ROASTED",
+            "children": [
+                {
+                    "hsn_code": "180100",
+                    "description": "COCOA AND COCOA PREPARATIONS~Cocoa beans, whole or broken, raw or roasted~Cocoa beans, whole or broken, raw or roasted",
+                    "children": [
+                        {
+                            "hsn_code": "18010000",
+                            "description": "COCOA BEANS, WHOLE OR BROKEN, RAW OR ROASTED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1802",
+            "description": "COCOA SHELLS, HUSKS, SKINS AND OTHER COCOA WASTE",
+            "children": [
+                {
+                    "hsn_code": "180200",
+                    "description": "COCOA AND COCOA PREPARATIONS~Cocoa shells, husks, skins and other cocoa",
+                    "children": [
+                        {
+                            "hsn_code": "18020000",
+                            "description": "COCOA SHELLS, HUSKS, SKINS AND OTHER COCOA WASTE",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1803",
+            "description": "COCOA PASTE, WHETHER OR NOT DEFATTED",
+            "children": [
+                {
+                    "hsn_code": "180310",
+                    "description": "COCOA AND COCOA PREPARATIONS~Cocoa paste, whether or not defatted~Not defatted",
+                    "children": [
+                        {
+                            "hsn_code": "18031000",
+                            "description": "COCOA PASTE, WHETHER OR NOT DEFATTED NOT DEFATTED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "180320",
+                    "description": "COCOA AND COCOA PREPARATIONS~Cocoa paste, whether or not defatted~Wholly or partly defatted",
+                    "children": [
+                        {
+                            "hsn_code": "18032000",
+                            "description": "COCOA PASTE, WHETHER OR NOT DEFATTED WHOLLY OR PARTLY DEFATTED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1804",
+            "description": "COCOA BUTTER, FAT AND OIL",
+            "children": [
+                {
+                    "hsn_code": "180400",
+                    "description": "COCOA AND COCOA PREPARATIONS~Cocoa butter, fat and oil~Cocoa butter, fat and oil",
+                    "children": [
+                        {
+                            "hsn_code": "18040000",
+                            "description": "COCOA BUTTER, FAT AND OIL",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1805",
+            "description": "COCOA POWDER, NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER",
+            "children": [
+                {
+                    "hsn_code": "180500",
+                    "description": "COCOA AND COCOA PREPARATIONS~Cocoa powder, not containing added sugar or other sweetening matter~Cocoa powder, not containing added sugar or other sweetening matter",
+                    "children": [
+                        {
+                            "hsn_code": "18050000",
+                            "description": "COCOA POWDER, NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1806",
+            "description": "CHOCOLATE AND OTHER FOOD PREPARATIONS CONTAINING COCOA",
+            "children": [
+                {
+                    "hsn_code": "180610",
+                    "description": "COCOA AND COCOA PREPARATIONS~Chocolate and other food preparations",
+                    "children": [
+                        {
+                            "hsn_code": "18061000",
+                            "description": "CHOCOLATE AND OTHER FOOD PREPARATIONS CONTAINING COCOA – COCOA POWDER, CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "180620",
+                    "description": "COCOA AND COCOA PREPARATIONS~Chocolate and other food preparations",
+                    "children": [
+                        {
+                            "hsn_code": "18062000",
+                            "description": "CHOCOLATE AND OTHER FOOD PREPARATIONS CONTAINING COCOA – OTHER PREPARATIONS IN BLOCKS, SLABS OR BARS WEIGHING MORE THAN 2 KG OR IN LIQUID, PASTE, POWDER, GRANULAR OR OTHER BULK FORM IN CONTAINERS OR IMMEDIATE PACKINGS, OF A CONTENT EXCEEDING 2 KG",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "180631",
+                    "description": "COCOA AND COCOA PREPARATIONS~Chocolate and other food preparations",
+                    "children": [
+                        {
+                            "hsn_code": "18063100",
+                            "description": "CHOCOLATE AND OTHER FOOD PREPARATIONS CONTAINING COCOA – OTHER, IN BLOCKS, SLABS OR BARS : FILLED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "180632",
+                    "description": "COCOA AND COCOA PREPARATIONS~Chocolate and other food preparations",
+                    "children": [
+                        {
+                            "hsn_code": "18063200",
+                            "description": "CHOCOLATE AND OTHER FOOD PREPARATIONS CONTAINING COCOA – OTHER, IN BLOCKS, SLABS OR BARS : NOT FILLED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "180690",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "18069010",
+                            "description": "CHOCOLATE AND OTHER FOOD PREPARATIONS CONTAINING COCOA – OTHER : CHOCOLATE AND CHOCOLATE PRODUCTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "18069020",
+                            "description": "CHOCOLATE AND OTHER FOOD PREPARATIONS CONTAINING COCOA – OTHER : SUGAR CONFECTIONARY CONTAINING COCOA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "18069030",
+                            "description": "CHOCOLATE AND OTHER FOOD PREPARATIONS CONTAINING COCOA – OTHER : SPREADS CONTAINING COCOA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "18069040",
+                            "description": "CHOCOLATE AND OTHER FOOD PREPARATIONS CONTAINING COCOA – OTHER : PREPARATIONS CONTAINING COCOA FOR MAKING BEVERAGES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "18069090",
+                            "description": "CHOCOLATE AND OTHER FOOD PREPARATIONS CONTAINING COCOA – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

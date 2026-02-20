@@ -1,0 +1,577 @@
+{
+    "chapter": "59",
+    "chapter_name": "Impregnated, covered, coated, or laminated textile fabrics, and textile articles for industrial use",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-59-impregnated-covered-coated-or-laminated-textile-fabrics-and-textile-articles-for-industrial-use/",
+    "hsn_tree": [
+        {
+            "hsn_code": "5901",
+            "description": "TEXTILE FABRICS COATED WITH GUM OR AMYLACEOUS SUBSTANCES, OF A KIND USED FOR THE OUTER COVERS OF BOOKS OR THE LIKE; TRACING CLOTH; PREPARED PAINTING CANVAS; BUCKRAM AND SIMILAR STIFFENED TEXTILE FABRICS OF A KIND USED FOR HAT FOUNDATIONS",
+            "children": [
+                {
+                    "hsn_code": "590110",
+                    "description": "Textile fabrics coated with gum or amylaceous substances, of a kind used for the outer covers of books or the like",
+                    "children": [
+                        {
+                            "hsn_code": "59011010",
+                            "description": "TEXTILE FABRICS COATED WITH GUM OR AMYLACEOUS SUBSTANCES, OF A KIND USED FOR THE OUTER COVERS OF BOOKS OR THE LIKE; TRACING CLOTH; PREPARED PAINTING CANVAS; BUCKRAM AND SIMILAR STIFFENED TEXTILE FABRICS OF A KIND USED FOR HAT FOUNDATIONS – TEXTILE FABRIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59011020",
+                            "description": "TEXTILE FABRICS COATED WITH GUM OR AMYLACEOUS SUBSTANCES, OF A KIND USED FOR THE OUTER COVERS OF BOOKS OR THE LIKE; TRACING CLOTH; PREPARED PAINTING CANVAS; BUCKRAM AND SIMILAR STIFFENED TEXTILE FABRICS OF A KIND USED FOR HAT FOUNDATIONS – TEXTILE FABRIC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59011090",
+                            "description": "TEXTILE FABRICS COATED WITH GUM OR AMYLACEOUS SUBSTANCES, OF A KIND USED FOR THE OUTER COVERS OF BOOKS OR THE LIKE; TRACING CLOTH; PREPARED PAINTING CANVAS; BUCKRAM AND SIMILAR STIFFENED TEXTILE FABRICS OF A KIND USED FOR HAT FOUNDATIONS – TEXTILE FABRIC…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "590190",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "59019010",
+                            "description": "TEXTILE FABRICS COATED WITH GUM OR AMYLACEOUS SUBSTANCES, OF A KIND USED FOR THE OUTER COVERS OF BOOKS OR THE LIKE; TRACING CLOTH; PREPARED PAINTING CANVAS; BUCKRAM AND SIMILAR STIFFENED TEXTILE FABRICS OF A KIND USED FOR HAT FOUNDATIONS – OTHER : TRACIN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59019020",
+                            "description": "TEXTILE FABRICS COATED WITH GUM OR AMYLACEOUS SUBSTANCES, OF A KIND USED FOR THE OUTER COVERS OF BOOKS OR THE LIKE; TRACING CLOTH; PREPARED PAINTING CANVAS; BUCKRAM AND SIMILAR STIFFENED TEXTILE FABRICS OF A KIND USED FOR HAT FOUNDATIONS – OTHER : VARNIS…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59019090",
+                            "description": "TEXTILE FABRICS COATED WITH GUM OR AMYLACEOUS SUBSTANCES, OF A KIND USED FOR THE OUTER COVERS OF BOOKS OR THE LIKE; TRACING CLOTH; PREPARED PAINTING CANVAS; BUCKRAM AND SIMILAR STIFFENED TEXTILE FABRICS OF A KIND USED FOR HAT FOUNDATIONS – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5902",
+            "description": "TYRE CORD FABRIC OF HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES, POLYESTERS OR VISCOSE RAYON",
+            "children": [
+                {
+                    "hsn_code": "590210",
+                    "description": "Of nylon or other polyamides",
+                    "children": [
+                        {
+                            "hsn_code": "59021010",
+                            "description": "TYRE CORD FABRIC OF HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES, POLYESTERS OR VISCOSE RAYON – OF NYLON OR OTHER POLYAMIDES : IMPREGNATED WITH RUBBER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59021090",
+                            "description": "TYRE CORD FABRIC OF HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES, POLYESTERS OR VISCOSE RAYON – OF NYLON OR OTHER POLYAMIDES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "590220",
+                    "description": "Of polyesters",
+                    "children": [
+                        {
+                            "hsn_code": "59022010",
+                            "description": "TYRE CORD FABRIC OF HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES, POLYESTERS OR VISCOSE RAYON – OF POLYESTERS : IMPREGNATED WITH RUBBER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59022090",
+                            "description": "TYRE CORD FABRIC OF HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES, POLYESTERS OR VISCOSE RAYON – OF POLYESTERS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "590290",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "59029010",
+                            "description": "TYRE CORD FABRIC OF HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES, POLYESTERS OR VISCOSE RAYON – OTHER : IMPREGNATED WITH RUBBER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59029090",
+                            "description": "TYRE CORD FABRIC OF HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES, POLYESTERS OR VISCOSE RAYON – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5903",
+            "description": "TEXTILE FABRICS, IMPREGNATED, COATED, COVERED OR LAMINATED WITH PLASTICS, OTHER THAN THOSE OF HEADING 5902",
+            "children": [
+                {
+                    "hsn_code": "590310",
+                    "description": "With polyvinyl chloride",
+                    "children": [
+                        {
+                            "hsn_code": "59031010",
+                            "description": "TEXTILE FABRICS, IMPREGNATED, COATED, COVERED OR LAMINATED WITH PLASTICS, OTHER THAN THOSE OF HEADING 5902- WITH POLYVINYL CHLORIDE : IMITATION LEATHER FABRICS OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59031090",
+                            "description": "TEXTILE FABRICS, IMPREGNATED, COATED, COVERED OR LAMINATED WITH PLASTICS, OTHER THAN THOSE OF HEADING 5902- WITH POLYVINYL CHLORIDE : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "590320",
+                    "description": "With polyurethane",
+                    "children": [
+                        {
+                            "hsn_code": "59032010",
+                            "description": "TEXTILE FABRICS, IMPREGNATED, COATED, COVERED OR LAMINATED WITH PLASTICS, OTHER THAN THOSE OF HEADING 5902- WITH POLYURETHANE : IMITATION LEATHER FABRICS, OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59032090",
+                            "description": "TEXTILE FABRICS, IMPREGNATED, COATED, COVERED OR LAMINATED WITH PLASTICS, OTHER THAN THOSE OF HEADING 5902- WITH POLYURETHANE : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "590390",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "59039010",
+                            "description": "TEXTILE FABRICS, IMPREGNATED, COATED, COVERED OR LAMINATED WITH PLASTICS, OTHER THAN THOSE OF HEADING 5902 – OTHER : OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59039020",
+                            "description": "TEXTILE FABRICS, IMPREGNATED, COATED, COVERED OR LAMINATED WITH PLASTICS, OTHER THAN THOSE OF HEADING 5902 – OTHER : POLYETHYLENE LAMINATED JUTE FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59039090",
+                            "description": "TEXTILE FABRICS, IMPREGNATED, COATED, COVERED OR LAMINATED WITH PLASTICS, OTHER THAN THOSE OF HEADING 5902 – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5904",
+            "description": "LINOLEUM, WHETHER OR NOT CUT TO SHAPE; FLOOR COVERINGS CONSISTING OF A COATING OR COVERING APPLIED ON A TEXTILE BACKING, WHETHER OR NOT CUT TO SHAPE",
+            "children": [
+                {
+                    "hsn_code": "590410",
+                    "description": "IMPREGNATED, COATED, COVERED OR LAMINATED TEXTILE FABRICS; TEXTILE ARTICLES OF A KIND SUITABLE FOR INDUSTRIAL USE~Linoleum, whether or not cut to shape;",
+                    "children": [
+                        {
+                            "hsn_code": "59041000",
+                            "description": "LINOLEUM, WHETHER OR NOT CUT TO SHAPE; FLOOR COVERINGS CONSISTING OF A COATING OR COVERING APPLIED ON A TEXTILE BACKING, WHETHER OR NOT CUT TO SHAPE – LINOLEUM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "590490",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "59049010",
+                            "description": "LINOLEUM, WHETHER OR NOT CUT TO SHAPE; FLOOR COVERINGS CONSISTING OF A COATING OR COVERING APPLIED ON A TEXTILE BACKING, WHETHER OR NOT CUT TO SHAPE – OTHER : FLOOR COVERINGS WITH JUTE BASE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59049090",
+                            "description": "LINOLEUM, WHETHER OR NOT CUT TO SHAPE; FLOOR COVERINGS CONSISTING OF A COATING OR COVERING APPLIED ON A TEXTILE BACKING, WHETHER OR NOT CUT TO SHAPE – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5905",
+            "description": "TEXTILE WALL COVERINGS",
+            "children": [
+                {
+                    "hsn_code": "590500",
+                    "description": "Textile wall coverings",
+                    "children": [
+                        {
+                            "hsn_code": "59050010",
+                            "description": "TEXTILE WALL COVERINGS – TEXTILE WALL COVERINGS : FIXED ON THE BACKING OF ANY MATERIAL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59050090",
+                            "description": "TEXTILE WALL COVERINGS – TEXTILE WALL COVERINGS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5906",
+            "description": "RUBBERISED TEXTILE FABRICS, OTHER THAN THOSE OF HEADING 5902",
+            "children": [
+                {
+                    "hsn_code": "590610",
+                    "description": "IMPREGNATED, COATED, COVERED OR LAMINATED TEXTILE FABRICS; TEXTILE ARTICLES OF A KIND SUITABLE FOR INDUSTRIAL USE~Rubberised textile fabrics, other than",
+                    "children": [
+                        {
+                            "hsn_code": "59061000",
+                            "description": "RUBBERISED TEXTILE FABRICS, OTHER THAN THOSE OF HEADING 5902 – ADHESIVE TAPE OF A WIDTH NOT EXCEEDING 20 CM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "590691",
+                    "description": "Knitted or crocheted",
+                    "children": [
+                        {
+                            "hsn_code": "59069110",
+                            "description": "RUBBERISED TEXTILE FABRICS, OTHER THAN THOSE OF HEADING 5902 – OTHER : – KNITTED OR CROCHETED : OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59069190",
+                            "description": "RUBBERISED TEXTILE FABRICS, OTHER THAN THOSE OF HEADING 5902 – OTHER : – KNITTED OR CROCHETED : OF OTHER TEXTILE MATERIALS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "590699",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "59069910",
+                            "description": "RUBBERISED TEXTILE FABRICS, OTHER THAN THOSE OF HEADING 5902 – OTHER : – OTHER : INSULATING TAPE, ELECTRICAL OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59069920",
+                            "description": "RUBBERISED TEXTILE FABRICS, OTHER THAN THOSE OF HEADING 5902 – OTHER : – OTHER : RUBBERISED COTTON FABRICS, OTHER THAN KNITTED OR CROCHETED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59069990",
+                            "description": "RUBBERISED TEXTILE FABRICS, OTHER THAN THOSE OF HEADING 5902 – OTHER : – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5907",
+            "description": "TEXTILE FABRICS OTHERWISE IMPREGNATED, COATED OR COVERED; PAINTED CANVAS BEING THEATRICAL SCENERY, STUDIO BACK-CLOTHS OR THE LIKE",
+            "children": [
+                {
+                    "hsn_code": "590700",
+                    "description": "Textile fabrics otherwise impregnated, coated or covered; painted canvas being theatrical scenery, studio back-cloths or the like",
+                    "children": [
+                        {
+                            "hsn_code": "59070011",
+                            "description": "TEXTILE FABRICS OTHERWISE IMPREGNATED, COATED OR COVERED; PAINTED CANVAS BEING THEATRICAL SCENERY, STUDIO BACK – CLOTHS OR THE LIKE – TEXTILE FABRICS OTHERWISE IMPREGNATED, COATED OR COVERED; PAINTED CANVAS BEING THEATRICAL SCENERY, STUDIO BACK – CLOTHS …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59070012",
+                            "description": "TEXTILE FABRICS OTHERWISE IMPREGNATED, COATED OR COVERED; PAINTED CANVAS BEING THEATRICAL SCENERY, STUDIO BACK – CLOTHS OR THE LIKE – TEXTILE FABRICS OTHERWISE IMPREGNATED, COATED OR COVERED; PAINTED CANVAS BEING THEATRICAL SCENERY, STUDIO BACK – CLOTHS …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59070019",
+                            "description": "TEXTILE FABRICS OTHERWISE IMPREGNATED, COATED OR COVERED; PAINTED CANVAS BEING THEATRICAL SCENERY, STUDIO BACK – CLOTHS OR THE LIKE – TEXTILE FABRICS OTHERWISE IMPREGNATED, COATED OR COVERED; PAINTED CANVAS BEING THEATRICAL SCENERY, STUDIO BACK – CLOTHS …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59070091",
+                            "description": "TEXTILE FABRICS OTHERWISE IMPREGNATED, COATED OR COVERED; PAINTED CANVAS BEING THEATRICAL SCENERY, STUDIO BACK – CLOTHS OR THE LIKE – TEXTILE FABRICS OTHERWISE IMPREGNATED, COATED OR COVERED; PAINTED CANVAS BEING THEATRICAL SCENERY, STUDIO BACK – CLOTHS …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59070092",
+                            "description": "TEXTILE FABRICS OTHERWISE IMPREGNATED, COATED OR COVERED; PAINTED CANVAS BEING THEATRICAL SCENERY, STUDIO BACK – CLOTHS OR THE LIKE – TEXTILE FABRICS OTHERWISE IMPREGNATED, COATED OR COVERED; PAINTED CANVAS BEING THEATRICAL SCENERY, STUDIO BACK – CLOTHS …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59070093",
+                            "description": "TEXTILE FABRICS OTHERWISE IMPREGNATED, COATED OR COVERED; PAINTED CANVAS BEING THEATRICAL SCENERY, STUDIO BACK – CLOTHS OR THE LIKE – TEXTILE FABRICS OTHERWISE IMPREGNATED, COATED OR COVERED; PAINTED CANVAS BEING THEATRICAL SCENERY, STUDIO BACK – CLOTHS …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59070099",
+                            "description": "TEXTILE FABRICS OTHERWISE IMPREGNATED, COATED OR COVERED; PAINTED CANVAS BEING THEATRICAL SCENERY, STUDIO BACK – CLOTHS OR THE LIKE – TEXTILE FABRICS OTHERWISE IMPREGNATED, COATED OR COVERED; PAINTED CANVAS BEING THEATRICAL SCENERY, STUDIO BACK – CLOTHS …",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5908",
+            "description": "TEXTILE WICKS, WOVEN, PLAITED OR KNITTED, FOR LAMPS, STOVES, LIGHTERS, CANDLES OR THE LIKE; INCANDESCENT GAS MANTLES AND TUBULAR KNITTED GAS MANTLE FABRIC THEREFOR, WHETHER OR NOT IMPREGNATED",
+            "children": [
+                {
+                    "hsn_code": "590800",
+                    "description": "Textile wicks, woven, plaited or knitted, for",
+                    "children": [
+                        {
+                            "hsn_code": "59080010",
+                            "description": "TEXTILE WICKS, WOVEN, PLAITED OR KNITTED, FOR LAMPS, STOVES, LIGHTERS, CANDLES OR THE LIKE; INCANDESCENT GAS MANTLES AND TUBULAR KNITTED GAS MANTLE FABRIC THEREFOR, WHETHER OR NOT IMPREGNATED – TEXTILE WICKS, WOVEN, PLAITED OR KNITTED, FOR LAMPS, STOVES,…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59080020",
+                            "description": "TEXTILE WICKS, WOVEN, PLAITED OR KNITTED, FOR LAMPS, STOVES, LIGHTERS, CANDLES OR THE LIKE; INCANDESCENT GAS MANTLES AND TUBULAR KNITTED GAS MANTLE FABRIC THEREFOR, WHETHER OR NOT IMPREGNATED – TEXTILE WICKS, WOVEN, PLAITED OR KNITTED, FOR LAMPS, STOVES,…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59080090",
+                            "description": "TEXTILE WICKS, WOVEN, PLAITED OR KNITTED, FOR LAMPS, STOVES, LIGHTERS, CANDLES OR THE LIKE; INCANDESCENT GAS MANTLES AND TUBULAR KNITTED GAS MANTLE FABRIC THEREFOR, WHETHER OR NOT IMPREGNATED – TEXTILE WICKS, WOVEN, PLAITED OR KNITTED, FOR LAMPS, STOVES,…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5909",
+            "description": "TEXTILE HOSE PIPING AND SIMILAR TEXTILE TUBING, WITH OR WITHOUT LINING, ARMOUR OR ACCESSORIES OF OTHER MATERIALS",
+            "children": [
+                {
+                    "hsn_code": "590900",
+                    "description": "Textile hose piping and similar textile tubing, with or without lining, armour or accessories of other materials",
+                    "children": [
+                        {
+                            "hsn_code": "59090010",
+                            "description": "TEXTILE HOSE PIPING AND SIMILAR TEXTILE TUBING, WITH OR WITHOUT LINING, ARMOUR OR ACCESSORIES OF OTHER MATERIALS – TEXTILE HOSE PIPING AND SIMILAR TEXTILE TUBING, WITH OR WITHOUT LINING, ARMOUR OR ACCESSORIES OF OTHER MATERIALS : OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59090020",
+                            "description": "TEXTILE HOSE PIPING AND SIMILAR TEXTILE TUBING, WITH OR WITHOUT LINING, ARMOUR OR ACCESSORIES OF OTHER MATERIALS – TEXTILE HOSE PIPING AND SIMILAR TEXTILE TUBING, WITH OR WITHOUT LINING, ARMOUR OR ACCESSORIES OF OTHER MATERIALS : OF MAN-MADE FIBRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59090090",
+                            "description": "TEXTILE HOSE PIPING AND SIMILAR TEXTILE TUBING, WITH OR WITHOUT LINING, ARMOUR OR ACCESSORIES OF OTHER MATERIALS – TEXTILE HOSE PIPING AND SIMILAR TEXTILE TUBING, WITH OR WITHOUT LINING, ARMOUR OR ACCESSORIES OF OTHER MATERIALS : OF OTHER TEXTILE MATERIALS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5910",
+            "description": "TRANSMISSION OR CONVEYOR BELTS OR BELTING, OF TEXTILE MATERIAL, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED WITH PLASTICS, OR REINFORCED WITH METAL OR OTHER MATERIAL",
+            "children": [
+                {
+                    "hsn_code": "591000",
+                    "description": "Transmission or conveyor belts or belting, of textile material, whether or not impregnated, coated, covered or laminated with plastics, or reinforced with metal or other material",
+                    "children": [
+                        {
+                            "hsn_code": "59100010",
+                            "description": "TRANSMISSION OR CONVEYOR BELTS OR BELTING, OF TEXTILE MATERIAL, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED WITH PLASTICS, OR REINFORCED WITH METAL OR OTHER MATERIAL – TRANSMISSION OR CONVEYOR BELTS OR BELTING, OF TEXTILE MATERIAL, WHETHER O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59100020",
+                            "description": "TRANSMISSION OR CONVEYOR BELTS OR BELTING, OF TEXTILE MATERIAL, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED WITH PLASTICS, OR REINFORCED WITH METAL OR OTHER MATERIAL – TRANSMISSION OR CONVEYOR BELTS OR BELTING, OF TEXTILE MATERIAL, WHETHER O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59100030",
+                            "description": "TRANSMISSION OR CONVEYOR BELTS OR BELTING, OF TEXTILE MATERIAL, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED WITH PLASTICS, OR REINFORCED WITH METAL OR OTHER MATERIAL – TRANSMISSION OR CONVEYOR BELTS OR BELTING, OF TEXTILE MATERIAL, WHETHER O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59100040",
+                            "description": "TRANSMISSION OR CONVEYOR BELTS OR BELTING, OF TEXTILE MATERIAL, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED WITH PLASTICS, OR REINFORCED WITH METAL OR OTHER MATERIAL – TRANSMISSION OR CONVEYOR BELTS OR BELTING, OF TEXTILE MATERIAL, WHETHER O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59100050",
+                            "description": "TRANSMISSION OR CONVEYOR BELTS OR BELTING, OF TEXTILE MATERIAL, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED WITH PLASTICS, OR REINFORCED WITH METAL OR OTHER MATERIAL – TRANSMISSION OR CONVEYOR BELTS OR BELTING, OF TEXTILE MATERIAL, WHETHER O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59100060",
+                            "description": "TRANSMISSION OR CONVEYOR BELTS OR BELTING, OF TEXTILE MATERIAL, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED WITH PLASTICS, OR REINFORCED WITH METAL OR OTHER MATERIAL – TRANSMISSION OR CONVEYOR BELTS OR BELTING, OF TEXTILE MATERIAL, WHETHER O…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59100090",
+                            "description": "TRANSMISSION OR CONVEYOR BELTS OR BELTING, OF TEXTILE MATERIAL, WHETHER OR NOT IMPREGNATED, COATED, COVERED OR LAMINATED WITH PLASTICS, OR REINFORCED WITH METAL OR OTHER MATERIAL – TRANSMISSION OR CONVEYOR BELTS OR BELTING, OF TEXTILE MATERIAL, WHETHER O…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5911",
+            "description": "TEXTILE PRODUCTS AND ARTICLES, FOR TECHNICAL USES, SPECIFIED IN NOTE 7 TO THIS CHAPTER",
+            "children": [
+                {
+                    "hsn_code": "591110",
+                    "description": "IMPREGNATED, COATED, COVERED OR LAMINATED TEXTILE FABRICS; TEXTILE ARTICLES OF A KIND SUITABLE FOR INDUSTRIAL USE~Textile products and articles, for technical uses, specified in note 8 to this chapter~Textile fabrics, felt and felt-lined woven fabrics, c…",
+                    "children": [
+                        {
+                            "hsn_code": "59111000",
+                            "description": "TEXTILE PRODUCTS AND ARTICLES, FOR TECHNICAL USES, SPECIFIED IN NOTE 7 TO THIS CHAPTER – TEXTILE FABRICS, FELT AND FELT-LINED WOVEN FABRICS, COATED, COVERED OR LAMINATED WITH RUBBER, LEATHER OR OTHER MATERIAL, OF A KIND USED FOR CARD CLOTHING, AND SIMILA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "591120",
+                    "description": "IMPREGNATED, COATED, COVERED OR LAMINATED TEXTILE FABRICS; TEXTILE ARTICLES OF A KIND SUITABLE FOR INDUSTRIAL USE~Textile products and articles, for technical uses, specified in note 8 to this chapter~Bolting cloth, whether or not made up",
+                    "children": [
+                        {
+                            "hsn_code": "59112000",
+                            "description": "TEXTILE PRODUCTS AND ARTICLES, FOR TECHNICAL USES, SPECIFIED IN NOTE 7 TO THIS CHAPTER – BOLTING CLOTH, WHETHER OR NOT MADE UP",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "591131",
+                    "description": "Weighing less than 650 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "59113110",
+                            "description": "TEXTILE PRODUCTS AND ARTICLES, FOR TECHNICAL USES, SPECIFIED IN NOTE 7 TO THIS CHAPTER – TEXTILE FABRICS AND FELTS, ENDLESS OR FITTED WITH LINKING DEVICES, OF A KIND USED IN PAPERMAKING OR SIMILAR MACHINES (FOR EXAMPLE, FOR PULP OR ASBESTOS – CEMENT) : -…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59113120",
+                            "description": "TEXTILE PRODUCTS AND ARTICLES, FOR TECHNICAL USES, SPECIFIED IN NOTE 7 TO THIS CHAPTER – TEXTILE FABRICS AND FELTS, ENDLESS OR FITTED WITH LINKING DEVICES, OF A KIND USED IN PAPERMAKING OR SIMILAR MACHINES (FOR EXAMPLE, FOR PULP OR ASBESTOS – CEMENT) : -…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59113130",
+                            "description": "TEXTILE PRODUCTS AND ARTICLES, FOR TECHNICAL USES, SPECIFIED IN NOTE 7 TO THIS CHAPTER – TEXTILE FABRICS AND FELTS, ENDLESS OR FITTED WITH LINKING DEVICES, OF A KIND USED IN PAPERMAKING OR SIMILAR MACHINES (FOR EXAMPLE, FOR PULP OR ASBESTOS – CEMENT) : -…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59113140",
+                            "description": "TEXTILE PRODUCTS AND ARTICLES, FOR TECHNICAL USES, SPECIFIED IN NOTE 7 TO THIS CHAPTER – TEXTILE FABRICS AND FELTS, ENDLESS OR FITTED WITH LINKING DEVICES, OF A KIND USED IN PAPERMAKING OR SIMILAR MACHINES (FOR EXAMPLE, FOR PULP OR ASBESTOS – CEMENT) : -…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59113150",
+                            "description": "TEXTILE PRODUCTS AND ARTICLES, FOR TECHNICAL USES, SPECIFIED IN NOTE 7 TO THIS CHAPTER – TEXTILE FABRICS AND FELTS, ENDLESS OR FITTED WITH LINKING DEVICES, OF A KIND USED IN PAPERMAKING OR SIMILAR MACHINES (FOR EXAMPLE, FOR PULP OR ASBESTOS – CEMENT) : -…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59113190",
+                            "description": "TEXTILE PRODUCTS AND ARTICLES, FOR TECHNICAL USES, SPECIFIED IN NOTE 7 TO THIS CHAPTER – TEXTILE FABRICS AND FELTS, ENDLESS OR FITTED WITH LINKING DEVICES, OF A KIND USED IN PAPERMAKING OR SIMILAR MACHINES (FOR EXAMPLE, FOR PULP OR ASBESTOS – CEMENT) : -…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "591132",
+                    "description": "Weighing 650 g/m2 or more",
+                    "children": [
+                        {
+                            "hsn_code": "59113210",
+                            "description": "TEXTILE PRODUCTS AND ARTICLES, FOR TECHNICAL USES, SPECIFIED IN NOTE 7 TO THIS CHAPTER – TEXTILE FABRICS AND FELTS, ENDLESS OR FITTED WITH LINKING DEVICES, OF A KIND USED IN PAPERMAKING OR SIMILAR MACHINES (FOR EXAMPLE, FOR PULP OR ASBESTOS – CEMENT) : -…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59113220",
+                            "description": "TEXTILE PRODUCTS AND ARTICLES, FOR TECHNICAL USES, SPECIFIED IN NOTE 7 TO THIS CHAPTER – TEXTILE FABRICS AND FELTS, ENDLESS OR FITTED WITH LINKING DEVICES, OF A KIND USED IN PAPERMAKING OR SIMILAR MACHINES (FOR EXAMPLE, FOR PULP OR ASBESTOS – CEMENT) : -…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59113230",
+                            "description": "TEXTILE PRODUCTS AND ARTICLES, FOR TECHNICAL USES, SPECIFIED IN NOTE 7 TO THIS CHAPTER – TEXTILE FABRICS AND FELTS, ENDLESS OR FITTED WITH LINKING DEVICES, OF A KIND USED IN PAPERMAKING OR SIMILAR MACHINES (FOR EXAMPLE, FOR PULP OR ASBESTOS – CEMENT) : -…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59113240",
+                            "description": "TEXTILE PRODUCTS AND ARTICLES, FOR TECHNICAL USES, SPECIFIED IN NOTE 7 TO THIS CHAPTER – TEXTILE FABRICS AND FELTS, ENDLESS OR FITTED WITH LINKING DEVICES, OF A KIND USED IN PAPERMAKING OR SIMILAR MACHINES (FOR EXAMPLE, FOR PULP OR ASBESTOS – CEMENT) : -…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59113250",
+                            "description": "TEXTILE PRODUCTS AND ARTICLES, FOR TECHNICAL USES, SPECIFIED IN NOTE 7 TO THIS CHAPTER – TEXTILE FABRICS AND FELTS, ENDLESS OR FITTED WITH LINKING DEVICES, OF A KIND USED IN PAPERMAKING OR SIMILAR MACHINES (FOR EXAMPLE, FOR PULP OR ASBESTOS – CEMENT) : -…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59113290",
+                            "description": "TEXTILE PRODUCTS AND ARTICLES, FOR TECHNICAL USES, SPECIFIED IN NOTE 7 TO THIS CHAPTER – TEXTILE FABRICS AND FELTS, ENDLESS OR FITTED WITH LINKING DEVICES, OF A KIND USED IN PAPERMAKING OR SIMILAR MACHINES (FOR EXAMPLE, FOR PULP OR ASBESTOS – CEMENT) : -…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "591140",
+                    "description": "IMPREGNATED, COATED, COVERED OR LAMINATED TEXTILE FABRICS; TEXTILE ARTICLES OF A KIND SUITABLE FOR INDUSTRIAL USE~Textile products and articles, for technical uses, specified in note 8 to this chapter~Filtering or Straining cloth of a kind used in oil pr…",
+                    "children": [
+                        {
+                            "hsn_code": "59114000",
+                            "description": "TEXTILE PRODUCTS AND ARTICLES, FOR TECHNICAL USES, SPECIFIED IN NOTE 7 TO THIS CHAPTER-FILTERING OR STRAINING CLOTH OF A KIND USED IN OIL PRESSES OR THE LIKE, INCLUDING THAT OF HUMAN KG. 10% – HAIR",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "591190",
+                    "description": "Other :",
+                    "children": [
+                        {
+                            "hsn_code": "59119010",
+                            "description": "TEXTILE PRODUCTS AND ARTICLES, FOR TECHNICAL USES, SPECIFIED IN NOTE 7 TO THIS CHAPTER – OTHER : PAPER MAKERS FELT, WOVEN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59119020",
+                            "description": "TEXTILE PRODUCTS AND ARTICLES, FOR TECHNICAL USES, SPECIFIED IN NOTE 7 TO THIS CHAPTER – OTHER : GASKETS, WASHERS, POLISHING DISCS AND OTHER MACHINERY PARTS OF TEXTILE ARTICLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59119031",
+                            "description": "Geogrid conforming to IS 17373",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59119032",
+                            "description": "Geotextile conforming to IS 16391, IS 16392",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59119039",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59119040",
+                            "description": "Mulch mats, conforming to IS 16202",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "59119090",
+                            "description": "TEXTILE PRODUCTS AND ARTICLES, FOR TECHNICAL USES, SPECIFIED IN NOTE 7 TO THIS CHAPTER – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

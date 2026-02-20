@@ -1,0 +1,256 @@
+{
+    "chapter": "92",
+    "chapter_name": "Musical Instruments and Accessories",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-92-musical-instruments-and-accessories/",
+    "hsn_tree": [
+        {
+            "hsn_code": "9201",
+            "description": "PIANOS, INCLUDING AUTOMATIC PIANOS; HARPSI-CHORDS AND OTHER KEYBOARD STRINGED INSTRUMENTS",
+            "children": [
+                {
+                    "hsn_code": "920110",
+                    "description": "MUSICAL INSTRUMENTS; PARTS AND ACCESSORIES OF SUCH ARTICLES~Pianos, including automatic pianos; harpsi-chords and other keyboard stringed instruments~ Upright pianos",
+                    "children": [
+                        {
+                            "hsn_code": "92011000",
+                            "description": "PIANOS, INCLUDING AUTOMATIC PIANOS; HARPSI-CHORDS AND OTHER KEYBOARD STRINGED INSTRUMENTS Upright pianos",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "920120",
+                    "description": "MUSICAL INSTRUMENTS; PARTS AND ACCESSORIES OF SUCH ARTICLES~Pianos, including automatic pianos; harpsi-chords and other keyboard stringed instruments~ Grand pianos",
+                    "children": [
+                        {
+                            "hsn_code": "92012000",
+                            "description": "PIANOS, INCLUDING AUTOMATIC PIANOS; HARPSI-CHORDS AND OTHER KEYBOARD STRINGED INSTRUMENTS Grand pianos",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "920190",
+                    "description": "MUSICAL INSTRUMENTS; PARTS AND ACCESSORIES OF SUCH ARTICLES~Pianos, including automatic pianos; harpsi-chords and other keyboard stringed instruments~ Other",
+                    "children": [
+                        {
+                            "hsn_code": "92019000",
+                            "description": "PIANOS, INCLUDING AUTOMATIC PIANOS; HARPSI-CHORDS AND OTHER KEYBOARD STRINGED INSTRUMENTS Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "9202",
+            "description": "OTHER STRING MUSICAL INSTRUMENTS (FOR EXAMPLE, GUITARS, VIOLINS, HARPS)",
+            "children": [
+                {
+                    "hsn_code": "920210",
+                    "description": "MUSICAL INSTRUMENTS; PARTS AND ACCESSORIES OF SUCH ARTICLES~Other string musical instruments (for example, guitars, violins, harps)~ Played with a bow",
+                    "children": [
+                        {
+                            "hsn_code": "92021000",
+                            "description": "OTHER STRING MUSICAL INSTRUMENTS (FOR EXAMPLE, GUITARS, VIOLINS, HARPS) Played with a bow",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "920290",
+                    "description": "MUSICAL INSTRUMENTS; PARTS AND ACCESSORIES OF SUCH ARTICLES~Other string musical instruments (for example, guitars, violins, harps)~ Other",
+                    "children": [
+                        {
+                            "hsn_code": "92029000",
+                            "description": "OTHER STRING MUSICAL INSTRUMENTS (FOR EXAMPLE, GUITARS, VIOLINS, HARPS) Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "9203",
+            "description": "OMITTED",
+            "children": []
+        },
+        {
+            "hsn_code": "9204",
+            "description": "OMITTED",
+            "children": [
+                {
+                    "hsn_code": "920400",
+                    "description": "MUSICAL INSTRUMENTS; PARTS AND ACCESSORIES OF SUCH ARTICLES~Percussion musical instruments (for example, drums, xylophones, cymbols, castanets, maracas)~Percussion musical instruments (for example, drums, xylophones, cymbols, castanets, maracas)",
+                    "children": [
+                        {
+                            "hsn_code": "92040000",
+                            "description": "MUSICAL INSTRUMENTS; PARTS AND ACCESSORIES OF SUCH ARTICLES~Percussion musical instruments (for example, drums, xylophones, cymbols, castanets, maracas)~Percussion musical instruments (for example, drums, xylophones, cymbols, castanets, maracas)~Percussi…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "9205",
+            "description": "WIND MUSICAL INSTRUMENTS (FOR EXAMPLE, KEYBOARD PIPE ORGANS, ACCORDIONS, CLARINETS, TRUMPETS, BAGPIPES) OTHER THAN FAIRGROUND ORGANS AND |MECHANICAL STREET ORGANS",
+            "children": [
+                {
+                    "hsn_code": "920510",
+                    "description": "MUSICAL INSTRUMENTS; PARTS AND ACCESSORIES OF SUCH ARTICLES~Wind musical instruments (for example, keyboard pipe organs, accordions, clarinets, trumpets, bagpipes) other than fairground organs and |mechanical street organs~Brass-wind instruments",
+                    "children": [
+                        {
+                            "hsn_code": "92051000",
+                            "description": "OTHER WIND MUSICAL INSTRUMENTS (FOR EXAMPLE, CLARINETS, TRUMPETS, BAGPIPES) Brass-wind instruments",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "920590",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "92059010",
+                            "description": "OTHER WIND MUSICAL INSTRUMENTS (FOR EXAMPLE, CLARINETS, TRUMPETS, BAGPIPES) – Other: Flutes",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "92059020",
+                            "description": "OTHER WIND MUSICAL INSTRUMENTS (FOR EXAMPLE, CLARINETS, TRUMPETS, BAGPIPES) – Other: Clarinets",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "92059090",
+                            "description": "OTHER WIND MUSICAL INSTRUMENTS (FOR EXAMPLE, CLARINETS, TRUMPETS, BAGPIPES) – Other: Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "9206",
+            "description": "PERCUSSION MUSICAL INSTRUMENTS (FOR EXAMPLE, DRUMS, XYLOPHONES, CYMBOLS, CASTANETS, MARACAS)",
+            "children": []
+        },
+        {
+            "hsn_code": "9207",
+            "description": "MUSICAL INSTRUMENTS, THE SOUND OF WHICH IS PRODUCED, OR MUST BE AMPLIFIED, ELECTRICALLY (FOR EXAMPLE, ORGANS, GUITARS, ACCORDIONS)",
+            "children": [
+                {
+                    "hsn_code": "920710",
+                    "description": "MUSICAL INSTRUMENTS; PARTS AND ACCESSORIES OF SUCH ARTICLES~Musical instruments, the sound of which is produced, or must be amplified, electrically (for example, organs, guitars, accordions)~Keyboard instruments, other than accordions",
+                    "children": [
+                        {
+                            "hsn_code": "92071000",
+                            "description": "MUSICAL INSTRUMENTS, THE SOUND OF WHICH IS PRODUCED, OR MUST BE AMPLIFIED, ELECTRICALLY (FOR EXAMPLE, ORGANS, GUITARS, ACCORDIONS)Keyboard instruments, other than accordions",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "920790",
+                    "description": "MUSICAL INSTRUMENTS; PARTS AND ACCESSORIES OF SUCH ARTICLES~Musical instruments, the sound of which is produced, or must be amplified, electrically (for example, organs, guitars, accordions)~Other",
+                    "children": [
+                        {
+                            "hsn_code": "92079000",
+                            "description": "MUSICAL INSTRUMENTS, THE SOUND OF WHICH IS PRODUCED, OR MUST BE AMPLIFIED, ELECTRICALLY (FOR EXAMPLE, ORGANS, GUITARS, ACCORDIONS)Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "9208",
+            "description": "MUSICAL BOXES, FAIRGROUND ORGANS, MECHANICAL STREET ORGANS, MECHANICAL SINGING BIRDS, MUSICAL SAWS AND OTHER MUSICAL INSTRUMENTS NOT FALLING WITHIN ANY OTHER HEADING OF THIS CHAPTER; DECOY CALLS OF ALL KINDS; WHISTLES, CALL HORNS AND OTHER MOUTH-BLOWN SO…",
+            "children": [
+                {
+                    "hsn_code": "920810",
+                    "description": "MUSICAL INSTRUMENTS; PARTS AND ACCESSORIES OF SUCH ARTICLES~Musical boxes, fairground organs, mechanical street organs, mechanical singing birds, musical saws and other musical instruments not falling within any other heading of this chapter; decoy calls…",
+                    "children": [
+                        {
+                            "hsn_code": "92081000",
+                            "description": "MUSICAL BOXES, FAIRGROUND ORGANS, MECHANICAL STREET ORGANS, MECHANICAL SINGING BIRDS, MUSICAL SAWS AND OTHER MUSICAL INSTRUMENTS NOT FALLING WITHIN ANY OTHER HEADING OF THIS CHAPTER; DECOY CALLS OF ALL KINDS; WHISTLES, CALL HORNS AND OTHER MOUTH-BLOWN SO…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "920890",
+                    "description": "MUSICAL INSTRUMENTS; PARTS AND ACCESSORIES OF SUCH ARTICLES~Musical boxes, fairground organs, mechanical street organs, mechanical singing birds, musical saws and other musical instruments not falling within any other heading of this chapter; decoy calls…",
+                    "children": [
+                        {
+                            "hsn_code": "92089000",
+                            "description": "MUSICAL BOXES, FAIRGROUND ORGANS, MECHANICAL STREET ORGANS, MECHANICAL SINGING BIRDS, MUSICAL SAWS AND OTHER MUSICAL INSTRUMENTS NOT FALLING WITHIN ANY OTHER HEADING OF THIS CHAPTER; DECOY CALLS OF ALL KINDS; WHISTLES, CALL HORNS AND OTHER MOUTH-BLOWN SO…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "9209",
+            "description": "PARTS (FOR EXAMPLE, MECHANISMS FOR MUSICAL BOXES) AND ACCESSORIES (FOR EXAMPLE, CARDS, DISCS AND ROLLS FOR MECHANICAL INSTRUMENTS) OF MUSICAL INSTRUMENTS; METRONOMES, TUNING FORKS AND PITCH PIPES OF ALL KINDS",
+            "children": [
+                {
+                    "hsn_code": "920930",
+                    "description": "MUSICAL INSTRUMENTS; PARTS AND ACCESSORIES OF SUCH ARTICLES~Parts (for example, mechanisms for musical boxes) and accessories (for example, cards, discs and rolls for mechanical instruments) of musical instruments; metronomes, tuning",
+                    "children": [
+                        {
+                            "hsn_code": "92093000",
+                            "description": "PARTS (FOR EXAMPLE, MECHANISMS FOR MUSICAL BOXES) AND ACCESSORIES (FOR EXAMPLE, CARDS, DISCS AND ROLLS FOR MECHANICAL INSTRUMENTS) OF MUSICAL INSTRUMENTS; METRONOMES, TUNING FORKS AND PITCH PIPES OF ALL KINDSMusical instrument strings",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "920991",
+                    "description": "MUSICAL INSTRUMENTS; PARTS AND ACCESSORIES OF SUCH ARTICLES~Parts (for example, mechanisms for musical boxes) and accessories (for example, cards, discs and rolls for mechanical instruments) of musical instruments; metronomes, tuning",
+                    "children": [
+                        {
+                            "hsn_code": "92099100",
+                            "description": "PARTS (FOR EXAMPLE, MECHANISMS FOR MUSICAL BOXES) AND ACCESSORIES (FOR EXAMPLE, CARDS, DISCS AND ROLLS FOR MECHANICAL INSTRUMENTS) OF MUSICAL INSTRUMENTS; METRONOMES, TUNING FORKS AND PITCH PIPES OF ALL KINDS- Other: Parts and accessories for pianos",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "920992",
+                    "description": "MUSICAL INSTRUMENTS; PARTS AND ACCESSORIES OF SUCH ARTICLES~Parts (for example, mechanisms for musical boxes) and accessories (for example, cards, discs and rolls for mechanical instruments) of musical instruments; metronomes, tuning",
+                    "children": [
+                        {
+                            "hsn_code": "92099200",
+                            "description": "PARTS (FOR EXAMPLE, MECHANISMS FOR MUSICAL BOXES) AND ACCESSORIES (FOR EXAMPLE, CARDS, DISCS AND ROLLS FOR MECHANICAL INSTRUMENTS) OF MUSICAL INSTRUMENTS; METRONOMES, TUNING FORKS AND PITCH PIPES OF ALL KINDS- Other: Parts and accessories for the musical…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "920994",
+                    "description": "MUSICAL INSTRUMENTS; PARTS AND ACCESSORIES OF SUCH ARTICLES~Parts (for example, mechanisms for musical boxes) and accessories (for example, cards, discs and rolls for mechanical instruments) of musical instruments; metronomes, tuning",
+                    "children": [
+                        {
+                            "hsn_code": "92099400",
+                            "description": "PARTS (FOR EXAMPLE, MECHANISMS FOR MUSICAL BOXES) AND ACCESSORIES (FOR EXAMPLE, CARDS, DISCS AND ROLLS FOR MECHANICAL INSTRUMENTS) OF MUSICAL INSTRUMENTS; METRONOMES, TUNING FORKS AND PITCH PIPES OF ALL KINDS- Other: Parts and accessories for the musical…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "920999",
+                    "description": "MUSICAL INSTRUMENTS; PARTS AND ACCESSORIES OF SUCH ARTICLES~Parts (for example, mechanisms for musical boxes) and accessories (for example, cards, discs and rolls for mechanical instruments) of musical instruments; metronomes, tuning",
+                    "children": [
+                        {
+                            "hsn_code": "92099900",
+                            "description": "PARTS (FOR EXAMPLE, MECHANISMS FOR MUSICAL BOXES) AND ACCESSORIES (FOR EXAMPLE, CARDS, DISCS AND ROLLS FOR MECHANICAL INSTRUMENTS) OF MUSICAL INSTRUMENTS; METRONOMES, TUNING FORKS AND PITCH PIPES OF ALL KINDS- Other: Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

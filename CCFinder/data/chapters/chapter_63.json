@@ -1,0 +1,953 @@
+{
+    "chapter": "63",
+    "chapter_name": "Other Made-Up Textile Articles, Sets, Worn Clothing, and Textile Articles, and Rags",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-63-other-made-up-textile-articles-sets-worn-clothing-and-textile-articles-and-rags/",
+    "hsn_tree": [
+        {
+            "hsn_code": "6301",
+            "description": "BLANKETS AND TRAVELLING RUGS",
+            "children": [
+                {
+                    "hsn_code": "630110",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Blankets and travelling rugs~Electric blankets",
+                    "children": [
+                        {
+                            "hsn_code": "63011000",
+                            "description": "BLANKETS AND TRAVELLING RUGS ELECTRIC BLANKETS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630120",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Blankets and travelling rugs~ Blankets (other than electric blankets) and travelling rugs, of wool or fine animal hair",
+                    "children": [
+                        {
+                            "hsn_code": "63012000",
+                            "description": "Blankets and Travelling Rugs-Blankets (other than electric blankets) andtravelling rugs, of wool or of fine animal hair",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630130",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Blankets and travelling rugs~Blankets (other than electric blankets) and travelling rugs, of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "63013000",
+                            "description": "BLANKETS AND TRAVELLING RUGS BLANKETS (OTHER THAN ELECTRIC BLANKETS) AND TRAVELLING RUGS, OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630140",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Blankets and travelling rugs~Blankets (other than electric blankets) and travelling rugs, of synthetic fibres",
+                    "children": [
+                        {
+                            "hsn_code": "63014000",
+                            "description": "BLANKETS AND TRAVELLING RUGS BLANKETS (OTHER THAN ELECTRIC BLANKETS) AND TRAVELLING RUGS, OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630190",
+                    "description": "Other blankets and travelling rugs",
+                    "children": [
+                        {
+                            "hsn_code": "63019010",
+                            "description": "BLANKETS AND TRAVELLING RUGS OTHER BLANKETS AND TRAVELLING RUGS:JUTE BLANKETS INCLUDING BLANKETS OF BLENDED JUTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63019090",
+                            "description": "BLANKETS AND TRAVELLING RUGS OTHER BLANKETS AND TRAVELLING RUGS: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6302",
+            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN",
+            "children": [
+                {
+                    "hsn_code": "630210",
+                    "description": "Bed linen, knitted or crocheted",
+                    "children": [
+                        {
+                            "hsn_code": "63021010",
+                            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN BED LINEN, KNITTED OR CROCHETED: OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63021090",
+                            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN BED LINEN, KNITTED OR CROCHETED: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630221",
+                    "description": "of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "63022110",
+                            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN – OF COTTON – OF HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63022190",
+                            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN – OF COTTON – OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630222",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Bed linen, table linen, toilet linen and",
+                    "children": [
+                        {
+                            "hsn_code": "63022200",
+                            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN OTHER BED LINEN, PRINTED: OF MAN-MADE FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630229",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Bed linen, table linen, toilet linen and",
+                    "children": [
+                        {
+                            "hsn_code": "63022900",
+                            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN OTHER BED LINEN, PRINTED: OF OTHER TEXTILE MATERIALS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630231",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Bed linen, table linen, toilet linen and",
+                    "children": [
+                        {
+                            "hsn_code": "63023100",
+                            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN OTHER BED LINEN: OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630232",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Bed linen, table linen, toilet linen and",
+                    "children": [
+                        {
+                            "hsn_code": "63023200",
+                            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN OTHER BED LINEN: OF MAN-MADE FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630239",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Bed linen, table linen, toilet linen and",
+                    "children": [
+                        {
+                            "hsn_code": "63023900",
+                            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN OTHER BED LINEN: OF OTHER TEXTILE MATERIALS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630240",
+                    "description": "Table linen, knitted or crocheted",
+                    "children": [
+                        {
+                            "hsn_code": "63024010",
+                            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN TABLE LINEN, KNITTED OR CROCHETED: OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63024020",
+                            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN TABLE LINEN, KNITTED OR CROCHETED: OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63024030",
+                            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN TABLE LINEN, KNITTED OR CROCHETED: OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63024040",
+                            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN TABLE LINEN, KNITTED OR CROCHETED: OF MAN-MADE FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63024090",
+                            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN TABLE LINEN, KNITTED OR CROCHETED: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630251",
+                    "description": "OF COTTON",
+                    "children": [
+                        {
+                            "hsn_code": "63025110",
+                            "description": "OTHER TABLE LINEN – OF COTTON – OF HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63025190",
+                            "description": "OTHER TABLE LINEN- OF COTTON – OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630259",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Bed linen, table linen, toilet linen and",
+                    "children": [
+                        {
+                            "hsn_code": "63025900",
+                            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN OTHER TABLE LINEN: OF OTHER TEXTILE MATERIALS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630260",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Bed linen, table linen, toilet linen and",
+                    "children": [
+                        {
+                            "hsn_code": "63026010",
+                            "description": "TOILET LINEN AND KITCHEN LINEN, OF TERRY TOWELLING OR SIMILAR TERRY FABRICS, OF COTTON – OF HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63026090",
+                            "description": "TOILET LINEN AND KITCHEN LINEN, OF TERRY TOWELLING OR SIMILAR TERRY FABRICS, OF COTTON – OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630291",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Bed linen, table linen, toilet linen and",
+                    "children": [
+                        {
+                            "hsn_code": "63029110",
+                            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN –  OF COTTON – HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63029190",
+                            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN – OF COTTON – OTHER THAN HANDLOOM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630293",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Bed linen, table linen, toilet linen and",
+                    "children": [
+                        {
+                            "hsn_code": "63029300",
+                            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN OTHER: OF MAN-MADE FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630299",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Bed linen, table linen, toilet linen and",
+                    "children": [
+                        {
+                            "hsn_code": "63029900",
+                            "description": "BED LINEN, TABLE LINEN, TOILET LINEN AND KITCHEN LINEN OTHER: OF OTHER TEXTILE MATERIALS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6303",
+            "description": "CURTAINS (INCLUDING DRAPES) AND INTERIOR BLINDS; CURTAIN OR BED VALANCES – Knitted or crocheted :",
+            "children": [
+                {
+                    "hsn_code": "630312",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Curtains (including drapes) and interior",
+                    "children": [
+                        {
+                            "hsn_code": "63031200",
+                            "description": "CURTAINS (INCLUDING DRAPES) AND INTERIOR BLINDS; CURTAIN OR BED VALANCES KNITTED OR CROCHETED:  OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630319",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Curtains (including drapes) and interior",
+                    "children": [
+                        {
+                            "hsn_code": "63031900",
+                            "description": "CURTAINS (INCLUDING DRAPES) AND INTERIOR BLINDS; CURTAIN OR BED VALANCES KNITTED OR CROCHETED:  OF OTHER TEXTILE MATERIALS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630391",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Curtains (including drapes) and interior",
+                    "children": [
+                        {
+                            "hsn_code": "63039100",
+                            "description": "CURTAINS (INCLUDING DRAPES) AND INTERIOR BLINDS; CURTAIN OR BED VALANCES OTHER: OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630392",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Curtains (including drapes) and interior",
+                    "children": [
+                        {
+                            "hsn_code": "63039200",
+                            "description": "CURTAINS (INCLUDING DRAPES) AND INTERIOR BLINDS; CURTAIN OR BED VALANCES OTHER: OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630399",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "63039910",
+                            "description": "CURTAINS (INCLUDING DRAPES) AND INTERIOR BLINDS; CURTAIN OR BED VALANCES OTHER: OF OTHER TEXTILE MATERIALS: SILK SHOWER CURTAINS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63039990",
+                            "description": "CURTAINS (INCLUDING DRAPES) AND INTERIOR BLINDS; CURTAIN OR BED VALANCES OTHER: OF OTHER TEXTILE MATERIALS: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6304",
+            "description": "OTHER FURNISHING ARTICLES, EXCLUDING THOSE OF HEADING 9404 – Bedspreads",
+            "children": [
+                {
+                    "hsn_code": "630411",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Other furnishing articles, excluding",
+                    "children": [
+                        {
+                            "hsn_code": "63041100",
+                            "description": "OTHER FURNISHING ARTICLES, EXCLUDING THOSE OF HEADING 9404 BEDSPREADS: KNITTED OR CROCHETED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630419",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "63041910",
+                            "description": "OTHER FURNISHING ARTICLES, EXCLUDING THOSE OF HEADING 9404 BEDSPREADS: OTHER: BEDSHEETS AND BEDCOVERS, OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63041920",
+                            "description": "OTHER FURNISHING ARTICLES, EXCLUDING THOSE OF HEADING 9404 BEDSPREADS: OTHER: BEDSPREADS OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63041930",
+                            "description": "OTHER FURNISHING ARTICLES, EXCLUDING THOSE OF HEADING 9404 BEDSPREADS: OTHER: BEDSHEETS AND BEDCOVERS OF MAN-MADE FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63041940",
+                            "description": "BED SHEETS AND BED COVERS OF COTTON, HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63041990",
+                            "description": "OTHER FURNISHING ARTICLES, EXCLUDING THOSE OF HEADING 9404 BEDSPREADS: OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630420",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Other furnishing articles, excluding",
+                    "children": [
+                        {
+                            "hsn_code": "63042000",
+                            "description": "Other furnishing articles, excluding those of Heading 9404-Bed nets, specified in Sub- heading Note 1 to this Chapter",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630491",
+                    "description": "Knitted or crocheted",
+                    "children": [
+                        {
+                            "hsn_code": "63049110",
+                            "description": "OTHER FURNISHING ARTICLES, EXCLUDING THOSE OF HEADING 9404 OTHER: KNITTED OR CROCHETED: SILK BELT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63049120",
+                            "description": "OTHER FURNISHING ARTICLES, EXCLUDING THOSE OF HEADING 9404 OTHER: KNITTED OR CROCHETED:WOOLLEN CUSHION COVER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63049190",
+                            "description": "OTHER FURNISHING ARTICLES, EXCLUDING THOSE OF HEADING 9404 OTHER: KNITTED OR CROCHETED: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630492",
+                    "description": "Not knitted or crochetd, of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "63049211",
+                            "description": "COUNTERPANES OF HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63049219",
+                            "description": "COUNTERPANES – OTHER THAN HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63049221",
+                            "description": "NAPKINS OF HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63049229",
+                            "description": "NAPKINS – OTHER THAN HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63049231",
+                            "description": "PILLOW CASES AND PILLOW SLIPS – OF HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63049239",
+                            "description": "PILLOW CASES AND PILLOW SLIPS – OTHER THAN HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63049241",
+                            "description": "TABLE CLOTH AND TABLE COVERS – OF HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63049249",
+                            "description": "TABLE CLOTH AND TABLE COVERS – OTHER THAN HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63049250",
+                            "description": "OTHER FURNISHING ARTICLES, EXCLUDING THOSE OF HEADING 9404 OTHER: NOT KNITTED OR CROCHETED, OF COTTON: TERRY TOWEL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63049260",
+                            "description": "OTHER FURNISHING ARTICLES, EXCLUDING THOSE OF HEADING 9404 OTHER: NOT KNITTED OR CROCHETED, OF COTTON: TOWELS, OTHER THAN TERRY TOWEL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63049270",
+                            "description": "OTHER FURNISHING ARTICLES, EXCLUDING THOSE OF HEADING 9404 OTHER: NOT KNITTED OR CROCHETED, OF COTTON: MOSQUITO NETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63049281",
+                            "description": "CUSHION COVERS OF HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63049289",
+                            "description": "CUSHION COVERS – OTHER THAN HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63049291",
+                            "description": "OTHER FURNISHING ARTICLES OF HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63049299",
+                            "description": "OTHER FURNISHING ARTICLES – OTHER THAN HANDLOOM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630493",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Other furnishing articles, excluding",
+                    "children": [
+                        {
+                            "hsn_code": "63049300",
+                            "description": "OTHER FURNISHING ARTICLES, EXCLUDING THOSE OF HEADING 9404 OTHER: NOT KNITTED OR CROCHETED, OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630499",
+                    "description": "Not knitted or crocheted, of other textile material",
+                    "children": [
+                        {
+                            "hsn_code": "63049910",
+                            "description": "OTHER FURNISHING ARTICLES, EXCLUDING THOSE OF HEADING 9404 OTHER: NOT KNITTED OR CROCHETED, OF OTHER TEXTILE MATERIAL: SILK CUSHION COVERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63049991",
+                            "description": "OTHER FURNISHING ARTICLES – NOT KNITTED OR CROCHETED, OF OTHER TEXTILE MATERIAL – OF SILK, HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63049992",
+                            "description": "OTHER FURNISHING ARTICLES – NOT KNITTED OR CROCHETED, OF OTHER TEXTILE MATERIAL – OF WOOL, HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63049999",
+                            "description": "OTHER FURNISHING ARTICLES – NOT KNITTED OR CROCHETED, OF OTHER TEXTILE MATERIAL – OTHER THAN OF SILK, HANDLOOM OR",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6305",
+            "description": "SACKS AND BAGS, OF A KIND USED FOR THE PACKING OF GOODS",
+            "children": [
+                {
+                    "hsn_code": "630510",
+                    "description": "Of jute or of other textile bast fibres of heading 5303",
+                    "children": [
+                        {
+                            "hsn_code": "63051010",
+                            "description": "SACKS AND BAGS, OF A KIND USED FOR THE PACKING OF GOODS OF JUTE OR OF OTHER TEXTILE BAST FIBRES OF HEADING 5303: JUTE BAGGING FOR RAW COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63051020",
+                            "description": "SACKS AND BAGS, OF A KIND USED FOR THE PACKING OF GOODS OF JUTE OR OF OTHER TEXTILE BAST FIBRES OF HEADING 5303: JUTE CORN (GRAINS) SACKS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63051030",
+                            "description": "SACKS AND BAGS, OF A KIND USED FOR THE PACKING OF GOODS OF JUTE OR OF OTHER TEXTILE BAST FIBRES OF HEADING 5303: JUTE HESSIAN BAGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63051040",
+                            "description": "SACKS AND BAGS, OF A KIND USED FOR THE PACKING OF GOODS OF JUTE OR OF OTHER TEXTILE BAST FIBRES OF HEADING 5303: JUTE SACKING BAGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63051050",
+                            "description": "SACKS AND BAGS, OF A KIND USED FOR THE PACKING OF GOODS OF JUTE OR OF OTHER TEXTILE BAST FIBRES OF HEADING 5303: JUTE WOOL SACKS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63051060",
+                            "description": "SACKS AND BAGS, OF A KIND USED FOR THE PACKING OF GOODS OF JUTE OR OF OTHER TEXTILE BAST FIBRES OF HEADING 5303: PLASTIC COATED OR PAPER CUM POLYTHENE LINED JUTE BAGS AND SACKS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63051070",
+                            "description": "SACKS AND BAGS, OF A KIND USED FOR THE PACKING OF GOODS OF JUTE OR OF OTHER TEXTILE BAST FIBRES OF HEADING 5303: PAPER LAMINATED HESSIAN JUTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63051080",
+                            "description": "SACKS AND BAGS, OF A KIND USED FOR THE PACKING OF GOODS OF JUTE OR OF OTHER TEXTILE BAST FIBRES OF HEADING 5303: JUTE SOIL SAVERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63051090",
+                            "description": "SACKS AND BAGS, OF A KIND USED FOR THE PACKING OF GOODS OF JUTE OR OF OTHER TEXTILE BAST FIBRES OF HEADING 5303: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630520",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Sacks and bags, of a kind  used for the",
+                    "children": [
+                        {
+                            "hsn_code": "63052000",
+                            "description": "SACKS AND BAGS, OF A KIND USED FOR THE PACKING OF GOODS OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630532",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Sacks and bags, of a kind  used for the",
+                    "children": [
+                        {
+                            "hsn_code": "63053200",
+                            "description": "SACKS AND BAGS, OF A KIND USED FOR THE PACKING OF GOODS OF MAN-MADE TEXTILE MATERIALS: FLEXIBLE INTERMEDIATE BULK CONTAINERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630533",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Sacks and bags, of a kind  used for the",
+                    "children": [
+                        {
+                            "hsn_code": "63053300",
+                            "description": "SACKS AND BAGS, OF A KIND USED FOR THE PACKING OF GOODS OF MAN-MADE TEXTILE MATERIALS: OTHER, OF POLYETHYLENE OR POLYPROPYLENE STRIP OR THE LIKE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630539",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Sacks and bags, of a kind  used for the",
+                    "children": [
+                        {
+                            "hsn_code": "63053900",
+                            "description": "SACKS AND BAGS, OF A KIND USED FOR THE PACKING OF GOODS OF MAN-MADE TEXTILE MATERIALS: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630590",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Sacks and bags, of a kind  used for the",
+                    "children": [
+                        {
+                            "hsn_code": "63059000",
+                            "description": "SACKS AND BAGS, OF A KIND USED FOR THE PACKING OF GOODS OF OTHER TEXTILE MATERIALS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6306",
+            "description": "TARPAULINS, AWNINGS AND SUNBLINDS; TENTS (INCLUDING TEMPORARY CANOPIES AND SIMILAR ARTICLES); SAILS FOR BOATS, SAILBOARDS OR LANDCRAFT; CAMPING GOODS",
+            "children": [
+                {
+                    "hsn_code": "630612",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Tarpaulins, awnings and sunblinds; tents (including temporary canopies and similar articles); sails for boats, sailboards or landcraft; camping goods~Of synthetic fibres",
+                    "children": [
+                        {
+                            "hsn_code": "63061200",
+                            "description": "TARPAULINS, AWNINGS AND SUNBLINDS; TENTS; SAILS FOR BOATS, SAILBOARDS OR LANDCRAFT; CAMPING GOODS TARPAULINS, AWNINGS AND SUNBLINDS: OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630619",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "63061910",
+                            "description": "TARPAULINS, AWNINGS AND SUNBLINDS; TENTS; SAILS FOR BOATS, SAILBOARDS OR LANDCRAFT; CAMPING GOODS TARPAULINS, AWNINGS AND SUNBLINDS:OF OTHER TEXTILE MATERIALS: JUTE TARPAULINS (INCLUDING DW TARPAULIN)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63061920",
+                            "description": "TARPAULINS, AWNINGS AND SUNBLINDS; TENTS; SAILS FOR BOATS, SAILBOARDS OR LANDCRAFT; CAMPING GOODS TARPAULINS, AWNINGS AND SUNBLINDS:OF OTHER TEXTILE MATERIALS: BLINDS OR AWNINGS OF COIR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63061930",
+                            "description": "TARPAULINS, AWNINGS AND SUNBLINDS; TENTS; SAILS FOR BOATS, SAILBOARDS OR LANDCRAFT; CAMPING GOODS TARPAULINS, AWNINGS AND SUNBLINDS:OF OTHER TEXTILE MATERIALS: VENETIAN OR AUSTRIAN BLINDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63061990",
+                            "description": "TARPAULINS, AWNINGS AND SUNBLINDS; TENTS; SAILS FOR BOATS, SAILBOARDS OR LANDCRAFT; CAMPING GOODS TARPAULINS, AWNINGS AND SUNBLINDS:OF OTHER TEXTILE MATERIALS: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630622",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Tarpaulins, awnings and sunblinds; tents (including temporary canopies and similar articles); sails for boats, sailboards or landcraft; camping goods~Of synthetic fibres",
+                    "children": [
+                        {
+                            "hsn_code": "63062200",
+                            "description": "TARPAULINS, AWNINGS AND SUNBLINDS; TENTS; SAILS FOR BOATS, SAILBOARDS OR LANDCRAFT; CAMPING GOODS TENTS: OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630629",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "63062910",
+                            "description": "TARPAULINS, AWNINGS AND SUNBLINDS; TENTS; SAILS FOR BOATS, SAILBOARDS OR LANDCRAFT; CAMPING GOODS TENTS: OF OTHER TEXTILE MATERIALS: OF JUTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63062990",
+                            "description": "OTHERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630630",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Tarpaulins, awnings and sunblinds; tents (including temporary canopies and similar articles); sails for boats, sailboards or landcraft; camping goods~Sails",
+                    "children": [
+                        {
+                            "hsn_code": "63063000",
+                            "description": "SAILS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630640",
+                    "description": "Pneumatic mattresses",
+                    "children": [
+                        {
+                            "hsn_code": "63064000",
+                            "description": "PNEUMATIC MATTRESSES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630690",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "63069010",
+                            "description": "TARPAULINS, AWNINGS AND SUNBLINDS;TENTS;SAILS FOR BOATS,SAILBOARDS OR LANDCRAFT;CAMPING GOODS-OTHER—OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63069090",
+                            "description": "TARPAULINS, AWNINGS AND SUNBLINDS;TENTS;SAILS FOR BOATS,SAILBOARDS OR LANDCRAFT;CAMPING GOODS-OTHER—OF OTHER TEXTILE MATERIALS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6307",
+            "description": "OTHER MADE UP ARTICLES, INCLUDING DRESS PATTERNS",
+            "children": [
+                {
+                    "hsn_code": "630710",
+                    "description": "Floor-cloths, dish cloths, dusters and similar cleaning cloths",
+                    "children": [
+                        {
+                            "hsn_code": "63071010",
+                            "description": "OTHER MADE UP ARTICLES, INCLUDING DRESS PATTERNS FLOOR-CLOTHS, DISH-CLOTHS, DUSTERS AND SIMILAR CLEANING CLOTHS: OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63071020",
+                            "description": "OTHER MADE UP ARTICLES, INCLUDING DRESS PATTERNS FLOOR-CLOTHS, DISH-CLOTHS, DUSTERS AND SIMILAR CLEANING CLOTHS: OF MAN-MADE FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63071030",
+                            "description": "FLOOR CLOTHES, DISH CLOTHES, DUSTERS AND SIMILAR CLEANING CLOTHES – OF COTTON,HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63071090",
+                            "description": "OTHER MADE UP ARTICLES, INCLUDING DRESS PATTERNS FLOOR-CLOTHS, DISH-CLOTHS, DUSTERS AND SIMILAR CLEANING CLOTHS: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630720",
+                    "description": "Life-jackets and life-belts",
+                    "children": [
+                        {
+                            "hsn_code": "63072010",
+                            "description": "OTHER MADE UP ARTICLES, INCLUDING DRESS PATTERNS LIFE-JACKETS AND LIFE-BELTS:OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63072090",
+                            "description": "OTHER MADE UP ARTICLES, INCLUDING DRESS PATTERNS LIFE-JACKETS AND LIFE-BELTS:OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "630790",
+                    "description": "Other:",
+                    "children": [
+                        {
+                            "hsn_code": "63079011",
+                            "description": "OTHER MADE UP ARTICLES, INCLUDING DRESS PATTERNS OTHER: DRESS MATERIALS HAND PRINTED: OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63079012",
+                            "description": "OTHER MADE UP ARTICLES, INCLUDING DRESS PATTERNS OTHER: DRESS MATERIALS HAND PRINTED:OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63079013",
+                            "description": "OTHER MADE UP ARTICLES, INCLUDING DRESS PATTERNS OTHER: DRESS MATERIALS HAND PRINTED: OF MAN-MADE FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63079019",
+                            "description": "OTHER MADE UP ARTICLES, INCLUDING DRESS PATTERNS OTHER: DRESS MATERIALS HAND PRINTED:OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63079020",
+                            "description": "OTHER MADE UP ARTICLES, INCLUDING DRESS PATTERNS OTHER:MADE UP ARTICLES OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63079090",
+                            "description": "OTHER MADE UP ARTICLES, INCLUDING DRESS PATTERNS OTHER: OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63079091",
+                            "description": "Textile face masks, without a replaceable filter or mechanical parts, including surgical mask and disposable face mask made of non woven textile",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63079099",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6308",
+            "description": "II..SETS SETS CONSISTING OF WOVEN FABRIC AND YARN, WHETHER OR NOT WITH ACCESSORIES, FOR MAKING UP INTO RUGS, TAPESTRIES, EMBROIDERED TABLE CLOTHS OR SERVIETTES, OR SIMILAR TEXTILE ARTICLES, PUT UP IN PACKINGSFOR RETAIL SALE",
+            "children": [
+                {
+                    "hsn_code": "630800",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Sets consisting of woven fabric and yarn, whether or not with accessories, for making up into rugs, tapestries, embroidered table cloths or serviettes, or similar textile…",
+                    "children": [
+                        {
+                            "hsn_code": "63080000",
+                            "description": "SETS CONSISTING OF WOVEN FABRIC AND YARN, WHETHER OR NOT WITH ACCESSORIES, FOR MAKING UP INTO RUGS,TAPESTRIES, EMBROIDERED TABLE CLOTHS OR SERVIETTES,OR SIMILAR TEXTILE ARTICLES, PUT UP IN PACKINGSFOR RETAIL SALE",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6309",
+            "description": "WORN CLOTHING AND OTHER WORN ARTICLES",
+            "children": [
+                {
+                    "hsn_code": "630900",
+                    "description": "OTHER MADE UP TEXTILE ARTICLES; SETS; WORN CLOTHING AND WORN TEXTILE ARTICLES; RAGS~Worn clothing and other worn articles~Worn clothing and other worn articles",
+                    "children": [
+                        {
+                            "hsn_code": "63090000",
+                            "description": "WORN CLOTHING AND OTHER WORN ARTICLES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6310",
+            "description": "USED OR NEW RAGS, SCRAP TWINE, CORDAGE, ROPE AND CABLES AND WORN OUT ARTICLES OF TWINE, CORDAGE, ROPE OR CABLES, OF TEXTILE MATERIALS",
+            "children": [
+                {
+                    "hsn_code": "631010",
+                    "description": "Sorted",
+                    "children": [
+                        {
+                            "hsn_code": "63101010",
+                            "description": "USED OR NEW RAGS, SCRAP TWINE, CORDAGE, ROPE AND CABLES AND WORN OUT ARTICLES OF TWINE, CORDAGE, ROPE OR CABLES, OF TEXTILE MATERIALS SORTED: WOOLLEN RAGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63101020",
+                            "description": "USED OR NEW RAGS, SCRAP TWINE, CORDAGE, ROPE AND CABLES AND WORN OUT ARTICLES OF TWINE, CORDAGE, ROPE OR CABLES, OF TEXTILE MATERIALS SORTED: COTTON RAGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63101030",
+                            "description": "USED OR NEW RAGS, SCRAP TWINE, CORDAGE, ROPE AND CABLES AND WORN OUT ARTICLES OF TWINE, CORDAGE, ROPE OR CABLES, OF TEXTILE MATERIALS SORTED: GUNNY CUTTINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63101090",
+                            "description": "USED OR NEW RAGS, SCRAP TWINE, CORDAGE, ROPE AND CABLES AND WORN OUT ARTICLES OF TWINE, CORDAGE, ROPE OR CABLES, OF TEXTILE MATERIALS SORTED: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "631090",
+                    "description": "Used or new rags, scrap twine, cordage, rope and cables and worn out articles of twine, cordage, rope or cables, of textile materials-  Other:",
+                    "children": [
+                        {
+                            "hsn_code": "63109010",
+                            "description": "USED OR NEW RAGS, SCRAP TWINE, CORDAGE, ROPE AND CABLES AND WORN OUT ARTICLES OF TWINE, CORDAGE, ROPE OR CABLES, OF TEXTILE MATERIALS OTHER: WOOLEN RAGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63109020",
+                            "description": "USED OR NEW RAGS, SCRAP TWINE, CORDAGE, ROPE AND CABLES AND WORN OUT ARTICLES OF TWINE, CORDAGE, ROPE OR CABLES, OF TEXTILE MATERIALS OTHER: COTTON RAGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63109030",
+                            "description": "USED OR NEW RAGS, SCRAP TWINE, CORDAGE, ROPE AND CABLES AND WORN OUT ARTICLES OF TWINE, CORDAGE, ROPE OR CABLES, OF TEXTILE MATERIALS OTHER: GUNNY CUTTINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63109040",
+                            "description": "USED OR NEW RAGS, SCRAP TWINE, CORDAGE, ROPE AND CABLES AND WORN OUT ARTICLES OF TWINE, CORDAGE, ROPE OR CABLES, OF TEXTILE MATERIALS OTHER: SYNTHETIC RAGS .",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "63109090",
+                            "description": "USED OR NEW RAGS, SCRAP TWINE, CORDAGE, ROPE AND CABLES AND WORN OUT ARTICLES OF TWINE, CORDAGE, ROPE OR CABLES, OF TEXTILE MATERIALS OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

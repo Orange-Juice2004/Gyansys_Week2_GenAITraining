@@ -1,0 +1,341 @@
+{
+    "chapter": "31",
+    "chapter_name": "Fertilisers",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-31-fertilisers/",
+    "hsn_tree": [
+        {
+            "hsn_code": "3101",
+            "description": "ANIMAL OR VEGETABLE FERTILISERS, WHETHER OR NOT  MIXED TOGETHER OR CHEMICALLY TREATED; FERTILISERS PRODUCED BY THE MIXING OR CHEMICAL TREATMENT OF ANIMAL OR VEGETABLE PRODUCTS",
+            "children": [
+                {
+                    "hsn_code": "310100",
+                    "description": "Animal or vegetable fertilisers, whether or not mixed together or chemically treated; fertilisers produced by the mixing or chemical treatment of animal or vegetable products",
+                    "children": [
+                        {
+                            "hsn_code": "31010010",
+                            "description": "ANIMAL OR VEGETABLE FERTILISERS, WHETHER OR NOT MIXED TOGETHER OR CHEMICALLY TREATED; FERTILISERS PRODUCED BY THE MIXING OR CHEMICAL TREATMENT OF ANIMAL OR VEGETABLE PRODUCTS ANIMAL OR VEGETABLE FERTILISERS, WHETHER OR NOT MIXED TOGETHER OR CHEMICALLY TR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "31010091",
+                            "description": "ANIMAL OR VEGETABLE FERTILISERS, WHETHER OR NOT MIXED TOGETHER OR CHEMICALLY TREATED; FERTILISERS PRODUCED BY THE MIXING OR CHEMICAL TREATMENT OF ANIMAL OR VEGETABLE PRODUCTS ANIMAL OR VEGETABLE FERTILISERS, WHETHER OR NOT MIXED TOGETHER OR CHEMICALLY TR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "31010092",
+                            "description": "ANIMAL OR VEGETABLE FERTILISERS, WHETHER OR NOT MIXED TOGETHER OR CHEMICALLY TREATED; FERTILISERS PRODUCED BY THE MIXING OR CHEMICAL TREATMENT OF ANIMAL OR VEGETABLE PRODUCTS ANIMAL OR VEGETABLE FERTILISERS, WHETHER OR NOT MIXED TOGETHER OR CHEMICALLY TR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "31010099",
+                            "description": "ANIMAL OR VEGETABLE FERTILISERS, WHETHER OR NOT MIXED TOGETHER OR CHEMICALLY TREATED; FERTILISERS PRODUCED BY THE MIXING OR CHEMICAL TREATMENT OF ANIMAL OR VEGETABLE PRODUCTS ANIMAL OR VEGETABLE FERTILISERS, WHETHER OR NOT MIXED TOGETHER OR CHEMICALLY TR…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "3102",
+            "description": "MINERAL OR CHEMICAL FERTILISERS, NITROGENOUS",
+            "children": [
+                {
+                    "hsn_code": "310210",
+                    "description": "Mineral or chemical fertilizers, nitrogenous-Urea, whether or not in aqueous solution:",
+                    "children": [
+                        {
+                            "hsn_code": "31021000",
+                            "description": "MINERAL OR CHEMICAL FERTILISERS, NITROGENOUS UREA, WHETHER OR NOT IN AQUEOUS SOLUTION",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "31021010",
+                            "description": "Mineral or chemical fertilizers, nitrogenous-  Urea, whether or not in aqueous solution: Fertilizer grade, conforming to Standard IS 5406",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "31021090",
+                            "description": "Mineral or chemical fertilizers, nitrogenous – Urea, whether or not in aqueous solution: Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "310221",
+                    "description": "FERTILISERS~Mineral or chemical fertilisers, nitrogenous~Ammonium sulphate",
+                    "children": [
+                        {
+                            "hsn_code": "31022100",
+                            "description": "MINERAL OR CHEMICAL FERTILISERS, NITROGENOUS AMMONIUM SULPHATE; DOUBLE SALTS AND MIXTURES OF AMMONIUM SULPHATE AND AMMONIUM NITRATE: AMMONIUM SULPHATE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "310229",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "31022910",
+                            "description": "MINERAL OR CHEMICAL FERTILISERS, NITROGENOUS AMMONIUM SULPHATE; DOUBLE SALTS AND MIXTURES OF AMMONIUM SULPHATE AND AMMONIUM NITRATE: OTHER : AMMONIUM SULPHONITRATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "31022990",
+                            "description": "MINERAL OR CHEMICAL FERTILISERS, NITROGENOUS AMMONIUM SULPHATE; DOUBLE SALTS AND MIXTURES OF AMMONIUM SULPHATE AND AMMONIUM NITRATE: OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "310230",
+                    "description": "FERTILISERS~Mineral or chemical fertilisers, nitrogenous~Ammonium nitrate, whether or not in aqueous solution",
+                    "children": [
+                        {
+                            "hsn_code": "31023000",
+                            "description": "MINERAL OR CHEMICAL FERTILISERS, NITROGENOUS AMMONIUM NITRATE, WHETHER OR NOT IN AQUEOUS SOLUTION",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "310240",
+                    "description": "FERTILISERS~Mineral or chemical fertilisers, nitrogenous~Mixtures of ammonium nitrate with calcium carbonate or other inorganic non-fertilising substances",
+                    "children": [
+                        {
+                            "hsn_code": "31024000",
+                            "description": "MINERAL OR CHEMICAL FERTILISERS, NITROGENOUS MIXTURES OF AMMONIUM NITRATE WITH CALCIUM CARBONATE OR OTHER INORGANIC NON-FERTILISING SUBSTANCES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "310250",
+                    "description": "FERTILISERS~Mineral or chemical fertilisers, nitrogenous~Sodium nitrate",
+                    "children": [
+                        {
+                            "hsn_code": "31025000",
+                            "description": "MINERAL OR CHEMICAL FERTILISERS, NITROGENOUS SODIUM NITRATE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "310260",
+                    "description": "FERTILISERS~Mineral or chemical fertilisers, nitrogenous~Double salts and mixtures of calcium nitrate and ammonium nitrate",
+                    "children": [
+                        {
+                            "hsn_code": "31026000",
+                            "description": "MINERAL OR CHEMICAL FERTILISERS, NITROGENOUS DOUBLE SALTS AND MIXTURES OF CALCIUM NITRATE AND AMMONIUM NITRATE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "310280",
+                    "description": "FERTILISERS~Mineral or chemical fertilisers, nitrogenous~Mixtures of urea and ammonium nitrate in aqueous or ammoniacal solution",
+                    "children": [
+                        {
+                            "hsn_code": "31028000",
+                            "description": "MINERAL OR CHEMICAL FERTILISERS, NITROGENOUS MIXTURES OF UREA AND AMMONIUM NITRATE IN AQUEOUS OR AMMONIACAL SOLUTION",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "310290",
+                    "description": "Other, including mixtures not specified in the foregoing sub-headings",
+                    "children": [
+                        {
+                            "hsn_code": "31029010",
+                            "description": "MINERAL OR CHEMICAL FERTILISERS, NITROGENOUS OTHER, INCLUDING MIXTURES NOT SPECIFIED IN THE FOREGOING SUB-HEADINGS : DOUBLE SALTS OR MIXTURES OF CALCIUM NITRATE AND MAGNESIUM NITRATE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "31029090",
+                            "description": "MINERAL OR CHEMICAL FERTILISERS, NITROGENOUS OTHER, INCLUDING MIXTURES NOT SPECIFIED IN THE FOREGOING SUB-HEADINGS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "3103",
+            "description": "MINERAL OR CHEMICAL FERTILISERS, PHOSPHATIC",
+            "children": [
+                {
+                    "hsn_code": "310311",
+                    "description": "FERTILISERS~Mineral or chemical fertilisers, phosphatic~Containing by weight 35 % or more of diphosphorus pentaoxide(P2O5)",
+                    "children": [
+                        {
+                            "hsn_code": "31031100",
+                            "description": "Containing by weight 35 % or more of diphosphorus pentaoxide (P2O5)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "310319",
+                    "description": "FERTILISERS~Mineral or chemical fertilisers, phosphatic~Other",
+                    "children": [
+                        {
+                            "hsn_code": "31031900",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "310390",
+                    "description": "FERTILISERS~Mineral or chemical fertilisers, phosphatic~Other",
+                    "children": [
+                        {
+                            "hsn_code": "31039000",
+                            "description": "MINERAL OR CHEMICAL FERTILISERS, PHOSPHATIC OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "3104",
+            "description": "MINERAL OR CHEMICAL FERTILISERS, POTASSIC",
+            "children": [
+                {
+                    "hsn_code": "310420",
+                    "description": "FERTILISERS~Mineral or chemical fertilisers, potassic~Potassium chloride",
+                    "children": [
+                        {
+                            "hsn_code": "31042000",
+                            "description": "MINERAL OR CHEMICAL FERTILISERS, POTASSIC POTASSIUM CHLORIDE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "310430",
+                    "description": "FERTILISERS~Mineral or chemical fertilisers, potassic~Potassium sulphate",
+                    "children": [
+                        {
+                            "hsn_code": "31043000",
+                            "description": "MINERAL OR CHEMICAL FERTILISERS, POTASSIC POTASSIUM SULPHATE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "310490",
+                    "description": "FERTILISERS~Mineral or chemical fertilisers, potassic~Other",
+                    "children": [
+                        {
+                            "hsn_code": "31049000",
+                            "description": "MINERAL OR CHEMICAL FERTILISERS, POTASSIC OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "3105",
+            "description": "MINERAL OR CHEMICAL FERTILISERS CONTAINING TWO OR THREE OF THE FERTILISING ELEMENTS NITROGEN, PHOSPHORUS AND POTASSIUM; OTHER FERTILISERS; GOODS OF THIS CHAPTER IN TABLETS OR SIMILAR FORMS OR IN PACKAGES OF A GROSS WEIGHT NOT EXCEEDING 10 KG",
+            "children": [
+                {
+                    "hsn_code": "310510",
+                    "description": "FERTILISERS~Mineral or chemical fertilisers containing two or three of the fertilising elements nitrogen, phosphorus and potassium; other fertilisers; goods of this chapter in tablets or similar forms or in packages of a gross weight not exceeding 10 kg~…",
+                    "children": [
+                        {
+                            "hsn_code": "31051000",
+                            "description": "MINERAL OR CHEMICAL FERTILISERSCONTAINING TWO OR THREE OF THE FERTILISING ELEMENTS NITROGEN,PHOSPHORUS AND POTASSIUM; OTHER FERTILISERS;GOODS OF THIS CHAPTER IN TABLETS OR SIMILAR FORMS OR IN PACKAGES OF A GROSS WEIGHT NOT EXCEEDING 10 KG GOODS OF THIS C…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "310520",
+                    "description": "FERTILISERS~Mineral or chemical fertilisers containing two or three of the fertilising elements nitrogen, phosphorus and potassium; other fertilisers; goods of this chapter in tablets or similar forms or in packages of a gross weight not exceeding 10 kg~…",
+                    "children": [
+                        {
+                            "hsn_code": "31052000",
+                            "description": "MINERAL OR CHEMICAL FERTILISERSCONTAINING TWO OR THREE OF THE FERTILISING ELEMENTS NITROGEN,PHOSPHORUS AND POTASSIUM; OTHER FERTILISERS;GOODS OF THIS CHAPTER IN TABLETS OR SIMILAR FORMS OR IN PACKAGES OF A GROSS WEIGHT NOT EXCEEDING 10 KG MINERAL OR CHEM…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "310530",
+                    "description": "FERTILISERS~Mineral or chemical fertilisers containing two or three of the fertilising elements nitrogen, phosphorus and potassium; other fertilisers; goods of this chapter in tablets or similar forms or in packages of a gross weight not exceeding 10 kg~…",
+                    "children": [
+                        {
+                            "hsn_code": "31053000",
+                            "description": "MINERAL OR CHEMICAL FERTILISERSCONTAINING TWO OR THREE OF THE FERTILISING ELEMENTS NITROGEN,PHOSPHORUS AND POTASSIUM; OTHER FERTILISERS;GOODS OF THIS CHAPTER IN TABLETS OR SIMILAR FORMS OR IN PACKAGES OF A GROSS WEIGHT NOT EXCEEDING 10 KG DIAMMONIUM HYDR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "310540",
+                    "description": "FERTILISERS~Mineral or chemical fertilisers containing two or three of the fertilising elements nitrogen, phosphorus and potassium; other fertilisers; goods of this chapter in tablets or similar forms or in packages of a gross weight not exceeding 10 kg~…",
+                    "children": [
+                        {
+                            "hsn_code": "31054000",
+                            "description": "MINERAL OR CHEMICAL FERTILISERSCONTAINING TWO OR THREE OF THE FERTILISING ELEMENTS NITROGEN,PHOSPHORUS AND POTASSIUM; OTHER FERTILISERS;GOODS OF THIS CHAPTER IN TABLETS OR SIMILAR FORMS OR IN PACKAGES OF A GROSS WEIGHT NOT EXCEEDING 10 KG AMMONIUM DIHYDR…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "310551",
+                    "description": "FERTILISERS~Mineral or chemical fertilisers containing two or three of the fertilising elements nitrogen, phosphorus and potassium; other fertilisers; goods of this chapter in tablets or similar forms or in packages of a gross weight not exceeding 10 kg~…",
+                    "children": [
+                        {
+                            "hsn_code": "31055100",
+                            "description": "MINERAL OR CHEMICAL FERTILISERSCONTAINING TWO OR THREE OF THE FERTILISING ELEMENTS NITROGEN,PHOSPHORUS AND POTASSIUM; OTHER FERTILISERS;GOODS OF THIS CHAPTER IN TABLETS OR SIMILAR FORMS OR IN PACKAGES OF A GROSS WEIGHT NOT EXCEEDING 10 KG OTHER MINERAL O…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "310559",
+                    "description": "FERTILISERS~Mineral or chemical fertilisers containing two or three of the fertilising elements nitrogen, phosphorus and potassium; other fertilisers; goods of this chapter in tablets or similar forms or in packages of a gross weight not exceeding 10 kg~…",
+                    "children": [
+                        {
+                            "hsn_code": "31055900",
+                            "description": "MINERAL OR CHEMICAL FERTILISERSCONTAINING TWO OR THREE OF THE FERTILISING ELEMENTS NITROGEN,PHOSPHORUS AND POTASSIUM; OTHER FERTILISERS;GOODS OF THIS CHAPTER IN TABLETS OR SIMILAR FORMS OR IN PACKAGES OF A GROSS WEIGHT NOT EXCEEDING 10 KG OTHER MINERAL O…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "310560",
+                    "description": "FERTILISERS~Mineral or chemical fertilisers containing two or three of the fertilising elements nitrogen, phosphorus and potassium; other fertilisers; goods of this chapter in tablets or similar forms or in packages of a gross weight not exceeding 10 kg~…",
+                    "children": [
+                        {
+                            "hsn_code": "31056000",
+                            "description": "MINERAL OR CHEMICAL FERTILISERSCONTAINING TWO OR THREE OF THE FERTILISING ELEMENTS NITROGEN,PHOSPHORUS AND POTASSIUM; OTHER FERTILISERS;GOODS OF THIS CHAPTER IN TABLETS OR SIMILAR FORMS OR IN PACKAGES OF A GROSS WEIGHT NOT EXCEEDING 10 KG MINERAL OR CHEM…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "310590",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "31059010",
+                            "description": "MINERAL OR CHEMICAL FERTILISERSCONTAINING TWO OR THREE OF THE FERTILISING ELEMENTS NITROGEN,PHOSPHORUS AND POTASSIUM; OTHER FERTILISERS;GOODS OF THIS CHAPTER IN TABLETS OR SIMILAR FORMS OR IN PACKAGES OF A GROSS WEIGHT NOT EXCEEDING 10 KG OTHER : MINERAL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "31059090",
+                            "description": "MINERAL OR CHEMICAL FERTILISERSCONTAINING TWO OR THREE OF THE FERTILISING ELEMENTS NITROGEN,PHOSPHORUS AND POTASSIUM; OTHER FERTILISERS;GOODS OF THIS CHAPTER IN TABLETS OR SIMILAR FORMS OR IN PACKAGES OF A GROSS WEIGHT NOT EXCEEDING 10 KG OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

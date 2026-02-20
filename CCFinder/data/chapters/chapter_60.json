@@ -1,0 +1,562 @@
+{
+    "chapter": "60",
+    "chapter_name": "Knitted or crocheted fabrics",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-60-knitted-or-crocheted-fabrics/",
+    "hsn_tree": [
+        {
+            "hsn_code": "6001",
+            "description": "PILE FABRICS, INCLUDING LONG PILE FABRICS AND TERRY FABRICS, KNITTED OR CROCHETED",
+            "children": [
+                {
+                    "hsn_code": "600110",
+                    "description": "Long pile fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "60011010",
+                            "description": "PILE FABRICS, INCLUDING LONG PILE FABRICS AND TERRY FABRICS, KNITTED OR CROCHETED – LONG PILE FABRICS: OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "60011020",
+                            "description": "PILE FABRICS, INCLUDING LONG PILE FABRICS AND TERRY FABRICS, KNITTED OR CROCHETED – LONG PILE FABRICS: OF MAN-MADE FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "60011090",
+                            "description": "PILE FABRICS, INCLUDING LONG PILE FABRICS AND TERRY FABRICS, KNITTED OR CROCHETED – LONG PILE FABRICS: OF OTHER TEXTILE MATERIALS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600121",
+                    "description": "KNITTED OR CROCHETED FABRICS~Pile   fabrics, including   “long   pile” fabrics and terry fabrics, knitted  or crocheted~Of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "60012100",
+                            "description": "PILE FABRICS, INCLUDING LONG PILE FABRICS AND TERRY FABRICS, KNITTED OR CROCHETED – LOOPED PILE FABRICS:OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600122",
+                    "description": "KNITTED OR CROCHETED FABRICS~Pile   fabrics, including   “long   pile” fabrics and terry fabrics, knitted  or crocheted~Of man-made fibres",
+                    "children": [
+                        {
+                            "hsn_code": "60012200",
+                            "description": "PILE FABRICS, INCLUDING LONG PILE FABRICS AND TERRY FABRICS, KNITTED OR CROCHETED – LOOPED PILE FABRICS:OF MAN-MADE FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600129",
+                    "description": "KNITTED OR CROCHETED FABRICS~Pile   fabrics, including   “long   pile” fabrics and terry fabrics, knitted  or crocheted~Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "60012900",
+                            "description": "PILE FABRICS, INCLUDING LONG PILE FABRICS AND TERRY FABRICS, KNITTED OR CROCHETED – LOOPED PILE FABRICS:OF OTHER TEXTILE MATERIALS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600191",
+                    "description": "KNITTED OR CROCHETED FABRICS~Pile   fabrics, including   “long   pile” fabrics and terry fabrics, knitted  or crocheted~Of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "60019100",
+                            "description": "PILE FABRICS, INCLUDING LONG PILE FABRICS AND TERRY FABRICS, KNITTED OR CROCHETED – OTHER:OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600192",
+                    "description": "KNITTED OR CROCHETED FABRICS~Pile   fabrics, including   “long   pile” fabrics and terry fabrics, knitted  or crocheted~Of man-made fibres",
+                    "children": [
+                        {
+                            "hsn_code": "60019200",
+                            "description": "PILE FABRICS, INCLUDING LONG PILE FABRICS AND TERRY FABRICS, KNITTED OR CROCHETED – OTHER: OF MAN-MADE FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600199",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "60019910",
+                            "description": "PILE FABRICS, INCLUDING LONG PILE FABRICS AND TERRY FABRICS, KNITTED OR CROCHETED – OTHER:- OF OTHER TEXTILE MATERIALS:OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "60019990",
+                            "description": "PILE FABRICS, INCLUDING LONG PILE FABRICS AND TERRY FABRICS, KNITTED OR CROCHETED – OTHER:- OF OTHER TEXTILE MATERIALS:OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6002",
+            "description": "KNITTED OR CROCHETED FABRICS OF A WIDTH NOT EXCEEDING 30 CM, CONTAINING BY WEIGHT 5% OR MORE OF ELASTOMERIC YARN OR RUBBER THREAD, OTHER THAN THOSE OF HEADING 6001",
+            "children": [
+                {
+                    "hsn_code": "600240",
+                    "description": "KNITTED OR CROCHETED FABRICS~Knitted or crocheted  fabrics of a width",
+                    "children": [
+                        {
+                            "hsn_code": "60024000",
+                            "description": "KNITTED OR CROCHETED FABRICS OF A WIDTH NOT EXCEEDING 30 CM, CONTAINING BY WEIGHT 5% OR MORE OF ELASTOMERIC YARN OR RUBBER THREAD, OTHER THAN THOSE OF HEADING 6001 – CONTAINING BY WEIGHT 5% OR MORE OF ELASTOMERIC YARN BUT NOT CONTAINING RUBBER THREAD",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600290",
+                    "description": "KNITTED OR CROCHETED FABRICS~Knitted or crocheted  fabrics of a width",
+                    "children": [
+                        {
+                            "hsn_code": "60029000",
+                            "description": "KNITTED OR CROCHETED FABRICS OF A WIDTH NOT EXCEEDING 30 CM, CONTAINING BY WEIGHT 5% OR MORE OF ELASTOMERIC YARN OR RUBBER THREAD, OTHER THAN THOSE OF HEADING 6001- OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6003",
+            "description": "KNITTED OR CROCHETED FABRICS OF A WIDTH NOT EXCEEDING 30 CM, OTHER THAN THOSE OF HEADING 6001 OR 6002",
+            "children": [
+                {
+                    "hsn_code": "600310",
+                    "description": "KNITTED OR CROCHETED FABRICS~Knitted  or crocheted  fabrics of a width",
+                    "children": [
+                        {
+                            "hsn_code": "60031000",
+                            "description": "KNITTED OR CROCHETED FABRICS OF A WIDTH NOT EXCEEDING 30 CM, OTHER THAN THOSE OF HEADING 6001 OR 6002 – OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600320",
+                    "description": "KNITTED OR CROCHETED FABRICS~Knitted  or crocheted  fabrics of a width",
+                    "children": [
+                        {
+                            "hsn_code": "60032000",
+                            "description": "KNITTED OR CROCHETED FABRICS OF A WIDTH NOT EXCEEDING 30 CM, OTHER THAN THOSE OF HEADING 6001 OR 6002 – OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600330",
+                    "description": "KNITTED OR CROCHETED FABRICS~Knitted  or crocheted  fabrics of a width",
+                    "children": [
+                        {
+                            "hsn_code": "60033000",
+                            "description": "KNITTED OR CROCHETED FABRICS OF A WIDTH NOT EXCEEDING 30 CM, OTHER THAN THOSE OF HEADING 6001 OR 6002 – OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600340",
+                    "description": "KNITTED OR CROCHETED FABRICS~Knitted  or crocheted  fabrics of a width",
+                    "children": [
+                        {
+                            "hsn_code": "60034000",
+                            "description": "KNITTED OR CROCHETED FABRICS OF A WIDTH NOT EXCEEDING 30 CM, OTHER THAN THOSE OF HEADING 6001 OR 6002 – OF ARTIFICIAL FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600390",
+                    "description": "KNITTED OR CROCHETED FABRICS~Knitted  or crocheted  fabrics of a width",
+                    "children": [
+                        {
+                            "hsn_code": "60039000",
+                            "description": "KNITTED OR CROCHETED FABRICS OF A WIDTH NOT EXCEEDING 30 CM, OTHER THAN THOSE OF HEADING 6001 OR 6002 – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6004",
+            "description": "KNITTED OR CROCHETED FABRICS OF A WIDTH EXCEEDING 30 CM, CONTAINING BY WEIGHT 5% OR MORE OF ELASTOMERIC YARN OR RUBBER THREAD, OTHER THAN THOSE OF HEADING 6001",
+            "children": [
+                {
+                    "hsn_code": "600410",
+                    "description": "KNITTED OR CROCHETED FABRICS~Knitted  or crocheted  fabrics of a width",
+                    "children": [
+                        {
+                            "hsn_code": "60041000",
+                            "description": "KNITTED OR CROCHETED FABRICS OF A WIDTH EXCEEDING 30 CM, CONTAINING BY WEIGHT 5% OR MORE OF ELASTOMERIC YARN OR RUBBER THREAD, OTHER THAN THOSE OF HEADING 6001 – CONTAINING BY WEIGHT 5% OR MORE OF ELASTOMERIC YARN BUT NOT CONTAINING RUBBER THREAD",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600490",
+                    "description": "KNITTED OR CROCHETED FABRICS~Knitted  or crocheted  fabrics of a width",
+                    "children": [
+                        {
+                            "hsn_code": "60049000",
+                            "description": "KNITTED OR CROCHETED FABRICS OF A WIDTH EXCEEDING 30 CM, CONTAINING BY WEIGHT 5% OR MORE OF ELASTOMERIC YARN OR RUBBER THREAD, OTHER THAN THOSE OF HEADING 6001 – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6005",
+            "description": "WARP KNIT FABRICS (INCLUDING THOSE MADE ON GALLOON KNITTING MACHINES), OTHER THAN THOSE OF HEADINGS 6001 TO 6004 —- Of cotton",
+            "children": [
+                {
+                    "hsn_code": "600521",
+                    "description": "KNITTED OR CROCHETED FABRICS~Warp   knit   fabrics   (including   those   made on galloon  knitting  machines), other than those of headings  6001 to 6004~Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "60052100",
+                            "description": "WARP KNIT FABRICS (INCLUDING THOSE MADE ON GALLOON KNITTING MACHINES), OTHER THAN THOSE OF HEADINGS 6001 TO 6004 – OF COTTON:UNBLEACHED OR BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600522",
+                    "description": "KNITTED OR CROCHETED FABRICS~Warp   knit   fabrics   (including   those   made on galloon  knitting  machines), other than those of headings  6001 to 6004~Dyed",
+                    "children": [
+                        {
+                            "hsn_code": "60052200",
+                            "description": "WARP KNIT FABRICS (INCLUDING THOSE MADE ON GALLOON KNITTING MACHINES), OTHER THAN THOSE OF HEADINGS 6001 TO 6004 – OF COTTON:DYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600523",
+                    "description": "KNITTED OR CROCHETED FABRICS~Warp   knit   fabrics   (including   those   made on galloon  knitting  machines), other than those of headings  6001 to 6004~Of yarns of different colours",
+                    "children": [
+                        {
+                            "hsn_code": "60052300",
+                            "description": "WARP KNIT FABRICS (INCLUDING THOSE MADE ON GALLOON KNITTING MACHINES), OTHER THAN THOSE OF HEADINGS 6001 TO 6004 – OF COTTON:OF YARNS OF DIFFERENT COLOURS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600524",
+                    "description": "KNITTED OR CROCHETED FABRICS~Warp   knit   fabrics   (including   those   made on galloon  knitting  machines), other than those of headings  6001 to 6004~Printed",
+                    "children": [
+                        {
+                            "hsn_code": "60052400",
+                            "description": "WARP KNIT FABRICS (INCLUDING THOSE MADE ON GALLOON KNITTING MACHINES), OTHER THAN THOSE OF HEADINGS 6001 TO 6004 – OF COTTON:PRINTED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600535",
+                    "description": "KNITTED OR CROCHETED FABRICS~Warp   knit   fabrics   (including   those   made on galloon  knitting  machines), other than those of headings  6001 to 6004~Fabrics specified in Sub-heading Note 1 to this Chapter",
+                    "children": [
+                        {
+                            "hsn_code": "60053500",
+                            "description": "Fabrics specified in Sub-heading Note 1 to this Chapter",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600536",
+                    "description": "KNITTED OR CROCHETED FABRICS~Warp   knit   fabrics   (including   those   made on galloon  knitting  machines), other than those of headings  6001 to 6004~Other, unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "60053600",
+                            "description": "Other, unbleached or bleached",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600537",
+                    "description": "KNITTED OR CROCHETED FABRICS~Warp   knit   fabrics   (including   those   made on galloon  knitting  machines), other than those of headings  6001 to 6004~Other, dyed:",
+                    "children": [
+                        {
+                            "hsn_code": "60053700",
+                            "description": "Other, dyed",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "60053710",
+                            "description": "Shade Nets, conforming to IS 16008",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "60053790",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600538",
+                    "description": "KNITTED OR CROCHETED FABRICS~Warp   knit   fabrics   (including   those   made on galloon  knitting  machines), other than those of headings  6001 to 6004~Other, of yarns of different colours",
+                    "children": [
+                        {
+                            "hsn_code": "60053800",
+                            "description": "Other, of yarns of different colours",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600539",
+                    "description": "KNITTED OR CROCHETED FABRICS~Warp   knit   fabrics   (including   those   made on galloon  knitting  machines), other than those of headings  6001 to 6004~Other, printed",
+                    "children": [
+                        {
+                            "hsn_code": "60053900",
+                            "description": "Other, printed",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600541",
+                    "description": "KNITTED OR CROCHETED FABRICS~Warp   knit   fabrics   (including   those   made on galloon  knitting  machines), other than those of headings  6001 to 6004~Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "60054100",
+                            "description": "WARP KNIT FABRICS (INCLUDING THOSE MADE ON GALLOON KNITTING MACHINES), OTHER THAN THOSE OF HEADINGS 6001 TO 6004 – OF ARTIFICIAL FIBRES : UNBLEACHED OR BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600542",
+                    "description": "KNITTED OR CROCHETED FABRICS~Warp   knit   fabrics   (including   those   made on galloon  knitting  machines), other than those of headings  6001 to 6004~Dyed",
+                    "children": [
+                        {
+                            "hsn_code": "60054200",
+                            "description": "WARP KNIT FABRICS (INCLUDING THOSE MADE ON GALLOON KNITTING MACHINES), OTHER THAN THOSE OF HEADINGS 6001 TO 6004 – OF ARTIFICIAL FIBRES : DYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600543",
+                    "description": "KNITTED OR CROCHETED FABRICS~Warp   knit   fabrics   (including   those   made on galloon  knitting  machines), other than those of headings  6001 to 6004~Of yarns of different colours",
+                    "children": [
+                        {
+                            "hsn_code": "60054300",
+                            "description": "WARP KNIT FABRICS (INCLUDING THOSE MADE ON GALLOON KNITTING MACHINES), OTHER THAN THOSE OF HEADINGS 6001 TO 6004 – OF ARTIFICIAL FIBRES : OF YARNS OF DIFFERENT COLOURS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600544",
+                    "description": "KNITTED OR CROCHETED FABRICS~Warp   knit   fabrics   (including   those   made on galloon  knitting  machines), other than those of headings  6001 to 6004~Printed",
+                    "children": [
+                        {
+                            "hsn_code": "60054400",
+                            "description": "WARP KNIT FABRICS (INCLUDING THOSE MADE ON GALLOON KNITTING MACHINES), OTHER THAN THOSE OF HEADINGS 6001 TO 6004 – OF ARTIFICIAL FIBRES : PRINTED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600590",
+                    "description": "KNITTED OR CROCHETED FABRICS~Warp   knit   fabrics   (including   those   made on galloon  knitting  machines), other than those of headings  6001 to 6004~Other",
+                    "children": [
+                        {
+                            "hsn_code": "60059000",
+                            "description": "WARP KNIT FABRICS (INCLUDING THOSE MADE ON GALLOON KNITTING MACHINES), OTHER THAN THOSE OF HEADINGS 6001 TO 6004 – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6006",
+            "description": "OTHER KNITTED OR CROCHETED FABRICS",
+            "children": [
+                {
+                    "hsn_code": "600610",
+                    "description": "KNITTED OR CROCHETED FABRICS~Other  knitted  or crocheted  fabrics~Of wool or fine animal hair",
+                    "children": [
+                        {
+                            "hsn_code": "60061000",
+                            "description": "OTHER KNITTED OR CROCHETED FABRICS – OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600621",
+                    "description": "KNITTED OR CROCHETED FABRICS~Other  knitted  or crocheted  fabrics~Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "60062100",
+                            "description": "OTHER KNITTED OR CROCHETED FABRICS- OF COTTON: UNBLEACHED OR BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600622",
+                    "description": "KNITTED OR CROCHETED FABRICS~Other  knitted  or crocheted  fabrics~Dyed",
+                    "children": [
+                        {
+                            "hsn_code": "60062200",
+                            "description": "OTHER KNITTED OR CROCHETED FABRICS- OF COTTON: DYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600623",
+                    "description": "KNITTED OR CROCHETED FABRICS~Other  knitted  or crocheted  fabrics~Of yarns of different colours",
+                    "children": [
+                        {
+                            "hsn_code": "60062300",
+                            "description": "OTHER KNITTED OR CROCHETED FABRICS- OF COTTON: OF YARNS OF DIFFERENT COLOURS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600624",
+                    "description": "KNITTED OR CROCHETED FABRICS~Other  knitted  or crocheted  fabrics~Printed",
+                    "children": [
+                        {
+                            "hsn_code": "60062400",
+                            "description": "OTHER KNITTED OR CROCHETED FABRICS- OF COTTON: PRINTED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600631",
+                    "description": "KNITTED OR CROCHETED FABRICS~Other  knitted  or crocheted  fabrics~Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "60063100",
+                            "description": "OTHER KNITTED OR CROCHETED FABRICS- OF SYNTHETIC FIBRES: UNBLEACHED OR BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600632",
+                    "description": "KNITTED OR CROCHETED FABRICS~Other  knitted  or crocheted  fabrics~Dyed",
+                    "children": [
+                        {
+                            "hsn_code": "60063200",
+                            "description": "OTHER KNITTED OR CROCHETED FABRICS- OF SYNTHETIC FIBRES: DYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600633",
+                    "description": "KNITTED OR CROCHETED FABRICS~Other  knitted  or crocheted  fabrics~Of yarns of different colours",
+                    "children": [
+                        {
+                            "hsn_code": "60063300",
+                            "description": "OTHER KNITTED OR CROCHETED FABRICS- OF SYNTHETIC FIBRES: OF YARNS OF DIFFERENT COLOURS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600634",
+                    "description": "KNITTED OR CROCHETED FABRICS~Other  knitted  or crocheted  fabrics~Printed",
+                    "children": [
+                        {
+                            "hsn_code": "60063400",
+                            "description": "OTHER KNITTED OR CROCHETED FABRICS- OF SYNTHETIC FIBRES: PRINTED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600641",
+                    "description": "KNITTED OR CROCHETED FABRICS~Other  knitted  or crocheted  fabrics~Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "60064100",
+                            "description": "OTHER KNITTED OR CROCHETED FABRICS- OF ARTIFICIAL FIBRES : UNBLEACHED OR BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600642",
+                    "description": "KNITTED OR CROCHETED FABRICS~Other  knitted  or crocheted  fabrics~Dyed",
+                    "children": [
+                        {
+                            "hsn_code": "60064200",
+                            "description": "OTHER KNITTED OR CROCHETED FABRICS- OF ARTIFICIAL FIBRES : DYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600643",
+                    "description": "KNITTED OR CROCHETED FABRICS~Other  knitted  or crocheted  fabrics~Of yarns of different colours",
+                    "children": [
+                        {
+                            "hsn_code": "60064300",
+                            "description": "OTHER KNITTED OR CROCHETED FABRICS- OF ARTIFICIAL FIBRES : OF YARNS OF DIFFERENT COLOURS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600644",
+                    "description": "KNITTED OR CROCHETED FABRICS~Other  knitted  or crocheted  fabrics~Printed",
+                    "children": [
+                        {
+                            "hsn_code": "60064400",
+                            "description": "OTHER KNITTED OR CROCHETED FABRICS- OF ARTIFICIAL FIBRES : PRINTED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "600690",
+                    "description": "KNITTED OR CROCHETED FABRICS~Other  knitted  or crocheted  fabrics~Other",
+                    "children": [
+                        {
+                            "hsn_code": "60069000",
+                            "description": "OTHER KNITTED OR CROCHETED FABRICS- OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6031",
+            "description": "Fresh",
+            "children": []
+        },
+        {
+            "hsn_code": "6049",
+            "description": "Other",
+            "children": []
+        }
+    ]
+}

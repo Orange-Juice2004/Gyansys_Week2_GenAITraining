@@ -1,0 +1,150 @@
+{
+    "chapter": "46",
+    "chapter_name": "Manufactures of straw, esparto or other plaiting materials, basket ware andwickerwork",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-46-manufactures-of-straw-esparto-or-other-plaiting-materials-basketware-and-wickerwork/",
+    "hsn_tree": [
+        {
+            "hsn_code": "4601",
+            "description": "PLAITS AND SIMILAR PRODUCTS OF PLAITING MATERIALS, WHETHER OR NOT ASSEMBLED INTO STRIPS ; PLAITING MATERIALS, PLAITS AND SIMILAR PRODUCTS OF PLAITING MATERIALS, BOUND TOGETHER IN PARALLEL STRANDS OR WOVEN, IN SHEET FORM, WHETHER OR NOT BEING FINISHED ART…",
+            "children": [
+                {
+                    "hsn_code": "460121",
+                    "description": "MANUFACTURES OF STRAW,OF ESPARTO OR OF OTHER PLAITING MATERIALS; BASKETWARE AND WICKERWORK~Plaits and similar products of plaiting materials, whether or not assembled into strips; plaiting materials, plaits and similar products of plaiting materials, bou…",
+                    "children": [
+                        {
+                            "hsn_code": "46012100",
+                            "description": "PLAITS AND SIMILAR PRODUCTS OF PLAITING MATERIALS, WHETHER OR NOT ASSEMBLED INTO STRIPS ; PLAITING MATERIALS, PLAITS AND SIMILAR PRODUCTS OF PLAITING MATERIALS, BOUND TOGETHER IN PARALLEL STRANDS OR WOVEN, IN SHEET FORM, WHETHER OR NOT BEING FINISHED ART…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "460122",
+                    "description": "MANUFACTURES OF STRAW,OF ESPARTO OR OF OTHER PLAITING MATERIALS; BASKETWARE AND WICKERWORK~Plaits and similar products of plaiting materials, whether or not assembled into strips; plaiting materials, plaits and similar products of plaiting materials, bou…",
+                    "children": [
+                        {
+                            "hsn_code": "46012200",
+                            "description": "PLAITS AND SIMILAR PRODUCTS OF PLAITING MATERIALS, WHETHER OR NOT ASSEMBLED INTO STRIPS ; PLAITING MATERIALS, PLAITS AND SIMILAR PRODUCTS OF PLAITING MATERIALS, BOUND TOGETHER IN PARALLEL STRANDS OR WOVEN, IN SHEET FORM, WHETHER OR NOT BEING FINISHED ART…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "460129",
+                    "description": "MANUFACTURES OF STRAW,OF ESPARTO OR OF OTHER PLAITING MATERIALS; BASKETWARE AND WICKERWORK~Plaits and similar products of plaiting materials, whether or not assembled into strips; plaiting materials, plaits and similar products of plaiting materials, bou…",
+                    "children": [
+                        {
+                            "hsn_code": "46012900",
+                            "description": "PLAITS AND SIMILAR PRODUCTS OF PLAITING MATERIALS, WHETHER OR NOT ASSEMBLED INTO STRIPS ; PLAITING MATERIALS, PLAITS AND SIMILAR PRODUCTS OF PLAITING MATERIALS, BOUND TOGETHER IN PARALLEL STRANDS OR WOVEN, IN SHEET FORM, WHETHER OR NOT BEING FINISHED ART…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "460192",
+                    "description": "MANUFACTURES OF STRAW,OF ESPARTO OR OF OTHER PLAITING MATERIALS; BASKETWARE AND WICKERWORK~Plaits and similar products of plaiting materials, whether or not assembled into strips; plaiting materials, plaits and similar products of plaiting materials, bou…",
+                    "children": [
+                        {
+                            "hsn_code": "46019200",
+                            "description": "PLAITS AND SIMILAR PRODUCTS OF PLAITING MATERIALS, WHETHER OR NOT ASSEMBLED INTO STRIPS ; PLAITING MATERIALS, PLAITS AND SIMILAR PRODUCTS OF PLAITING MATERIALS, BOUND TOGETHER IN PARALLEL STRANDS OR WOVEN, IN SHEET FORM, WHETHER OR NOT BEING FINISHED ART…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "460193",
+                    "description": "MANUFACTURES OF STRAW,OF ESPARTO OR OF OTHER PLAITING MATERIALS; BASKETWARE AND WICKERWORK~Plaits and similar products of plaiting materials, whether or not assembled into strips; plaiting materials, plaits and similar products of plaiting materials, bou…",
+                    "children": [
+                        {
+                            "hsn_code": "46019300",
+                            "description": "PLAITS AND SIMILAR PRODUCTS OF PLAITING MATERIALS, WHETHER OR NOT ASSEMBLED INTO STRIPS ; PLAITING MATERIALS, PLAITS AND SIMILAR PRODUCTS OF PLAITING MATERIALS, BOUND TOGETHER IN PARALLEL STRANDS OR WOVEN, IN SHEET FORM, WHETHER OR NOT BEING FINISHED ART…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "460194",
+                    "description": "MANUFACTURES OF STRAW,OF ESPARTO OR OF OTHER PLAITING MATERIALS; BASKETWARE AND WICKERWORK~Plaits and similar products of plaiting materials, whether or not assembled into strips; plaiting materials, plaits and similar products of plaiting materials, bou…",
+                    "children": [
+                        {
+                            "hsn_code": "46019400",
+                            "description": "PLAITS AND SIMILAR PRODUCTS OF PLAITING MATERIALS, WHETHER OR NOT ASSEMBLED INTO STRIPS ; PLAITING MATERIALS, PLAITS AND SIMILAR PRODUCTS OF PLAITING MATERIALS, BOUND TOGETHER IN PARALLEL STRANDS OR WOVEN, IN SHEET FORM, WHETHER OR NOT BEING FINISHED ART…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "460199",
+                    "description": "MANUFACTURES OF STRAW,OF ESPARTO OR OF OTHER PLAITING MATERIALS; BASKETWARE AND WICKERWORK~Plaits and similar products of plaiting materials, whether or not assembled into strips; plaiting materials, plaits and similar products of plaiting materials, bou…",
+                    "children": [
+                        {
+                            "hsn_code": "46019900",
+                            "description": "PLAITS AND SIMILAR PRODUCTS OF PLAITING MATERIALS, WHETHER OR NOT ASSEMBLED INTO STRIPS ; PLAITING MATERIALS, PLAITS AND SIMILAR PRODUCTS OF PLAITING MATERIALS, BOUND TOGETHER IN PARALLEL STRANDS OR WOVEN, IN SHEET FORM, WHETHER OR NOT BEING FINISHED ART…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4602",
+            "description": "BASKETWORK, WICKERWORK AND OTHER ARTICLES, MADE DIRECTLY TO SHAPE FROM PLAITING MATERIALS OR MADE UP FROM GOODS OF HEADING 46 01; ARTICLES OF LOOFAH – Of vegetable materials :",
+            "children": [
+                {
+                    "hsn_code": "460211",
+                    "description": "MANUFACTURES OF STRAW,OF ESPARTO OR OF OTHER PLAITING MATERIALS; BASKETWARE AND WICKERWORK~Basketwork, wickerwork and other articles, made directly to shape from plaiting materials or made up from goods of heading 4601; articles of loofah of vegetable ma…",
+                    "children": [
+                        {
+                            "hsn_code": "46021100",
+                            "description": "BASKETWORK, WICKERWORK AND OTHER ARTICLES, MADE DIRECTLY TO SHAPE FROM PLAITING MATERIALS OR MADE UP FROM GOODS OF HEADING 46 01; ARTICLES OF LOOFAH – OF VEGETABLE MATERIALS :–OF BAMBOO",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "460212",
+                    "description": "MANUFACTURES OF STRAW,OF ESPARTO OR OF OTHER PLAITING MATERIALS; BASKETWARE AND WICKERWORK~Basketwork, wickerwork and other articles, made directly to shape from plaiting materials or made up from goods of heading 4601; articles of loofah of vegetable ma…",
+                    "children": [
+                        {
+                            "hsn_code": "46021200",
+                            "description": "BASKETWORK, WICKERWORK AND OTHER ARTICLES, MADE DIRECTLY TO SHAPE FROM PLAITING MATERIALS OR MADE UP FROM GOODS OF HEADING 46 01; ARTICLES OF LOOFAH OF VEGETABLE MATERIALS : — OF RATTAN",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "460219",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "46021911",
+                            "description": "BASKETWORK, WICKERWORK AND OTHER ARTICLES, MADE DIRECTLY TO SHAPE FROM PLAITING MATERIALS OR MADE UP FROM GOODS OF HEADING 46 01; ARTICLES OF LOOFAH OF VEGETABLE MATERIALS : — OTHER: — OF PALM LEAVES : —- BASKET",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "46021919",
+                            "description": "BASKETWORK, WICKERWORK AND OTHER ARTICLES, MADE DIRECTLY TO SHAPE FROM PLAITING MATERIALS OR MADE UP FROM GOODS OF HEADING 46 01; ARTICLES OF LOOFAH OF VEGETABLE MATERIALS : — OTHER: — OF PALM LEAVES : —- OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "46021990",
+                            "description": "BASKETWORK, WICKERWORK AND OTHER ARTICLES, MADE DIRECTLY TO SHAPE FROM PLAITING MATERIALS OR MADE UP FROM GOODS OF HEADING 46 01; ARTICLES OF LOOFAH OF VEGETABLE MATERIALS : — OTHER: — OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "460290",
+                    "description": "MANUFACTURES OF STRAW,OF ESPARTO OR OF OTHER PLAITING MATERIALS; BASKETWARE AND WICKERWORK~Basketwork, wickerwork and other articles, made directly to shape from plaiting materials or made up from goods of heading 4601; articles of loofah of vegetable ma…",
+                    "children": [
+                        {
+                            "hsn_code": "46029000",
+                            "description": "BASKETWORK, WICKERWORK AND OTHER ARTICLES, MADE DIRECTLY TO SHAPE FROM PLAITING MATERIALS OR MADE UP FROM GOODS OF HEADING 46 01; ARTICLES OF LOOFAH – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

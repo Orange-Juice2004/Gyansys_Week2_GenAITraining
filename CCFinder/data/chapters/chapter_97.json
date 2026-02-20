@@ -1,0 +1,360 @@
+{
+    "chapter": "97",
+    "chapter_name": "Works of Art, Collectors Items, and Antiques",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-97-works-of-art-collectors-items-and-antiques/",
+    "hsn_tree": [
+        {
+            "hsn_code": "9701",
+            "description": "PAINTINGS, DRAWINGS AND PASTELS, EXECUTED ENTIRELY BY HAND, OTHER THAN DRAWINGS OF HEADING 4906 AND OTHER THAN HAND-PAINTED OR HAND-DECORATED MANUFACTURED ARTICLES; COLLAGES, MOSAICS AND SIMILAR DECORATIVE PLAQUES",
+            "children": [
+                {
+                    "hsn_code": "970110",
+                    "description": "Paintings, drawings and pastels :",
+                    "children": [
+                        {
+                            "hsn_code": "97011010",
+                            "description": "Madhubani paintings (on textiles)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "97011020",
+                            "description": "Kalamkari paintings (on textiles)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "97011030",
+                            "description": "Rajasthani paintings (on textiles)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "97011090",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "970121",
+                    "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Paintings, drawings and pastels, executed entirely by hand, other than drawings of heading 4906 and other than hand-painted or hand-decorated manufactured articles; collages, mosaics and similar decorative pl…",
+                    "children": []
+                },
+                {
+                    "hsn_code": "970122",
+                    "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Paintings, drawings and pastels, executed entirely by hand, other than drawings of heading 4906 and other than hand-painted or hand-decorated manufactured articles; collages, mosaics and similar decorative pl…",
+                    "children": [
+                        {
+                            "hsn_code": "97012200",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Paintings, drawings and pastels, executed entirely by hand, other than drawings of heading 4906 and other than hand-painted or hand-decorated manufactured articles; collages, mosaics and similar decorative pl…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "970129",
+                    "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Paintings, drawings and pastels, executed entirely by hand, other than drawings of heading 4906 and other than hand-painted or hand-decorated manufactured articles; collages, mosaics and similar decorative pl…",
+                    "children": [
+                        {
+                            "hsn_code": "97012900",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Paintings, drawings and pastels, executed entirely by hand, other than drawings of heading 4906 and other than hand-painted or hand-decorated manufactured articles; collages, mosaics and similar decorative pl…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "970190",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "97019091",
+                            "description": "Domestic articles of wood (hand decorated )",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "97019092",
+                            "description": "Restaurant decoration of plastics",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "97019099",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "970191",
+                    "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Paintings, drawings and pastels, executed entirely by hand, other than drawings of heading 4906 and other than hand-painted or hand-decorated manufactured articles; collages, mosaics and similar decorative pl…",
+                    "children": [
+                        {
+                            "hsn_code": "97019100",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Paintings, drawings and pastels, executed entirely by hand, other than drawings of heading 4906 and other than hand-painted or hand-decorated manufactured articles; collages, mosaics and similar decorative pl…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "970192",
+                    "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Paintings, drawings and pastels, executed entirely by hand, other than drawings of heading 4906 and other than hand-painted or hand-decorated manufactured articles; collages, mosaics and similar decorative pl…",
+                    "children": [
+                        {
+                            "hsn_code": "97019200",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Paintings, drawings and pastels, executed entirely by hand, other than drawings of heading 4906 and other than hand-painted or hand-decorated manufactured articles; collages, mosaics and similar decorative pl…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "970199",
+                    "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Paintings, drawings and pastels, executed entirely by hand, other than drawings of heading 4906 and other than hand-painted or hand-decorated manufactured articles; collages, mosaics and similar decorative pl…",
+                    "children": [
+                        {
+                            "hsn_code": "97019900",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Paintings, drawings and pastels, executed entirely by hand, other than drawings of heading 4906 and other than hand-painted or hand-decorated manufactured articles; collages, mosaics and similar decorative pl…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "9702",
+            "description": "ORIGINAL ENGRAVINGS, PRINTS AND LITHOGRAPHS",
+            "children": [
+                {
+                    "hsn_code": "970210",
+                    "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Original engravings, prints and lithographs~Of an age exceeding 100 years",
+                    "children": [
+                        {
+                            "hsn_code": "97021000",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Original engravings, prints and lithographs~Of an age exceeding 100 years~Of an age exceeding 100 years",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "970290",
+                    "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Original engravings, prints and lithographs~Other",
+                    "children": [
+                        {
+                            "hsn_code": "97029000",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Original engravings, prints and lithographs~Other ~Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "9703",
+            "description": "ORIGINAL SCULPTURES AND STATUARY, IN ANY MATERIAL",
+            "children": [
+                {
+                    "hsn_code": "970300",
+                    "description": "Original sculptures and statuary, in any material",
+                    "children": [
+                        {
+                            "hsn_code": "97030010",
+                            "description": "Original sculptures and statuary, in metal",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "97030020",
+                            "description": "Original sculptures and statuary, in stone",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "97030090",
+                            "description": "Original sculptures and statuary, in other materials",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "970310",
+                    "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Original  sculptures  and   statuary, in   any",
+                    "children": [
+                        {
+                            "hsn_code": "97031010",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Original  sculptures  and   statuary, in   any",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "97031020",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Original  sculptures  and   statuary, in   any",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "97031090",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Original  sculptures  and   statuary, in   any",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "970390",
+                    "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Original  sculptures  and   statuary, in   any",
+                    "children": [
+                        {
+                            "hsn_code": "97039010",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Original  sculptures  and   statuary, in   any",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "97039020",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Original  sculptures  and   statuary, in   any",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "97039090",
+                            "description": "OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "9704",
+            "description": "POSTAGE OR REVENUE STAMPS, STAMP-POST MARKS, FIRST-DAY COVERS, POSTAL STATIONERY (STAMPED PAPER), AND THE LIKE, USED OR UNUSED, OTHER THAN THOSE OF HEADING 4907",
+            "children": [
+                {
+                    "hsn_code": "970400",
+                    "description": "Postage or revenue stamps, stamp-post marks, first-day covers, postal stationery (stamped paper), and the like, used or unused, other than those of heading 4907",
+                    "children": [
+                        {
+                            "hsn_code": "97040010",
+                            "description": "Used postal stamp",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "97040020",
+                            "description": "Used or unused first-day covers for philatelists",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "97040090",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "9705",
+            "description": "COLLECTIONS AND COLLECTORS’ PIECES OF ARCHAEOLOGICAL, ETHNOGRAPHIC, HISTORICAL, ZOOLOGICAL, BOTANICAL, MINERALOGICAL, ANATOMICAL, PALEONTOLOGICAL, OR NUMISMATIC INTEREST",
+            "children": [
+                {
+                    "hsn_code": "970500",
+                    "description": "Collections and collectors’ pieces of zoological, botanical, mineralogical, anatomical, historical, archaeological, palaeontological, ethnographic or numismatic interest",
+                    "children": [
+                        {
+                            "hsn_code": "97050010",
+                            "description": "Stuffed animals and birds (taxidermy)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "97050090",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "970510",
+                    "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Collections and collectors’ pieces of archaeological, ethnographic, historical, zoological, botanical, mineralogical, anatomical, paleontological or numismatic interest~Collections and COLLECTORS’ pieces of…",
+                    "children": [
+                        {
+                            "hsn_code": "97051000",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Collections and collectors’ pieces of archaeological, ethnographic, historical, zoological, botanical, mineralogical, anatomical, paleontological or numismatic interest~Collections and COLLECTORS’ pieces of…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "970521",
+                    "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Collections and collectors’ pieces of archaeological, ethnographic, historical, zoological, botanical, mineralogical, anatomical, paleontological or numismatic interest~Human specimens and parts thereof",
+                    "children": [
+                        {
+                            "hsn_code": "97052100",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Collections and collectors’ pieces of archaeological, ethnographic, historical, zoological, botanical, mineralogical, anatomical, paleontological or numismatic interest~Human specimens and parts thereof ~Hu…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "970522",
+                    "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Collections and collectors’ pieces of archaeological, ethnographic, historical, zoological, botanical, mineralogical, anatomical, paleontological or numismatic interest~Extinct or endangered species and par…",
+                    "children": [
+                        {
+                            "hsn_code": "97052200",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Collections and collectors’ pieces of archaeological, ethnographic, historical, zoological, botanical, mineralogical, anatomical, paleontological or numismatic interest~Extinct or endangered species and par…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "970529",
+                    "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Collections and collectors’ pieces of archaeological, ethnographic, historical, zoological, botanical, mineralogical, anatomical, paleontological or numismatic interest~Other",
+                    "children": [
+                        {
+                            "hsn_code": "97052900",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Collections and collectors’ pieces of archaeological, ethnographic, historical, zoological, botanical, mineralogical, anatomical, paleontological or numismatic interest~Other~Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "970531",
+                    "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Collections and collectors’ pieces of archaeological, ethnographic, historical, zoological, botanical, mineralogical, anatomical, paleontological or numismatic interest~Of an age exceeding 100 years",
+                    "children": [
+                        {
+                            "hsn_code": "97053100",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Collections and collectors’ pieces of archaeological, ethnographic, historical, zoological, botanical, mineralogical, anatomical, paleontological or numismatic interest~Of an age exceeding 100 years~Of an a…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "970539",
+                    "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Collections and collectors’ pieces of archaeological, ethnographic, historical, zoological, botanical, mineralogical, anatomical, paleontological or numismatic interest~Other",
+                    "children": [
+                        {
+                            "hsn_code": "97053900",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Collections and collectors’ pieces of archaeological, ethnographic, historical, zoological, botanical, mineralogical, anatomical, paleontological or numismatic interest~Other~Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "9706",
+            "description": "ANTIQUES OF AN AGE EXCEEDING ONE HUNDRED YEARS",
+            "children": [
+                {
+                    "hsn_code": "970610",
+                    "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Antiques of an age exceeding 100 years~Of an age exceeding 250 years",
+                    "children": [
+                        {
+                            "hsn_code": "97061000",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Antiques of an age exceeding 100 years~Of an age exceeding 250 years~Of an age exceeding 250 years",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "970690",
+                    "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Antiques of an age exceeding 100 years~Other",
+                    "children": [
+                        {
+                            "hsn_code": "97069000",
+                            "description": "WORKS OF ART, COLLECTORS’ PIECES AND ANTIQUES~Antiques of an age exceeding 100 years~Other~Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

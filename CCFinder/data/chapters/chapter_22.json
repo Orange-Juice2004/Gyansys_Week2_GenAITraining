@@ -1,0 +1,656 @@
+{
+    "chapter": "22",
+    "chapter_name": "Beverages, Vinegar, and Spirits",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-22-beverages-vinegar-and-spirits/",
+    "hsn_tree": [
+        {
+            "hsn_code": "2201",
+            "description": "WATERS, INCLUDING NATURAL OR ARTIFICIAL MINERAL WATERS AND AERATED WATERS, NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER NOR FLAVOURED; ICE AND SNOW",
+            "children": [
+                {
+                    "hsn_code": "220110",
+                    "description": "Mineral waters and aerated waters",
+                    "children": [
+                        {
+                            "hsn_code": "22011010",
+                            "description": "WATERS, INCLUDING NATURAL OR ARTIFICIALMINERAL WATERS AND AERATED WATERS, NOTCONTAINING ADDED SUGAR OR OTHERSWEETENING MATTER NOR FLAVOURED; ICEAND SNOW – MINERAL WATERS AND AERATED WATERS : MINERAL WATERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22011020",
+                            "description": "WATERS, INCLUDING NATURAL OR ARTIFICIALMINERAL WATERS AND AERATED WATERS, NOTCONTAINING ADDED SUGAR OR OTHERSWEETENING MATTER NOR FLAVOURED; ICEAND SNOW – MINERAL WATERS AND AERATED WATERS : AERATED WATERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "220190",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "22019010",
+                            "description": "WATERS, INCLUDING NATURAL OR ARTIFICIALMINERAL WATERS AND AERATED WATERS, NOTCONTAINING ADDED SUGAR OR OTHERSWEETENING MATTER NOR FLAVOURED; ICEAND SNOW – OTHER : ICE AND SNOW",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22019090",
+                            "description": "WATERS, INCLUDING NATURAL OR ARTIFICIALMINERAL WATERS AND AERATED WATERS, NOTCONTAINING ADDED SUGAR OR OTHERSWEETENING MATTER NOR FLAVOURED; ICEAND SNOW – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2202",
+            "description": "WATERS, INCLUDING MINERAL WATERS AND AERATED WATERS, CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER OR FLAVOURED,AND OTHER NON-ALCOHOLIC BEVERAGES, NOT INCLUDING FRUIT, NUT OR VEGETABLE JUICES OF HEADING 2009",
+            "children": [
+                {
+                    "hsn_code": "220210",
+                    "description": "Waters, including mineral waters and aerated waters, containing added sugar or other sweetening matter or flavoured",
+                    "children": [
+                        {
+                            "hsn_code": "22021010",
+                            "description": "WATERS, INCLUDING MINERAL WATERS ANDAERATED WATERS, CONTAINING ADDED SUGAROR OTHER SWEETENING MATTER OR FLAVOURED,AND OTHER NON – ALCOHOLIC BEVERAGES, NOTINCLUDING FRUIT OR VEGETABLE JUICES OFHEADING 2009 – WATERS, INCLUDING MINERAL WATERS AND AERATEDWAT…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22021020",
+                            "description": "WATERS, INCLUDING MINERAL WATERS ANDAERATED WATERS, CONTAINING ADDED SUGAROR OTHER SWEETENING MATTER OR FLAVOURED,AND OTHER NON – ALCOHOLIC BEVERAGES, NOTINCLUDING FRUIT OR VEGETABLE JUICES OFHEADING 2009 – WATERS, INCLUDING MINERAL WATERS AND AERATEDWAT…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22021090",
+                            "description": "WATERS, INCLUDING MINERAL WATERS ANDAERATED WATERS, CONTAINING ADDED SUGAROR OTHER SWEETENING MATTER OR FLAVOURED,AND OTHER NON – ALCOHOLIC BEVERAGES, NOTINCLUDING FRUIT OR VEGETABLE JUICES OFHEADING 2009 – WATERS, INCLUDING MINERAL WATERS AND AERATEDWAT…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "220290",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "22029010",
+                            "description": "WATERS, INCLUDING MINERAL WATERS ANDAERATED WATERS, CONTAINING ADDED SUGAROR OTHER SWEETENING MATTER OR FLAVOURED,AND OTHER NON – ALCOHOLIC BEVERAGES, NOTINCLUDING FRUIT OR VEGETABLE JUICES OFHEADING 2009 – OTHER : SOYA MILK DRINKS, WHETHER OR NOT SWEETE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22029020",
+                            "description": "WATERS, INCLUDING MINERAL WATERS ANDAERATED WATERS, CONTAINING ADDED SUGAROR OTHER SWEETENING MATTER OR FLAVOURED,AND OTHER NON – ALCOHOLIC BEVERAGES, NOTINCLUDING FRUIT OR VEGETABLE JUICES OFHEADING 2009 – OTHER : FRUIT PULP OR FRUIT JUICE BASED DRINKS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22029030",
+                            "description": "WATERS, INCLUDING MINERAL WATERS ANDAERATED WATERS, CONTAINING ADDED SUGAROR OTHER SWEETENING MATTER OR FLAVOURED,AND OTHER NON – ALCOHOLIC BEVERAGES, NOTINCLUDING FRUIT OR VEGETABLE JUICES OFHEADING 2009 – OTHER : BEVERAGES CONTAINING MILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22029090",
+                            "description": "WATERS, INCLUDING MINERAL WATERS ANDAERATED WATERS, CONTAINING ADDED SUGAROR OTHER SWEETENING MATTER OR FLAVOURED,AND OTHER NON – ALCOHOLIC BEVERAGES, NOTINCLUDING FRUIT OR VEGETABLE JUICES OFHEADING 2009 – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "220291",
+                    "description": "BEVERAGES, SPIRITS AND VINEGAR~Waters, including mineral waters and",
+                    "children": [
+                        {
+                            "hsn_code": "22029100",
+                            "description": "Non alcoholic beer",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "220299",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "22029910",
+                            "description": "Soya milk drinks, whether or not sweetended or flavoured",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22029920",
+                            "description": "Fruit pulp or fruit juice based drinks",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22029930",
+                            "description": "Beverages containing milk",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22029990",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2203",
+            "description": "BEER MADE FROM MALT",
+            "children": [
+                {
+                    "hsn_code": "220300",
+                    "description": "BEVERAGES, SPIRITS AND VINEGAR~Beer made from malt~Beer made from malt",
+                    "children": [
+                        {
+                            "hsn_code": "22030000",
+                            "description": "BEER MADE FROM MALT",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2204",
+            "description": "–",
+            "children": [
+                {
+                    "hsn_code": "220410",
+                    "description": "BEVERAGES, SPIRITS AND VINEGAR~Wine of fresh grapes, including fortified",
+                    "children": [
+                        {
+                            "hsn_code": "22041000",
+                            "description": "Sparkling wine Other wine; grape must with fermentation prevented or arrested by the addition of alcohol",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "220421",
+                    "description": "In containers holding 2 l or less",
+                    "children": [
+                        {
+                            "hsn_code": "22042110",
+                            "description": "Port and other red wines",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22042120",
+                            "description": "Sherry and other white wines",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22042190",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "220422",
+                    "description": "In containers holding more than 2 l but not more than 10 l",
+                    "children": [
+                        {
+                            "hsn_code": "22042210",
+                            "description": "Port and other red wines",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22042220",
+                            "description": "Sherry and other white wines",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22042290",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "220429",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "22042910",
+                            "description": "Port and other red wines",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22042920",
+                            "description": "Sherry and other white wines",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22042990",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "220430",
+                    "description": "BEVERAGES, SPIRITS AND VINEGAR~Wine of fresh grapes, including fortified",
+                    "children": [
+                        {
+                            "hsn_code": "22043000",
+                            "description": "Other grape must",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2205",
+            "description": "–",
+            "children": [
+                {
+                    "hsn_code": "220510",
+                    "description": "BEVERAGES, SPIRITS AND VINEGAR~Vermouth and other wine of fresh",
+                    "children": [
+                        {
+                            "hsn_code": "22051000",
+                            "description": "In containers holding 2 l or less",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "220590",
+                    "description": "BEVERAGES, SPIRITS AND VINEGAR~Vermouth and other wine of fresh",
+                    "children": [
+                        {
+                            "hsn_code": "22059000",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2206",
+            "description": "OTHER FERMENTED BEVERAGES (FOR EXAMPLE, CIDER, PERRY, MEAD); MIXTURES  OF FERMENTED BEVERAGES AND NON-ALCOHOLIC BEVERAGES, NOT ELSEWHERE SPECIFIED OR INCLUDED",
+            "children": [
+                {
+                    "hsn_code": "220600",
+                    "description": "BEVERAGES, SPIRITS AND VINEGAR~Other fermented beverages (for",
+                    "children": [
+                        {
+                            "hsn_code": "22060000",
+                            "description": "OTHER FERMENTED BEVERAGES (FOR EXAMPLE, CIDER, PERRY, MEAD); MIXTURES OF FERMENTED BEVERAGES AND NON-ALCOHOLIC BEVERAGES, NOT ELSEWHERE SPECIFIED OR INCLUDED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2207",
+            "description": "ETHYL ALCOHOL AND OTHER SPIRITS, DENATURED, OF ANY STRENGTH",
+            "children": [
+                {
+                    "hsn_code": "220710",
+                    "description": "Undenatured ethyl alcohol of an alcoholic strength by volume of 80% vol. or higher",
+                    "children": [
+                        {
+                            "hsn_code": "22071011",
+                            "description": "Concentrates of alcoholic beverages",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22071019",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22071090",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "220720",
+                    "description": "BEVERAGES, SPIRITS AND VINEGAR~Undenatured ethyl alcohol of an",
+                    "children": [
+                        {
+                            "hsn_code": "22072000",
+                            "description": "ETHYL ALCOHOL AND OTHER SPIRITS, DENATURED, OF ANY STRENGTH ETHYL ALCOHOL AND OTHER SPIRITS, DENATURED, OF ANY STRENGTH",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2208",
+            "description": "–",
+            "children": [
+                {
+                    "hsn_code": "220820",
+                    "description": "Spirits obtained by distilling grape wine or grape marc",
+                    "children": [
+                        {
+                            "hsn_code": "22082010",
+                            "description": "Spirits obtained by distilling grape wine or grape marc : — In containers holding 2 l or less",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22082011",
+                            "description": "Brandy",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22082012",
+                            "description": "Liquors",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22082019",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22082020",
+                            "description": "–",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22082090",
+                            "description": "–",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22082091",
+                            "description": "Brandy",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22082092",
+                            "description": "Liquors",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22082099",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "220830",
+                    "description": "Whiskies l 182% –",
+                    "children": [
+                        {
+                            "hsn_code": "22083010",
+                            "description": "–",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22083011",
+                            "description": "Bourbon whiskey",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22083012",
+                            "description": "Scotch",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22083013",
+                            "description": "Blended",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22083019",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22083020",
+                            "description": "–",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22083030",
+                            "description": "–",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22083090",
+                            "description": "–",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22083091",
+                            "description": "Bourbon whiskey",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22083092",
+                            "description": "Scotch",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22083093",
+                            "description": "Blended",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22083099",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "220840",
+                    "description": "Rum and other spirits obtained by distilling fermented sugarcane products",
+                    "children": [
+                        {
+                            "hsn_code": "22084010",
+                            "description": "–",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22084011",
+                            "description": "Rum",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22084012",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22084020",
+                            "description": "–",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22084091",
+                            "description": "Rum",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22084092",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "220850",
+                    "description": "Gin and Geneva",
+                    "children": [
+                        {
+                            "hsn_code": "22085010",
+                            "description": "–",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22085011",
+                            "description": "–",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22085012",
+                            "description": "Geneva",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22085013",
+                            "description": "Vodka",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22085020",
+                            "description": "–",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22085091",
+                            "description": "Gin",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22085092",
+                            "description": "Geneva",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22085093",
+                            "description": "–",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "220860",
+                    "description": "Vodka",
+                    "children": [
+                        {
+                            "hsn_code": "22086000",
+                            "description": "–",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "220870",
+                    "description": "Liqueurs and cordials",
+                    "children": [
+                        {
+                            "hsn_code": "22087010",
+                            "description": "–",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22087011",
+                            "description": "#NAME?",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22087012",
+                            "description": "Cordials Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22087020",
+                            "description": "–",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22087091",
+                            "description": "Liqueurs",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22087092",
+                            "description": "Cordials – Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "220890",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "22089010",
+                            "description": "–",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22089011",
+                            "description": "Tequila",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22089012",
+                            "description": "Indenatured ethyl alcohol —- Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22089019",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22089020",
+                            "description": "–",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22089090",
+                            "description": "–",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22089091",
+                            "description": "Tequila",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22089092",
+                            "description": "Indenatured ethyl alcohol",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22089099",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2209",
+            "description": "VINEGAR AND SUBSTITUTES FOR VINEGAR OBTAINED FROM ACETIC ACID",
+            "children": [
+                {
+                    "hsn_code": "220900",
+                    "description": "Vinegar and substitutes for vinegar obtained from acetic acid",
+                    "children": [
+                        {
+                            "hsn_code": "22090010",
+                            "description": "VINEGAR AND SUBSTITUTES FOR VINEGAROBTAINED FROM ACETIC ACID – VINEGAR AND SUBSTITUTES FOR VINEGAR OBTAINED FROM ACETIC ACID : BREWED VINEGAR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22090020",
+                            "description": "VINEGAR AND SUBSTITUTES FOR VINEGAROBTAINED FROM ACETIC ACID – VINEGAR AND SUBSTITUTES FOR VINEGAR OBTAINED FROM ACETIC ACID : SYNTHETIC VINEGAR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "22090090",
+                            "description": "VINEGAR AND SUBSTITUTES FOR VINEGAROBTAINED FROM ACETIC ACID – VINEGAR AND SUBSTITUTES FOR VINEGAR OBTAINED FROM ACETIC ACID : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

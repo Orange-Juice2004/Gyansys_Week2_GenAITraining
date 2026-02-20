@@ -1,0 +1,529 @@
+{
+    "chapter": "23",
+    "chapter_name": "Residues and Food Waste, Prepared Animal Fodder",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-23-residues-and-food-waste-prepared-animal-fodder/",
+    "hsn_tree": [
+        {
+            "hsn_code": "2301",
+            "description": "FLOURS, MEALS AND PELLETS, OF MEAT OR MEAT OFFAL, OF FISH OR OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES, UNFIT FOR HUMAN CONSUMPTION; GREAVES",
+            "children": [
+                {
+                    "hsn_code": "230110",
+                    "description": "Flours, meals and pellets, of meat or meat offal; greaves",
+                    "children": [
+                        {
+                            "hsn_code": "23011010",
+                            "description": "FLOURS, MEALS AND PELLETS, OF MEATOR MEAT OFFAL, OF FISH OR OFCRUSTACEANS, MOLLUSCS OR OTHERAQUATIC INVERTEBRATES, UNFIT FOR HUMAN CONSUMPTION; GREAVES – FLOURS, MEALS AND PELLETS, OF MEAT OR MEAT OFFAL; GREAVES : MEAT MEALS AND PELLETS (INCLUDING TANKAGE)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23011090",
+                            "description": "FLOURS, MEALS AND PELLETS, OF MEATOR MEAT OFFAL, OF FISH OR OFCRUSTACEANS, MOLLUSCS OR OTHERAQUATIC INVERTEBRATES, UNFIT FOR HUMAN CONSUMPTION; GREAVES – FLOURS, MEALS AND PELLETS, OF MEAT OR MEAT OFFAL; GREAVES : OTHER (INCLUDING GREAVES)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "230120",
+                    "description": "Flours, meals and pellets, of fish or of crustaceans, molluscs or other aquatic invertebrates",
+                    "children": [
+                        {
+                            "hsn_code": "23012011",
+                            "description": "FLOURS, MEALS AND PELLETS, OF MEATOR MEAT OFFAL, OF FISH OR OFCRUSTACEANS, MOLLUSCS OR OTHERAQUATIC INVERTEBRATES, UNFIT FOR HUMAN CONSUMPTION; GREAVES – FLOURS, MEALS AND PELLETS, OF FISH OR OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES : FISH…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23012019",
+                            "description": "FLOURS, MEALS AND PELLETS, OF MEATOR MEAT OFFAL, OF FISH OR OFCRUSTACEANS, MOLLUSCS OR OTHERAQUATIC INVERTEBRATES, UNFIT FOR HUMAN CONSUMPTION; GREAVES – FLOURS, MEALS AND PELLETS, OF FISH OR OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES : FISH…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23012090",
+                            "description": "FLOURS, MEALS AND PELLETS, OF MEATOR MEAT OFFAL, OF FISH OR OFCRUSTACEANS, MOLLUSCS OR OTHERAQUATIC INVERTEBRATES, UNFIT FOR HUMAN CONSUMPTION; GREAVES – FLOURS, MEALS AND PELLETS, OF FISH OR OF CRUSTACEANS, MOLLUSCS OR OTHER AQUATIC INVERTEBRATES : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2302",
+            "description": "BRAN, SHARPS AND OTHER RESIDUES, WHETHER OR NOT IN THE FORM OF PELLETS, DERIVED FROM THE SIFTING, MILLING OR OTHER WORKING OF CEREALS OR OF LEGUMINOUS PLANTS",
+            "children": [
+                {
+                    "hsn_code": "230210",
+                    "description": "Of maize (corn)",
+                    "children": [
+                        {
+                            "hsn_code": "23021010",
+                            "description": "BRAN, SHARPS AND OTHER RESIDUES, WHETHEROR NOT IN THE FORM OF PELLETS, DERIVED FROM THE SIFTING, MILLING OR OTHER WORKING OF CEREALS OR OF LEGUMINOUS PLANTS – OF MAIZE (CORN) : MAIZE BRAN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23021090",
+                            "description": "BRAN, SHARPS AND OTHER RESIDUES, WHETHEROR NOT IN THE FORM OF PELLETS, DERIVED FROM THE SIFTING, MILLING OR OTHER WORKING OF CEREALS OR OF LEGUMINOUS PLANTS – OF MAIZE (CORN) : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "230230",
+                    "description": "RESIDUES AND WASTE FROM THE FOOD INDUSTRIES; PREPARED ANIMAL FODDER~Bran, sharps and other residues, whether or not in the form of pellets, derived from the sifting, milling or other working of cereals or of leguminous plants~Of wheat",
+                    "children": [
+                        {
+                            "hsn_code": "23023000",
+                            "description": "BRAN, SHARPS AND OTHER RESIDUES, WHETHEROR NOT IN THE FORM OF PELLETS, DERIVED FROM THE SIFTING, MILLING OR OTHER WORKING OF CEREALS OR OF LEGUMINOUS PLANTS – OF WHEAT",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "230240",
+                    "description": "RESIDUES AND WASTE FROM THE FOOD INDUSTRIES; PREPARED ANIMAL FODDER~Bran, sharps and other residues, whether or not in the form of pellets, derived from the sifting, milling or other working of cereals or of leguminous plants~Of other cereals",
+                    "children": [
+                        {
+                            "hsn_code": "23024000",
+                            "description": "BRAN, SHARPS AND OTHER RESIDUES, WHETHEROR NOT IN THE FORM OF PELLETS, DERIVED FROM THE SIFTING, MILLING OR OTHER WORKING OF CEREALS OR OF LEGUMINOUS PLANTS – OF OTHER CEREALS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "230250",
+                    "description": "RESIDUES AND WASTE FROM THE FOOD INDUSTRIES; PREPARED ANIMAL FODDER~Bran, sharps and other residues, whether or not in the form of pellets, derived from the sifting, milling or other working of cereals or of leguminous plants~Of leguminous plants",
+                    "children": [
+                        {
+                            "hsn_code": "23025000",
+                            "description": "BRAN, SHARPS AND OTHER RESIDUES, WHETHEROR NOT IN THE FORM OF PELLETS, DERIVED FROM THE SIFTING, MILLING OR OTHER WORKING OF CEREALS OR OF LEGUMINOUS PLANTS – OF LEGUMINOUS PLANTS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2303",
+            "description": "RESIDUES OF STARCH MANUFACTURE AND SIMILAR RESIDUES, BEET-PULP, BAGASSE AND OTHER WASTE OF SUGAR MANUFACTURE, BREWING OR DISTILLING DREGS AND WASTE, WHETHER OR NOT IN THE FORM OF PELLETS",
+            "children": [
+                {
+                    "hsn_code": "230310",
+                    "description": "RESIDUES AND WASTE FROM THE FOOD INDUSTRIES; PREPARED ANIMAL FODDER~Residues of starch manufacture and similar residues, beet-pulp, bagasse and other waste of sugar manufacture, brewing or distilling dregs and waste, whether or not in the form of pellets…",
+                    "children": [
+                        {
+                            "hsn_code": "23031000",
+                            "description": "RESIDUES OF STARCH MANUFACTURE AND SIMILARRESIDUES, BEET-PULP, BAGASSE AND OTHERWASTE OF SUGAR MANUFACTURE, BREWING ORDISTILLING DREGS AND WASTE, WHETHER ORNOT IN THE FORM OF PELLETS RESIDUES OF STARCH MANUFACTURE AND SIMILAR RESIDUES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "230320",
+                    "description": "RESIDUES AND WASTE FROM THE FOOD INDUSTRIES; PREPARED ANIMAL FODDER~Residues of starch manufacture and similar residues, beet-pulp, bagasse and other waste of sugar manufacture, brewing or distilling dregs and waste, whether or not in the form of pellets…",
+                    "children": [
+                        {
+                            "hsn_code": "23032000",
+                            "description": "RESIDUES OF STARCH MANUFACTURE AND SIMILARRESIDUES, BEET-PULP, BAGASSE AND OTHERWASTE OF SUGAR MANUFACTURE, BREWING ORDISTILLING DREGS AND WASTE, WHETHER ORNOT IN THE FORM OF PELLETS BEET-PULP, BAGASSE AND OTHER WASTE OF SUGAR MANUFACTURE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "230330",
+                    "description": "RESIDUES AND WASTE FROM THE FOOD INDUSTRIES; PREPARED ANIMAL FODDER~Residues of starch manufacture and similar residues, beet-pulp, bagasse and other waste of sugar manufacture, brewing or distilling dregs and waste, whether or not in the form of pellets…",
+                    "children": [
+                        {
+                            "hsn_code": "23033000",
+                            "description": "RESIDUES OF STARCH MANUFACTURE AND SIMILARRESIDUES, BEET-PULP, BAGASSE AND OTHERWASTE OF SUGAR MANUFACTURE, BREWING ORDISTILLING DREGS AND WASTE, WHETHER ORNOT IN THE FORM OF PELLETS BREWING OR DISTILLING DREGS AND WASTE",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2304",
+            "description": "OIL-CAKE AND OTHER SOLID RESIDUES WHETHER OR NOT GROUND OR IN THE FORM OF PELLETS, RESULTING FROM THE EXTRACTION OF SOYABEAN OIL",
+            "children": [
+                {
+                    "hsn_code": "230400",
+                    "description": "Oil-cake and other solid residues whether or not ground or in the form of pellets, resulting from the extraction of soyabean oil",
+                    "children": [
+                        {
+                            "hsn_code": "23040010",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES WHETHEROR NOT GROUND OR IN THE FORM OF PELLETS, RESULTING FROM THE EXTRACTION OFSOYABEAN OIL  – OIL-CAKE AND OTHER SOLID RESIDUES WHETHER OR NOT GROUND OR IN THE FORM OF PELLETS, RESULTING FROM THE EXTRACTION OF SOYABEAN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23040020",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES WHETHEROR NOT GROUND OR IN THE FORM OF PELLETS, RESULTING FROM THE EXTRACTION OFSOYABEAN OIL  – OIL-CAKE AND OTHER SOLID RESIDUES WHETHER OR NOT GROUND OR IN THE FORM OF PELLETS, RESULTING FROM THE EXTRACTION OF SOYABEAN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23040030",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES WHETHEROR NOT GROUND OR IN THE FORM OF PELLETS, RESULTING FROM THE EXTRACTION OFSOYABEAN OIL  – OIL-CAKE AND OTHER SOLID RESIDUES WHETHER OR NOT GROUND OR IN THE FORM OF PELLETS, RESULTING FROM THE EXTRACTION OF SOYABEAN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23040090",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES WHETHEROR NOT GROUND OR IN THE FORM OF PELLETS, RESULTING FROM THE EXTRACTION OFSOYABEAN OIL  – OIL-CAKE AND OTHER SOLID RESIDUES WHETHER OR NOT GROUND OR IN THE FORM OF PELLETS, RESULTING FROM THE EXTRACTION OF SOYABEAN…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2305",
+            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OF PELLETS, RESULTING FROM THE EXTRACTION OF GROUND-NUT OIL",
+            "children": [
+                {
+                    "hsn_code": "230500",
+                    "description": "Oil-cake and other solid residues, whether or not ground or in the form of pellets, resulting from the extraction of ground-nut oil",
+                    "children": [
+                        {
+                            "hsn_code": "23050010",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHEROR NOT GROUND OR IN THE FORM OF PELLETS, RESULTING FROM THE EXTRACTION OFGROUND-NUT OIL – OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER ORNOT GROUND OR IN THE FORM OF PELLETS, RESULTINGFROM THE EXTRACTION OF GROUND-…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23050020",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHEROR NOT GROUND OR IN THE FORM OF PELLETS, RESULTING FROM THE EXTRACTION OFGROUND-NUT OIL – OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER ORNOT GROUND OR IN THE FORM OF PELLETS, RESULTINGFROM THE EXTRACTION OF GROUND-…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23050090",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHEROR NOT GROUND OR IN THE FORM OF PELLETS, RESULTING FROM THE EXTRACTION OFGROUND-NUT OIL – OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER ORNOT GROUND OR IN THE FORM OF PELLETS, RESULTINGFROM THE EXTRACTION OF GROUND-…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2306",
+            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OF PELLETS, RESULTING FROM THE EXTRACTION OF VEGETABLE OR MICROBIAL FATS OR OILS, OTHER THAN THOSE OF HEADING 2304 OR 2305",
+            "children": [
+                {
+                    "hsn_code": "230610",
+                    "description": "Of cotton seeds",
+                    "children": [
+                        {
+                            "hsn_code": "23061010",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OF COTTON SEEDS : OIL-CAKE AND OIL-CAKE MEAL, DECORTICATED EXPELLER VARIETY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23061020",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OF COTTON SEEDS : OIL-CAKE AND OIL-CAKE MEAL, DECORTICATED, SOLVENT EXTRA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23061030",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OF COTTON SEEDS : OIL-CAKE AND OIL-CAKE MEAL, UNDECORTICATED, EXPELLER VA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23061040",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OF COTTON SEEDS : OIL-CAKE AND OIL-CAKE MEAL, UNDECORTICATED, SOLVENT EXT…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23061090",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OF COTTON SEEDS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "230620",
+                    "description": "Of linseed",
+                    "children": [
+                        {
+                            "hsn_code": "23062010",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305  – OF LINSEED : OIL-CAKE AND OIL-CAKE MEAL, EXPELLER VARIETY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23062020",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305  – OF LINSEED : OIL-CAKE AND OIL-CAKE MEAL, SOLVENT EXTRACTED (DEFATTED) VA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23062090",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305  – OF LINSEED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "230630",
+                    "description": "Of sunflower seeds",
+                    "children": [
+                        {
+                            "hsn_code": "23063010",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OF SUNFLOWER SEEDS : OIL-CAKE AND OIL-CAKE MEAL, EXPELLER VARIETY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23063020",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OF SUNFLOWER SEEDS : OIL-CAKE AND OIL-CAKE MEAL, SOLVENT EXTRACTED (DEFAT…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23063090",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OF SUNFLOWER SEEDS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "230641",
+                    "description": "RESIDUES AND WASTE FROM THE FOOD INDUSTRIES; PREPARED ANIMAL FODDER~Oil-cake and other solid residues, whether or not ground or in the form of pellets, resulting from the extraction of vegetable or microbial fats or oils, other than those of heading 2304…",
+                    "children": [
+                        {
+                            "hsn_code": "23064100",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OF RAPE OR COLZA SEEDS : OF LOW ERUCIC ACID RAPE OR COLZA SEEDS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "230649",
+                    "description": "RESIDUES AND WASTE FROM THE FOOD INDUSTRIES; PREPARED ANIMAL FODDER~Oil-cake and other solid residues, whether or not ground or in the form of pellets, resulting from the extraction of vegetable or microbial fats or oils, other than those of heading 2304…",
+                    "children": [
+                        {
+                            "hsn_code": "23064900",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OF RAPE OR COLZA SEEDS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "230650",
+                    "description": "Of coconut or copra",
+                    "children": [
+                        {
+                            "hsn_code": "23065010",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OF COCONUT OR COPRA : OIL-CAKE AND OIL-CAKE MEAL, EXPELLER VARIETY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23065020",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OF COCONUT OR COPRA : OIL-CAKE AND OIL-CAKE MEAL, SOLVENT EXTRACTED (DEFA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23065090",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OF COCONUT OR COPRA : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "230660",
+                    "description": "RESIDUES AND WASTE FROM THE FOOD INDUSTRIES; PREPARED ANIMAL FODDER~Oil-cake and other solid residues, whether or not ground or in the form of pellets, resulting from the extraction of vegetable or microbial fats or oils, other than those of heading 2304…",
+                    "children": [
+                        {
+                            "hsn_code": "23066000",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 OF PALM NUTS OR KERNELS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "230690",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "23069011",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : OIL-CAKE AND OIL-CAKE MEAL, EXPELLER VARIETY : OF MOWRA SEEDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23069012",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : OIL-CAKE AND OIL-CAKE MEAL, EXPELLER VARIETY : OF MUSTARD SEEDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23069013",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : OIL-CAKE AND OIL-CAKE MEAL, EXPELLER VARIETY : OF NIGER SEEDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23069014",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : OIL-CAKE AND OIL-CAKE MEAL, EXPELLER VARIETY : OF SEASAMUM SEEDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23069015",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : OIL-CAKE AND OIL-CAKE MEAL, EXPELLER VARIETY : OF MANGO KERNEL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23069016",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : OIL-CAKE AND OIL-CAKE MEAL, EXPELLER VARIETY : OF SAL (DE-OILED)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23069017",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : OIL-CAKE AND OIL-CAKE MEAL, EXPELLER VARIETY : OF CASTOR SEEDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23069018",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : OIL-CAKE AND OIL-CAKE MEAL, EXPELLER VARIETY : OF NEEM SEEDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23069019",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : OIL-CAKE AND OIL-CAKE MEAL, EXPELLER VARIETY : OF OTHER SEEDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23069021",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : OIL-CAKE AND OIL-CAKE MEAL, SOLVENT EXTRACTED (DEFATTED) VARIETY …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23069022",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : OIL-CAKE AND OIL-CAKE MEAL, SOLVENT EXTRACTED (DEFATTED) VARIETY …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23069023",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : OIL-CAKE AND OIL-CAKE MEAL, SOLVENT EXTRACTED (DEFATTED) VARIETY …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23069024",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : OIL-CAKE AND OIL-CAKE MEAL, SOLVENT EXTRACTED (DEFATTED) VARIETY …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23069025",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : OIL-CAKE AND OIL-CAKE MEAL, SOLVENT EXTRACTED (DEFATTED) VARIETY …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23069026",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : OIL-CAKE AND OIL-CAKE MEAL, SOLVENT EXTRACTED (DEFATTED) VARIETY …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23069027",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : OIL-CAKE AND OIL-CAKE MEAL, SOLVENT EXTRACTED (DEFATTED) VARIETY …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23069028",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : OIL-CAKE AND OIL-CAKE MEAL, SOLVENT EXTRACTED (DEFATTED) VARIETY …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23069029",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : OIL-CAKE AND OIL-CAKE MEAL, SOLVENT EXTRACTED (DEFATTED) VARIETY …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23069030",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : RESIDUES BABOOL SEED EXTRACTION",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23069090",
+                            "description": "OIL-CAKE AND OTHER SOLID RESIDUES, WHETHER OR NOT GROUND OR IN THE FORM OFPELLETS, RESULTING FROM THE EXTRACTION OFVEGETABLE FATS OR OILS, OTHER THAN THOSEOF HEADING 2304 OR 2305 – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2307",
+            "description": "WINE LEES; ARGOL",
+            "children": [
+                {
+                    "hsn_code": "230700",
+                    "description": "RESIDUES AND WASTE FROM THE FOOD INDUSTRIES; PREPARED ANIMAL FODDER~Wine lees; argol~Wine lees; argol",
+                    "children": [
+                        {
+                            "hsn_code": "23070000",
+                            "description": "WINE LEES; ARGOL",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2308",
+            "description": "VEGETABLE MATERIALS AND VEGETABLE WASTE, VEGETABLE RESIDUES AND BY-PRODUCTS, WHETHER OR NOT IN THE FORM OF PELLETS, OF A KIND USED IN ANIMAL FEEDING, NOT ELSEWHERE SPECIFIED OR INCLUDED",
+            "children": [
+                {
+                    "hsn_code": "230800",
+                    "description": "RESIDUES AND WASTE FROM THE FOOD INDUSTRIES; PREPARED ANIMAL FODDER~Vegetable materials and vegetable waste, vegetable residues and by-products, whether or not in the form of pellets, of a kind used in animal feeding, not elsewhere specified or included~…",
+                    "children": [
+                        {
+                            "hsn_code": "23080000",
+                            "description": "VEGETABLE MATERIALS AND VEGETABLE WASTE, VEGETABLE RESIDUES AND BY-PRODUCTS, WHETHER OR NOT IN THE FORM OF PELLETS, OF A KIND USED IN ANIMAL FEEDING, NOT ELSEWHERE SPECIFIED OR INCLUDED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2309",
+            "description": "PREPARATIONS OF A KIND USED IN ANIMAL FEEDING",
+            "children": [
+                {
+                    "hsn_code": "230910",
+                    "description": "RESIDUES AND WASTE FROM THE FOOD INDUSTRIES; PREPARED ANIMAL FODDER~Preparations of a kind used in animal feeding~Dog or cat food, put up for retail sale",
+                    "children": [
+                        {
+                            "hsn_code": "23091000",
+                            "description": "PREPARATIONS OF A KIND USED IN ANIMAL FEEDING DOG OR CAT FOOD, PUT UP FOR RETAIL SALE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "230990",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "23099010",
+                            "description": "PREPARATIONS OF A KIND USED IN ANIMAL FEEDING – OTHER : COMPOUNDED ANIMAL FEED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23099020",
+                            "description": "PREPARATIONS OF A KIND USED IN ANIMAL FEEDING – OTHER : CONCENTRATES FOR COMPOUND ANIMAL FEED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23099031",
+                            "description": "PREPARATIONS OF A KIND USED IN ANIMAL FEEDING – OTHER : FEEDS FOR FISH (PRAWN, ETC.) : PRAWN AND SHRIMPS FEED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23099032",
+                            "description": "PREPARATIONS OF A KIND USED IN ANIMAL FEEDING – OTHER : FEEDS FOR FISH (PRAWN, ETC.) : FISH MEAL IN POWDERED FORM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23099039",
+                            "description": "PREPARATIONS OF A KIND USED IN ANIMAL FEEDING – OTHER : FEEDS FOR FISH (PRAWN, ETC.) : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "23099090",
+                            "description": "PREPARATIONS OF A KIND USED IN ANIMAL FEEDING – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

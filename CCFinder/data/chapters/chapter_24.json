@@ -1,0 +1,387 @@
+{
+    "chapter": "24",
+    "chapter_name": "Tobacco and Manufactured Tobacco Substitutes",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-24-tobacco-and-manufactured-tobacco-substitutes/",
+    "hsn_tree": [
+        {
+            "hsn_code": "2401",
+            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE",
+            "children": [
+                {
+                    "hsn_code": "240110",
+                    "description": "Tobacco, not stemmed or stripped",
+                    "children": [
+                        {
+                            "hsn_code": "24011010",
+                            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE – TOBACCO, NOT STEMMED OR STRIPPED : FLUE CURED VIRGINIA TOBACCO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24011020",
+                            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE – TOBACCO, NOT STEMMED OR STRIPPED : SUN CURED COUNTRY (NATU) TOBACCO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24011030",
+                            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE – TOBACCO, NOT STEMMED OR STRIPPED : SUN CURED VIRGINIA TOBACCO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24011040",
+                            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE – TOBACCO, NOT STEMMED OR STRIPPED : BURLEY TOBACCO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24011050",
+                            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE – TOBACCO, NOT STEMMED OR STRIPPED : TOBACCO FOR MANUFACTURE OF BIRIS, NOT STEMMED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24011060",
+                            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE – TOBACCO, NOT STEMMED OR STRIPPED : TOBACCO FOR MANUFACTURE OF CHEWING TOBACCO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24011070",
+                            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE – TOBACCO, NOT STEMMED OR STRIPPED : TOBACCO FOR MANUFACTURE OF CIGAR AND CHEROOT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24011080",
+                            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE – TOBACCO, NOT STEMMED OR STRIPPED : TOBACCO FOR MANUFACTURE OF HOOKAH TOBACCO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24011090",
+                            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE – TOBACCO, NOT STEMMED OR STRIPPED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "240120",
+                    "description": "Tobacco, partly or wholly stemmed or stripped",
+                    "children": [
+                        {
+                            "hsn_code": "24012010",
+                            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE – TOBACCO, PARTLY OR WHOLLY STEMMED OR STRIPPED : FLUE CURED VIRGINIA TOBACCO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24012020",
+                            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE – TOBACCO, PARTLY OR WHOLLY STEMMED OR STRIPPED : SUN CURED COUNTRY (NATU) TOBACCO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24012030",
+                            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE – TOBACCO, PARTLY OR WHOLLY STEMMED OR STRIPPED : SUN CURED VIRGINIA TOBACCO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24012040",
+                            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE – TOBACCO, PARTLY OR WHOLLY STEMMED OR STRIPPED : BURLEY TOBACCO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24012050",
+                            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE – TOBACCO, PARTLY OR WHOLLY STEMMED OR STRIPPED : TOBACCO FOR MANUFACTURE OF BIRIS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24012060",
+                            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE – TOBACCO, PARTLY OR WHOLLY STEMMED OR STRIPPED : TOBACCO FOR MANUFACTURE OF CHEWING TOBACCO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24012070",
+                            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE – TOBACCO, PARTLY OR WHOLLY STEMMED OR STRIPPED : TOBACCO FOR MANUFACTURE OF CIGAR AND CHEROOT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24012080",
+                            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE – TOBACCO, PARTLY OR WHOLLY STEMMED OR STRIPPED : TOBACCO FOR MANUFACTURE OF HOOKAH TOBACCO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24012090",
+                            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE – TOBACCO, PARTLY OR WHOLLY STEMMED OR STRIPPED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "240130",
+                    "description": "TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES; PRODUCTS, WHETHER OR NOT CONTAINING NICOTINE, INTENDED FOR INHALATION WITHOUT COMBUSTION; OTHER NICOTINE CONTAINING PRODUCTS INTENDED FOR THE INTAKE OF NICOTINE INTO THE HUMAN BODY~Unmanufactured tobacco; tob…",
+                    "children": [
+                        {
+                            "hsn_code": "24013000",
+                            "description": "UNMANUFACTURED TOBACCO; TOBACCO REFUSE – TOBACCO REFUSE",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2402",
+            "description": "CIGARS, CHEROOTS, CIGARILLOS AND CIGARETTES, OF TOBACCO OR OF TOBACCO SUBSTITUTES",
+            "children": [
+                {
+                    "hsn_code": "240210",
+                    "description": "Cigars, cheroots and cigarillos, containing tobacco",
+                    "children": [
+                        {
+                            "hsn_code": "24021010",
+                            "description": "CIGARS, CHEROOTS, CIGARILLOS AND CIGARETTES, OF TOBACCO OR OF TOBACCO SUBSTITUTES – CIGARS, CHEROOTS AND CIGARILLOS, CONTAINING TOBACCO : CIGAR AND CHEROOTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24021020",
+                            "description": "CIGARS, CHEROOTS, CIGARILLOS AND CIGARETTES, OF TOBACCO OR OF TOBACCO SUBSTITUTES – CIGARS, CHEROOTS AND CIGARILLOS, CONTAINING TOBACCO : CIGARILLOS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "240220",
+                    "description": "Cigarettes, containing tobacco",
+                    "children": [
+                        {
+                            "hsn_code": "24022010",
+                            "description": "CIGARS, CHEROOTS, CIGARILLOS AND CIGARETTES, OF TOBACCO OR OF TOBACCO SUBSTITUTES – CIGARS, CHEROOTS AND CIGARILLOS, CONTAINING TOBACCO : CIGAR AND CHEROOTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24022020",
+                            "description": "CIGARS, CHEROOTS, CIGARILLOS AND CIGARETTES, OF TOBACCO OR OF TOBACCO SUBSTITUTES – CIGARS, CHEROOTS AND CIGARILLOS, CONTAINING TOBACCO : CIGARILLOS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24022030",
+                            "description": "CIGARS, CHEROOTS, CIGARILLOS AND CIGARETTES, OF TOBACCO OR OF TOBACCO SUBSTITUTES – CIGARETTES, CONTAINING TOBACCO : FILTER CIGARETTES OF LENGTH (INCLUDING THE LENGTH OF THE FILTER, THE LENGTH OF FILTER BEING 11 MILLIMETRES OR ITS ACTUAL LENGTH, WHICHEVE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24022040",
+                            "description": "CIGARS, CHEROOTS, CIGARILLOS AND CIGARETTES, OF TOBACCO OR OF TOBACCO SUBSTITUTES – CIGARETTES, CONTAINING TOBACCO : FILTER CIGARETTES OF LENGTH (INCLUDING THE LENGTH OF THE FILTER, THE LENGTH OF FILTER BEING 11 MILLIMETRES OR ITS ACTUAL LENGTH, WHICHEVE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24022050",
+                            "description": "CIGARS, CHEROOTS, CIGARILLOS AND CIGARETTES, OF TOBACCO OR OF TOBACCO SUBSTITUTES – CIGARETTES, CONTAINING TOBACCO : FILTER CIGARETTES OF LENGTH (INCLUDING THE LENGTH OF THE FILTER, THE LENGTH OF FILTER BEING 11 MILLIMETRES OR ITS ACTUAL LENGTH, WHICHEVE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24022090",
+                            "description": "CIGARS, CHEROOTS, CIGARILLOS AND CIGARETTES, OF TOBACCO OR OF TOBACCO SUBSTITUTES – CIGARETTES, CONTAINING TOBACCO : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "240290",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "24029010",
+                            "description": "CIGARS, CHEROOTS, CIGARILLOS AND CIGARETTES, OF TOBACCO OR OF TOBACCO SUBSTITUTES – OTHER : CIGARETTES OF TOBACCO SUBSTITUTES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24029020",
+                            "description": "CIGARS, CHEROOTS, CIGARILLOS AND CIGARETTES, OF TOBACCO OR OF TOBACCO SUBSTITUTES – OTHER : CIGARILLOS OF TOBACCO SUBSTITUTES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24029090",
+                            "description": "CIGARS, CHEROOTS, CIGARILLOS AND CIGARETTES, OF TOBACCO OR OF TOBACCO SUBSTITUTES – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2403",
+            "description": "OTHER MANUFACTURED TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES; HOMOGENISED OR RECONSTITUTED TOBACCO; TOBACCO EXTRACTS AND ESSENCES – Somking tobacco, wether or not contaiang tobacco substitue in any proportion;",
+            "children": [
+                {
+                    "hsn_code": "240310",
+                    "description": "Smoking tobacco, whether or not containing tobacco substitutes in any proportion",
+                    "children": []
+                },
+                {
+                    "hsn_code": "240311",
+                    "description": "Water pipe tobacco specified in Sub-heading Note to this chapter",
+                    "children": [
+                        {
+                            "hsn_code": "24031110",
+                            "description": "OTHER MANUFACTURED TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES;”HOMOGENISED” OR “RECONSTITUTED” TOBACCO;TOBACCO EXTRACTS AND ESSENCES-SMOKING TOBACCO, WHETHER OR NTO CONTAINING TOBACCO SUBSTITUTES IN ANY PROPORTION–WATER PIPE TOBACCO SPECIFIED IN SUB-H…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24031190",
+                            "description": "OTHER MANUFACTURED TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES;”HOMOGENISED” OR “RECONSTITUTED” TOBACCO;TOBACCO EXTRACTS AND ESSENCES-SMOKING TOBACCO, WHETHER OR NTO CONTAINING TOBACCO SUBSTITUTES IN ANY PROPORTION–WATER PIPE TOBACCO SPECIFIED IN SUB-H…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "240319",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "24031910",
+                            "description": "OTHER MANUFACTURED TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES;”HOMOGENISED” OR “RECONSTITUTED” TOBACCO;TOBACCO EXTRACTS AND ESSENCES-SMOKING TOBACCO, WHETHER OR NTO CONTAINING TOBACCO SUBSTITUTES IN ANY PROPORTION–OTHER—SMOKING MIXTURES FOR PIPES AN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24031921",
+                            "description": "OTHER MANUFACTURED TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES;”HOMOGENISED” OR “RECONSTITUTED” TOBACCO;TOBACCO EXTRACTS AND ESSENCES-SMOKING TOBACCO, WHETHER OR NTO CONTAINING TOBACCO SUBSTITUTES IN ANY PROPORTION–OTHER—BIRIS—OTHER THAN PAPER ROLL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24031929",
+                            "description": "OTHER MANUFACTURED TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES;”HOMOGENISED” OR “RECONSTITUTED” TOBACCO;TOBACCO EXTRACTS AND ESSENCES-SMOKING TOBACCO, WHETHER OR NTO CONTAINING TOBACCO SUBSTITUTES IN ANY PROPORTION–OTHER—BIRIS—-OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24031990",
+                            "description": "OTHER MANUFACTURED TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES;”HOMOGENISED” OR “RECONSTITUTED” TOBACCO;TOBACCO EXTRACTS AND ESSENCES-SMOKING TOBACCO, WHETHER OR NTO CONTAINING TOBACCO SUBSTITUTES IN ANY PROPORTION–OTHER—OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "240391",
+                    "description": "TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES; PRODUCTS, WHETHER OR NOT CONTAINING NICOTINE, INTENDED FOR INHALATION WITHOUT COMBUSTION; OTHER NICOTINE CONTAINING PRODUCTS INTENDED FOR THE INTAKE OF NICOTINE INTO THE HUMAN BODY~Other manufactured tobacco …",
+                    "children": [
+                        {
+                            "hsn_code": "24039100",
+                            "description": "OTHER MANUFACTURED TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES;HOMOGENISED OR RECONSTITUTED TOBACCO; TOBACCO EXTRACTS AND ESSENCES – OTHER : HOMOGENISED OR RECONSTITUTED TOBACCO",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "240399",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "24039910",
+                            "description": "OTHER MANUFACTURED TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES;HOMOGENISED OR RECONSTITUTED TOBACCO; TOBACCO EXTRACTS AND ESSENCES – OTHER : OTHER : CHEWING TOBACCO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24039920",
+                            "description": "OTHER MANUFACTURED TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES;HOMOGENISED OR RECONSTITUTED TOBACCO; TOBACCO EXTRACTS AND ESSENCES – OTHER : OTHER : PREPARATIONS CONTAINING CHEWING TOBACCO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24039930",
+                            "description": "OTHER MANUFACTURED TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES;HOMOGENISED OR RECONSTITUTED TOBACCO; TOBACCO EXTRACTS AND ESSENCES – OTHER : OTHER : JARDA SCENTED TOBACCO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24039940",
+                            "description": "OTHER MANUFACTURED TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES;HOMOGENISED OR RECONSTITUTED TOBACCO; TOBACCO EXTRACTS AND ESSENCES – OTHER : OTHER : SNUFF",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24039950",
+                            "description": "OTHER MANUFACTURED TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES;HOMOGENISED OR RECONSTITUTED TOBACCO; TOBACCO EXTRACTS AND ESSENCES – OTHER : OTHER : PREPARATIONS CONTAINING SNUFF",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24039960",
+                            "description": "OTHER MANUFACTURED TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES;HOMOGENISED OR RECONSTITUTED TOBACCO; TOBACCO EXTRACTS AND ESSENCES – OTHER : OTHER : TOBACCO EXTRACTS AND ESSENCE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24039970",
+                            "description": "OTHER MANUFACTURED TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES;HOMOGENISED OR RECONSTITUTED TOBACCO; TOBACCO EXTRACTS AND ESSENCES – OTHER : OTHER : CUT-TOBACCO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "24039990",
+                            "description": "OTHER MANUFACTURED TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES;HOMOGENISED OR RECONSTITUTED TOBACCO; TOBACCO EXTRACTS AND ESSENCES – OTHER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2404",
+            "description": "TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES; PRODUCTS, WHETHER OR NOT CONTAINING NICOTINE, INTENDED FOR INHALATION WITHOUT COMBUSTION; OTHER NICOTINE CONTAINING PRODUCTS INTENDED FOR THE INTAKE OF NICOTINE INTO THE HUMAN BODY~Products containing tobacco…",
+            "children": [
+                {
+                    "hsn_code": "240411",
+                    "description": "TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES; PRODUCTS, WHETHER OR NOT CONTAINING NICOTINE, INTENDED FOR INHALATION WITHOUT COMBUSTION; OTHER NICOTINE CONTAINING PRODUCTS INTENDED FOR THE INTAKE OF NICOTINE INTO THE HUMAN BODY~Products containing tobacco…",
+                    "children": [
+                        {
+                            "hsn_code": "24041100",
+                            "description": "TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES; PRODUCTS, WHETHER OR NOT CONTAINING NICOTINE, INTENDED FOR INHALATION WITHOUT COMBUSTION; OTHER NICOTINE CONTAINING PRODUCTS INTENDED FOR THE INTAKE OF NICOTINE INTO THE HUMAN BODY~Products containing tobacco…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "240412",
+                    "description": "TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES; PRODUCTS, WHETHER OR NOT CONTAINING NICOTINE, INTENDED FOR INHALATION WITHOUT COMBUSTION; OTHER NICOTINE CONTAINING PRODUCTS INTENDED FOR THE INTAKE OF NICOTINE INTO THE HUMAN BODY~Products containing tobacco…",
+                    "children": [
+                        {
+                            "hsn_code": "24041200",
+                            "description": "TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES; PRODUCTS, WHETHER OR NOT CONTAINING NICOTINE, INTENDED FOR INHALATION WITHOUT COMBUSTION; OTHER NICOTINE CONTAINING PRODUCTS INTENDED FOR THE INTAKE OF NICOTINE INTO THE HUMAN BODY~Products containing tobacco…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "240419",
+                    "description": "TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES; PRODUCTS, WHETHER OR NOT CONTAINING NICOTINE, INTENDED FOR INHALATION WITHOUT COMBUSTION; OTHER NICOTINE CONTAINING PRODUCTS INTENDED FOR THE INTAKE OF NICOTINE INTO THE HUMAN BODY~Products containing tobacco…",
+                    "children": [
+                        {
+                            "hsn_code": "24041900",
+                            "description": "TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES; PRODUCTS, WHETHER OR NOT CONTAINING NICOTINE, INTENDED FOR INHALATION WITHOUT COMBUSTION; OTHER NICOTINE CONTAINING PRODUCTS INTENDED FOR THE INTAKE OF NICOTINE INTO THE HUMAN BODY~Products containing tobacco…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "240491",
+                    "description": "TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES; PRODUCTS, WHETHER OR NOT CONTAINING NICOTINE, INTENDED FOR INHALATION WITHOUT COMBUSTION; OTHER NICOTINE CONTAINING PRODUCTS INTENDED FOR THE INTAKE OF NICOTINE INTO THE HUMAN BODY~Products containing tobacco…",
+                    "children": [
+                        {
+                            "hsn_code": "24049100",
+                            "description": "TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES; PRODUCTS, WHETHER OR NOT CONTAINING NICOTINE, INTENDED FOR INHALATION WITHOUT COMBUSTION; OTHER NICOTINE CONTAINING PRODUCTS INTENDED FOR THE INTAKE OF NICOTINE INTO THE HUMAN BODY~Products containing tobacco…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "240492",
+                    "description": "TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES; PRODUCTS, WHETHER OR NOT CONTAINING NICOTINE, INTENDED FOR INHALATION WITHOUT COMBUSTION; OTHER NICOTINE CONTAINING PRODUCTS INTENDED FOR THE INTAKE OF NICOTINE INTO THE HUMAN BODY~Products containing tobacco…",
+                    "children": [
+                        {
+                            "hsn_code": "24049200",
+                            "description": "TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES; PRODUCTS, WHETHER OR NOT CONTAINING NICOTINE, INTENDED FOR INHALATION WITHOUT COMBUSTION; OTHER NICOTINE CONTAINING PRODUCTS INTENDED FOR THE INTAKE OF NICOTINE INTO THE HUMAN BODY~Products containing tobacco…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "240499",
+                    "description": "TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES; PRODUCTS, WHETHER OR NOT CONTAINING NICOTINE, INTENDED FOR INHALATION WITHOUT COMBUSTION; OTHER NICOTINE CONTAINING PRODUCTS INTENDED FOR THE INTAKE OF NICOTINE INTO THE HUMAN BODY~Products containing tobacco…",
+                    "children": [
+                        {
+                            "hsn_code": "24049900",
+                            "description": "TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES; PRODUCTS, WHETHER OR NOT CONTAINING NICOTINE, INTENDED FOR INHALATION WITHOUT COMBUSTION; OTHER NICOTINE CONTAINING PRODUCTS INTENDED FOR THE INTAKE OF NICOTINE INTO THE HUMAN BODY~Products containing tobacco…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

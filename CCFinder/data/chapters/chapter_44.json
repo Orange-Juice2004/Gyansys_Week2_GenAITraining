@@ -1,0 +1,2472 @@
+{
+    "chapter": "44",
+    "chapter_name": "Wood and wooden articles, wood charcoal",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-44-wood-and-wooden-articles-wood-charcoal/",
+    "hsn_tree": [
+        {
+            "hsn_code": "4401",
+            "description": "FUEL WOOD, IN LOGS, IN BILLETS, IN TWIGS, IN FAGGOTS OR IN SIMILAR FORMS; WOOD IN CHIPS OR PARTICLES; SAWDUST AND WOOD WASTE AND SCRAP, WHETHER OR NOT AGGLOMERATED IN LOGS, BRIQUETTES, PELLETS OR SIMILAR FORMS",
+            "children": [
+                {
+                    "hsn_code": "440110",
+                    "description": "Fuel wood, in logs, in billets, in twigs, in faggots or in similar forms",
+                    "children": [
+                        {
+                            "hsn_code": "44011010",
+                            "description": "FUEL WOOD, IN LOGS, IN BILLETS, IN TWIGS, IN FAGGOTS OR IN SIMILAR FORMS; WOOD IN CHIPS OR PARTICLES; SAWDUST AND WOOD WASTE AND SCRAP, WHETHER OR NOT AGGLOMERATED IN LOGS, BRIQUETTES, PELLETS OR SIMILAR FORMS- FUEL WOOD, IN LOGS, IN BILLETS, IN TWIGS, I…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44011090",
+                            "description": "FUEL WOOD, IN LOGS, IN BILLETS, IN TWIGS, IN FAGGOTS OR IN SIMILAR FORMS; WOOD IN CHIPS OR PARTICLES; SAWDUST AND WOOD WASTE AND SCRAP, WHETHER OR NOT AGGLOMERATED IN LOGS, BRIQUETTES, PELLETS OR SIMILAR FORMS- FUEL WOOD, IN LOGS, IN BILLETS, IN TWIGS, I…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440111",
+                    "description": "Coniferous",
+                    "children": [
+                        {
+                            "hsn_code": "44011110",
+                            "description": "In logs",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44011190",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440112",
+                    "description": "Non-Coniferous",
+                    "children": [
+                        {
+                            "hsn_code": "44011210",
+                            "description": "In logs",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44011290",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440121",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Fuel wood, in logs, in billets, in twigs, in faggots or in similar forms; wood in chips or particles; sawdust and wood waste and scrap, whether or not agglomerated in logs, briquettes, pellets or similar forms~Con…",
+                    "children": [
+                        {
+                            "hsn_code": "44012100",
+                            "description": "FUEL WOOD, IN LOGS, IN BILLETS, IN TWIGS, IN FAGGOTS OR IN SIMILAR FORMS; WOOD IN CHIPS OR PARTICLES; SAWDUST AND WOOD WASTE AND SCRAP, WHETHER OR NOT AGGLOMERATED IN LOGS, BRIQUETTES, PELLETS OR SIMILAR FORMS – WOOD IN CHIPS OR PARTICLES : CONIFEROUS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440122",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Fuel wood, in logs, in billets, in twigs, in faggots or in similar forms; wood in chips or particles; sawdust and wood waste and scrap, whether or not agglomerated in logs, briquettes, pellets or similar forms~Non…",
+                    "children": [
+                        {
+                            "hsn_code": "44012200",
+                            "description": "FUEL WOOD, IN LOGS, IN BILLETS, IN TWIGS, IN FAGGOTS OR IN SIMILAR FORMS; WOOD IN CHIPS OR PARTICLES; SAWDUST AND WOOD WASTE AND SCRAP, WHETHER OR NOT AGGLOMERATED IN LOGS, BRIQUETTES, PELLETS OR SIMILAR FORMS – WOOD IN CHIPS OR PARTICLES : NON-CONIFEROUS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440131",
+                    "description": "wood pellets",
+                    "children": [
+                        {
+                            "hsn_code": "44013100",
+                            "description": "FUEL WOOD, IN LOGS, IN BILLETS, IN TWIGS, IN FAGGOTS OR IN SIMILAR FORMS; WOOD IN CHIPS OR PARTICLES; SAWDUST AND WOOD WASTE AND SCRAP, WHETHER OR NOT AGGLOMERATED IN LOGS, BRIQUETTES, PELLETS OR SIMILAR FORMS – SAWDUST AND WOOD WASTE AND SCRAP, WHETHER …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440132",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Fuel wood, in logs, in billets, in twigs, in faggots or in similar forms; wood in chips or particles; sawdust and wood waste and scrap, whether or not agglomerated in logs, briquettes, pellets or similar forms~Woo…",
+                    "children": [
+                        {
+                            "hsn_code": "44013200",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Fuel wood, in logs, in billets, in twigs, in faggots or in similar forms; wood in chips or particles; sawdust and wood waste and scrap, whether or not agglomerated in logs, briquettes, pellets or similar forms~Woo…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440139",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "44013900",
+                            "description": "FUEL WOOD, IN LOGS, IN BILLETS, IN TWIGS, IN FAGGOTS OR IN SIMILAR FORMS; WOOD IN CHIPS OR PARTICLES; SAWDUST AND WOOD WASTE AND SCRAP, WHETHER OR NOT AGGLOMERATED IN LOGS, BRIQUETTES, PELLETS OR SIMILAR FORMS – SAWDUST AND WOOD WASTE AND SCRAP, WHETHER …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440141",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Fuel wood, in logs, in billets, in twigs, in faggots or in similar forms; wood in chips or particles; sawdust and wood waste and scrap, whether or not agglomerated in logs, briquettes, pellets or similar forms~Saw…",
+                    "children": [
+                        {
+                            "hsn_code": "44014100",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Fuel wood, in logs, in billets, in twigs, in faggots or in similar forms; wood in chips or particles; sawdust and wood waste and scrap, whether or not agglomerated in logs, briquettes, pellets or similar forms~Saw…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440149",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Fuel wood, in logs, in billets, in twigs, in faggots or in similar forms; wood in chips or particles; sawdust and wood waste and scrap, whether or not agglomerated in logs, briquettes, pellets or similar forms~Other",
+                    "children": [
+                        {
+                            "hsn_code": "44014900",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Fuel wood, in logs, in billets, in twigs, in faggots or in similar forms; wood in chips or particles; sawdust and wood waste and scrap, whether or not agglomerated in logs, briquettes, pellets or similar forms~Oth…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4402",
+            "description": "WOOD CHARCOAL (INCLUDING SHELL OR NUT CHARCOAL), WHETHER OR NOT AGGLOMERATED",
+            "children": [
+                {
+                    "hsn_code": "440210",
+                    "description": "Wood charcoal (including shell or nut charcoal), whether or not agglomerated",
+                    "children": [
+                        {
+                            "hsn_code": "44021000",
+                            "description": "Of bamboo",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44021010",
+                            "description": "WHETHER OR NOT AGGLOMERATED – WOOD CHARCOAL (INCLUDING SHELL OR NUT CHARCOAL)WOOD CHARCOAL (INCLUDING SHELL OR NUT CHARCOAL), WHETHER OR NOT AGGLOMERATED —OF BAMBOO",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440220",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood charcoal (including shell or nut",
+                    "children": [
+                        {
+                            "hsn_code": "44022010",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood charcoal (including shell or nut",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44022090",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood charcoal (including shell or nut",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440290",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "44029000",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood charcoal (including shell or nut",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44029010",
+                            "description": "WOOD CHARCOAL (INCLUDING SHELL OR NUT CHARCOAL), WHETHER OR NOT AGGLOMERATED – OTHER : — OF COCUNUT SHELL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44029090",
+                            "description": "WOOD CHARCOAL (INCLUDING SHELL OR NUT CHARCOAL), WHETHER OR NOT AGGLOMERATED: OTHER — OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4403",
+            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED",
+            "children": [
+                {
+                    "hsn_code": "440311",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood in the rough, whether or not stripped of bark or sapwood, or roughly squared ~Coniferous",
+                    "children": [
+                        {
+                            "hsn_code": "44031100",
+                            "description": "Coniferous",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440312",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood in the rough, whether or not stripped of bark or sapwood, or roughly squared ~Non-coniferous",
+                    "children": [
+                        {
+                            "hsn_code": "44031200",
+                            "description": "Non-Coniferous",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440320",
+                    "description": "Other, coniferous",
+                    "children": [
+                        {
+                            "hsn_code": "44032010",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER, CONIFEROUS : SAWLOGS AND VENEERLOGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44032020",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER, CONIFEROUS : POLES, PILLING AND POSTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44032090",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER, CONIFEROUS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440321",
+                    "description": "OF PINE (PINUS SPP.), OF WHICH THE SMALLEST CROSS-SECTIONAL DIMENSION IS 15 CM OR MORE:",
+                    "children": [
+                        {
+                            "hsn_code": "44032110",
+                            "description": "Saw logs and veneer logs",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44032120",
+                            "description": "Poles, pilling and posts",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44032190",
+                            "description": "other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440322",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood in the rough, whether or not stripped of bark or sapwood, or roughly squared ~Of pine (Pinus spp.), other:",
+                    "children": [
+                        {
+                            "hsn_code": "44032210",
+                            "description": "Saw logs and veneer logs",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44032220",
+                            "description": "Poles, pilling and posts",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44032290",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440323",
+                    "description": "OF FIR (ABIES SPP.) AND SPRUCE (PICEA SPP.), OF WHICH THE SMALLEST CROSSSECTIONAL DIMENSION IS 15 CM OR MORE:",
+                    "children": [
+                        {
+                            "hsn_code": "44032310",
+                            "description": "Saw logs and veneer logs",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44032320",
+                            "description": "Poles, pilling and posts",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44032390",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440324",
+                    "description": "Of fir (Abies spp.) and spruce (Picea spp.), other",
+                    "children": [
+                        {
+                            "hsn_code": "44032410",
+                            "description": "Saw logs and veneer logs",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44032420",
+                            "description": "Poles, pilling and posts",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44032490",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440325",
+                    "description": "OTHER, OF WHICH THE SMALLEST CROSS-SECTIONAL DIMENSION IS 15 CM OR MORE:",
+                    "children": [
+                        {
+                            "hsn_code": "44032510",
+                            "description": "Saw logs and veneer logs",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44032520",
+                            "description": "Poles, pilling and posts",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44032590",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440326",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "44032610",
+                            "description": "Saw logs and veneer logs",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44032620",
+                            "description": "Poles, pilling and posts",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44032690",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440341",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood in the rough, whether or not stripped of bark or sapwood, or roughly squared ~ Dark red meranti, light red meranti and meranti bakau",
+                    "children": [
+                        {
+                            "hsn_code": "44034100",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER, OF TROPICAL WOOD SPECIFIED IN SUBHEADING NOTE 1 TO THIS CHAPTER : DARK RED MERANTI, LIGHT RED MERANTI AND MERANTI BAKAU",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440342",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood in the rough, whether or not stripped of bark or sapwood, or roughly squared ~Teak",
+                    "children": [
+                        {
+                            "hsn_code": "44034200",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood in the rough, whether or not stripped of bark or sapwood, or roughly squared ~Teak ~Teak",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440349",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "44034900",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood in the rough, whether or not stripped of bark or sapwood, or roughly squared ~Other ~Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44034910",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER, OF TROPICAL WOOD SPECIFIED IN SUBHEADING NOTE 1 TO THIS CHAPTER : OTHER :TEAK WOOD IN ROUGH",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44034990",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER, OF TROPICAL WOOD SPECIFIED IN SUBHEADING NOTE 1 TO THIS CHAPTER : OTHER :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440391",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood in the rough, whether or not stripped of bark or sapwood, or roughly squared ~Of oak (Quercus Spp.)",
+                    "children": [
+                        {
+                            "hsn_code": "44039100",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER : OF OAK (QUERCUS SPP.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440393",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood in the rough, whether or not stripped of bark or sapwood, or roughly squared ~Of beech (Fagus spp.), of which the smallest cross-sectional dimension is 15 cm or more",
+                    "children": [
+                        {
+                            "hsn_code": "44039300",
+                            "description": "OF BEECH (FAGUS SPP.), OF WHICH THE SMALLEST CROSS-SECTIONAL DIMENSION IS 15 CM OR MORE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440394",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood in the rough, whether or not stripped of bark or sapwood, or roughly squared ~Of beech (Fagus spp.), other",
+                    "children": [
+                        {
+                            "hsn_code": "44039400",
+                            "description": "Of beech (Fagus spp.), other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440395",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood in the rough, whether or not stripped of bark or sapwood, or roughly squared ~Of birch (Betula spp.), of which the smallest cross-sectional dimension is 15 cm or more",
+                    "children": [
+                        {
+                            "hsn_code": "44039500",
+                            "description": "OF BIRCH (BETULA SPP.), OF WHICH THE SMALLEST CROSS-SECTIONAL DIMENSION IS 15 CM OR MORE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440396",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood in the rough, whether or not stripped of bark or sapwood, or roughly squared ~Of birch (Betula spp.), other",
+                    "children": [
+                        {
+                            "hsn_code": "44039600",
+                            "description": "Of birch (Betula spp.), other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440397",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood in the rough, whether or not stripped of bark or sapwood, or roughly squared ~Of poplar and aspen (Populus spp.)",
+                    "children": [
+                        {
+                            "hsn_code": "44039700",
+                            "description": "Of poplar and aspen (Populus spp.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440398",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood in the rough, whether or not stripped of bark or sapwood, or roughly squared ~Of eucalyptus (Eucalyptus spp.)",
+                    "children": [
+                        {
+                            "hsn_code": "44039800",
+                            "description": "Of eucalyptus (Eucalyptus spp.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440399",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "44039911",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER : OTHER : ANDAMAN PADAUK (PTEROCAROUS DALBAERGIODES) BONSUM (PHOEBE GOALPARENSIS) GURGAN (DIPTEROCARPUS ALATUS) KHAIR (ACACIA CATECHU) LAMPATI (DUABANGA GRANDIFLORA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44039912",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER : OTHER : ANDAMAN PADAUK (PTEROCAROUS DALBAERGIODES) BONSUM (PHOEBE GOALPARENSIS) GURGAN (DIPTEROCARPUS ALATUS) KHAIR (ACACIA CATECHU) LAMPATI (DUABANGA GRANDIFLORA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44039913",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER : OTHER : ANDAMAN PADAUK (PTEROCAROUS DALBAERGIODES) BONSUM (PHOEBE GOALPARENSIS) GURGAN (DIPTEROCARPUS ALATUS) KHAIR (ACACIA CATECHU) LAMPATI (DUABANGA GRANDIFLORA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44039914",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER : OTHER : ANDAMAN PADAUK (PTEROCAROUS DALBAERGIODES) BONSUM (PHOEBE GOALPARENSIS) GURGAN (DIPTEROCARPUS ALATUS) KHAIR (ACACIA CATECHU) LAMPATI (DUABANGA GRANDIFLORA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44039915",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER : OTHER : ANDAMAN PADAUK (PTEROCAROUS DALBAERGIODES) BONSUM (PHOEBE GOALPARENSIS) GURGAN (DIPTEROCARPUS ALATUS) KHAIR (ACACIA CATECHU) LAMPATI (DUABANGA GRANDIFLORA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44039916",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER : OTHER : ANDAMAN PADAUK (PTEROCAROUS DALBAERGIODES) BONSUM (PHOEBE GOALPARENSIS) GURGAN (DIPTEROCARPUS ALATUS) KHAIR (ACACIA CATECHU) LAMPATI (DUABANGA GRANDIFLORA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44039917",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER : OTHER : ANDAMAN PADAUK (PTEROCAROUS DALBAERGIODES) BONSUM (PHOEBE GOALPARENSIS) GURGAN (DIPTEROCARPUS ALATUS) KHAIR (ACACIA CATECHU) LAMPATI (DUABANGA GRANDIFLORA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44039918",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER : OTHER : ANDAMAN PADAUK (PTEROCAROUS DALBAERGIODES) BONSUM (PHOEBE GOALPARENSIS) GURGAN (DIPTEROCARPUS ALATUS) KHAIR (ACACIA CATECHU) LAMPATI (DUABANGA GRANDIFLORA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44039919",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER : OTHER : ANDAMAN PADAUK (PTEROCAROUS DALBAERGIODES) BONSUM (PHOEBE GOALPARENSIS) GURGAN (DIPTEROCARPUS ALATUS) KHAIR (ACACIA CATECHU) LAMPATI (DUABANGA GRANDIFLORA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44039921",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER : OTHER : SAL (CHOREA ROBUSTA) SANDAL WOOD (SANTALUM ALBUR) SEMUL (BOMBAX CEIBA) WALNUT WOOD (JUGLANS BINATA) ANJAM (HARDWICKIA BINATA) BIRCH (BETULA SPP.) SISSOO (…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44039922",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER : OTHER : SAL (CHOREA ROBUSTA) SANDAL WOOD (SANTALUM ALBUR) SEMUL (BOMBAX CEIBA) WALNUT WOOD (JUGLANS BINATA) ANJAM (HARDWICKIA BINATA) BIRCH (BETULA SPP.) SISSOO (…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44039923",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER : OTHER : SAL (CHOREA ROBUSTA) SANDAL WOOD (SANTALUM ALBUR) SEMUL (BOMBAX CEIBA) WALNUT WOOD (JUGLANS BINATA) ANJAM (HARDWICKIA BINATA) BIRCH (BETULA SPP.) SISSOO (…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44039924",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER : OTHER : SAL (CHOREA ROBUSTA) SANDAL WOOD (SANTALUM ALBUR) SEMUL (BOMBAX CEIBA) WALNUT WOOD (JUGLANS BINATA) ANJAM (HARDWICKIA BINATA) BIRCH (BETULA SPP.) SISSOO (…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44039925",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER : OTHER : SAL (CHOREA ROBUSTA) SANDAL WOOD (SANTALUM ALBUR) SEMUL (BOMBAX CEIBA) WALNUT WOOD (JUGLANS BINATA) ANJAM (HARDWICKIA BINATA) BIRCH (BETULA SPP.) SISSOO (…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44039926",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER : OTHER : SAL (CHOREA ROBUSTA) SANDAL WOOD (SANTALUM ALBUR) SEMUL (BOMBAX CEIBA) WALNUT WOOD (JUGLANS BINATA) ANJAM (HARDWICKIA BINATA) BIRCH (BETULA SPP.) SISSOO (…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44039927",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER : OTHER : SAL (CHOREA ROBUSTA) SANDAL WOOD (SANTALUM ALBUR) SEMUL (BOMBAX CEIBA) WALNUT WOOD (JUGLANS BINATA) ANJAM (HARDWICKIA BINATA) BIRCH (BETULA SPP.) SISSOO (…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44039928",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER : OTHER : SAL (CHOREA ROBUSTA) SANDAL WOOD (SANTALUM ALBUR) SEMUL (BOMBAX CEIBA) WALNUT WOOD (JUGLANS BINATA) ANJAM (HARDWICKIA BINATA) BIRCH (BETULA SPP.) SISSOO (…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44039929",
+                            "description": "WOOD IN THE ROUGH, WHETHER OR NOT STRIPPED OF BARK OR SAPWOOD, OR ROUGHLY SQUARED – OTHER : OTHER : SAL (CHOREA ROBUSTA) SANDAL WOOD (SANTALUM ALBUR) SEMUL (BOMBAX CEIBA) WALNUT WOOD (JUGLANS BINATA) ANJAM (HARDWICKIA BINATA) BIRCH (BETULA SPP.) SISSOO (…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44039990",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4404",
+            "description": "HOOPWOOD; SPLIT POLES; PILES, PICKETS AND STAKES OF WOOD, POINTED BUT NOT SAWN LENGTHWISE; WOODEN STICKS, ROUGHLY TRIMMED BUT NOT TURNED, BENT OR OTHERWISE WORKED, SUITABLE FOR THE MANUFACTURE OF WALKING STICKS, UMBRELLAS, TOOL HANDLES OR THE LIKE; CHIPW…",
+            "children": [
+                {
+                    "hsn_code": "440410",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Hoopwood; split poles; piles, pickets and stakes of wood, pointed but not sawn lengthwise; wooden sticks, roughly trimmed but not turned, bent or otherwise worked, suitable for the manufacture of walking sticks, u…",
+                    "children": [
+                        {
+                            "hsn_code": "44041000",
+                            "description": "HOOPWOOD; SPLIT POLES; PILES, PICKETS AND STAKES OF WOOD, POINTED BUT NOT SAWN LENGTHWISE; WOODEN STICKS, ROUGHLY TRIMMED BUT NOT TURNED, BENT OR OTHERWISE WORKED, SUITABLE FOR THE MANUFACTURE OF WALKING STICKS, UMBRELLAS, TOOL HANDLES OR THE LIKE; CHIPW…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440420",
+                    "description": "Non-coniferous",
+                    "children": [
+                        {
+                            "hsn_code": "44042010",
+                            "description": "HOOPWOOD; SPLIT POLES; PILES, PICKETS AND STAKES OF WOOD, POINTED BUT NOT SAWN LENGTHWISE; WOODEN STICKS, ROUGHLY TRIMMED BUT NOT TURNED, BENT OR OTHERWISE WORKED, SUITABLE FOR THE MANUFACTURE OF WALKING STICKS, UMBRELLAS, TOOL HANDLES OR THE LIKE; CHIPW…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44042020",
+                            "description": "HOOPWOOD; SPLIT POLES; PILES, PICKETS AND STAKES OF WOOD, POINTED BUT NOT SAWN LENGTHWISE; WOODEN STICKS, ROUGHLY TRIMMED BUT NOT TURNED, BENT OR OTHERWISE WORKED, SUITABLE FOR THE MANUFACTURE OF WALKING STICKS, UMBRELLAS, TOOL HANDLES OR THE LIKE; CHIPW…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44042090",
+                            "description": "HOOPWOOD; SPLIT POLES; PILES, PICKETS AND STAKES OF WOOD, POINTED BUT NOT SAWN LENGTHWISE; WOODEN STICKS, ROUGHLY TRIMMED BUT NOT TURNED, BENT OR OTHERWISE WORKED, SUITABLE FOR THE MANUFACTURE OF WALKING STICKS, UMBRELLAS, TOOL HANDLES OR THE LIKE; CHIPW…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4405",
+            "description": "WOOD WOOL; WOOD FLOUR",
+            "children": [
+                {
+                    "hsn_code": "440500",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood wool; wood flour~Wood wool; wood flour",
+                    "children": [
+                        {
+                            "hsn_code": "44050000",
+                            "description": "WOOD WOOL; WOOD FLOUR",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4406",
+            "description": "RAILWAY OR TRAMWAY SLEEPERS (CROSSTIES)",
+            "children": [
+                {
+                    "hsn_code": "440611",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Railway or tramway sleepers (crossties)",
+                    "children": [
+                        {
+                            "hsn_code": "44061100",
+                            "description": "Coniferous",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440612",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Railway or tramway sleepers (crossties)",
+                    "children": [
+                        {
+                            "hsn_code": "44061200",
+                            "description": "Non-coniferous",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440691",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Railway or tramway sleepers (crossties)",
+                    "children": [
+                        {
+                            "hsn_code": "44069100",
+                            "description": "Coniferous",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440692",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Railway or tramway sleepers (crossties)",
+                    "children": [
+                        {
+                            "hsn_code": "44069200",
+                            "description": "Non-coniferous",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4407",
+            "description": "WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR END-JOINTED, OF A THICKNESS EXCEEDING 6 MM",
+            "children": [
+                {
+                    "hsn_code": "440710",
+                    "description": "Coniferrous",
+                    "children": [
+                        {
+                            "hsn_code": "44071010",
+                            "description": "WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR ENDJOINTED, OF A THICKNESS EXCEEDING 6 MM – CONIFERROUS: DOGLAS FIR (PSCUDOTSUGA MENZIESIE)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44071020",
+                            "description": "WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR ENDJOINTED, OF A THICKNESS EXCEEDING 6 MM – CONIFERROUS: PINE (PINUS SPP.)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44071090",
+                            "description": "WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR ENDJOINTED, OF A THICKNESS EXCEEDING 6 MM – CONIFERROUS: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440711",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Of pine (Pinus spp.)",
+                    "children": [
+                        {
+                            "hsn_code": "44071100",
+                            "description": "Of pine (Pinus spp.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440712",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Of fir (Abies spp.) and Spruce ( Picea spp.)",
+                    "children": [
+                        {
+                            "hsn_code": "44071200",
+                            "description": "Of fir (Abies spp.) and Spruce ( Picea spp.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440713",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Of S-P-F (spruce (Picea spp.), pine (Pinus spp.), and fir (Abies spp.))",
+                    "children": [
+                        {
+                            "hsn_code": "44071300",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Of S-P-F (spruce (Picea spp.), pine (Pinus spp.), and fir (Abies spp.))~Of S-P-F (spru…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440714",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Of Hem-fir (Western hemlock (Tsugaheterophylla) and fir (Abies spp.))",
+                    "children": [
+                        {
+                            "hsn_code": "44071400",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Of Hem-fir (Western hemlock (Tsugaheterophylla) and fir (Abies spp.))~Of Hem-fir (West…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440719",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "44071910",
+                            "description": "Douglas fir (Pseudotsuga menziesii)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44071990",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440721",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Mahogany (Swietenia spp.)",
+                    "children": [
+                        {
+                            "hsn_code": "44072100",
+                            "description": "WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR ENDJOINTED, OF A THICKNESS EXCEEDING 6 MM – OF TROPICAL WOOD SPECIFIED IN SUB-HEADING NOTE 1 TO THIS CHAPTER : MAHOGANY (SWIETENIA SPP.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440722",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Virola, Imbuia and balsa",
+                    "children": [
+                        {
+                            "hsn_code": "44072200",
+                            "description": "WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR ENDJOINTED, OF A THICKNESS EXCEEDING 6 MM – OF TROPICAL WOOD SPECIFIED IN SUB-HEADING NOTE 1 TO THIS CHAPTER : VIROLA,IMBUIA AND BALSA",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440723",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Teak",
+                    "children": [
+                        {
+                            "hsn_code": "44072300",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Teak ~Teak",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440725",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Dark Red Meranti, Light Red Meranti and Meranti Bakau",
+                    "children": [
+                        {
+                            "hsn_code": "44072500",
+                            "description": "WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR ENDJOINTED, OF A THICKNESS EXCEEDING 6 MM – OF TROPICAL WOOD SPECIFIED IN SUB-HEADING NOTE 1 TO THIS CHAPTER : DARK RED MERANTI, LIGHT RED MERANTI AND MERANTI BAKAU",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440726",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~White Lauan, White Meranti, White Seraya, Yellow Meranti and Alan",
+                    "children": [
+                        {
+                            "hsn_code": "44072600",
+                            "description": "WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR ENDJOINTED, OF A THICKNESS EXCEEDING 6 MM – OF TROPICAL WOOD SPECIFIED IN SUB-HEADING NOTE 1 TO THIS CHAPTER : WHITE LAUAN, WHITE MERANTI, WHITE SERAYA, YELLOW MERANTI AN…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440727",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Sapelli",
+                    "children": [
+                        {
+                            "hsn_code": "44072700",
+                            "description": "WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR ENDJOINTED, OF A THICKNESS EXCEEDING 6 MM – OF TROPICAL WOOD SPECIFIED IN SUB-HEADING NOTE 1 TO THIS CHAPTER : –SAPELLI",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440728",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Iroko",
+                    "children": [
+                        {
+                            "hsn_code": "44072800",
+                            "description": "WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR ENDJOINTED, OF A THICKNESS EXCEEDING 6 MM – OF TROPICAL WOOD SPECIFIED IN SUB-HEADING NOTE 1 TO THIS CHAPTER : IROKO",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440729",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "44072900",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Other ~Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44072910",
+                            "description": "29 WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR ENDJOINTED, OF A THICKNESS EXCEEDING 6 MM – OF TROPICAL WOOD SPECIFIED IN SUB-HEADING NOTE 1 TO THIS CHAPTER : OTHER : TEAK WOOD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44072990",
+                            "description": "29 WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR ENDJOINTED, OF A THICKNESS EXCEEDING 6 MM – OF TROPICAL WOOD SPECIFIED IN SUB-HEADING NOTE 1 TO THIS CHAPTER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440791",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Of oak (Quercus Spp.)",
+                    "children": [
+                        {
+                            "hsn_code": "44079100",
+                            "description": "WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR ENDJOINTED, OF A THICKNESS EXCEEDING 6 MM – OTHER : OF OAK (QUERCUS SPP.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440792",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Of beech (Fagus Spp.)",
+                    "children": [
+                        {
+                            "hsn_code": "44079200",
+                            "description": "WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR ENDJOINTED, OF A THICKNESS EXCEEDING 6 MM – OTHER : OF BEECH (FAGUS SPP.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440793",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Of maple (Acer spp.)",
+                    "children": [
+                        {
+                            "hsn_code": "44079300",
+                            "description": "WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR ENDJOINTED, OF A THICKNESS EXCEEDING 6 MM – OTHER : OF MAPLE (ACER SPP)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440794",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Of cherry (Prunus spp.)",
+                    "children": [
+                        {
+                            "hsn_code": "44079400",
+                            "description": "WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR ENDJOINTED, OF A THICKNESS EXCEEDING 6 MM – OTHER : –OF CHERRY (PRUNUS SPP.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440795",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Of ash (Fraxinus spp.)",
+                    "children": [
+                        {
+                            "hsn_code": "44079500",
+                            "description": "WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR ENDJOINTED, OF A THICKNESS EXCEEDING 6 MM – OTHER : — OF ASH(FRAXINUS SPP.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440796",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Of birch (Betula spp.)",
+                    "children": [
+                        {
+                            "hsn_code": "44079600",
+                            "description": "Of birch (Betula spp.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440797",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm~Of poplar and aspen (Populus spp.)",
+                    "children": [
+                        {
+                            "hsn_code": "44079700",
+                            "description": "Of poplar and aspen (Populus spp.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440799",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "44079910",
+                            "description": "WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR ENDJOINTED, OF A THICKNESS EXCEEDING 6 MM – OTHER : OTHER : OF BIRCH (BETULA SPP.)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44079920",
+                            "description": "WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR ENDJOINTED, OF A THICKNESS EXCEEDING 6 MM – OTHER : OTHER : WILLOW",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44079990",
+                            "description": "WOOD SAWN OR CHIPPED LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED OR ENDJOINTED, OF A THICKNESS EXCEEDING 6 MM – OTHER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4408",
+            "description": "SHEETS FOR VENEERING (INCLUDING THOSE OBTAINED BY SLICING LAMINATED WOOD), FOR PLYWOOD OR FOR SIMILAR LAMINATED WOOD AND OTHER WOOD, SAWN LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED, SPLICED OR END-JOINTED, OF A THICKNESS NOT EXCEEDING 6 MM",
+            "children": [
+                {
+                    "hsn_code": "440810",
+                    "description": "Coniferous",
+                    "children": [
+                        {
+                            "hsn_code": "44081010",
+                            "description": "SHEETS FOR VENEERING (INCLUDING THOSE OBTAINED BY SLICING LAMINATED WOOD), FOR PLYWOOD OR FOR SIMILAR LAMINATED WOOD AND OTHER WOOD, SAWN LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED, SPLICED OR END-JOINTED, OF A THICKNESS NOT EXCEEDING 6 …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44081020",
+                            "description": "SHEETS FOR VENEERING (INCLUDING THOSE OBTAINED BY SLICING LAMINATED WOOD), FOR PLYWOOD OR FOR SIMILAR LAMINATED WOOD AND OTHER WOOD, SAWN LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED, SPLICED OR END-JOINTED, OF A THICKNESS NOT EXCEEDING 6 …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44081030",
+                            "description": "SHEETS FOR VENEERING (INCLUDING THOSE OBTAINED BY SLICING LAMINATED WOOD), FOR PLYWOOD OR FOR SIMILAR LAMINATED WOOD AND OTHER WOOD, SAWN LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED, SPLICED OR END-JOINTED, OF A THICKNESS NOT EXCEEDING 6 …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44081090",
+                            "description": "HEETS FOR VENEERING (INCLUDING THOSE OBTAINED BY SLICING LAMINATED WOOD), FOR PLYWOOD OR FOR SIMILAR LAMINATED WOOD AND OTHER WOOD, SAWN LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED, SPLICED OR END-JOINTED, OF A THICKNESS NOT EXCEEDING 6 M…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440831",
+                    "description": "Of Dark Red Meranti, Light Red Meranti and Meranti Bakau",
+                    "children": [
+                        {
+                            "hsn_code": "44083110",
+                            "description": "SHEETS FOR VENEERING (INCLUDING THOSE OBTAINED BY SLICING LAMINATED WOOD), FOR PLYWOOD OR FOR SIMILAR LAMINATED WOOD AND OTHER WOOD, SAWN LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED, SPLICED OR END-JOINTED, OF A THICKNESS NOT EXCEEDING 6 …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44083120",
+                            "description": "SHEETS FOR VENEERING (INCLUDING THOSE OBTAINED BY SLICING LAMINATED WOOD), FOR PLYWOOD OR FOR SIMILAR LAMINATED WOOD AND OTHER WOOD, SAWN LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED, SPLICED OR END-JOINTED, OF A THICKNESS NOT EXCEEDING 6 …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44083130",
+                            "description": "SHEETS FOR VENEERING (INCLUDING THOSE OBTAINED BY SLICING LAMINATED WOOD), FOR PLYWOOD OR FOR SIMILAR LAMINATED WOOD AND OTHER WOOD, SAWN LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED, SPLICED OR END-JOINTED, OF A THICKNESS NOT EXCEEDING 6 …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44083190",
+                            "description": "SHEETS FOR VENEERING (INCLUDING THOSE OBTAINED BY SLICING LAMINATED WOOD), FOR PLYWOOD OR FOR SIMILAR LAMINATED WOOD AND OTHER WOOD, SAWN LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED, SPLICED OR END-JOINTED, OF A THICKNESS NOT EXCEEDING 6 …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440839",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "44083910",
+                            "description": "SHEETS FOR VENEERING (INCLUDING THOSE OBTAINED BY SLICING LAMINATED WOOD), FOR PLYWOOD OR FOR SIMILAR LAMINATED WOOD AND OTHER WOOD, SAWN LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED, SPLICED OR END-JOINTED, OF A THICKNESS NOT EXCEEDING 6 …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44083920",
+                            "description": "SHEETS FOR VENEERING (INCLUDING THOSE OBTAINED BY SLICING LAMINATED WOOD), FOR PLYWOOD OR FOR SIMILAR LAMINATED WOOD AND OTHER WOOD, SAWN LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED, SPLICED OR END-JOINTED, OF A THICKNESS NOT EXCEEDING 6 …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44083930",
+                            "description": "SHEETS FOR VENEERING (INCLUDING THOSE OBTAINED BY SLICING LAMINATED WOOD), FOR PLYWOOD OR FOR SIMILAR LAMINATED WOOD AND OTHER WOOD, SAWN LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED, SPLICED OR END-JOINTED, OF A THICKNESS NOT EXCEEDING 6 …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44083990",
+                            "description": "HEETS FOR VENEERING (INCLUDING THOSE OBTAINED BY SLICING LAMINATED WOOD), FOR PLYWOOD OR FOR SIMILAR LAMINATED WOOD AND OTHER WOOD, SAWN LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED, SPLICED OR END-JOINTED, OF A THICKNESS NOT EXCEEDING 6 M…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440890",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "44089010",
+                            "description": "SHEETS FOR VENEERING (INCLUDING THOSE OBTAINED BY SLICING LAMINATED WOOD), FOR PLYWOOD OR FOR SIMILAR LAMINATED WOOD AND OTHER WOOD, SAWN LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED, SPLICED OR END-JOINTED, OF A THICKNESS NOT EXCEEDING 6 …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44089020",
+                            "description": "SHEETS FOR VENEERING (INCLUDING THOSE OBTAINED BY SLICING LAMINATED WOOD), FOR PLYWOOD OR FOR SIMILAR LAMINATED WOOD AND OTHER WOOD, SAWN LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED, SPLICED OR END-JOINTED, OF A THICKNESS NOT EXCEEDING 6 …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44089090",
+                            "description": "SHEETS FOR VENEERING (INCLUDING THOSE OBTAINED BY SLICING LAMINATED WOOD), FOR PLYWOOD OR FOR SIMILAR LAMINATED WOOD AND OTHER WOOD, SAWN LENGTHWISE, SLICED OR PEELED, WHETHER OR NOT PLANED, SANDED, SPLICED OR END-JOINTED, OF A THICKNESS NOT EXCEEDING 6 …",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4409",
+            "description": "WOOD (INCLUDING STRIPS AND FRIEZES FOR PARQUET FLOORING, NOT ASSEMBLED) CONTINUOUSLY SHAPED (TONGUED, GROOVED, REBATED, CHAMFERED, V-JOINTED, BEADED, MOULDED, ROUNDED OR THE LIKE) ALONG ANY OF ITS EDGES OR FACES, WHETHER OR NOT PLANED, SANDED OR END-JOIN…",
+            "children": [
+                {
+                    "hsn_code": "440910",
+                    "description": "Coniferous",
+                    "children": [
+                        {
+                            "hsn_code": "44091010",
+                            "description": "WOOD (INCLUDING STRIPS AND FRIEZES FOR PARQUET FLOORING, NOT ASSEMBLED) CONTINUOUSLY SHAPED (TONGUED, GROOVED, REBATED, CHAMFERED, V-JOINTED, BEADED, MOULDED, ROUNDED OR THE LIKE) ALONG ANY OF ITS EDGES OR FACES, WHETHER OR NOT PLANED, SANDED OR END-JOIN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44091020",
+                            "description": "WOOD (INCLUDING STRIPS AND FRIEZES FOR PARQUET FLOORING, NOT ASSEMBLED) CONTINUOUSLY SHAPED (TONGUED, GROOVED, REBATED, CHAMFERED, V-JOINTED, BEADED, MOULDED, ROUNDED OR THE LIKE) ALONG ANY OF ITS EDGES OR FACES, WHETHER OR NOT PLANED, SANDED OR END-JOIN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44091090",
+                            "description": "WOOD (INCLUDING STRIPS AND FRIEZES FOR PARQUET FLOORING, NOT ASSEMBLED) CONTINUOUSLY SHAPED (TONGUED, GROOVED, REBATED, CHAMFERED, V-JOINTED, BEADED, MOULDED, ROUNDED OR THE LIKE) ALONG ANY OF ITS EDGES OR FACES, WHETHER OR NOT PLANED, SANDED OR END-JOIN…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440921",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood (including strips and friezes for parquet flooring, not assembled)continuously shaped (tongued, grooved,",
+                    "children": [
+                        {
+                            "hsn_code": "44092100",
+                            "description": "WOOD (INCLUDING STRIPS AND FRIEZES FOR PARQUET FLOORING, NOT ASSEMBLED) CONTINUOUSLY SHAPED (TONGUED, GROOVED, REBATED, CHAMFERED, V-JOINTED, BEADED, MOULDED, ROUNDED OR THE LIKE) ALONG ANY OF ITS EDGES OR FACES, WHETHER OR NOT PLANED, SANDED OR END-JOIN…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440922",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood (including strips and friezes for parquet flooring, not assembled)continuously shaped (tongued, grooved,",
+                    "children": [
+                        {
+                            "hsn_code": "44092200",
+                            "description": "Of tropical wood",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "440929",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "44092910",
+                            "description": "WOOD (INCLUDING STRIPS AND FRIEZES FOR PARQUET FLOORING, NOT ASSEMBLED) CONTINUOUSLY SHAPED (TONGUED, GROOVED, REBATED, CHAMFERED, V-JOINTED, BEADED, MOULDED, ROUNDED OR THE LIKE) ALONG ANY OF ITS EDGES OR FACES, WHETHER OR NOT PLANED, SANDED OR END-JOIN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44092920",
+                            "description": "WOOD (INCLUDING STRIPS AND FRIEZES FOR PARQUET FLOORING, NOT ASSEMBLED) CONTINUOUSLY SHAPED (TONGUED, GROOVED, REBATED, CHAMFERED, V-JOINTED, BEADED, MOULDED, ROUNDED OR THE LIKE) ALONG ANY OF ITS EDGES OR FACES, WHETHER OR NOT PLANED, SANDED OR END-JOIN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44092990",
+                            "description": "WOOD (INCLUDING STRIPS AND FRIEZES FOR PARQUET FLOORING, NOT ASSEMBLED) CONTINUOUSLY SHAPED (TONGUED, GROOVED, REBATED, CHAMFERED, V-JOINTED, BEADED, MOULDED, ROUNDED OR THE LIKE) ALONG ANY OF ITS EDGES OR FACES, WHETHER OR NOT PLANED, SANDED OR END-JOIN…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4410",
+            "description": "PARTICLE BOARD, ORIENTED STRAND BOARD (OSB) AND SIMILAR BOARD (FOR EXAMPLE, WAFERBOARD) OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT AGGLOMERATED WITH RESINS OR OTHER ORGANIC BINDING SUBSTANCES – Of wood:",
+            "children": [
+                {
+                    "hsn_code": "441011",
+                    "description": "Particle board",
+                    "children": [
+                        {
+                            "hsn_code": "44101110",
+                            "description": "PARTICLE BOARD, ORIENTED STRAND BOARD (OSB) AND SIMILAR BOARD (FOR EXAMPLE, WAFERBOARD) OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT AGGLOMERATED WITH RESINS OR OTHER ORGANIC BINDING SUBSTANCES- OF WOOD:– PARTICLE BOARD:PLAIN PARTICLE BOARDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44101120",
+                            "description": "PARTICLE BOARD, ORIENTED STRAND  BOARD (OSB) AND SIMILAR BOARD (FOR EXAMPLE, WAFERBOARD) OF WOOD OR OTHER LIGNEOUS MATERIALS,WHETHER OR NOT AGGLOMERATED WITH RESINS OR OTHER ORGANIC BINDING SUBSTANCES – OF WOOD:  — PARTICLE BOARD:— INSULATION BOARD AN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44101130",
+                            "description": "PARTICLE BOARD, ORIENTED STRAND  BOARD (OSB) AND SIMILAR BOARD (FOR EXAMPLE, WAFERBOARD) OF WOOD OR OTHER LIGNEOUS MATERIALS,WHETHER OR NOT AGGLOMERATED WITH RESINS OR OTHER ORGANIC BINDING SUBSTANCES – OF WOOD:  — PARTICLE BOARD:— VENEERED PARTICLE B…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44101190",
+                            "description": "PARTICLE BOARD, ORIENTED STRAND  BOARD (OSB) AND SIMILAR BOARD (FOR EXAMPLE, WAFERBOARD) OF WOOD OR OTHER LIGNEOUS MATERIALS,WHETHER OR NOT AGGLOMERATED WITH RESINS OR OTHER ORGANIC BINDING SUBSTANCES – OF WOOD:  — PARTICLE BOARD:— OTHERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441012",
+                    "description": "Oriented strand board (OSB)",
+                    "children": [
+                        {
+                            "hsn_code": "44101210",
+                            "description": "PARTICLE BOARD, ORIENTED STRAND  BOARD (OSB) AND SIMILAR BOARD (FOR EXAMPLE, WAFERBOARD) OF WOOD OR OTHER LIGNEOUS MATERIALS,WHETHER OR NOT AGGLOMERATED WITH RESINS OR OTHER ORGANIC BINDING SUBSTANCES – OF WOOD:  ORIENTED STRAND BOARD (OSB):— UNWORKED …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44101290",
+                            "description": "PARTICLE BOARD, ORIENTED STRAND  BOARD (OSB) AND SIMILAR BOARD (FOR EXAMPLE, WAFERBOARD) OF WOOD OR OTHER LIGNEOUS MATERIALS,WHETHER OR NOT AGGLOMERATED WITH RESINS OR OTHER ORGANIC BINDING SUBSTANCES – OF WOOD:  ORIENTED STRAND BOARD (OSB):OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441019",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Particle board, oriented strand board (osb) and similar board(for example, waferboard) of wood or other ligneous materials, whether or not agglomerated with resins or other organic binding substances~Other",
+                    "children": [
+                        {
+                            "hsn_code": "44101900",
+                            "description": "PARTICLE BOARD, ORIENTED STRAND  BOARD (OSB) AND SIMILAR BOARD (FOR EXAMPLE, WAFERBOARD) OF WOOD OR OTHER LIGNEOUS MATERIALS,WHETHER OR NOT AGGLOMERATED WITH RESINS OR OTHER ORGANIC BINDING SUBSTANCES – OF WOOD:–OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441090",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "44109010",
+                            "description": "PARTICLE BOARD, ORIENTED STRAND  BOARD (OSB) AND SIMILAR BOARD (FOR EXAMPLE, WAFERBOARD) OF WOOD OR OTHER LIGNEOUS MATERIALS,WHETHER OR NOT AGGLOMERATED WITH RESINS OR OTHER ORGANIC BINDING SUBSTANCES — OTHER — PLAIN PARTICLE BOARD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44109011",
+                            "description": "PARTICLE BOARD AND SIMILAR BOARD (FOR EXAMPLE, ORIENTED STRAND BOARD AND WAFER BOARD) OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT AGGLOMERATED WITH RESINS OR OTHER ORGANIC BINDING SUBSTANCES- OTHER: PLASTIC LAMINATED SHEETS: INSULATION BOARD AND …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44109012",
+                            "description": "PARTICLE BOARD AND SIMILAR BOARD (FOR EXAMPLE, ORIENTED STRAND BOARD AND WAFER BOARD) OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT AGGLOMERATED WITH RESINS OR OTHER ORGANIC BINDING SUBSTANCES- OTHER: PLASTIC LAMINATED SHEETS: VENEERED PARTICLE BOA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44109019",
+                            "description": "PARTICLE BOARD AND SIMILAR BOARD (FOR EXAMPLE, ORIENTED STRAND BOARD AND WAFER BOARD) OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT AGGLOMERATED WITH RESINS OR OTHER ORGANIC BINDING SUBSTANCES- OTHER: PLASTIC LAMINATED SHEETS: OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44109020",
+                            "description": "PARTICLE BOARD, ORIENTED STRAND  BOARD (OSB) AND SIMILAR BOARD (FOR EXAMPLE, WAFERBOARD) OF WOOD OR OTHER LIGNEOUS MATERIALS,WHETHER OR NOT AGGLOMERATED WITH RESINS OR OTHER ORGANIC BINDING SUBSTANCES — OTHER — INSULATION BOARD AND HARD BOARD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44109030",
+                            "description": "PARTICLE BOARD, ORIENTED STRAND  BOARD (OSB) AND SIMILAR BOARD (FOR EXAMPLE, WAFERBOARD) OF WOOD OR OTHER LIGNEOUS MATERIALS,WHETHER OR NOT AGGLOMERATED WITH RESINS OR OTHER ORGANIC BINDING SUBSTANCES — OTHER — VENEERED PARTICLE BOARD, NOT HAVING DECO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44109040",
+                            "description": "BOARD, OF COIR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44109050",
+                            "description": "BOARD, OF JUTE FIBRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44109090",
+                            "description": "PARTICLE BOARD, ORIENTED STRAND  BOARD (OSB) AND SIMILAR BOARD (FOR EXAMPLE, WAFERBOARD) OF WOOD OR OTHER LIGNEOUS MATERIALS,WHETHER OR NOT AGGLOMERATED WITH RESINS OR OTHER ORGANIC BINDING SUBSTANCES — OTHER — OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44109091",
+                            "description": "PARTICLE BOARD AND SIMILAR BOARD (FOR EXAMPLE, ORIENTED STRAND BOARD AND WAFER BOARD) OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT AGGLOMERATED WITH RESINS OR OTHER ORGANIC BINDING SUBSTANCES- OTHER: OTHER : PLAIN PARTICLE BOARDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44109092",
+                            "description": "PARTICLE BOARD AND SIMILAR BOARD (FOR EXAMPLE, ORIENTED STRAND BOARD AND WAFER BOARD) OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT AGGLOMERATED WITH RESINS OR OTHER ORGANIC BINDING SUBSTANCES- OTHER: OTHER : INSULATION BOARD AND HARDBOARD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44109093",
+                            "description": "PARTICLE BOARD AND SIMILAR BOARD (FOR EXAMPLE, ORIENTED STRAND BOARD AND WAFER BOARD) OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT AGGLOMERATED WITH RESINS OR OTHER ORGANIC BINDING SUBSTANCES- OTHER: OTHER : VENEERED PARTICLE BOARD, NOT HAVING DEC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44109099",
+                            "description": "PARTICLE BOARD AND SIMILAR BOARD (FOR EXAMPLE, ORIENTED STRAND BOARD AND WAFER BOARD) OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT AGGLOMERATED WITH RESINS OR OTHER ORGANIC BINDING SUBSTANCES- OTHER: OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4411",
+            "description": "FIBRE BOARD OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT BONDED WITH RESINS OR OTHER ORGANIC SUBSTANCES – Medium density fibre board (MDF):",
+            "children": [
+                {
+                    "hsn_code": "441112",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Fibre board of wood or other ligneous materials, whether or not bonded with resins or other organic substances~Of a thickness not exceeding 5mm",
+                    "children": [
+                        {
+                            "hsn_code": "44111200",
+                            "description": "FIBRE BOARD OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT BONDED WITH RESINS OR OTHER ORGANIC SUBSTANCES – MEDIUM DENSITY FIBRE BOARD (MDF):– OF A THICKNESS NOT EXCEEDING 5 MM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441113",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Fibre board of wood or other ligneous materials, whether or not bonded with resins or other organic substances~Of a thickness exceeding 5mm but not exceeding 9mm",
+                    "children": [
+                        {
+                            "hsn_code": "44111300",
+                            "description": "FIBRE BOARD OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT BONDED WITH RESINS OR OTHER ORGANIC SUBSTANCES – MEDIUM DENSITY FIBRE BOARD (MDF):– OF A THICKNESS EXCEEDING 5 MM BUT NOT EXCEEDING 9 MM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441114",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Fibre board of wood or other ligneous materials, whether or not bonded with resins or other organic substances~Of a thickness exceeding 9mm",
+                    "children": [
+                        {
+                            "hsn_code": "44111400",
+                            "description": "FIBRE BOARD OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT BONDED WITH RESINS OR OTHER ORGANIC SUBSTANCES – MEDIUM DENSITY FIBRE BOARD (MDF):– OF A THICKNESS EXCEEDING 9 MM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441192",
+                    "description": "Of a density exceeding 0.8 gm/cm3",
+                    "children": [
+                        {
+                            "hsn_code": "44119211",
+                            "description": "FIBRE BOARD OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT BONDED WITH RESINS OR OTHER ORGANIC SUBSTANCES – OTHER: — OF A DENSITY EXCEEDING 0.8 GM/CM3: — NOT MECHANICALLY WORKED OR SURFACE COVERED:—- HARDBOARD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44119219",
+                            "description": "FIBRE BOARD OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT BONDED WITH RESINS OR OTHER ORGANIC SUBSTANCES – OTHER: — OF A DENSITY EXCEEDING 0.8 GM/CM3: — NOT MECHANICALLY WORKED OR SURFACE COVERED:—- OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44119221",
+                            "description": "FIBRE BOARD OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT BONDED WITH RESINS OR OTHER ORGANIC SUBSTANCES – OTHER: — OF A DENSITY EXCEEDING 0.8 GM/CM3: — OTHER:—- HARDBOARD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44119229",
+                            "description": "FIBRE BOARD OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT BONDED WITH RESINS OR OTHER ORGANIC SUBSTANCES – OTHER: — OF A DENSITY EXCEEDING 0.8 GM/CM3: — OTHER:—- OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441193",
+                    "description": "Of a density exceeding 0.5 gm/cm 3 but not exceeding 0.8 gm/cm 3",
+                    "children": [
+                        {
+                            "hsn_code": "44119311",
+                            "description": "FIBRE BOARD OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT BONDED WITH RESINS OR OTHER ORGANIC SUBSTANCES – OTHER:– OF A DENSITY EXCEEDING 0.5 GM/CM3 BUT NOT EXCEEDING 0.8 GM/CM3:— NOT MECHANICALLY WORKED OR SURFACE COVERED:—- INSULATION BOARD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44119319",
+                            "description": "FIBRE BOARD OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT BONDED WITH RESINS OR OTHER ORGANIC SUBSTANCES – OTHER:– OF A DENSITY EXCEEDING 0.5 GM/CM3 BUT NOT EXCEEDING 0.8 GM/CM3:— NOT MECHANICALLY WORKED OR SURFACE COVERED:—- OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44119321",
+                            "description": "FIBRE BOARD OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT BONDED WITH RESINS OR OTHER ORGANIC SUBSTANCES – OTHER:– OF A DENSITY EXCEEDING 0.5 GM/CM3 BUT NOT EXCEEDING 0.8 GM/CM3: — OTHER:—- INSULATION BOARD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44119329",
+                            "description": "FIBRE BOARD OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT BONDED WITH RESINS OR OTHER ORGANIC SUBSTANCES – OTHER:– OF A DENSITY EXCEEDING 0.5 GM/CM3 BUT NOT EXCEEDING 0.8 GM/CM3: — OTHER:—- OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441194",
+                    "description": "Of a density not exceeding 0.5 gm/cm 3",
+                    "children": [
+                        {
+                            "hsn_code": "44119411",
+                            "description": "FIBRE BOARD OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT BONDED WITH RESINS OR OTHER ORGANIC SUBSTANCES – OTHER:OF A DENSITY NOT EXCEEDING 0.5 GM/CM3:— NOT MECHANICALLY WORKED OR SURFACE COVERED:—- INSULATION BOARD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44119419",
+                            "description": "FIBRE BOARD OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT BONDED WITH RESINS OR OTHER ORGANIC SUBSTANCES – OTHER:OF A DENSITY NOT EXCEEDING 0.5 GM/CM3:— NOT MECHANICALLY WORKED OR SURFACE COVERED:—- OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44119421",
+                            "description": "FIBRE BOARD OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT BONDED WITH RESINS OR OTHER ORGANIC SUBSTANCES – OTHER:OF A DENSITY NOT EXCEEDING 0.5 GM/CM3:— OTHER: —-INSULATION BOARD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44119422",
+                            "description": "FIBRE BOARDS OF COIR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44119423",
+                            "description": "FIBRE BOARDS OF JUTE FIBRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44119429",
+                            "description": "FIBRE BOARD OF WOOD OR OTHER LIGNEOUS MATERIALS, WHETHER OR NOT BONDED WITH RESINS OR OTHER ORGANIC SUBSTANCES – OTHER:OF A DENSITY NOT EXCEEDING 0.5 GM/CM3:— OTHER: —-OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4412",
+            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD",
+            "children": [
+                {
+                    "hsn_code": "441231",
+                    "description": "With at least one outer ply of tropical wood",
+                    "children": [
+                        {
+                            "hsn_code": "44123110",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD — OTHER PLYWOOD, CONSISTING SOLELY OF SHEETS OF WOOD (OTHER THAN BAMBOO), EACH PLY NOT EXCEEDING 6 MM THICKNESS: WITH AT LEAST ONE OUTER PLY OF TROPICAL WOOD SPECIFIED IN SUB-HEADING NOTE 1 TO THIS CHA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123120",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD — OTHER PLYWOOD, CONSISTING SOLELY OF SHEETS OF WOOD (OTHER THAN BAMBOO), EACH PLY NOT EXCEEDING 6 MM THICKNESS: WITH AT LEAST ONE OUTER PLY OF TROPICAL WOOD SPECIFIED IN SUB-HEADING NOTE 1 TO THIS CHA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123130",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD — OTHER PLYWOOD, CONSISTING SOLELY OF SHEETS OF WOOD (OTHER THAN BAMBOO), EACH PLY NOT EXCEEDING 6 MM THICKNESS: WITH AT LEAST ONE OUTER PLY OF TROPICAL WOOD SPECIFIED IN SUB-HEADING NOTE 1 TO THIS CHA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123140",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD — OTHER PLYWOOD, CONSISTING SOLELY OF SHEETS OF WOOD (OTHER THAN BAMBOO), EACH PLY NOT EXCEEDING 6 MM THICKNESS: WITH AT LEAST ONE OUTER PLY OF TROPICAL WOOD SPECIFIED IN SUB-HEADING NOTE 1 TO THIS CHA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123150",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD — OTHER PLYWOOD, CONSISTING SOLELY OF SHEETS OF WOOD (OTHER THAN BAMBOO), EACH PLY NOT EXCEEDING 6 MM THICKNESS: WITH AT LEAST ONE OUTER PLY OF TROPICAL WOOD SPECIFIED IN SUB-HEADING NOTE 1 TO THIS CHA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123190",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD — OTHER PLYWOOD, CONSISTING SOLELY OF SHEETS OF WOOD (OTHER THAN BAMBOO), EACH PLY NOT EXCEEDING 6 MM THICKNESS: WITH AT LEAST ONE OUTER PLY OF TROPICAL WOOD SPECIFIED IN SUB-HEADING NOTE 1 TO THIS CHA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441232",
+                    "description": "Other, with at least one outer ply of non-coniferous wood",
+                    "children": [
+                        {
+                            "hsn_code": "44123210",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD — OTHER, WITH AT LEAST ONE OUTERPLY OF NON-CONIFEROUS WOOD:— DECORATIVE PLYWOOD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123220",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD — OTHER, WITH AT LEAST ONE OUTERPLY OF NON-CONIFEROUS WOOD:— TEA CHEST PANELS OR SHOOKS, PACKED IN SETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123230",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD — OTHER, WITH AT LEAST ONE OUTERPLY OF NON-CONIFEROUS WOOD:— MARINE AND AIRCRAFT PLYWOOD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123240",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD — OTHER, WITH AT LEAST ONE OUTERPLY OF NON-CONIFEROUS WOOD:CUTTINGS AND TRIMMINGS OF PLYWOOD OF WIDTH NOT EXCEEDING 5CM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123290",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD — OTHER, WITH AT LEAST ONE OUTERPLY OF NON-CONIFEROUS WOOD:— OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441233",
+                    "description": "Other, with at least one outer ply of non-coniferous wood of the species alder (Alnus spp.), ash (Fraxinus spp.), beech (Fagus spp.), birch (Betula spp.), cherry (Prunus spp.), chestnut (Castanea spp.), elm (Ulmus spp.), eucalyptus (Eucalyptus spp.), hic…",
+                    "children": [
+                        {
+                            "hsn_code": "44123310",
+                            "description": "Decorative plywood",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123320",
+                            "description": "Tea chest panels, shooks whether or not packed in sets",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123330",
+                            "description": "Marine and aircraft plywood",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123340",
+                            "description": "Cutting and trimmings of plywood of width not exceeding 5 cm",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123390",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441234",
+                    "description": "Other, with at least one outer ply of non-coniferous wood not specified under sub-heading 4412 33",
+                    "children": [
+                        {
+                            "hsn_code": "44123410",
+                            "description": "Decorative plywood",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123420",
+                            "description": "Tea chest panels, shooks whether or not packed in sets",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123430",
+                            "description": "Marine and aircraft plywood",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123440",
+                            "description": "Cutting and trimmings of plywood of width not exceeding 5 cm",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123490",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441239",
+                    "description": "Other with both outer plies of coniferous wood:",
+                    "children": [
+                        {
+                            "hsn_code": "44123910",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD — OTHER, WITH AT LEAST ONE OUTER PLY OF NON-CONIFEROUS WOOD:– OTHER:— DECORATIVE PLYWOOD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123920",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD — OTHER, WITH AT LEAST ONE OUTER PLY OF NON-CONIFEROUS WOOD:– OTHER:— TEA CHEST PANELS OR SHOOKS, PACKED IN SETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123930",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD — OTHER, WITH AT LEAST ONE OUTER PLY OF NON-CONIFEROUS WOOD:– OTHER:— MARINE AND AIRCRAFT PLYWOOD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123940",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD — OTHER, WITH AT LEAST ONE OUTER PLY OF NON-CONIFEROUS WOOD:– OTHER:— CUTTINGS AND TRIMMINGS OF PLYWOOD OF WIDTH NOT EXCEEDING 5CM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44123990",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD — OTHER, WITH AT LEAST ONE OUTER PLY OF NON-CONIFEROUS WOOD:– OTHER:— OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441241",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Plywood, veneered panels and similar laminated wood~With at least one outer ply of tropical wood",
+                    "children": [
+                        {
+                            "hsn_code": "44124100",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Plywood, veneered panels and similar laminated wood~With at least one outer ply of tropical wood~With at least one outer ply of tropical wood",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441242",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Plywood, veneered panels and similar laminated wood~Other, with at least one outer ply of non-coniferous wood",
+                    "children": [
+                        {
+                            "hsn_code": "44124200",
+                            "description": "OTHER, WITH AT LEAST ONE OUTER PLY OF NON-CONIFEROUS WOOD",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441249",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Plywood, veneered panels and similar laminated wood~Other, with both outer plies of coniferous wood",
+                    "children": [
+                        {
+                            "hsn_code": "44124900",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Plywood, veneered panels and similar laminated wood~Other, with both outer plies of coniferous wood~Other, with both outer plies of coniferous wood",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441251",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Plywood, veneered panels and similar laminated wood~With at least one outer ply of tropical wood",
+                    "children": [
+                        {
+                            "hsn_code": "44125100",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Plywood, veneered panels and similar laminated wood~With at least one outer ply of tropical wood~With at least one outer ply of tropical wood",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441252",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Plywood, veneered panels and similar laminated wood~Other, with at least one outer ply of non-coniferous wood",
+                    "children": [
+                        {
+                            "hsn_code": "44125200",
+                            "description": "OTHER, WITH AT LEAST ONE OUTER PLY OF NON-CONIFEROUS WOOD",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441259",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Plywood, veneered panels and similar laminated wood~Other, with both outer plies of coniferous wood",
+                    "children": [
+                        {
+                            "hsn_code": "44125900",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Plywood, veneered panels and similar laminated wood~Other, with both outer plies of coniferous wood~Other, with both outer plies of coniferous wood",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441291",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Plywood, veneered panels and similar laminated wood~With at least one outer ply of tropical wood:",
+                    "children": [
+                        {
+                            "hsn_code": "44129110",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Plywood, veneered panels and similar laminated wood~With at least one outer ply of tropical wood:~Decorative plywood",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44129120",
+                            "description": "TEA CHEST PANELS, SHOOKS WHETHER OR NOT PACKED IN SETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44129130",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Plywood, veneered panels and similar laminated wood~With at least one outer ply of tropical wood:~Marine and aircraft plywood",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44129140",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Plywood, veneered panels and similar laminated wood~With at least one outer ply of tropical wood:~Cutting and trimmings of plywood of width not exceeding 5 cm",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44129190",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Plywood, veneered panels and similar laminated wood~With at least one outer ply of tropical wood:~Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441292",
+                    "description": "OTHER, WITH AT LEAST ONE OUTER PLY OF NON-CONIFEROUS WOOD:",
+                    "children": [
+                        {
+                            "hsn_code": "44129210",
+                            "description": "DECORATIVE PLYWOOD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44129220",
+                            "description": "TEA CHEST PANELS, SHOOKS WHETHER OR NOT PACKED IN SETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44129230",
+                            "description": "MARINE AND AIRCRAFT PLYWOOD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44129240",
+                            "description": "CUTTING AND TRIMMINGS OF PLYWOOD OF WIDTH NOT M3 10% – EXCEEDING 5 CM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44129250",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD – OTHER : WITH AT LEAST ONE PLY OF TROPICAL WOOD SPECIFIED IN SUB-HEADING NOTE 1 TO THIS CHAPTER: CUTTINGS AND TRIMMINGS OF PLYWOOD OF WIDTH NOT EXCEEDING 5 CM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44129290",
+                            "description": "OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441299",
+                    "description": "OTHER, WITH AT LEAST ONE OUTER PLY OF CONIFEROUS WOOD:",
+                    "children": [
+                        {
+                            "hsn_code": "44129910",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD-OTHER, WITH AT LEAST ONE OUTER PLY OF CONIFEROUS WOOD–DECORATIVE PLYWOOD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44129920",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD-OTHER, WITH AT LEAST ONE OUTER PLY OF CONIFEROUS WOOD–TEA CHEST PANELS, SHOOKS WHETHER OR NOT PACKED IN SETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44129930",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD-OTHER, WITH AT LEAST ONE OUTER PLY OF CONIFEROUS WOOD–MARINE AND AIRCRAFT PLYWOOD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44129940",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD-OTHER, WITH AT LEAST ONE OUTER PLY OF CONIFEROUS WOOD–CUTTING AND TRIMMINGS OF PLYWOOD OF WIDTH NOT M3 10% – EXCEEDING 5 CM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44129950",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD – OTHER : OTHER : CUTTINGS AND TRIMMINGS OF PLYWOOD OF WIDTH NOT EXCEEDING 5 CM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44129990",
+                            "description": "PLYWOOD, VENEERED PANELS AND SIMILAR LAMINATED WOOD-OTHER, WITH AT LEAST ONE OUTER PLY OF CONIFEROUS WOOD–OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4413",
+            "description": "DENSIFIED WOOD, IN BLOCKS, PLATES, STRIPS, OR PROFILE SHAPES",
+            "children": [
+                {
+                    "hsn_code": "441300",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Densified wood, in blocks, plates, strips,",
+                    "children": [
+                        {
+                            "hsn_code": "44130000",
+                            "description": "DENSIFIED WOOD, IN BLOCKS, PLATES, STRIPS, OR PROFILE SHAPES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4414",
+            "description": "WOODEN FRAMES FOR PAINTINGS, PHOTOGRAPHS, MIRRORS OR SIMILAR OBJECTS",
+            "children": [
+                {
+                    "hsn_code": "441410",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wooden frames for paintings, photographs, mirrors or similar objects~ Of tropic wood",
+                    "children": [
+                        {
+                            "hsn_code": "44141000",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wooden frames for paintings, photographs, mirrors or similar objects~ Of tropic wood~ Of tropic wood",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441490",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wooden frames for paintings, photographs, mirrors or similar objects~ Other",
+                    "children": [
+                        {
+                            "hsn_code": "44149000",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wooden frames for paintings, photographs, mirrors or similar objects~ Other ~ Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4415",
+            "description": "PACKING CASES, BOXES, CRATES, DRUMS AND SIMILAR PACKINGS, OF WOOD; CABLE-DRUMS OF WOOD; PALLETS, BOX PALLETS AND OTHER LOAD BOARDS, OF WOOD; PALLET COLLARS OF WOOD",
+            "children": [
+                {
+                    "hsn_code": "441510",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Packing cases, boxes, crates, drums and similar packings, of wood; cable-drums of wood; pallets, box pallets and other load boards, of wood; pallet collars of wood~Cases, boxes, crates, drums and similar packings;…",
+                    "children": [
+                        {
+                            "hsn_code": "44151000",
+                            "description": "PACKING CASES, BOXES, CRATES, DRUMS AND SIMILAR PACKINGS, OF WOOD; CABLE-DRUMS OF WOOD; PALLETS, BOX PALLETS AND OTHER LOAD BOARDS, OF WOOD; PALLET COLLARS OF WOOD – CASES, BOXES, CRATES, DRUMS AND SIMILAR PACKINGS; CABLE-DRUMS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441520",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Packing cases, boxes, crates, drums and similar packings, of wood; cable-drums of wood; pallets, box pallets and other load boards, of wood; pallet collars of wood~Pallets, box pallets and other load boards; palle…",
+                    "children": [
+                        {
+                            "hsn_code": "44152000",
+                            "description": "PACKING CASES, BOXES, CRATES, DRUMS AND SIMILAR PACKINGS, OF WOOD; CABLE-DRUMS OF WOOD; PALLETS, BOX PALLETS AND OTHER LOAD BOARDS, OF WOOD; PALLET COLLARS OF WOOD – PALLETS, BOX PALLETS AND OTHER LOAD BOARDS; PALLET COLLARS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4416",
+            "description": "CASKS, BARRELS, VATS, TUBS AND OTHER COOPERS PRODUCTS AND PARTS THEREOF, OF WOOD, INCLUDING STAVES",
+            "children": [
+                {
+                    "hsn_code": "441600",
+                    "description": "Casks, barrels, vats, tubs and other coopers products and parts thereof, of wood, including staves",
+                    "children": [
+                        {
+                            "hsn_code": "44160010",
+                            "description": "CASKS, BARRELS, VATS, TUBS AND OTHER COOPERS PRODUCTS AND PARTS THEREOF, OF WOOD, INCLUDING STAVES – CASKS, BARRELS, VATS, TUBS AND OTHER COOPERS PRODUCTS AND PARTS THEREOF, OF WOOD, INCLUDING STAVES: CASKS, BARRELS, VATS AND TUBS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44160020",
+                            "description": "CASKS, BARRELS, VATS, TUBS AND OTHER COOPERS PRODUCTS AND PARTS THEREOF, OF WOOD, INCLUDING STAVES – CASKS, BARRELS, VATS, TUBS AND OTHER COOPERS PRODUCTS AND PARTS THEREOF, OF WOOD, INCLUDING STAVES: OTHER COOPERS PRODUCTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44160091",
+                            "description": "CASKS, BARRELS, VATS, TUBS AND OTHER COOPERS PRODUCTS AND PARTS THEREOF, OF WOOD, INCLUDING STAVES – PARTS (OF WOOD): RIVEN OR SAWN STAVES OF WOOD NOT FURTHER PREPARED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44160099",
+                            "description": "CASKS, BARRELS, VATS, TUBS AND OTHER COOPERS PRODUCTS AND PARTS THEREOF, OF WOOD, INCLUDING STAVES – PARTS (OF WOOD): OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4417",
+            "description": "TOOLS, TOOL BODIES, TOOL HANDLES, BROOM OR BRUSH BODIES AND HANDLES, OF WOOD; BOOT OR SHOE LASTS AND TREES, OF WOOD",
+            "children": [
+                {
+                    "hsn_code": "441700",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Tools, tool bodies, tool handles, broom or",
+                    "children": [
+                        {
+                            "hsn_code": "44170000",
+                            "description": "TOOLS, TOOL BODIES, TOOL HANDLES, BROOM OR BRUSH BODIES AND HANDLES, OF WOOD; BOOT OR SHOE LASTS AND TREES, OF WOOD",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4418",
+            "description": "BUILDERS JOINERY AND CARPENTRY OF WOOD, INCLUDING CELLULAR WOOD PANELS, ASSEMBLED FLOORING PANELS, SHINGLES AND SHAKES",
+            "children": [
+                {
+                    "hsn_code": "441811",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                    "children": [
+                        {
+                            "hsn_code": "44181100",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441819",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                    "children": [
+                        {
+                            "hsn_code": "44181900",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441820",
+                    "description": "Doors and their frames and thresholds",
+                    "children": [
+                        {
+                            "hsn_code": "44182010",
+                            "description": "BUILDERS` JOINERY AND CARPENTRY OF WOOD, INCLUDING CELLULAR WOOD PANELS, ASSEMBLED FLOORING PANELS, SHINGLES AND SHAKES – DOORS AND THEIR FRAMES AND THRESHOLDS: FLUSH DOORS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44182020",
+                            "description": "BUILDERS` JOINERY AND CARPENTRY OF WOOD, INCLUDING CELLULAR WOOD PANELS, ASSEMBLED FLOORING PANELS, SHINGLES AND SHAKES – DOORS AND THEIR FRAMES AND THRESHOLDS: FRAMES AND THRESHOLDS OF FLUSH DOORS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44182090",
+                            "description": "BUILDERS` JOINERY AND CARPENTRY OF WOOD, INCLUDING CELLULAR WOOD PANELS, ASSEMBLED FLOORING PANELS, SHINGLES AND SHAKES – DOORS AND THEIR FRAMES AND THRESHOLDS: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441821",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                    "children": [
+                        {
+                            "hsn_code": "44182110",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44182120",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44182190",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441829",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                    "children": [
+                        {
+                            "hsn_code": "44182910",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44182920",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44182990",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441830",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                    "children": [
+                        {
+                            "hsn_code": "44183000",
+                            "description": "BUILDERS` JOINERY AND CARPENTRY OF WOOD, INCLUDING CELLULAR WOOD PANELS, ASSEMBLED FLOORING PANELS, SHINGLES AND SHAKES -POSTS AND BEAMS OTHER THAN PRODUCTS OF SUB-HEADING 4418 81 TO 4418 89",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441840",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                    "children": [
+                        {
+                            "hsn_code": "44184000",
+                            "description": "BUILDERS` JOINERY AND CARPENTRY OF WOOD, INCLUDING CELLULAR WOOD PANELS, ASSEMBLED FLOORING PANELS, SHINGLES AND SHAKES – SHUTTERING FOR CONCRETE CONSTRUCTIONAL WORK",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441850",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                    "children": [
+                        {
+                            "hsn_code": "44185000",
+                            "description": "BUILDERS` JOINERY AND CARPENTRY OF WOOD, INCLUDING CELLULAR WOOD PANELS, ASSEMBLED FLOORING PANELS, SHINGLES AND SHAKES – SHINGLES AND SHAKES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441873",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                    "children": [
+                        {
+                            "hsn_code": "44187300",
+                            "description": "Of bamboo or with at least the top layer (wear layer) of bamboo",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441874",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                    "children": [
+                        {
+                            "hsn_code": "44187400",
+                            "description": "Other, for mosaic floors",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441875",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                    "children": [
+                        {
+                            "hsn_code": "44187500",
+                            "description": "Other, multilayer",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441879",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                    "children": [
+                        {
+                            "hsn_code": "44187900",
+                            "description": "BUILDERS` JOINERY AND CARPENTRY OF WOOD, INCLUDING CELLULAR WOOD PANELS, ASSEMBLED FLOORING PANELS, SHINGLES AND SHAKES – ASSEMBLED FLOORING PANELS :–OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441881",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                    "children": [
+                        {
+                            "hsn_code": "44188100",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441882",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                    "children": [
+                        {
+                            "hsn_code": "44188200",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441883",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                    "children": [
+                        {
+                            "hsn_code": "44188300",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441889",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                    "children": [
+                        {
+                            "hsn_code": "44188900",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441891",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                    "children": [
+                        {
+                            "hsn_code": "44189100",
+                            "description": "Of bamboo",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441892",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                    "children": [
+                        {
+                            "hsn_code": "44189200",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441899",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Builders’ joinery and carpentry of wood,",
+                    "children": [
+                        {
+                            "hsn_code": "44189900",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4419",
+            "description": "TABLEWARE AND KITCHENWARE, OF WOOD",
+            "children": [
+                {
+                    "hsn_code": "441900",
+                    "description": "Tableware and kitchenware, of wood",
+                    "children": [
+                        {
+                            "hsn_code": "44190010",
+                            "description": "TABLEWARE AND KITCHENWARE, OF WOOD – TABLEWARE AND KITCHENWARE, OF WOOD: TABLEWARE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44190020",
+                            "description": "TABLEWARE AND KITCHENWARE, OF WOOD – TABLEWARE AND KITCHENWARE, OF WOOD: KITCHENWARE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441911",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Tableware and kitchenware, of wood~Bread boards, chopping boards and similar boards",
+                    "children": [
+                        {
+                            "hsn_code": "44191100",
+                            "description": "Bread boards, chopping boards and similar boards",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441912",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Tableware and kitchenware, of wood~Chopsticks",
+                    "children": [
+                        {
+                            "hsn_code": "44191200",
+                            "description": "Chopsticks",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441919",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Tableware and kitchenware, of wood~Other",
+                    "children": [
+                        {
+                            "hsn_code": "44191900",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441920",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Tableware and kitchenware, of wood~of tropical wood",
+                    "children": [
+                        {
+                            "hsn_code": "44192000",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Tableware and kitchenware, of wood~of tropical wood~of tropical wood",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "441990",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "44199010",
+                            "description": "Bread boards, chopping boards and similar boards",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44199020",
+                            "description": "Chopsticks",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44199090",
+                            "description": "other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4420",
+            "description": "WOOD MARQUETRY AND INLAID WOOD; CASKETS AND CASES FOR JEWELLERY OR CUTLERY, AND SIMILAR ARTICLES, OF WOOD; STATUETTES AND OTHER ORNAMENTS, OF WOOD; WOODEN ARTICLES OF FURNITURE NOT FALLING IN CHAPTER 94",
+            "children": [
+                {
+                    "hsn_code": "442011",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood marquetry and inlaid wood; caskets and cases for jewellery or cutlery, and similar articles, of wood; statuettes and other ornaments, of wood; wooden articles of furniture not falling in chapter 94~ Of tropic…",
+                    "children": [
+                        {
+                            "hsn_code": "44201100",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood marquetry and inlaid wood; caskets and cases for jewellery or cutlery, and similar articles, of wood; statuettes and other ornaments, of wood; wooden articles of furniture not falling in chapter 94~ Of tropic…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "442019",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood marquetry and inlaid wood; caskets and cases for jewellery or cutlery, and similar articles, of wood; statuettes and other ornaments, of wood; wooden articles of furniture not falling in chapter 94~ Other",
+                    "children": [
+                        {
+                            "hsn_code": "44201900",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Wood marquetry and inlaid wood; caskets and cases for jewellery or cutlery, and similar articles, of wood; statuettes and other ornaments, of wood; wooden articles of furniture not falling in chapter 94~ Other~ Ot…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "442090",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "44209010",
+                            "description": "WOOD MARQUETRY AND INLAID WOOD; CASKETS AND CASES FOR JEWELLERY OR CUTLERY, AND SIMILAR ARTICLES, OF WOOD; STATUETTES AND OTHER ORNAMENTS, OF WOOD; WOODEN ARTICLES OF FURNITURE NOT FALLING IN CHAPTER 94 – OTHER : WOOD MARQUETRY AND INLAID WOOD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44209090",
+                            "description": "WOOD MARQUETRY AND INLAID WOOD; CASKETS AND CASES FOR JEWELLERY OR CUTLERY, AND SIMILAR ARTICLES, OF WOOD; STATUETTES AND OTHER ORNAMENTS, OF WOOD; WOODEN ARTICLES OF FURNITURE NOT FALLING IN CHAPTER 94 – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "4421",
+            "description": "OTHER ARTICLES OF WOOD",
+            "children": [
+                {
+                    "hsn_code": "442110",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Other articles of wood~Clothes hangers",
+                    "children": [
+                        {
+                            "hsn_code": "44211000",
+                            "description": "OTHER ARTICLES OF WOOD – CLOTHES HANGERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "442120",
+                    "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Other articles of wood~Coffins",
+                    "children": [
+                        {
+                            "hsn_code": "44212000",
+                            "description": "WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL~Other articles of wood~Coffins~Coffins",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "442190",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "44219011",
+                            "description": "OTHER ARTICLES OF WOOD – OTHER : SPOOLS, COPS, BOBBINS, SEWING THREAD REELS AND THE LIKE, OF TURNED WOOD: FOR COTTON MACHINERY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219012",
+                            "description": "OTHER ARTICLES OF WOOD – OTHER : SPOOLS, COPS, BOBBINS, SEWING THREAD REELS AND THE LIKE, OF TURNED WOOD: FOR JUTE MACHINERY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219013",
+                            "description": "OTHER ARTICLES OF WOOD – OTHER : SPOOLS, COPS, BOBBINS, SEWING THREAD REELS AND THE LIKE, OF TURNED WOOD: FOR SILK REGENERATED AND SYNTHETIC FIBRES MACHINERY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219014",
+                            "description": "OTHER ARTICLES OF WOOD – OTHER : SPOOLS, COPS, BOBBINS, SEWING THREAD REELS AND THE LIKE, OF TURNED WOOD: FOR OTHER MACHINERY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219019",
+                            "description": "OTHER ARTICLES OF WOOD – OTHER : SPOOLS, COPS, BOBBINS, SEWING THREAD REELS AND THE LIKE, OF TURNED WOOD: OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219020",
+                            "description": "OTHER ARTICLES OF WOOD – OTHER : WOOD PAVING BLOCKS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219030",
+                            "description": "OTHER ARTICLES OF WOOD – OTHER : MATCH SPLINTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219040",
+                            "description": "OTHER ARTICLES OF WOOD – OTHER : PENCIL SLATES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219050",
+                            "description": "OTHER ARTICLES OF WOOD – OTHER : PARTS OF WOOD, NAMELY OARS, PADDLES AND RUDDERS FOR SHIPS, BOATS AND OTHER SIMILAR FLOATING STRUCTURES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219060",
+                            "description": "OTHER ARTICLES OF WOOD – OTHER : PARTS OF DOMESTIC DECORATIVE ARTICLES USED AS TABLEWARE AND KITCHENWARE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219070",
+                            "description": "OTHER ARTICLES OF WOOD – OTHER : ARTICLES OF DENSIFIED WOOD NOT ELSEWHERE INCLUDED OR SPECIFIED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219090",
+                            "description": "OTHER ARTICLES OF WOOD – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "442191",
+                    "description": "Of Bamboo",
+                    "children": [
+                        {
+                            "hsn_code": "44219111",
+                            "description": "For cotton machinery",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219112",
+                            "description": "FOR JUTE MACHINERY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219113",
+                            "description": "FOR SILK REGENERATED AND SYNTHETIC FIBRE MACHINERY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219114",
+                            "description": "FOR OTHER MACHINERY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219119",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219120",
+                            "description": "Wood Paving Blocks",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219130",
+                            "description": "Match splints",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219140",
+                            "description": "Pencil slats",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219150",
+                            "description": "Parts of wood, namely oars, paddles and rudders for ships, boats and other similarfloating structures",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219160",
+                            "description": "Parts of domestic decorative articles used as tableware and kitchenware",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219170",
+                            "description": "Articles of densified wood not included or specified elsewhere",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219190",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "442199",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "44219911",
+                            "description": "For cotton machinery",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219912",
+                            "description": "For jute machinery",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219913",
+                            "description": "For silk regenerated and synthetic fibre machinery",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219914",
+                            "description": "For other machinery",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219919",
+                            "description": "other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219920",
+                            "description": "Wood paving blocks",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219930",
+                            "description": "Match splints",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219940",
+                            "description": "Pencil slats",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219950",
+                            "description": "Parts of wood, namely oars, paddles and rudders for ships, boats and other similar floating structures",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219960",
+                            "description": "Parts of domestic decorative articles used as tableware and kitchenware",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219970",
+                            "description": "Articles of densified wood not included or specified elsewhere",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "44219990",
+                            "description": "other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

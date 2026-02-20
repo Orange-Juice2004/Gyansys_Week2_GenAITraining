@@ -1,0 +1,174 @@
+{
+    "chapter": "78",
+    "chapter_name": "Lead Products and Articles",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-78-lead-products-and-articles/",
+    "hsn_tree": [
+        {
+            "hsn_code": "7801",
+            "description": "UNWROUGHT LEAD",
+            "children": [
+                {
+                    "hsn_code": "780110",
+                    "description": "LEAD AND ARTICLES THEREOF~Unwrought lead~Refined lead",
+                    "children": [
+                        {
+                            "hsn_code": "78011000",
+                            "description": "UNWROUGHT LEAD : REFINED LEAD",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "780191",
+                    "description": "LEAD AND ARTICLES THEREOF~Unwrought lead~Containing by weight antimony as the principal other element",
+                    "children": [
+                        {
+                            "hsn_code": "78019100",
+                            "description": "UNWROUGHT LEAD – OTHER: CONTAINING BY WEIGHT ANTIMONY AS THE PRINCIPAL OTHER ELEMENT",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "780199",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "78019910",
+                            "description": "UNWROUGHT LEAD – OTHER: OTHER: PIG LEAD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "78019920",
+                            "description": "UNWROUGHT LEAD – OTHER: OTHER: UNREFINED LEAD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "78019930",
+                            "description": "UNWROUGHT LEAD – OTHER: OTHER: UNREFINED LEAD ALLOYS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "78019990",
+                            "description": "UNWROUGHT LEAD – OTHER: OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7802",
+            "description": "LEAD WASTE AND SCRAP",
+            "children": [
+                {
+                    "hsn_code": "780200",
+                    "description": "Lead waste and scrap",
+                    "children": [
+                        {
+                            "hsn_code": "78020010",
+                            "description": "LEAD WASTE AND SCRAP – LEAD WASTE AND SCRAP: LEAD SCRAP, NAMELY THE FOLLOWING: SCRAP LEAD-SOFT COVERED BY ISRI CODE WORD `RACKS; MIXED HARD OR SOFT SCRAP LEAD COVERED BY ISRI CODE WORD `RADIO; LEAD COVERED COPPER CABLE COVERED BY ISRI CODE WORD `RELAY; W…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "78020090",
+                            "description": "LEAD WASTE AND SCRAP – LEAD WASTE AND SCRAP: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7803",
+            "description": "OMITTED",
+            "children": []
+        },
+        {
+            "hsn_code": "7804",
+            "description": "LEAD PLATES, SHEETS, STRIP AND FOIL; LEAD POWDERS AND FLAKES",
+            "children": [
+                {
+                    "hsn_code": "780411",
+                    "description": "Sheets, strip and foil of a thickness (excluding any backing) not exceeding 0.2 mm",
+                    "children": [
+                        {
+                            "hsn_code": "78041110",
+                            "description": "LEAD PLATES, SHEETS, STRIP AND FOIL; LEAD POWDERS AND FLAKES – PLATES, SHEETS, STRIP AND FOIL: SHEETS, STRIP AND FOIL OF A THICKNESS (EXCLUDING ANY BACKING) NOT EXCEEDING 0.2 MM: SHEETS AND STRIP",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "78041120",
+                            "description": "LEAD PLATES, SHEETS, STRIP AND FOIL; LEAD POWDERS AND FLAKES – PLATES, SHEETS, STRIP AND FOIL: SHEETS, STRIP AND FOIL OF A THICKNESS (EXCLUDING ANY BACKING) NOT EXCEEDING 0.2 MM: FOIL",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "780419",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "78041910",
+                            "description": "LEAD PLATES, SHEETS, STRIP AND FOIL; LEAD POWDERS AND FLAKES – PLATES, SHEETS, STRIP AND FOIL: OTHER: PLATES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "78041990",
+                            "description": "LEAD PLATES, SHEETS, STRIP AND FOIL; LEAD POWDERS AND FLAKES – PLATES, SHEETS, STRIP AND FOIL: OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "780420",
+                    "description": "LEAD AND ARTICLES THEREOF~Lead plates, sheets, strip and foil; lead powders and flakes~Powders and flakes",
+                    "children": [
+                        {
+                            "hsn_code": "78042000",
+                            "description": "LEAD PLATES, SHEETS, STRIP AND FOIL; LEAD POWDERS AND FLAKES : POWDERS AND FLAKES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7805",
+            "description": "OMITTED",
+            "children": []
+        },
+        {
+            "hsn_code": "7806",
+            "description": "OTHER ARTICLES OF LEAD",
+            "children": [
+                {
+                    "hsn_code": "780600",
+                    "description": "Other articles of lead",
+                    "children": [
+                        {
+                            "hsn_code": "78060010",
+                            "description": "OTHER ARTICLES OF LEAD – OTHER ARTICLES OF LEAD : SANITARY FIXTURES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "78060020",
+                            "description": "OTHER ARTICLES OF LEAD – OTHER ARTICLES OF LEAD : INDIAN LEAD SEALS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "78060030",
+                            "description": "OTHER ARTICLES OF LEAD – OTHER ARTICLES OF LEAD : BLANKS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "78060090",
+                            "description": "OTHER ARTICLES OF LEAD – OTHER ARTICLES OF LEAD : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,2977 @@
+{
+    "chapter": "52",
+    "chapter_name": "Cotton and Cotton Articles",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-52-cotton-and-cotton-articles/",
+    "hsn_tree": [
+        {
+            "hsn_code": "5201",
+            "description": "COTTON, NOT CARDED OR COMBED",
+            "children": [
+                {
+                    "hsn_code": "520100",
+                    "description": "Cotton, not carded or combed",
+                    "children": [
+                        {
+                            "hsn_code": "52010011",
+                            "description": "COTTON, NOT CARDED OR COMBED COTTON, NOT CARDED OR COMBED : INDIAN COTTON : BENGAL DESHI",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52010012",
+                            "description": "COTTON, NOT CARDED OR COMBED COTTON, NOT CARDED OR COMBED : INDIAN COTTON : INDIAN COTTON OF STAPLE LENGTHS 20.5 MM (25/32″) AND BELOW (E. G. OOMRAS, YELLOW PICKING, ASSAM COMILLAS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52010013",
+                            "description": "COTTON, NOT CARDED OR COMBED COTTON, NOT CARDED OR COMBED : INDIAN COTTON : INDIAN COTTON OF STAPLE LENGTH EXCEEDING 20.5MM (26/32″) BUT NOT EXCEEDING 24.5MM (30/32″)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52010014",
+                            "description": "COTTON, NOT CARDED OR COMBED COTTON, NOT CARDED OR COMBED : INDIAN COTTON : INDIAN COTTON OF STAPLE LENGTH OVER 24.5 MM(31/32) TO 28 MM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52010015",
+                            "description": "COTTON, NOT CARDED OR COMBED COTTON, NOT CARDED OR COMBED : INDIAN COTTON : INDIAN COTTON OF STAPLE LENGTH 28.5 (14/32) AND ABOVE BUT BELOW 34.5 MM MM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52010019",
+                            "description": "COTTON, NOT CARDED OR COMBED COTTON, NOT CARDED OR COMBED : INDIAN COTTON : INDIAN COTTON OF ALL STAPLE LENGTH 34.5 AND ABOVE (112/32) MM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52010020",
+                            "description": "COTTON, NOT CARDED OR COMBED COTTON, NOT CARDED OR COMBED : COTTON, OTHER THAN INDIAN, OF ALL STAPLE LENGTHS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52010021",
+                            "description": "Cotton, not carded or combed – Cotton, not carded or combed: Other: of staple length not exceeding 20.0 mm",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52010022",
+                            "description": "Cotton, not carded or combed – Cotton, not carded or combed: Other: of staple length exceeding 20.0 mm but not exceeding 24.5 mm",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52010023",
+                            "description": "Cotton, not carded or combed – Cotton, not carded or combed: Other: of staple length exceeding 24.5 mm but not exceeding 27.0 mm",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52010024",
+                            "description": "Cotton, not carded or combed – Cotton, not carded or combed: Other: of staple length exceeding 27.0 mm but not exceeding 32.0 mm",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52010025",
+                            "description": "Cotton, not carded or combed – Cotton, not carded or combed: Other: of staple length exceeding 32.0  mm",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5202",
+            "description": "COTTON WASTE (INCLUDING YARN WASTE AND GARNETTED STOCK)",
+            "children": [
+                {
+                    "hsn_code": "520210",
+                    "description": "COTTON~Cotton waste (including yarn waste and garnetted stock)~Yarn waste (including thread waste)",
+                    "children": [
+                        {
+                            "hsn_code": "52021000",
+                            "description": "COTTON WASTE (INCLUDING YARN WASTE AND GARNETTED STOCK) YARN WASTE (INCLUDING THREAD WASTE)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520291",
+                    "description": "COTTON~Cotton waste (including yarn waste and garnetted stock)~Garnetted stock",
+                    "children": [
+                        {
+                            "hsn_code": "52029100",
+                            "description": "COTTON WASTE (INCLUDING YARN WASTE AND GARNETTED STOCK) OTHER :GARNETTED STOCK",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520299",
+                    "description": "COTTON~Cotton waste (including yarn waste and garnetted stock)~Other",
+                    "children": [
+                        {
+                            "hsn_code": "52029900",
+                            "description": "COTTON WASTE (INCLUDING YARN WASTE AND GARNETTED STOCK) OTHER :OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5203",
+            "description": "COTTON, CARDED OR COMBED",
+            "children": [
+                {
+                    "hsn_code": "520300",
+                    "description": "COTTON~Cotton, carded or combed~Cotton, carded or combed",
+                    "children": [
+                        {
+                            "hsn_code": "52030000",
+                            "description": "COTTON, CARDED OR COMBED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5204",
+            "description": "COTTON SEWING THREAD, WHETHER OR NOT PUT UP FOR RETAIL SALE – Not put up for retail sale :",
+            "children": [
+                {
+                    "hsn_code": "520411",
+                    "description": "Containing 85% or more by weight of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "52041110",
+                            "description": "COTTON SEWING THREAD, WHETHER OR NOT PUTUP FOR RETAIL SALE – NOT PUT UP FOR RETAIL SALE : CONTAINING 85% OR MORE BY WEIGHT OFCOTTON : COTTON THREAD, SEWING,CONTAINING ANY SYNTHETIC STAPLE FIBRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52041120",
+                            "description": "COTTON SEWING THREAD, WHETHER OR NOT PUTUP FOR RETAIL SALE – NOT PUT UP FOR RETAIL SALE : CONTAINING 85% OR MORE BY WEIGHT OF COTTON : COTTON THREAD, DARNING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52041130",
+                            "description": "COTTON SEWING THREAD, WHETHER OR NOT PUT UP FOR RETAIL SALE – NOT PUT UP FOR RETAIL SALE : CONTAINING 85% OR MORE BY WEIGHT OF COTTON : EMBROIDERY COTTON THREAD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52041140",
+                            "description": "COTTON SEWING THREAD, WHETHER OR NOT PUT UP FOR RETAIL SALE – NOT PUT UP FOR RETAIL SALE : CONTAINING 85% OR MORE BY WEIGHT OF COTTON : COTTON SEWING THREAD, NOT CONTAINING ANY SYNTHETIC STAPLE FIBRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52041190",
+                            "description": "COTTON SEWING THREAD, WHETHER OR NOT PUT UP FOR RETAIL SALE – NOT PUT UP FOR RETAIL SALE : CONTAINING 85% OR MORE BY WEIGHT OF COTTON : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520419",
+                    "description": "COTTON~Cotton sewing thread, whether or not put",
+                    "children": [
+                        {
+                            "hsn_code": "52041900",
+                            "description": "COTTON SEWING THREAD, WHETHER OR NOT PUT UP FOR RETAIL SALE – NOT PUT UP FOR RETAIL SALE : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520420",
+                    "description": "Put up for retail sale",
+                    "children": [
+                        {
+                            "hsn_code": "52042010",
+                            "description": "COTTON SEWING THREAD, WHETHER OR NOT PUT UP FOR RETAIL SALE – PUT UP FOR RETAIL SALE : COTTON THREAD, SEWING, CONTAINING ANY SYNTHETIC STAPLE FIBRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52042020",
+                            "description": "COTTON SEWING THREAD, WHETHER OR NOT PUT UP FOR RETAIL SALE – PUT UP FOR RETAIL SALE : COTTON THREAD, DARNING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52042030",
+                            "description": "COTTON SEWING THREAD, WHETHER OR NOT PUT UP FOR RETAIL SALE – PUT UP FOR RETAIL SALE : EMBROIDERY COTTON THREAD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52042040",
+                            "description": "COTTON SEWING THREAD, WHETHER OR NOT PUT UP FOR RETAIL SALE – PUT UP FOR RETAIL SALE : COTTON SEWING THREAD, NOT CONTAINING ANY SYNTHETIC STAPLE FIBRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52042090",
+                            "description": "COTTON SEWING THREAD, WHETHER OR NOT PUT UP FOR RETAIL SALE – PUT UP FOR RETAIL SALE : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5205",
+            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – Single yarn, of uncombed fibres :",
+            "children": [
+                {
+                    "hsn_code": "520511",
+                    "description": "Measuring 714.29 decitex or more (not exceeding 14 metric number)",
+                    "children": [
+                        {
+                            "hsn_code": "52051110",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBER) : GREY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52051120",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD),CONTAINING 85% OR MORE BY WEIGHT OF COTTON,NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBER) : BLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52051130",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBER) : DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52051190",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD),CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBER -OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520512",
+                    "description": "Measuring less than 714.29 decitex but not less than 232.56 decitex (exceeding 14 metric number but not exceeding 43 metric number)",
+                    "children": [
+                        {
+                            "hsn_code": "52051210",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD),CONTAINING 85% OR MORE BY WEIGHT OF COTTON,NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 714.29 DECITEX BUT NOT LESS THAN 232.56 DECITEX (EXCEEDING 14 METRIC NUMBER BUT NOT EXCEE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52051220",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD),CONTAINING 85% OR MORE BY WEIGHT OF COTTON,NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 714.29 DECITEX BUT NOT LESS THAN 232.56 DECITEX (EXCEEDING 14 METRIC NUMBER BUT NOT EXCEE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52051230",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD),CONTAINING 85% OR MORE BY WEIGHT OF COTTON,NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 714.29 DECITEX BUT NOT LESS THAN 232.56 DECITEX (EXCEEDING 14 METRIC NUMBER BUT NOT EXCEE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52051290",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD),CONTAINING 85% OR MORE BY WEIGHT OF COTTON,NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 714.29 DECITEX BUT NOT LESS THAN 232.56 DECITEX (EXCEEDING 14 METRIC NUMBER BUT NOT EXCEE…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520513",
+                    "description": "Measuring less than 232.56 decitex but not less than 192 .31 decitex (exceeding 43 metric number but not exceeding 52 metric number)",
+                    "children": [
+                        {
+                            "hsn_code": "52051310",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD),CONTAINING 85% OR MORE BY WEIGHT OF COTTON,NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 232.56 DECITEX BUT NOT LESS THAN 192 .31 DECITEX (EXCEEDING 43 METRIC NUMBER BUT NOT EXCE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52051320",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD),CONTAINING 85% OR MORE BY WEIGHT OF COTTON,NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 232.56 DECITEX BUT NOT LESS THAN 192 .31 DECITEX (EXCEEDING 43 METRIC NUMBER BUT NOT EXCE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52051330",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD),CONTAINING 85% OR MORE BY WEIGHT OF COTTON,NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 232.56 DECITEX BUT NOT LESS THAN 192 .31 DECITEX (EXCEEDING 43 METRIC NUMBER BUT NOT EXCE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52051390",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD),CONTAINING 85% OR MORE BY WEIGHT OF COTTON,NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 232.56 DECITEX BUT NOT LESS THAN 192 .31 DECITEX (EXCEEDING 43 METRIC NUMBER BUT NOT EXCE…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520514",
+                    "description": "Measuring less than 192.31 decitex but not less than 125 decitex (exceeding 52 metric number but not exceeding 80 metric number)",
+                    "children": [
+                        {
+                            "hsn_code": "52051410",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 192.31 DECITEX BUT NOT LESS THAN 125 DECITEX (EXCEEDING 52 METRIC NUMBER BUT NOT EXCEED…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52051420",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 192.31 DECITEX BUT NOT LESS THAN 125 DECITEX (EXCEEDING 52 METRIC NUMBER BUT NOT EXCEED…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52051430",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD),CONTAINING 85% OR MORE BY WEIGHT OF COTTON,NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 192.31 DECITEX BUT NOT LESS THAN 125 DECITEX (EXCEEDING 52 METRIC NUMBER BUT NOT EXCEEDIN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52051490",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD),CONTAINING 85% OR MORE BY WEIGHT OF COTTON,NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 192.31 DECITEX BUT NOT LESS THAN 125 DECITEX (EXCEEDING 52 METRIC NUMBER BUT NOT EXCEEDIN…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520515",
+                    "description": "Measuring less than 125 decitex (exceeding 80 metric number)",
+                    "children": [
+                        {
+                            "hsn_code": "52051510",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 125 DECITEX (EXCEEDING 80 METRIC NUMBER) : GREY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52051520",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 125 DECITEX (EXCEEDING 80 METRIC NUMBER) : BLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52051530",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 125 DECITEX (EXCEEDING 80 METRIC NUMBER) : DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52051590",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 125 DECITEX (EXCEEDING 80 METRIC NUMBER) : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520521",
+                    "description": "Measuring 714.29 decitex or more (not exceeding 14 metric number)",
+                    "children": [
+                        {
+                            "hsn_code": "52052110",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBER) : GREY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52052120",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBER) : BLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52052130",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBER) : DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52052190",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBER) : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520522",
+                    "description": "Measuring less than 714.29 decitex but not less than 232.56 decitex (exceeding 14 metric number but not exceeding 43 metric number)",
+                    "children": [
+                        {
+                            "hsn_code": "52052210",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 714.29 DECITEX BUT NOT LESS THAN 232.56 DECITEX (EXCEEDING 14 METRIC NUMBER BUT NOT EXCEED…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52052220",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 714.29 DECITEX BUT NOT LESS THAN 232.56 DECITEX (EXCEEDING 14 METRIC NUMBER BUT NOT EXCEED…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52052290",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 714.29 DECITEX BUT NOT LESS THAN 232.56 DECITEX (EXCEEDING 14 METRIC NUMBER BUT NOT EXCEED…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520523",
+                    "description": "Measuring less than 232.56 decitex but not less than 192.31 decitex (exceeding 43 metric number but not exceeding 52 metric number)",
+                    "children": [
+                        {
+                            "hsn_code": "52052310",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 232.56 DECITEX BUT NOT LESS THAN 192.31 DECITEX (EXCEEDING 43 METRIC NUMBER BUT NOT EXCEED…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52052320",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 232.56 DECITEX BUT NOT LESS THAN 192.31 DECITEX (EXCEEDING 43 METRIC NUMBER BUT NOT EXCEED…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52052390",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 232.56 DECITEX BUT NOT LESS THAN 192.31 DECITEX (EXCEEDING 43 METRIC NUMBER BUT NOT EXCEED…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520524",
+                    "description": "Measuring less than 192.31 decitex but not less than 125 decitex (exceeding 52 metric number but not exceeding 80 metric number)",
+                    "children": [
+                        {
+                            "hsn_code": "52052410",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 192.31 DECITEX BUT NOT LESS THAN 125 DECITEX (EXCEEDING 52 METRIC NUMBER BUT NOT EXCEEDING…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52052420",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 192.31 DECITEX BUT NOT LESS THAN 125 DECITEX (EXCEEDING 52 METRIC NUMBER BUT NOT EXCEEDING…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52052490",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 192.31 DECITEX BUT NOT LESS THAN 125 DECITEX (EXCEEDING 52 METRIC NUMBER BUT NOT EXCEEDING…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520526",
+                    "description": "Measuring less than 125 decitex but not less than 106.38 decitex (exceeding 80 metric number but not exceeding 94 metric number)",
+                    "children": [
+                        {
+                            "hsn_code": "52052610",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 125 DECITEX BUT NOT LESS THAN 106.38 DECITEX (EXCEEDING 80 METRIC NUMBER BUT NOT EXCEEDING…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52052620",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 125 DECITEX BUT NOT LESS THAN 106.38 DECITEX (EXCEEDING 80 METRIC NUMBER BUT NOT EXCEEDING…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52052690",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 125 DECITEX BUT NOT LESS THAN 106.38 DECITEX (EXCEEDING 80 METRIC NUMBER BUT NOT EXCEEDING…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520527",
+                    "description": "Measuring less than 106.38 decitex but not less than 83.33 decitex (exceeding 94 metric number but not exceeding 120 metric number)",
+                    "children": [
+                        {
+                            "hsn_code": "52052710",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 106.38 DECITEX BUT NOT LESS THAN 83.33 DECITEX (EXCEEDING 94 METRIC NUMBER BUT NOT EXCEEDI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52052720",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 106.38 DECITEX BUT NOT LESS THAN 83.33 DECITEX (EXCEEDING 94 METRIC NUMBER BUT NOT EXCEEDI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52052790",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 106.38 DECITEX BUT NOT LESS THAN 83.33 DECITEX (EXCEEDING 94 METRIC NUMBER BUT NOT EXCEEDI…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520528",
+                    "description": "Measuring less than 83.33 decitex (exceeding 120 metric number)",
+                    "children": [
+                        {
+                            "hsn_code": "52052810",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 83.33 DECITEX (EXCEEDING 120 METRIC NUMBER) : DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52052820",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 83.33 DECITEX (EXCEEDING 120 METRIC NUMBER) : BLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52052890",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 83.33 DECITEX (EXCEEDING 120 METRIC NUMBER) : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520531",
+                    "description": "Measuring per single yarn 714.29 decitex or more (not exceeding 14 metric number per single yarn)",
+                    "children": [
+                        {
+                            "hsn_code": "52053110",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBER PER S…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52053120",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBER PER S…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52053130",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBER PER S…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52053190",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBER PER S…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520532",
+                    "description": "Measuring per single yarn less than 714.29 decitex but not less than 232.56 decitex (exceeding 14 metric number but not exceeding 43 metric number per single yarn)",
+                    "children": [
+                        {
+                            "hsn_code": "52053210",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 714.29 DECITEX BUT NOT LESS THAN 232.56 DECITEX (E…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52053220",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 714.29 DECITEX BUT NOT LESS THAN 232.56 DECITEX (E…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52053290",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 714.29 DECITEX BUT NOT LESS THAN 232.56 DECITEX (E…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520533",
+                    "description": "Measuring per single yarn less than 232.56 decitex but not less than 192.31 decitex (exceeding 43 metric number but not exceeding 52 metric number per single yarn)",
+                    "children": [
+                        {
+                            "hsn_code": "52053310",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 232.56 DECITEX BUT NOT LESS THAN 192.31 DECITEX (E…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52053320",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 232.56 DECITEX BUT NOT LESS THAN 192.31 DECITEX (E…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52053330",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 232.56 DECITEX BUT NOT LESS THAN 192.31 DECITEX (E…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52053390",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 232.56 DECITEX BUT NOT LESS THAN 192.31 DECITEX (E…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520534",
+                    "description": "Measuring per single yarn less than 192.31 decitex but not less than 125 decitex (exceeding 52 metric number but not exceeding 80 metric number per single yarn)",
+                    "children": [
+                        {
+                            "hsn_code": "52053410",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 192.31 DECITEX BUT NOT LESS THAN 125 DECITEX (EXCE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52053420",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 192.31 DECITEX BUT NOT LESS THAN 125 DECITEX (EXCE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52053430",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 192.31 DECITEX BUT NOT LESS THAN 125 DECITEX (EXCE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52053490",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 192.31 DECITEX BUT NOT LESS THAN 125 DECITEX (EXCE…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520535",
+                    "description": "Measuring per single yarn less than 125 decitex (exceeding 80 metric number per single yarn)",
+                    "children": [
+                        {
+                            "hsn_code": "52053510",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 125 DECITEX (EXCEEDING 80 METRIC NUMBER PER SINGLE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52053590",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 125 DECITEX (EXCEEDING 80 METRIC NUMBER PER SINGLE…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520541",
+                    "description": "Measuring per single yarn 714.29 decitex or more (not exceeding 14 metric number per single yarn)",
+                    "children": [
+                        {
+                            "hsn_code": "52054110",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBER PER SIN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52054120",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBER PER SIN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52054130",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBER PER SIN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52054190",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBER PER SIN…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520542",
+                    "description": "Measuring per single yarn less than 714.29 decitex but not less than 232.56 decitex (exceeding 14 metric number but not exceeding 43 metric number per single yarn)",
+                    "children": [
+                        {
+                            "hsn_code": "52054210",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 714.29 DECITEX BUT NOT LESS THAN 232.56 DECITEX (EXC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52054290",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 714.29 DECITEX BUT NOT LESS THAN 232.56 DECITEX (EXC…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520543",
+                    "description": "Measuring per single yarn less than 232.56 decitex but not less than192.31 decitex (exceeding 43 metric number but not exceeding 52 metric number per single yarn)",
+                    "children": [
+                        {
+                            "hsn_code": "52054310",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 232.56 DECITEX BUT NOT LESS THAN 192.31 DECITEX (EXC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52054320",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 232.56 DECITEX BUT NOT LESS THAN 192.31 DECITEX (EXC…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52054390",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 232.56 DECITEX BUT NOT LESS THAN 192.31 DECITEX (EXC…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520544",
+                    "description": "Measuring per single yarn less than 192.31 decitex but not less than 125 decitex (exceeding 52 metric number but not exceeding 80 metric number per single yarn)",
+                    "children": [
+                        {
+                            "hsn_code": "52054410",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 192.31 DECITEX BUT NOT LESS THAN 125 DECITEX (EXCEED…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52054420",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 192.31 DECITEX BUT NOT LESS THAN 125 DECITEX (EXCEED…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52054490",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 192.31 DECITEX BUT NOT LESS THAN 125 DECITEX (EXCEED…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520546",
+                    "description": "Measuring per single yarn less than 125 decitex but not less than 106.38 decitex (exceeding 80 metric number but not exceeding 94 metric number per single yarn)",
+                    "children": [
+                        {
+                            "hsn_code": "52054610",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 125 DECITEX BUT NOT LESS THAN 106.38 DECITEX (EXCEED…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52054620",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 125 DECITEX BUT NOT LESS THAN 106.38 DECITEX (EXCEED…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52054630",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 125 DECITEX BUT NOT LESS THAN 106.38 DECITEX (EXCEED…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52054690",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 125 DECITEX BUT NOT LESS THAN 106.38 DECITEX (EXCEED…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520547",
+                    "description": "Measuring per single yarn less than 106.38 decitex but not less than 83.33 decitex (exceeding 94 metric number but not exceeding 120 metric number per single yarn)",
+                    "children": [
+                        {
+                            "hsn_code": "52054710",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 106.38 DECITEX BUT NOT LESS THAN 83.33 DECITEX (EXCE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52054720",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 106.38 DECITEX BUT NOT LESS THAN 83.33 DECITEX (EXCE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52054730",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 106.38 DECITEX BUT NOT LESS THAN 83.33 DECITEX (EXCE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52054790",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 106.38 DECITEX BUT NOT LESS THAN 83.33 DECITEX (EXCE…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520548",
+                    "description": "Measuring per single yarn less than 83.33 decitex (exceeding 120 metric number per single yarn)",
+                    "children": [
+                        {
+                            "hsn_code": "52054810",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 83.33 DECITEX (EXCEEDING 120 METRIC NUMBER PER SINGL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52054820",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 83.33 DECITEX (EXCEEDING 120 METRIC NUMBER PER SINGL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52054830",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 83.33 DECITEX (EXCEEDING 120 METRIC NUMBER PER SINGL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52054890",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING 85% OR MORE BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 83.33 DECITEX (EXCEEDING 120 METRIC NUMBER PER SINGL…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5206",
+            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – Single yarn, of uncombed fibres :",
+            "children": [
+                {
+                    "hsn_code": "520611",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52061100",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBER)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520612",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52061200",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 714.29 DECITEX BUT NOT LESS THAN 232.56 DECITEX (EXCEEDING 14 METRICNUMBER BUT NOT EX…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520613",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52061300",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 232.56 DECITEX BUT NOT LESS THAN 192.31 DECITEX (EXCEEDING 43 METRICNUMBER BUT NOT EX…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520614",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52061400",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 192.31 DECITEX BUT NOT LESS THAN 125 DECITEX (EXCEEDING 52 METRIC NUMBERBUT NOT EXCEE…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520615",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52061500",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN, OF UNCOMBED FIBRES : MEASURING LESS THAN 125 DECITEX (EXCEEDING 80 METRIC NUMBER)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520621",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52062100",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBER)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520622",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52062200",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 714.29 DECITEX BUT NOT LESS THAN 232.56 DECITEX(EXCEEDING 14 METRICNUMBER BUT NOT EXCEED…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520623",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52062300",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 232.56 DECITEX BUT NOT LESS THAN 192.31 DECITEX(EXCEEDING 43 METRICNUMBER BUT NOT EXCEED…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520624",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52062400",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 192.31 DECITEX BUT NOT LESS THAN 125 DECITEX (EXCEEDING 52 METRICNUMBER BUT NOT EXCEEDIN…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520625",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52062500",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – SINGLE YARN OF COMBED FIBRES : MEASURING LESS THAN 125 DECITEX (EXCEEDING 80 METRIC NUMBER)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520631",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52063100",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBER PER…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520632",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52063200",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 714.29 DECITEX BUT NOT LESS THAN 232.56 DECITEX(…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520633",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52063300",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 232.56 DECITEX BUT NOT LESS THAN 192.31 DECITEX(…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520634",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52063400",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 192.31 DECITEX BUT NOT LESS THAN 125 DECITEX(EXC…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520635",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52063500",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF UNCOMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 125 DECITEX (EXCEEDING 80 METRIC NUMBERPER SINGL…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520641",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52064100",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN 714.29 DECITEX OR MORE (NOT EXCEEDING 14 METRIC NUMBERPER SI…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520642",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52064200",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 714.29 DECITEX BUT NOT LESS THAN 232.56 DECITEX(EX…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520643",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52064300",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 232.56 DECITEX BUT NOT LESS THAN 192.31 DECITEX (E…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520644",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52064400",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 192.31 DECITEX BUT NOT LESS THAN 125 DECITEX(EXCEE…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520645",
+                    "description": "COTTON~Cotton yarn (other than sewing thread),",
+                    "children": [
+                        {
+                            "hsn_code": "52064500",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD), CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, NOT PUT UP FOR RETAIL SALE – MULTIPLE (FOLDED) OR CABLED YARN, OF COMBED FIBRES : MEASURING PER SINGLE YARN LESS THAN 125 DECITEX (EXCEEDING 80 METRIC NUMBER PER SINGLE…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5207",
+            "description": "COTTON YARN (OTHER THAN SEWING THREAD) PUT UP FOR RETAIL SALE",
+            "children": [
+                {
+                    "hsn_code": "520710",
+                    "description": "COTTON~Cotton yarn (other than sewing thread)",
+                    "children": [
+                        {
+                            "hsn_code": "52071000",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD) PUT UP FOR RETAIL SALE CONTAINING 85% OR MORE BY WEIGHT OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520790",
+                    "description": "COTTON~Cotton yarn (other than sewing thread)",
+                    "children": [
+                        {
+                            "hsn_code": "52079000",
+                            "description": "COTTON YARN (OTHER THAN SEWING THREAD) PUT UP FOR RETAIL SALE OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5208",
+            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2 – Unbleached :",
+            "children": [
+                {
+                    "hsn_code": "520811",
+                    "description": "Plain weave, weighing not more than 100 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "52081110",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – UNBLEACHED: PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 : DHOTI",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52081120",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – UNBLEACHED: PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 : SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52081130",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – UNBLEACHED: PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 : SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52081140",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – UNBLEACHED: PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 : CASEMENT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52081190",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – UNBLEACHED: PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520812",
+                    "description": "Plain weave, weighing more than 100 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "52081210",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – UNBLEACHED: PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :DHOTI",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52081220",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – UNBLEACHED: PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52081230",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – UNBLEACHED: PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52081240",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – UNBLEACHED: PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :CASEMENT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52081250",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – UNBLEACHED: PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :SHEETING(TAKIA, LEOPARD FABRICS, OTHER THAN FURNISHING FABRICS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52081260",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – UNBLEACHED: PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :VOILS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52081290",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – UNBLEACHED: PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520813",
+                    "description": "3-thread or 4-thread twill, including cross twill",
+                    "children": [
+                        {
+                            "hsn_code": "52081310",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – UNBLEACHED: 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL : SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52081320",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – UNBLEACHED: 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL : DOBBY FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52081390",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – UNBLEACHED: 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520819",
+                    "description": "Other fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "52081910",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – UNBLEACHED: OTHER FABRICS : DEDSUTI, DOSUTI FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52081990",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – UNBLEACHED: OTHER FABRICS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520821",
+                    "description": "Plain weave, weighing not more than 100 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "52082110",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 : DHOTI",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082120",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 : SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082130",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 : CASEMENT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082140",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 : SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082150",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 : CAMBRICS (INCLUDING MADAPOLLAM AND JACONET)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082160",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 : MULLS (INCLUDING LIMBRIC AND WILLAYA)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082170",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 : MUSLIN (INCLUDING LAWN, MULMUL AND ORGANDI)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082180",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 : VOILS (EXCLUDING LENO FABRICS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082190",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520822",
+                    "description": "Plain weave, weighing more than 100 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "52082210",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :DHOTI",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082220",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082230",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082240",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :CASEMENT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082250",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :CAMBRICS (INCLUDING MADAPOLLAM AND JACONET)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082260",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :LONG CLOTH (INCLUDING CALICO)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082270",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :SHEETING (TAKIA AND THE LIKE)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082280",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :VOILS (EXCLUDING LENO FABRICS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082290",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520823",
+                    "description": "3-thread or 4-thread twill, including cross twill",
+                    "children": [
+                        {
+                            "hsn_code": "52082310",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082320",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :PARMATTA FABRICS (INCLUDING ILESIA, POCKETING, ITALIAN TWILL)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082330",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082390",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520829",
+                    "description": "Other fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "52082910",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : OTHER FABRICS :DHOTI AND SAREE, ZARI BORDERED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082920",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : OTHER FABRICS :DEDSUTI, DOSUTI FABRICS, CERETONNES AND OSAMBURGE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52082990",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- – BLEACHED : OTHER FABRICS :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520831",
+                    "description": "Plain weave, weighing not more than 100 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "52083110",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2:LUNGI",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083121",
+                            "description": "DYED-PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G PER M2 – SAREES OF HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083129",
+                            "description": "DYED – PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G PER M2 -SAREES OTHER THAN HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083130",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2:SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083140",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2:CASEMENT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083150",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2:CAMBRICS (INCLUDING MADAPOLLAM AND JACONET)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083160",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2:MULL (INCLUDING LIMBRIC AND WILLAYA)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083170",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2:MUSLIN (INCLUDING LAWN MULMUL AND ORGANDI) OF CARDED OR COMBED YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083180",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2:VOILS (EXCLUDING LENO FABRICS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083190",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2:OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520832",
+                    "description": "Plain weave, weighing more than 100 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "52083210",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/ M2:LUNGI",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083220",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/ M2:SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083230",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/ M2:SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083240",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/ M2:CASEMENT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083250",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/ M2:BEDTICKING, DOMESTIC",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083260",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/ M2:CAMBRICS (INCLUDING MADAPOLLAM AND JACONET), LONG CLOTH(INCLUDING CALICO) AND VOILS (EXCLUDING LENO FAB…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083270",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/ M2:COATING (INCLUDING SUITING)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083280",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/ M2:FURNISHING FABRICS( EXCLUDING PILE AND CHENILLE FABRICS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083290",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/ M2:OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520833",
+                    "description": "3-thread or 4- thread twill, including cross twill",
+                    "children": [
+                        {
+                            "hsn_code": "52083310",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : 3-THREAD OR 4- THREAD TWILL, INCLUDING CROSS TWILL :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083320",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : 3-THREAD OR 4- THREAD TWILL, INCLUDING CROSS TWILL :COATING (INCLUDING SUITING)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083330",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : 3-THREAD OR 4- THREAD TWILL, INCLUDING CROSS TWILL :SHIRTING (INCLUDING MAZRI)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083390",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : 3-THREAD OR 4- THREAD TWILL, INCLUDING CROSS TWILL :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520839",
+                    "description": "Other fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "52083910",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : OTHER FABRICS :ZARI BORDERED SAREES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52083990",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- DYED : OTHER FABRICS :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520841",
+                    "description": "Plain weave, weighing not more than 100 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "52084110",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 :BLEEDING MADRAS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084120",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 :SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084121",
+                            "description": "OF YARN OF DIFFERENT COLOURS – PALIN WEAVE,WEIGHING NOT MORE THAN 100 G PER M2 – SAREES OF HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084129",
+                            "description": "OF YARN OF DIFFERENT COLOURS – PALIN WEAVE,WEIGHING NOT MORE THAN 100 G PER M2 – SAREES OTHER THAN HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084130",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084140",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 :BED TICKING, DOMESTIC",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084150",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 :FURNISHING FABRICS (EXCLUDING PILE AND CHENILLE FABRICS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084190",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520842",
+                    "description": "Plain weave, weighing more than 100 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "52084210",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :BLEEDING MADRAS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084220",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084230",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084240",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :CASEMENT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084250",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :BED TICKING, DOMESTIC",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084260",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 : FURNISHING FABRICS, OTHER THAN PILE AND CHENILLE FABRIC",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084290",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520843",
+                    "description": "3-thread or 4- thread twill, including cross twill",
+                    "children": [
+                        {
+                            "hsn_code": "52084310",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : 3-THREAD OR 4- THREAD TWILL, INCLUDING CROSS TWILL :BLEADING MADRAS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084320",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : 3-THREAD OR 4- THREAD TWILL, INCLUDING CROSS TWILL :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084330",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : 3-THREAD OR 4- THREAD TWILL, INCLUDING CROSS TWILL :BEDTICKING, DAMASK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084340",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : 3-THREAD OR 4- THREAD TWILL, INCLUDING CROSS TWILL :FLANNELETTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084390",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : 3-THREAD OR 4- THREAD TWILL, INCLUDING CROSS TWILL :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520849",
+                    "description": "Other fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "52084910",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : OTHER FABRICS :ZARI BORDERED SAREES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084921",
+                            "description": "REAL MADRAS HANDKERCHIEFS OF HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084929",
+                            "description": "REAL MADRAS HANDKERCHIEFS – OTHER THAN HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52084990",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- OF YARN OF DIFFERENT COLOURS : OTHER FABRICS :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520851",
+                    "description": "Plain weave, weighing not more than 100 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "52085110",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 :LUNGI",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52085120",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 :SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52085130",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52085140",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 :CASEMENT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52085150",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 :CAMBRICS (INCLUDING MADAPOLLAM AND JACONET)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52085160",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 :MULL (INCLUDING LIMBRIC AND WILLAYA)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52085170",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 :MUSLIN (INCLUDING LAWN MULMUL AND ORGANDI) OF CARDED OR COMBED YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52085180",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 :VOILS (EXCLUDING LENO FABRICS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52085190",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE, WEIGHING NOT MORE THAN 100 G/M2 :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520852",
+                    "description": "Plain weave, weighing more than 100 g/m2",
+                    "children": [
+                        {
+                            "hsn_code": "52085210",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :LUNGI",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52085220",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52085230",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52085240",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :CASEMENT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52085250",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :CAMBRICS (INCLUDING MADAPOLLAM AND JACONET)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52085260",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :MULL (INCLUDING LIMBRIC AND WILLAYA)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52085270",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :MUSLIN (INCLUDING LAWN MULMUL AND ORGANDI) OF CARDED OR COMBED YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52085280",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :VOILS (EXCLUDING LENO FABRICS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52085290",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE, WEIGHING MORE THAN 100 G/M2 :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520859",
+                    "description": "Others fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "52085910",
+                            "description": "Zari bordered sarees",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52085920",
+                            "description": "OTHER FABRICS, SAREES,HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52085990",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : OTHER FABRICS :OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5209",
+            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M 2 – Unbleached :",
+            "children": [
+                {
+                    "hsn_code": "520911",
+                    "description": "Plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "52091111",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :PLAIN WEAVE : HANDLOOM : DHOTI",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52091112",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :PLAIN WEAVE : HANDLOOM : SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52091113",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :PLAIN WEAVE : HANDLOOM : CASEMENT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52091114",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :PLAIN WEAVE : HANDLOOM : SHEETING (TAKIA, LEOPARD CLOTH AND OTHER THAN FURNISHING)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52091119",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :PLAIN WEAVE : HANDLOOM : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52091190",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :PLAIN WEAVE : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520912",
+                    "description": "3-thread or 4-thread twill, including cross twill",
+                    "children": [
+                        {
+                            "hsn_code": "52091210",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL:SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52091220",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL:SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52091230",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL:FURNISHING FABRICS (EXCLUDING PILE AND CHENILLE FABRICS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52091240",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL:SEERSUCKER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52091250",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL:CANVAS, INCLUDING DUCK  CARDED OR COMBED YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52091260",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL:FLANNELETTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52091270",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL:SHETTING (TAKIA, LEOPARD CLOTH)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52091290",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL:OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520919",
+                    "description": "COTTON~Woven fabrics of cotton, containing 85%",
+                    "children": [
+                        {
+                            "hsn_code": "52091900",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :OTHER FABRICS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520921",
+                    "description": "Plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "52092110",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – BLEACHED : PLAIN WEAVE :SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52092120",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – BLEACHED : PLAIN WEAVE : SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52092130",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – BLEACHED : PLAIN WEAVE : FURNISHING FABRICS (EXCLUDING PILE AND CHENILLE FABRICS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52092140",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – BLEACHED : PLAIN WEAVE : SEERSUCKER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52092150",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – BLEACHED : PLAIN WEAVE : CANVAS (INCLUDING DUCK) OF CARDED OR COMBED YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52092160",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – BLEACHED : PLAIN WEAVE :DHOTI",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52092170",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – BLEACHED : PLAIN WEAVE :FLANNELLETE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52092180",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – BLEACHED : PLAIN WEAVE :SHEETING( TAKIA, LEOPARDCLOTH)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52092190",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – BLEACHED : PLAIN WEAVE :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520922",
+                    "description": "3-thread or 4-thread twill, including cross twill",
+                    "children": [
+                        {
+                            "hsn_code": "52092210",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – BLEACHED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52092220",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – BLEACHED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :FURNISHING FABRICS (EXCLUDING PILE AND CHENILLE FABRICS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52092230",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – BLEACHED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :DRILL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52092290",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – BLEACHED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520929",
+                    "description": "Other fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "52092910",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – BLEACHED : OTHER FABRICS :DHOTI AND SAREE, ZARI BORDERED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52092920",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – BLEACHED : OTHER FABRICS :DEDSUTI, DOSUTI FABRICS, CERETONNES AND OSAMBURGE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52092990",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2 – BLEACHED : OTHER FABRICS :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520931",
+                    "description": "Plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "52093110",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- DYED : PLAIN WEAVE :LUNGI",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52093120",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- DYED : PLAIN WEAVE :SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52093130",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- DYED : PLAIN WEAVE :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52093140",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- DYED : PLAIN WEAVE :FURNISHING FABRICS(EXCLUDING PILE AND CHENILLE FABRICS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52093150",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- DYED : PLAIN WEAVE :SEERSUCKER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52093160",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- DYED : PLAIN WEAVE :BEDTICKING, DOMESTIC(OTHER THAN HAND DYED)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52093170",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- DYED : PLAIN WEAVE :CANVAS (INCLUDING DUCK), OF CARDED OR COMBED YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52093180",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- DYED : PLAIN WEAVE :FLANNELLETE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52093190",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- DYED : PLAIN WEAVE :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520932",
+                    "description": "3-thread or 4-thread twill, including cross twill",
+                    "children": [
+                        {
+                            "hsn_code": "52093210",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- DYED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52093220",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- DYED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :FURNISHING FABRICS(EXCLUDING PILE AND CHENILLE FABRICS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52093230",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- DYED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :DRILL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52093290",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- DYED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520939",
+                    "description": "Other fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "52093910",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- DYED : OTHER FABRICS :ZARI BORDERED SAREES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52093990",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- DYED : OTHER FABRICS :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520941",
+                    "description": "Plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "52094110",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- – OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :BLEEDING MADRAS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52094120",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- – OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52094130",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- – OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52094140",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- – OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :FURNISHING FABRICS (EXCLUDING PILE AND CHENILLE FABRICS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52094150",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- – OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :SEERSUCKER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52094160",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- – OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :BEDTICKING, DOMESTIC (OTHER THAN HAND DYED)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52094170",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- – OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :FLANNELETTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52094190",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- – OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520942",
+                    "description": "COTTON~Woven fabrics of cotton, containing 85%",
+                    "children": [
+                        {
+                            "hsn_code": "52094200",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- – OF YARNS OF DIFFERENT COLOURS : DENIM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520943",
+                    "description": "Other fabrics of 3-thread or 4-thread twill, including cross twill",
+                    "children": [
+                        {
+                            "hsn_code": "52094310",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- – OF YARNS OF DIFFERENT COLOURS : OTHER FABRICS OF 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL : BLEEDING MADRAS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52094320",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- – OF YARNS OF DIFFERENT COLOURS : OTHER FABRICS OF 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL : SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52094330",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- – OF YARNS OF DIFFERENT COLOURS : OTHER FABRICS OF 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL : FURNISHING FABRICS (EXCLUDING PILE AND CHENILLE FABRI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52094340",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- – OF YARNS OF DIFFERENT COLOURS : OTHER FABRICS OF 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL : COATING (INCLUDING SUITING)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52094390",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- – OF YARNS OF DIFFERENT COLOURS : OTHER FABRICS OF 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520949",
+                    "description": "Other fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "52094910",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- – OF YARNS OF DIFFERENT COLOURS : OTHER FABRICS :ZARI BORDERED SARI",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52094990",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- – OF YARNS OF DIFFERENT COLOURS : OTHER FABRICS :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520951",
+                    "description": "Plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "52095111",
+                            "description": "LUNGIS OF HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52095119",
+                            "description": "LUNGIS – OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52095120",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE :SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52095130",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52095140",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE :FURNISHING FABRICS (EXCLUDING PILE AND CHENILLE FABRICS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52095150",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE :SEERSUCKER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52095160",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE :BEDTICKING, DOMESTIC",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52095170",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE :FLANNELETTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52095190",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520952",
+                    "description": "3-thread or 4-thread twill, including cross twill",
+                    "children": [
+                        {
+                            "hsn_code": "52095210",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- PRINTED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52095220",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- PRINTED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :FURNISHING FABRICS (EXCLUDING PILE AND CHENILLE FABRICS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52095290",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- PRINTED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "520959",
+                    "description": "Other fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "52095910",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- PRINTED : OTHER FABRICS :ZARI BORDERED SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52095990",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING 85% OR MORE BY WEIGHT OF COTTON, WEIGHING MORE THAN 200 G/M2- PRINTED : OTHER FABRICS :OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5210",
+            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M 2 – Unbleached :",
+            "children": [
+                {
+                    "hsn_code": "521011",
+                    "description": "Plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "52101110",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- UNBLEACHED : PLAIN WEAVE :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52101120",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- UNBLEACHED : PLAIN WEAVE :SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52101190",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- UNBLEACHED : PLAIN WEAVE :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521019",
+                    "description": "COTTON~Woven fabrics of cotton, containing less than 85% by weight of cotton, mixed mainly or solely with man-made fibres, weighing not more than 200 g/m~   Other fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "52101900",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- UNBLEACHED : OTHER FABRICS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521021",
+                    "description": "Plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "52102110",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- BLEACHED :PLAIN WEAVE :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52102120",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- BLEACHED :PLAIN WEAVE :POPLIN AND BROAD FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52102130",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- BLEACHED :PLAIN WEAVE :SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52102140",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- BLEACHED :PLAIN WEAVE :SHIRTING (INCLUDING MAZRI)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52102150",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- BLEACHED :PLAIN WEAVE :VOILE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52102190",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- BLEACHED :PLAIN WEAVE :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521029",
+                    "description": "Other fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "52102910",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- BLEACHED :OTHER FABRICS :DHOTI AND SAREE, ZARI BORDERED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52102920",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- BLEACHED :OTHER FABRICS :DEDSUTI, DOSUTI, CERETONNES AND OSAMBURGE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52102990",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- BLEACHED :OTHER FABRICS :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521031",
+                    "description": "Plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "52103110",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52103120",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE :COATING (INCLUDING SUITINGS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52103130",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE :FURNISHING FABRICS (EXCLUDING PILE AND CHENILLE FABRICS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52103140",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE :POPLIN AND BROAD FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52103150",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE :SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52103160",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE :VOILS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52103190",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- DYED : PLAIN WEAVE :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521032",
+                    "description": "3-thread or 4-thread twill, including cross twill",
+                    "children": [
+                        {
+                            "hsn_code": "52103210",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- DYED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :CREPE FABRICS INCLUDING CREPE CHECKS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52103220",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- DYED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52103230",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- DYED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :BEDTICKING, DAMASK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52103239",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- DYED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52103290",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521039",
+                    "description": "Other fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "52103910",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- DYED : OTHER FABRICS :ZARI BORDERED SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52103990",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- DYED : OTHER FABRICS :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521041",
+                    "description": "Plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "52104110",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :BLEEDING MADRAS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52104120",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :CREPE FABRICS (EXCLUDING CREPE CHECKS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52104130",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52104140",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :SUITINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52104150",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :POPLIN AND BROAD FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52104160",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52104170",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :VOILS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52104190",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521049",
+                    "description": "Other fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "52104910",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- OF YARNS OF DIFFERENT COLOURS : OTHER FABRICS :ZARI BORDERED SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52104990",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- OF YARNS OF DIFFERENT COLOURS : OTHER FABRICS :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521051",
+                    "description": "Plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "52105110",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52105120",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE :CASEMENT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52105130",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE :SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52105140",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE :POPLIN AND BROAD FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52105150",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE :VOILS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52105190",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : PLAIN WEAVE :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521059",
+                    "description": "Other fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "52105910",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : OTHER FABRICS :ZARI BORDERED SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52105990",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING NOT MORE THAN 200 G/M2- PRINTED : OTHER FABRICS :OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5211",
+            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – Unbleached :",
+            "children": [
+                {
+                    "hsn_code": "521111",
+                    "description": "Plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "52111110",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :PLAIN WEAVE :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52111120",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :PLAIN WEAVE :SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52111190",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :PLAIN WEAVE :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521112",
+                    "description": "3-thread or 4-thread twill, including cross twill",
+                    "children": [
+                        {
+                            "hsn_code": "52111210",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :3-THREAD OR 4-THREAD TWILL,` INCLUDING CROSS TWILL :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52111220",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :3-THREAD OR 4-THREAD TWILL,` INCLUDING CROSS TWILL :TWILL, NOT ELSEWHERE SPECIFIED (INCLUDING GA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52111230",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :3-THREAD OR 4-THREAD TWILL,` INCLUDING CROSS TWILL :DAMASK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52111290",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – UNBLEACHED :3-THREAD OR 4-THREAD TWILL,` INCLUDING CROSS TWILL :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521119",
+                    "description": "COTTON~Woven fabrics of cotton, containing less than 85% by weight of cotton, mixed mainly or solely with man-made fibres, weighing more than 200 g/~Other fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "52111900",
+                            "description": "OTHER FABRICS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521120",
+                    "description": "Bleached",
+                    "children": [
+                        {
+                            "hsn_code": "52112010",
+                            "description": "BLEACHED SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52112020",
+                            "description": "BLEACHED CANVAS (INCLUDING DUCK) OF CARDED OR COMBED YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52112030",
+                            "description": "BLEACHED FLANNELETTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52112040",
+                            "description": "BLEACHED SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52112050",
+                            "description": "BLEACHED CREPE FABRICS INCLUDING CREPE CHECKS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52112060",
+                            "description": "BLEACHED TWILL FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52112091",
+                            "description": "OTHER BLEACHED – ZARI BORDED SARI",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52112092",
+                            "description": "OTHER BLEACHED – DEDSUTTI, DOSUTI, CERETONNES AND OSAMBURGE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52112099",
+                            "description": "OTHER BLEACHED-OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521131",
+                    "description": "Plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "52113110",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – DYED : PLAIN WEAVE :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52113120",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – DYED : PLAIN WEAVE :CANVAS (INCLUDING DUCK) OF CARDED OR COMBED YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52113130",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – DYED : PLAIN WEAVE :COATING (INCLUDING SUITINGS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52113140",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – DYED : PLAIN WEAVE :FLANNELLETTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52113150",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – DYED : PLAIN WEAVE :SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52113190",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – DYED : PLAIN WEAVE :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521132",
+                    "description": "3-thread or 4-thread twill, including cross twill",
+                    "children": [
+                        {
+                            "hsn_code": "52113210",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – DYED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :CREPE FABRICS INCLUDING CREPE CHECKS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52113220",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – DYED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52113230",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – DYED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :TWILL, NOT ELSEWHERE SPECIFIED (INCLUDING GABERDINE)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52113240",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – DYED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :TROUSERS OR PANT FABRICS (EXCLUDING JEANS AND CREPE)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52113290",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – DYED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521139",
+                    "description": "Other fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "52113910",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – DYED : OTHER FABRICS :ZARI BORDERED SAREES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52113990",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – DYED : OTHER FABRICS :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521141",
+                    "description": "Plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "52114110",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :BLEEDING MADRAS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52114120",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :CHECK SHIRTING (EXCLUDING CREPE CHECKS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52114130",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :SHIRTING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52114140",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :SUITINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52114150",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :FLANNELETTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52114160",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52114170",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :PARACHUTE FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52114190",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – OF YARNS OF DIFFERENT COLOURS : PLAIN WEAVE :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521143",
+                    "description": "Other fabrics of 3-thread or 4-thread twill, including cross twill",
+                    "children": [
+                        {
+                            "hsn_code": "52114310",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – OF YARNS OF DIFFERENT COLOURS : OTHER FABRICS OF 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL : BLEEDIN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52114320",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – OF YARNS OF DIFFERENT COLOURS : OTHER FABRICS OF 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL : CREPE F…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52114330",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – OF YARNS OF DIFFERENT COLOURS : OTHER FABRICS OF 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL : SHIRTIN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52114340",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – OF YARNS OF DIFFERENT COLOURS : OTHER FABRICS OF 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL : SUITINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52114390",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – OF YARNS OF DIFFERENT COLOURS : OTHER FABRICS OF 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521149",
+                    "description": "Other fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "52114910",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – OF YARNS OF DIFFERENT COLOURS : OTHER FABRICS :ZARI BORDERED SAREES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52114990",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – OF YARNS OF DIFFERENT COLOURS : OTHER FABRICS :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521151",
+                    "description": "Plain weave",
+                    "children": [
+                        {
+                            "hsn_code": "52115110",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – PRINTED : PLAIN WEAVE :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52115120",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – PRINTED : PLAIN WEAVE :FURNISHING FABRICS (EXCLUDING PILE AND CHENILLE FABRICS)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52115130",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – PRINTED : PLAIN WEAVE :FLANNELETTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52115140",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – PRINTED : PLAIN WEAVE :LONG CLOTH (CHINTZ)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52115150",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – PRINTED : PLAIN WEAVE :SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52115190",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – PRINTED : PLAIN WEAVE :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521152",
+                    "description": "3-thread or 4-thread twill, including cross twill",
+                    "children": [
+                        {
+                            "hsn_code": "52115210",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – PRINTED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :CREPE FABRICS INCLUDING CREPE CHECKS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52115220",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – PRINTED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :SHIRTING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52115230",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – PRINTED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :TWILL, NOT ELSEWHERE SPECIFIED (INCLUDING GABER…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52115290",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – PRINTED : 3-THREAD OR 4-THREAD TWILL, INCLUDING CROSS TWILL :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521159",
+                    "description": "Other fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "52115910",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – PRINTED : OTHER FABRICS :ZARI BORDERED SAREE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "52115990",
+                            "description": "WOVEN FABRICS OF COTTON, CONTAINING LESS THAN 85% BY WEIGHT OF COTTON, MIXED MAINLY OR SOLELY WITH MAN-MADE FIBRES, WEIGHING MORE THAN 200 G/M2 – PRINTED : OTHER FABRICS :OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5212",
+            "description": "OTHER WOVEN FABRICS OF COTTON – Weighing not more than 200 g/m2  :",
+            "children": [
+                {
+                    "hsn_code": "521211",
+                    "description": "COTTON~Other woven fabrics of cotton~Unbleached",
+                    "children": [
+                        {
+                            "hsn_code": "52121100",
+                            "description": "OTHER WOVEN FABRICS OF COTTON – WEIGHING NOT MORE THAN 200 G/M2 : UNBLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521212",
+                    "description": "COTTON~Other woven fabrics of cotton~Bleached",
+                    "children": [
+                        {
+                            "hsn_code": "52121200",
+                            "description": "OTHER WOVEN FABRICS OF COTTON – WEIGHING NOT MORE THAN 200 G/M2 : BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521213",
+                    "description": "COTTON~Other woven fabrics of cotton~Dyed",
+                    "children": [
+                        {
+                            "hsn_code": "52121300",
+                            "description": "OTHER WOVEN FABRICS OF COTTON – WEIGHING NOT MORE THAN 200 G/M2 : DYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521214",
+                    "description": "COTTON~Other woven fabrics of cotton~Of yarns of different colours",
+                    "children": [
+                        {
+                            "hsn_code": "52121400",
+                            "description": "OTHER WOVEN FABRICS OF COTTON – WEIGHING NOT MORE THAN 200 G/M2 : OF YARNS OF DIFFERENT COLOURS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521215",
+                    "description": "COTTON~Other woven fabrics of cotton~Printed",
+                    "children": [
+                        {
+                            "hsn_code": "52121500",
+                            "description": "OTHER WOVEN FABRICS OF COTTON – WEIGHING NOT MORE THAN 200 G/M2 : PRINTED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521221",
+                    "description": "COTTON~Other woven fabrics of cotton~Unbleached",
+                    "children": [
+                        {
+                            "hsn_code": "52122100",
+                            "description": "OTHER WOVEN FABRICS OF COTTON – WEIGHING MORE THAN 200 G/M2 : UNBLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521222",
+                    "description": "COTTON~Other woven fabrics of cotton~Bleached",
+                    "children": [
+                        {
+                            "hsn_code": "52122200",
+                            "description": "OTHER WOVEN FABRICS OF COTTON – WEIGHING MORE THAN 200 G/M2 : BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521223",
+                    "description": "COTTON~Other woven fabrics of cotton~Dyed",
+                    "children": [
+                        {
+                            "hsn_code": "52122300",
+                            "description": "OTHER WOVEN FABRICS OF COTTON – WEIGHING MORE THAN 200 G/M2 : DYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521224",
+                    "description": "COTTON~Other woven fabrics of cotton~Of yarns of different colours",
+                    "children": [
+                        {
+                            "hsn_code": "52122400",
+                            "description": "OTHER WOVEN FABRICS OF COTTON – WEIGHING MORE THAN 200 G/M2 : OF YARNS OF DIFFERENT COLOURS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "521225",
+                    "description": "COTTON~Other woven fabrics of cotton~Printed",
+                    "children": [
+                        {
+                            "hsn_code": "52122500",
+                            "description": "OTHER WOVEN FABRICS OF COTTON – WEIGHING MORE THAN 200 G/M2 : PRINTED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

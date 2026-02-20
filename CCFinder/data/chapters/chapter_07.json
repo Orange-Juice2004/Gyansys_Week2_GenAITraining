@@ -1,0 +1,1095 @@
+{
+    "chapter": "07",
+    "chapter_name": "Edible Vegetables and Certain Roots and Tubers",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-7-edible-vegetables-and-certain-roots-and-tubers/",
+    "hsn_tree": [
+        {
+            "hsn_code": "0701",
+            "description": "POTATOES, FRESH OR CHILLED",
+            "children": [
+                {
+                    "hsn_code": "070110",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Potatoes, fresh or chilled~Seed",
+                    "children": [
+                        {
+                            "hsn_code": "07011000",
+                            "description": "POTATOES, FRESH OR CHILLED SEED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070190",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Potatoes, fresh or chilled~Other",
+                    "children": [
+                        {
+                            "hsn_code": "07019000",
+                            "description": "POTATOES, FRESH OR CHILLED OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0702",
+            "description": "TOMATOES, FRESH OR CHILLED",
+            "children": [
+                {
+                    "hsn_code": "070200",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Tomatoes, fresh or chilled~Tomatoes, fresh or chilled",
+                    "children": [
+                        {
+                            "hsn_code": "07020000",
+                            "description": "TOMATOES, FRESH OR CHILLED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0703",
+            "description": "ONIONS, SHALLOTS, GARLIC, LEEKS AND OTHER ALLIACEOUS VEGETABLES, FRESH OR CHILLED",
+            "children": [
+                {
+                    "hsn_code": "070310",
+                    "description": "Onions and shallots",
+                    "children": [
+                        {
+                            "hsn_code": "07031010",
+                            "description": "ONIONS, SHALLOTS, GARLIC, LEEKS AND OTHERALLIACEOUS VEGETABLES, FRESH OR CHILLED ONIONS AND SHALLOTS ONIONS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07031011",
+                            "description": "Rose onion",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07031019",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07031020",
+                            "description": "ONIONS, SHALLOTS, GARLIC, LEEKS AND OTHERALLIACEOUS VEGETABLES, FRESH OR CHILLED ONIONS AND SHALLOTS SHALLOTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07031090",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070320",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Onions, shallots, garlic, leeks and other alliaceous vegetables, fresh or chilled~Garlic",
+                    "children": [
+                        {
+                            "hsn_code": "07032000",
+                            "description": "ONIONS, SHALLOTS, GARLIC, LEEKS AND OTHERALLIACEOUS VEGETABLES, FRESH OR CHILLED GARLIC",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070390",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Onions, shallots, garlic, leeks and other alliaceous vegetables, fresh or chilled~Leeks and other alliaceous vegetables",
+                    "children": [
+                        {
+                            "hsn_code": "07039000",
+                            "description": "ONIONS, SHALLOTS, GARLIC, LEEKS AND OTHERALLIACEOUS VEGETABLES, FRESH OR CHILLED LEEKS AND OTHER ALLIACEOUS VEGETABLES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0704",
+            "description": "CABBAGES, CAULIFLOWERS, KOHLRABI, KALE AND SIMILAR EDIBLE BRASSICAS, FRESH OR CHILLED",
+            "children": [
+                {
+                    "hsn_code": "070410",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Cabbages, cauliflowers, kohlrabi, kale and similar edible brassicas, fresh or",
+                    "children": [
+                        {
+                            "hsn_code": "07041000",
+                            "description": "CABBAGES, CAULIFLOWERS, KOHLRABI, KALEAND SIMILAR EDIBLE BRASSICAS, FRESH ORCHILLED – CAULIFLOWERS AND BROCCOLI",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070420",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Cabbages, cauliflowers, kohlrabi, kale and similar edible brassicas, fresh or",
+                    "children": [
+                        {
+                            "hsn_code": "07042000",
+                            "description": "CABBAGES, CAULIFLOWERS, KOHLRABI, KALEAND SIMILAR EDIBLE BRASSICAS, FRESH ORCHILLED BRUSSELS SPROUTS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070490",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Cabbages, cauliflowers, kohlrabi, kale and similar edible brassicas, fresh or",
+                    "children": [
+                        {
+                            "hsn_code": "07049000",
+                            "description": "CABBAGES, CAULIFLOWERS, KOHLRABI, KALEAND SIMILAR EDIBLE BRASSICAS, FRESH ORCHILLED OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0705",
+            "description": "LETTUCE (LACTUCASATIVA) AND CHICORY (CICHORIUM SPP.), FRESH OR CHILLED",
+            "children": [
+                {
+                    "hsn_code": "070511",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Lettuce (lactucasativa) and chicory",
+                    "children": [
+                        {
+                            "hsn_code": "07051100",
+                            "description": "LETTUCE (LACTUCASATIVA) AND CHICORY(CICHORIUM SPP. ), FRESH OR CHILLED LETTUCE : CABBAGE LETTUCE (HEAD LETTUCE)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070519",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Lettuce (lactucasativa) and chicory",
+                    "children": [
+                        {
+                            "hsn_code": "07051900",
+                            "description": "LETTUCE (LACTUCASATIVA) AND CHICORY(CICHORIUM SPP. ), FRESH OR CHILLED LETTUCE : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070521",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Lettuce (lactucasativa) and chicory",
+                    "children": [
+                        {
+                            "hsn_code": "07052100",
+                            "description": "LETTUCE (LACTUCASATIVA) AND CHICORY(CICHORIUM SPP. ), FRESH OR CHILLED CHICORY WITLOOF CHICORY (CICHORIUM INTYBUS VAR. FOLIOSUM)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070529",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Lettuce (lactucasativa) and chicory",
+                    "children": [
+                        {
+                            "hsn_code": "07052900",
+                            "description": "LETTUCE (LACTUCASATIVA) AND CHICORY(CICHORIUM SPP. ), FRESH OR CHILLEDCHICORY OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0706",
+            "description": "CARROTS, TURNIPS, SALAD BEETROOT, SALSIFY, CELERIAC, RADISHES AND SIMILAR EDIBLE ROOTS, FRESH OR CHILLED",
+            "children": [
+                {
+                    "hsn_code": "070610",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Carrots, turnips, salad beetroot, salsify,",
+                    "children": [
+                        {
+                            "hsn_code": "07061000",
+                            "description": "CARROTS, TURNIPS, SALAD BEETROOT, SALSIFY,CELERIAC, RADISHES AND SIMILAR EDIBLEROOTS, FRESH OR CHILLEDCARROTS AND TURNIPS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070690",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "07069010",
+                            "description": "CARROTS, TURNIPS, SALAD BEETROOT, SALSIFY,CELERIAC, RADISHES AND SIMILAR EDIBLEROOTS, FRESH OR CHILLED OTHER : HORSE RADISH",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07069020",
+                            "description": "CARROTS, TURNIPS, SALAD BEETROOT, SALSIFY,CELERIAC, RADISHES AND SIMILAR EDIBLEROOTS, FRESH OR CHILLED OTHER OTHER RADISH",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07069030",
+                            "description": "CARROTS, TURNIPS, SALAD BEETROOT, SALSIFY,CELERIAC, RADISHES AND SIMILAR EDIBLEROOTS, FRESH OR CHILLED OTHER SALAD BEETROOT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07069090",
+                            "description": "CARROTS, TURNIPS, SALAD BEETROOT, SALSIFY,CELERIAC, RADISHES AND SIMILAR EDIBLEROOTS, FRESH OR CHILLED OTHER OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0707",
+            "description": "CUCUMBERS OR GHERKINS, FRESH OR CHILLED",
+            "children": [
+                {
+                    "hsn_code": "070700",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Cucumbers or gherkins, fresh or chilled~Cucumbers or gherkins, fresh or chilled",
+                    "children": [
+                        {
+                            "hsn_code": "07070000",
+                            "description": "CUCUMBERS OR GHERKINS, FRESH OR CHILLED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0708",
+            "description": "LEGUMINOUS VEGETABLES, SHELLED OR UNSHELLED, FRESH OR CHILLED",
+            "children": [
+                {
+                    "hsn_code": "070810",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Leguminous vegetables, shelled or",
+                    "children": [
+                        {
+                            "hsn_code": "07081000",
+                            "description": "LEGUMINOUS VEGETABLES, SHELLED ORUNSHELLED, FRESH OR CHILLED PEAS (PISUM SATIVUM)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070820",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Leguminous vegetables, shelled or",
+                    "children": [
+                        {
+                            "hsn_code": "07082000",
+                            "description": "LEGUMINOUS VEGETABLES, SHELLED ORUNSHELLED, FRESH OR CHILLED BEANS (VIGNA SPP., PHASEOLUS SPP.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070890",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Leguminous vegetables, shelled or",
+                    "children": [
+                        {
+                            "hsn_code": "07089000",
+                            "description": "LEGUMINOUS VEGETABLES, SHELLED ORUNSHELLED, FRESH OR CHILLED OTHER LEGUMINOUS VEGETABLES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0709",
+            "description": "OTHER VEGETABLES, FRESH OR CHILLED",
+            "children": [
+                {
+                    "hsn_code": "070920",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Other vegetables, fresh or chilled~Asparagus",
+                    "children": [
+                        {
+                            "hsn_code": "07092000",
+                            "description": "OTHER VEGETABLES, FRESH OR CHILLED ASPARAGUS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070930",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Other vegetables, fresh or chilled~Aubergines (egg-plants)",
+                    "children": [
+                        {
+                            "hsn_code": "07093000",
+                            "description": "OTHER VEGETABLES, FRESH OR CHILLED AUBERGINES (EGG PLANTS)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070940",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Other vegetables, fresh or chilled~Celery other than celeraic",
+                    "children": [
+                        {
+                            "hsn_code": "07094000",
+                            "description": "OTHER VEGETABLES, FRESH OR CHILLED CELERY OTHER THAN CELERIAC",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070951",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Other vegetables, fresh or chilled~Mushrooms of the genus agaricus",
+                    "children": [
+                        {
+                            "hsn_code": "07095100",
+                            "description": "OTHER VEGETABLES, FRESH OR CHILLED MUSHROOMS AND TRUFFLES MUSHROOMS OF THE GENUS AGARICUS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070952",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Other vegetables, fresh or chilled~Mushrooms of the genus Boletus",
+                    "children": [
+                        {
+                            "hsn_code": "07095200",
+                            "description": "OTHER VEGETABLES, FRESH OR CHILLED -MUSHROOMS OF THE GENUS BOLETUS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070953",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Other vegetables, fresh or chilled~Mushrooms of the genus Cantharellus",
+                    "children": [
+                        {
+                            "hsn_code": "07095300",
+                            "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Other vegetables, fresh or chilled~Mushrooms of the genus Cantharellus~Mushrooms of the genus Cantharellus",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070954",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Other vegetables, fresh or chilled~Shiitake (Lentinus edodes)",
+                    "children": [
+                        {
+                            "hsn_code": "07095400",
+                            "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Other vegetables, fresh or chilled~Shiitake (Lentinus edodes)~Shiitake (Lentinus edodes)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070955",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Other vegetables, fresh or chilled~Matsutake (Tricholoma matsutake, Tricholoma magnivelare, Tricholoma anatolicum, Tricholoma dulciolens, Tricholoma caligatum)",
+                    "children": [
+                        {
+                            "hsn_code": "07095500",
+                            "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Other vegetables, fresh or chilled~Matsutake (Tricholoma matsutake, Tricholoma magnivelare, Tricholoma anatolicum, Tricholoma dulciolens, Tricholoma caligatum)~Matsutake (Tricholoma matsutake, Tricholoma mag…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070956",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Other vegetables, fresh or chilled~Truffles (Tuber spp.)",
+                    "children": [
+                        {
+                            "hsn_code": "07095600",
+                            "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Other vegetables, fresh or chilled~Truffles (Tuber spp.)~Truffles (Tuber spp.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070959",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Other vegetables, fresh or chilled~Other",
+                    "children": [
+                        {
+                            "hsn_code": "07095900",
+                            "description": "OTHER VEGETABLES, FRESH OR CHILLED MUSHROOMS AND TRUFFLES OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070960",
+                    "description": "Fruits of the genus Capsicum or of the genus pimenta",
+                    "children": [
+                        {
+                            "hsn_code": "07096010",
+                            "description": "OTHER VEGETABLES, FRESH OR CHILLED FRUITS OF THE GENUS CAPSICUM OR OF THEGENUS PIMENTA : GREEN CHILLY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07096090",
+                            "description": "OTHER VEGETABLES, FRESH OR CHILLED FRUITS OF THE GENUS CAPSICUM OR OF THEGENUS PIMENTA : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070970",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Other vegetables, fresh or chilled~Spinach, New Zealand spinach and orache spinach (garden spinach)",
+                    "children": [
+                        {
+                            "hsn_code": "07097000",
+                            "description": "OTHER VEGETABLES, FRESH OR CHILLED SPINACH, NEW ZEALAND SPINACH AND ORACHE SPINACH (GARDEN SPINACH)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070990",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "07099090",
+                            "description": "OTHER VEGETABLES, FRESH OR CHILLED OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070991",
+                    "description": "other testing",
+                    "children": [
+                        {
+                            "hsn_code": "07099100",
+                            "description": "OTHER VEGETABLES,FRESH OR CHILLED – OTHER –GLOBE ARTICHOKES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070992",
+                    "description": "other",
+                    "children": [
+                        {
+                            "hsn_code": "07099200",
+                            "description": "OTHER VEGETABLES,FRESH OR CHILLED – OTHER –OLIVES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070993",
+                    "description": "Pumpkins, squash and guards (Cucurbita spp.)",
+                    "children": [
+                        {
+                            "hsn_code": "07099300",
+                            "description": "OTHER VEGETABLES,FRESH OR CHILLED – OTHER –PUMPKINS,SQUASH AND GOURDS (CUCURBITA SPP.)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07099310",
+                            "description": "pumpkins",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07099320",
+                            "description": "squash",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07099330",
+                            "description": "Bitter guard",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07099340",
+                            "description": "Bottle guard",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07099350",
+                            "description": "Snake guard",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07099360",
+                            "description": "Coccinia (Kundru)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07099390",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "070999",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "07099910",
+                            "description": "OTHER VEGETABLES,FRESH OR CHILLED – OTHER –OTHER—GREEN PEPPER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07099920",
+                            "description": "OTHER VEGETABLES,FRESH OR CHILLED – OTHER –OTHER—MIXED VEGETABLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07099930",
+                            "description": "Okra/Lady finger (Bhindi)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07099990",
+                            "description": "OTHER VEGETABLES,FRESH OR CHILLED – OTHER –OTHER—OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0710",
+            "description": "VEGETABLES (UNCOOKED OR COOKED BY STEAMING OR BOILING IN WATER), FROZEN",
+            "children": [
+                {
+                    "hsn_code": "071010",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Vegetables (uncooked or cooked by steaming or boiling in water), frozen~Potatoes",
+                    "children": [
+                        {
+                            "hsn_code": "07101000",
+                            "description": "VEGETABLES (UNCOOKED OR COOKED BYSTEAMING OR BOILING IN WATER), FROZEN POTATOES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071021",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Vegetables (uncooked or cooked by steaming or boiling in water), frozen~Peas (Pisum sativum)",
+                    "children": [
+                        {
+                            "hsn_code": "07102100",
+                            "description": "VEGETABLES (UNCOOKED OR COOKED BYSTEAMING OR BOILING IN WATER), FROZEN LEGUMINOUS VEGETABLES, SHELLED OR UNSHELLED : PEAS (PISUM SATIVUM)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071022",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Vegetables (uncooked or cooked by steaming or boiling in water), frozen~Beans (Vigna spp., Phaseolus spp.)",
+                    "children": [
+                        {
+                            "hsn_code": "07102200",
+                            "description": "VEGETABLES (UNCOOKED OR COOKED BYSTEAMING OR BOILING IN WATER), FROZEN LEGUMINOUS VEGETABLES, SHELLED OR UNSHELLED BEANS (VIGNA SPP., PHASEOLUS SPP.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071029",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Vegetables (uncooked or cooked by steaming or boiling in water), frozen~Other",
+                    "children": [
+                        {
+                            "hsn_code": "07102900",
+                            "description": "VEGETABLES (UNCOOKED OR COOKED BYSTEAMING OR BOILING IN WATER), FROZEN LEGUMINOUS VEGETABLES, SHELLED OR UNSHELLED OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071030",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Vegetables (uncooked or cooked by steaming or boiling in water), frozen~Spinach, New Zealand spinach and orache spinach (garden spinach)",
+                    "children": [
+                        {
+                            "hsn_code": "07103000",
+                            "description": "VEGETABLES (UNCOOKED OR COOKED BYSTEAMING OR BOILING IN WATER), FROZEN SPINACH, NEW ZEALAND SPINACH AND ORACHE SPINACH (GARDEN SPINACH)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071040",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Vegetables (uncooked or cooked by steaming or boiling in water), frozen~Sweet corn",
+                    "children": [
+                        {
+                            "hsn_code": "07104000",
+                            "description": "VEGETABLES (UNCOOKED OR COOKED BYSTEAMING OR BOILING IN WATER), FROZEN SWEET CORN",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071080",
+                    "description": "Other vegetables",
+                    "children": [
+                        {
+                            "hsn_code": "07108010",
+                            "description": "VEGETABLES (UNCOOKED OR COOKED BYSTEAMING OR BOILING IN WATER), FROZEN OTHER VEGETABLES TERRAGON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07108090",
+                            "description": "VEGETABLES (UNCOOKED OR COOKED BYSTEAMING OR BOILING IN WATER), FROZEN OTHER VEGETABLES OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071090",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Vegetables (uncooked or cooked by steaming or boiling in water), frozen~Mixtures of vegetables",
+                    "children": [
+                        {
+                            "hsn_code": "07109000",
+                            "description": "VEGETABLES (UNCOOKED OR COOKED BYSTEAMING OR BOILING IN WATER), FROZEN MIXTURES OF VEGETABLES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0711",
+            "description": "VEGETABLES PROVISIONALLY PRESERVED, BUT UNSUITABLE IN THAT STATE FOR IMMEDIATE CONSUMPTION",
+            "children": [
+                {
+                    "hsn_code": "071120",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Vegetables provisionally preserved, but unsuitable in that state for immediate consumption~Olives",
+                    "children": [
+                        {
+                            "hsn_code": "07112000",
+                            "description": "VEGETABLES PROVISIONALLY PRESERVED(FOR EXAMPLE, BY SULPHUR DIOXIDE GAS, BRINE, IN SULPHUR WATER OR IN OTHERPRESERVATIVE SOLUTIONS), BUT UNSUITABLEIN THAT STATE FOR IMMEDIATE CONSUMPTION OLIVES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071140",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Vegetables provisionally preserved, but unsuitable in that state for immediate consumption~Cucumbers and gherkins",
+                    "children": [
+                        {
+                            "hsn_code": "07114000",
+                            "description": "VEGETABLES PROVISIONALLY PRESERVED(FOR EXAMPLE, BY SULPHUR DIOXIDE GAS,IN BRINE, IN SULPHUR WATER OR IN OTHERPRESERVATIVE SOLUTIONS), BUT UNSUITABLEIN THAT STATE FOR IMMEDIATE CONSUMPTIONCUCUMBERS AND GHERKINS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071151",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Vegetables provisionally preserved, but unsuitable in that state for immediate consumption~Mushrooms of the gensus agaricus",
+                    "children": [
+                        {
+                            "hsn_code": "07115100",
+                            "description": "VEGETABLES PROVISIONALLY PRESERVED(FOR EXAMPLE, BY SULPHUR DIOXIDE GAS,IN BRINE, IN SULPHUR WATER OR IN OTHERPRESERVATIVE SOLUTIONS), BUT UNSUITABLEIN THAT STATE FOR IMMEDIATE CONSUMPTION MUSHROOMS AND TRUFFLES MUSHROOMS OF THE GENSUS AGARICUS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071159",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Vegetables provisionally preserved, but unsuitable in that state for immediate consumption~Other",
+                    "children": [
+                        {
+                            "hsn_code": "07115900",
+                            "description": "VEGETABLES PROVISIONALLY PRESERVED(FOR EXAMPLE, BY SULPHUR DIOXIDE GAS,IN BRINE, IN SULPHUR WATER OR IN OTHERPRESERVATIVE SOLUTIONS), BUT UNSUITABLEIN THAT STATE FOR IMMEDIATE CONSUMPTION MUSHROOMS AND TRUFFLES OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071190",
+                    "description": "Other vegetables; mixtures of vegetables",
+                    "children": [
+                        {
+                            "hsn_code": "07119010",
+                            "description": "VEGETABLES PROVISIONALLY PRESERVED(FOR EXAMPLE, BY SULPHUR DIOXIDE GAS,IN BRINE, IN SULPHUR WATER OR IN OTHERPRESERVATIVE SOLUTIONS), BUT UNSUITABLEIN THAT STATE FOR IMMEDIATE CONSUMPTION OTHER VEGETABLES; MIXTURES OF VEGETABLES : GREEN PEPPER IN BRINE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07119020",
+                            "description": "VEGETABLES PROVISIONALLY PRESERVED(FOR EXAMPLE, BY SULPHUR DIOXIDE GAS,IN BRINE, IN SULPHUR WATER OR IN OTHERPRESERVATIVE SOLUTIONS), BUT UNSUITABLEIN THAT STATE FOR IMMEDIATE CONSUMPTION OTHER VEGETABLES; MIXTURES OF VEGETABLES : ASSORTED CANNED VEGETAB…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07119090",
+                            "description": "VEGETABLES PROVISIONALLY PRESERVED(FOR EXAMPLE, BY SULPHUR DIOXIDE GAS,IN BRINE, IN SULPHUR WATER OR IN OTHERPRESERVATIVE SOLUTIONS), BUT UNSUITABLEIN THAT STATE FOR IMMEDIATE CONSUMPTION OTHER VEGETABLES; MIXTURES OF VEGETABLES : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0712",
+            "description": "DRIED VEGETABLES, WHOLE, CUT, SLICED, BROKEN OR IN POWDER, BUT NOT FURTHER PREPARED",
+            "children": [
+                {
+                    "hsn_code": "071220",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Dried vegetables, whole, cut, sliced, broken or in powder, but not further prepared~Onions",
+                    "children": [
+                        {
+                            "hsn_code": "07122000",
+                            "description": "DRIED VEGETABLES, WHOLE, CUT, SLICED,BROKEN OR IN POWDER, BUT NOT FURTHER PREPARED ONIONS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071231",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Dried vegetables, whole, cut, sliced, broken or in powder, but not further prepared~Mushrooms of the genus lgaricus",
+                    "children": [
+                        {
+                            "hsn_code": "07123100",
+                            "description": "DRIED VEGETABLES, WHOLE, CUT, SLICED,BROKEN OR IN POWDER, BUT NOT FURTHER PREPARED MUSHROOMS, WOOD EARS (AURICULARIA SPP.),JELLY FUNGI (TREMELLA SPP.) AND TRUFFLES : MUSHROOMS OF THE GENUS LGARICUS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071232",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Dried vegetables, whole, cut, sliced, broken or in powder, but not further prepared~Wood ears (Auricularia spp.)",
+                    "children": [
+                        {
+                            "hsn_code": "07123200",
+                            "description": "DRIED VEGETABLES, WHOLE, CUT, SLICED,BROKEN OR IN POWDER, BUT NOT FURTHER PREPARED MUSHROOMS, WOOD EARS (AURICULARIA SPP.),JELLY FUNGI (TREMELLA SPP.) AND TRUFFLES : WOOD EARS (AURICULARIA SPP.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071233",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Dried vegetables, whole, cut, sliced, broken or in powder, but not further prepared~Jelly fungi (Tremella spp.)",
+                    "children": [
+                        {
+                            "hsn_code": "07123300",
+                            "description": "DRIED VEGETABLES, WHOLE, CUT, SLICED,BROKEN OR IN POWDER, BUT NOT FURTHER PREPARED ?MUSHROOMS, WOOD EARS (AURICULARIA SPP.),JELLY FUNGI (TREMELLA SPP.) AND TRUFFLES : JELLY FUNGI (TREMELLA SPP.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071234",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Dried vegetables, whole, cut, sliced, broken or in powder, but not further prepared~Shiitake (Lentinus edodes)",
+                    "children": [
+                        {
+                            "hsn_code": "07123400",
+                            "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Dried vegetables, whole, cut, sliced, broken or in powder, but not further prepared~Shiitake (Lentinus edodes)~Shiitake (Lentinus edodes)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071239",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Dried vegetables, whole, cut, sliced, broken or in powder, but not further prepared~Other",
+                    "children": [
+                        {
+                            "hsn_code": "07123900",
+                            "description": "DRIED VEGETABLES, WHOLE, CUT, SLICED,BROKEN OR IN POWDER, BUT NOT FURTHER PREPARED ? MUSHROOMS, WOOD EARS (AURICULARIA SPP.),JELLY FUNGI (TREMELLA SPP.) AND TRUFFLES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071290",
+                    "description": "Other vegetables; mixtures of vegetables",
+                    "children": [
+                        {
+                            "hsn_code": "07129010",
+                            "description": "DRIED VEGETABLES, WHOLE, CUT, SLICED,BROKEN OR IN POWDER, BUT NOT FURTHER PREPARED OTHER VEGETABLES; MIXTURES OF VEGETABLES : ASPARAGUS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07129020",
+                            "description": "DRIED VEGETABLES, WHOLE, CUT, SLICED,BROKEN OR IN POWDER, BUT NOT FURTHER PREPARED OTHER VEGETABLES; MIXTURES OF VEGETABLES : DEHYDRATED GARLIC POWDER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07129030",
+                            "description": "DRIED VEGETABLES, WHOLE, CUT, SLICED,BROKEN OR IN POWDER, BUT NOT FURTHER PREPARED OTHER VEGETABLES; MIXTURES OF VEGETABLES : DEHYDRATED GARLIC FLAKES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07129040",
+                            "description": "DRIED VEGETABLES, WHOLE, CUT, SLICED,BROKEN OR IN POWDER, BUT NOT FURTHER PREPARED OTHER VEGETABLES; MIXTURES OF VEGETABLES : DRIED GARLIC",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07129050",
+                            "description": "DRIED VEGETABLES, WHOLE, CUT, SLICED,BROKEN OR IN POWDER, BUT NOT FURTHER PREPARED OTHER VEGETABLES; MIXTURES OF VEGETABLES : MARJORAM, OREGANO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07129060",
+                            "description": "DRIED VEGETABLES, WHOLE, CUT, SLICED,BROKEN OR IN POWDER, BUT NOT FURTHER PREPARED OTHER VEGETABLES; MIXTURES OF VEGETABLES : POTATOES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07129090",
+                            "description": "DRIED VEGETABLES, WHOLE, CUT, SLICED,BROKEN OR IN POWDER, BUT NOT FURTHER PREPARED OTHER VEGETABLES; MIXTURES OF VEGETABLES : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0713",
+            "description": "DRIED LEGUMINOUS VEGETABLES, SHELLED, WHETHER OR NOT SKINNED OR SPLIT",
+            "children": [
+                {
+                    "hsn_code": "071310",
+                    "description": "Peas (PISUM SATIVUM)",
+                    "children": [
+                        {
+                            "hsn_code": "07131000",
+                            "description": "DRIED LEGUMINOUS VEGETABLES, SHELLED,WHETHER OR NOT SKINNED OR SPLIT PEAS (PISUM SATIVUM)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07131010",
+                            "description": "Yellow Peas",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07131020",
+                            "description": "Green Peas",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07131090",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071320",
+                    "description": "Chikpeas",
+                    "children": [
+                        {
+                            "hsn_code": "07132000",
+                            "description": "DRIED LEGUMINOUS VEGETABLES, SHELLED,WHETHER OR NOT SKINNED OR SPLIT CHICKPEAS (GARBANZOS) BEANS (VIGNA SPP., PHASEOLUS SPP.) :",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07132010",
+                            "description": "kabuli Channa",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07132020",
+                            "description": "Bengal gram (desi channa)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07132090",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071331",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Dried leguminous vegetables, shelled,",
+                    "children": [
+                        {
+                            "hsn_code": "07133100",
+                            "description": "DRIED LEGUMINOUS VEGETABLES, SHELLED,WHETHER OR NOT SKINNED OR SPLIT BEANS (VIGNA SPP., PHASEOLUS SPP.) : BEANS OF THE SPECIES VIGNA MUNGO (L.) HEPPER OR VIGNA RADIATA (L.) WILCZEK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07133110",
+                            "description": "BEANS OF THE SPECIES VIGNA MUNGO (L)HEPPER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07133190",
+                            "description": "BEANS OF THE SPECIES VIGNA RADIATA (L) WILCZEK",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071332",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Dried leguminous vegetables, shelled,",
+                    "children": [
+                        {
+                            "hsn_code": "07133200",
+                            "description": "DRIED LEGUMINOUS VEGETABLES, SHELLED,WHETHER OR NOT SKINNED OR SPLIT BEANS (VIGNA SPP., PHASEOLUS SPP.) : SMALL RED (ADZUKI) BEANS (PHASEOLUS OR VIGNA ANGULARIS)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071333",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Dried leguminous vegetables, shelled,",
+                    "children": [
+                        {
+                            "hsn_code": "07133300",
+                            "description": "DRIED LEGUMINOUS VEGETABLES, SHELLED,WHETHER OR NOT SKINNED OR SPLIT BEANS (VIGNA SPP., PHASEOLUS SPP.) : KIDNEY BEANS, INCLUDING WHITE PEA BEANS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071334",
+                    "description": "Bambara beans",
+                    "children": [
+                        {
+                            "hsn_code": "07133400",
+                            "description": "DRIED LEGUMINOUS VEGETABLES, SHELLED,WHETHER OR NOT SKINNED OR SPLIT – BEANS –BAMBARA BEANS (VIGNA SUBTERRANEA OR VOANDZEIA SUBTERRANEA)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071335",
+                    "description": "Cow peas",
+                    "children": [
+                        {
+                            "hsn_code": "07133500",
+                            "description": "DRIED LEGUMINOUS VEGETABLES, SHELLED,WHETHER OR NOT SKINNED OR SPLIT – BEANS –COW PEAS (VIGNA UNGUICULATA)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071339",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "07133910",
+                            "description": "DRIED LEGUMINOUS VEGETABLES, SHELLED,WHETHER OR NOT SKINNED OR SPLIT BEANS (VIGNA SPP., PHASEOLUS SPP.) : OTHER : GUAR SEEDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07133990",
+                            "description": "DRIED LEGUMINOUS VEGETABLES, SHELLED,WHETHER OR NOT SKINNED OR SPLIT BEANS (VIGNA SPP., PHASEOLUS SPP.) : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071340",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Dried leguminous vegetables, shelled,",
+                    "children": [
+                        {
+                            "hsn_code": "07134000",
+                            "description": "DRIED LEGUMINOUS VEGETABLES, SHELLED,WHETHER OR NOT SKINNED OR SPLIT LENTILS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071350",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Dried leguminous vegetables, shelled,",
+                    "children": [
+                        {
+                            "hsn_code": "07135000",
+                            "description": "DRIED LEGUMINOUS VEGETABLES, SHELLED,WHETHER OR NOT SKINNED OR SPLIT BROAD BEANS (VICIA FABA VAR MAJOR) AND HORSE BEANS (VICIA FABA VAR EQUINA, VICIA FABAVAR MINOR)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071360",
+                    "description": "Pigeon peas",
+                    "children": [
+                        {
+                            "hsn_code": "07136000",
+                            "description": "DRIED LEGUMINOUS VEGETABLES, SHELLED,WHETHER OR NOT SKINNED OR SPLIT – PIGEON PEAS (CAJANUS CAJAN)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071390",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "07139010",
+                            "description": "DRIED LEGUMINOUS VEGETABLES, SHELLED,WHETHER OR NOT SKINNED OR SPLIT -OTHER —SPLIT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07139090",
+                            "description": "DRIED LEGUMINOUS VEGETABLES, SHELLED,WHETHER OR NOT SKINNED OR SPLIT – OTHER—OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "0714",
+            "description": "MANIOC, ARROWROOT, SALEP, JERUSALEM ARTICHOKES, SWEET POTATOES AND SIMILAR ROOTS AND TUBERS WITH HIGH STARCH OR INULIN CONTENT, FRESH, CHILLED, FROZEN OR DRIED, WHETHER OR NOT SLICED OR IN THE FORM OF PELLETS; SAGO PITH",
+            "children": [
+                {
+                    "hsn_code": "071410",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Manioc, arrowroot, salep, jerusalem",
+                    "children": [
+                        {
+                            "hsn_code": "07141000",
+                            "description": "MANIOC, ARROWROOT, SALEP, JERUSALEMARTICHOKES, SWEET POTATOES AND SIMILARROOTS AND TUBERS WITH HIGH STARCH ORINULIN CONTENT, FRESH, CHILLED, FROZEN ORDRIED, WHETHER OR NOT SLICED OR IN THEFORM OF PELLETS; SAGO PITH MANIOC (CASSAVA)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071420",
+                    "description": "EDIBLE VEGETABLES AND CERTAIN ROOTS AND TUBERS~Manioc, arrowroot, salep, jerusalem",
+                    "children": [
+                        {
+                            "hsn_code": "07142000",
+                            "description": "MANIOC, ARROWROOT, SALEP, JERUSALEMARTICHOKES, SWEET POTATOES AND SIMILARROOTS AND TUBERS WITH HIGH STARCH ORINULIN CONTENT, FRESH, CHILLED, FROZEN ORDRIED, WHETHER OR NOT SLICED OR IN THEFORM OF PELLETS; SAGO PITH SWEET POTATOES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071430",
+                    "description": "Yams",
+                    "children": [
+                        {
+                            "hsn_code": "07143000",
+                            "description": "MANIOC, ARROWROOT, SALEP, JERUSALEMARTICHOKES, SWEET POTATOES AND SIMILARROOTS AND TUBERS WITH HIGH STARCH ORINULIN CONTENT, FRESH, CHILLED, FROZEN ORDRIED, WHETHER OR NOT SLICED OR IN THEFORM OF PELLETS; SAGO PITH-YAMS (DIOSCOREA SPP.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071440",
+                    "description": "Taro",
+                    "children": [
+                        {
+                            "hsn_code": "07144000",
+                            "description": "MANIOC, ARROWROOT, SALEP, JERUSALEMARTICHOKES, SWEET POTATOES AND SIMILARROOTS AND TUBERS WITH HIGH STARCH ORINULIN CONTENT, FRESH, CHILLED, FROZEN ORDRIED, WHETHER OR NOT SLICED OR IN THEFORM OF PELLETS; SAGO PITH- TARO (COLOCASIA SPP.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071450",
+                    "description": "Yautia",
+                    "children": [
+                        {
+                            "hsn_code": "07145000",
+                            "description": "MANIOC, ARROWROOT, SALEP, JERUSALEMARTICHOKES, SWEET POTATOES AND SIMILARROOTS AND TUBERS WITH HIGH STARCH ORINULIN CONTENT, FRESH, CHILLED, FROZEN ORDRIED, WHETHER OR NOT SLICED OR IN THEFORM OF PELLETS; SAGO PITH-YAUTIA (XANTHOSOMA SPP.)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "071490",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "07149010",
+                            "description": "MANIOC, ARROWROOT, SALEP, JERUSALEMARTICHOKES, SWEET POTATOES AND SIMILARROOTS AND TUBERS WITH HIGH STARCH ORINULIN CONTENT, FRESH, CHILLED, FROZEN ORDRIED, WHETHER OR NOT SLICED OR IN THEFORM OF PELLETS; SAGO PITH OTHER : SAGO PITH",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "07149090",
+                            "description": "MANIOC, ARROWROOT, SALEP, JERUSALEMARTICHOKES, SWEET POTATOES AND SIMILARROOTS AND TUBERS WITH HIGH STARCH ORINULIN CONTENT, FRESH, CHILLED, FROZEN ORDRIED, WHETHER OR NOT SLICED OR IN THEFORM OF PELLETS; SAGO PITH OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,343 @@
+{
+    "chapter": "17",
+    "chapter_name": "Sugar and Sugar Confectionery",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-17-sugar-and-sugar-confectionery/",
+    "hsn_tree": [
+        {
+            "hsn_code": "1701",
+            "description": "CANE OR BEET SUGAR AND CHEMICALLY PURE SUCROSE, IN SOLID FORM",
+            "children": [
+                {
+                    "hsn_code": "170111",
+                    "description": "Cane sugar",
+                    "children": []
+                },
+                {
+                    "hsn_code": "170112",
+                    "description": "SUGARS AND SUGAR CONFECTIONERY~Cane or beet sugar and chemically pure sucrose, in solid form~Beet sugar",
+                    "children": [
+                        {
+                            "hsn_code": "17011200",
+                            "description": "CANE OR BEET SUGAR AND CHEMICALLY PURE SUCROSE, IN SOLID FORM – RAW SUGAR NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER : BEET SUGAR",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "170113",
+                    "description": "cane sugar specified in Sub-heading Note 2 to this chapter",
+                    "children": [
+                        {
+                            "hsn_code": "17011310",
+                            "description": "CANE OR BEET SUGAR AND CHEMICALLY PURE SUCROSE, IN SOLID FORM – Raw sugar not containing added flavouring or colouring matter –CANE SUGAR SPECIFIED IN SUB-HEADING NOTE 2 TO THIS CHAPTER—CANE JAGGERY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17011320",
+                            "description": "CANE OR BEET SUGAR AND CHEMICALLY PURE SUCROSE, IN SOLID FORM – Raw sugar not containing added flavouring or colouring matter –CANE SUGAR SPECIFIED IN SUB-HEADING NOTE 2 TO THIS CHAPTER—KHANDSARI SUGAR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17011390",
+                            "description": "CANE OR BEET SUGAR AND CHEMICALLY PURE SUCROSE, IN SOLID FORM – Raw sugar not containing added flavouring or colouring matter –CANE SUGAR SPECIFIED IN SUB-HEADING NOTE 2 TO THIS CHAPTER—OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "170114",
+                    "description": "Other cane sugar",
+                    "children": [
+                        {
+                            "hsn_code": "17011410",
+                            "description": "CANE OR BEET SUGAR AND CHEMICALLY PURE SUCROSE, IN SOLID FORM – Raw sugar not containing added flavouring or colouring matter –OTHER CANE SUGAR— CANE JAGGERY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17011420",
+                            "description": "CANE OR BEET SUGAR AND CHEMICALLY PURE SUCROSE, IN SOLID FORM – Raw sugar not containing added flavouring or colouring matter –OTHER CANE SUGAR —KHANDSARI SUGAR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17011490",
+                            "description": "CANE OR BEET SUGAR AND CHEMICALLY PURE SUCROSE, IN SOLID FORM – Raw sugar not containing added flavouring or colouring mater–OTHER CANE SUGAR — OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "170191",
+                    "description": "SUGARS AND SUGAR CONFECTIONERY~Cane or beet sugar and chemically pure sucrose, in solid form~Refined sugar containing added flavouring or colouring matter",
+                    "children": [
+                        {
+                            "hsn_code": "17019100",
+                            "description": "CANE OR BEET SUGAR AND CHEMICALLY PURE SUCROSE, IN SOLID FORM – OTHER : REFINED SUGAR CONTAINING ADDED FLAVOURING OR COLOURING MATTER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "170199",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "17019910",
+                            "description": "CANE OR BEET SUGAR AND CHEMICALLY PURE SUCROSE, IN SOLID FORM – OTHER : OTHER : SUGAR CUBES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17019990",
+                            "description": "CANE OR BEET SUGAR AND CHEMICALLY PURE SUCROSE, IN SOLID FORM – OTHER : OTHER : SUGAR CUBES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1702",
+            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL",
+            "children": [
+                {
+                    "hsn_code": "170211",
+                    "description": "Containing by weight 99% or more lactose, expressed as anhydrous lactose, calculated on the dry matter",
+                    "children": [
+                        {
+                            "hsn_code": "17021110",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL – LACTOSE AND LACTOSE SYRU…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17021190",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL- LACTOSE AND LACTOSE SYRUP…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "170219",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "17021910",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL – LACTOSE AND LACTOSE SYRU…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17021990",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL – LACTOSE AND LACTOSE SYRU…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "170220",
+                    "description": "Maple sugar and maple syrup",
+                    "children": [
+                        {
+                            "hsn_code": "17022010",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL – MAPLE SUGAR AND MAPLE SY…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17022090",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL – MAPLE SUGAR AND MAPLE SY…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "170230",
+                    "description": "Glucose and glucose syrup, not containing fructose or containing in the dry state less than 20% by weight of fructose",
+                    "children": [
+                        {
+                            "hsn_code": "17023010",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL- GLUCOSE AND GLUCOSE SYRUP…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17023020",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL- GLUCOSE AND GLUCOSE SYRUP…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17023031",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL- GLUCOSE AND GLUCOSE SYRUP…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17023039",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL- GLUCOSE AND GLUCOSE SYRUP…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "170240",
+                    "description": "Glucose and glucose syrup, containing in the dry state at least 20% but less than 50% by weight of fructose, excluding invert sugar",
+                    "children": [
+                        {
+                            "hsn_code": "17024010",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL- GLUCOSE AND GLUCOSE SYRUP…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17024020",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL- GLUCOSE AND GLUCOSE SYRUP…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17024031",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL- GLUCOSE AND GLUCOSE SYRUP…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17024039",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL- GLUCOSE AND GLUCOSE SYRUP…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "170250",
+                    "description": "SUGARS AND SUGAR CONFECTIONERY~Other sugars, including chemically pure lactose, maltose, glucose and fructose, in solid form; sugar syrups not containing added flavouring or colouring matter; artificial honey, whether or not mixed with natural honey; car…",
+                    "children": [
+                        {
+                            "hsn_code": "17025000",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL-CHEMICALLY PURE FRUCTOSE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "170260",
+                    "description": "Other fructose and fructose syrup, containing in the dry state more than 50% by weight of fructose, excluding invert sugar",
+                    "children": [
+                        {
+                            "hsn_code": "17026010",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL- OTHER FRUCTOSE AND FRUCTO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17026090",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL- OTHER FRUCTOSE AND FRUCTO…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "170290",
+                    "description": "Other, including invert sugar and other sugar and sugar syrup blends containing in the dry state 50% by weight of fructose",
+                    "children": [
+                        {
+                            "hsn_code": "17029010",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL – OTHER FRUCTOSE AND FRUCT…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17029020",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL – OTHER FRUCTOSE AND FRUCT…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17029030",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL – OTHER FRUCTOSE AND FRUCT…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17029040",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL – OTHER FRUCTOSE AND FRUCT…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17029050",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL – OTHER FRUCTOSE AND FRUCT…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17029090",
+                            "description": "OTHER SUGARS, INCLUDING CHEMICALLY PURE LACTOSE, MALTOSE, GLUCOSE AND FRUCTOSE, IN SOLID FORM; SUGAR SYRUPS NOT CONTAINING ADDED FLAVOURING OR COLOURING MATTER; ARTIFICIAL HONEY, WHETHER OR NOT MIXED WITH NATURAL HONEY; CARAMEL – OTHER FRUCTOSE AND FRUCT…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1703",
+            "description": "MOLASSES RESULTING FROM THE EXTRACTION OR REFINING OF SUGAR",
+            "children": [
+                {
+                    "hsn_code": "170310",
+                    "description": "SUGARS AND SUGAR CONFECTIONERY~Molasses resulting from the extraction",
+                    "children": [
+                        {
+                            "hsn_code": "17031000",
+                            "description": "MOLASSES RESULTING FROM THE EXTRACTION OR REFINING OF SUGAR – CANE MOLASSES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "170390",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "17039010",
+                            "description": "MOLASSES RESULTING FROM THE EXTRACTION OR REFINING OF SUGAR – OTHER : MOLASSES, EDIBLE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17039090",
+                            "description": "MOLASSES RESULTING FROM THE EXTRACTION OR REFINING OF SUGAR – OTHER : MOLASSES, EDIBLE",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "1704",
+            "description": "SUGAR CONFECTIONERY (INCLUDING WHITE CHOCOLATE), NOT CONTAINING COCOA",
+            "children": [
+                {
+                    "hsn_code": "170410",
+                    "description": "SUGARS AND SUGAR CONFECTIONERY~Sugar confectionery (including white chocolate), not containing cocoa~Chewing gum, whether or not sugar coated",
+                    "children": [
+                        {
+                            "hsn_code": "17041000",
+                            "description": "SUGAR CONFECTIONERY (INCLUDING WHITE CHOCOLATE), NOT CONTAINIG COCOA – CHEWING GUM, WHETHER OR NOT SUGAR COATED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "170490",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "17049010",
+                            "description": "SUGAR CONFECTIONARY (INCLUDING WHITE CHOCOLATE), NOT CONTAINING COCOA – OTHER : JELLY CONFECTIONARY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17049020",
+                            "description": "SUGAR CONFECTIONARY (INCLUDING WHITE CHOCOLATE), NOT CONTAINING COCOA – OTHER : BOILED SWEETS, WHETHER OR NOT FILLED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17049030",
+                            "description": "SUGAR CONFECTIONARY (INCLUDING WHITE CHOCOLATE), NOT CONTAINING COCOA – OTHER : TOFFEES, CARAMELS AND SIMILAR SWEETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "17049090",
+                            "description": "SUGAR CONFECTIONARY (INCLUDING WHITE CHOCOLATE), NOT CONTAINING COCOA – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

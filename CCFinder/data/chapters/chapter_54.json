@@ -1,0 +1,1742 @@
+{
+    "chapter": "54",
+    "chapter_name": "Man-Made Filaments and Strips",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-54-man-made-filaments-and-strips/",
+    "hsn_tree": [
+        {
+            "hsn_code": "5401",
+            "description": "SEWING THREAD OF MAN-MADE FILAMENTS, WHETHER OR NOT PUT UP FOR RETAIL SALE",
+            "children": [
+                {
+                    "hsn_code": "540110",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Sewing thread of man-made filaments,",
+                    "children": [
+                        {
+                            "hsn_code": "54011000",
+                            "description": "SEWING THREAD OF MAN-MADE FILAMENTS, WHETHER OR NOT PUT UP FOR RETAIL SALE OF SYNTHETIC FILAMENTS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540120",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Sewing thread of man-made filaments,",
+                    "children": [
+                        {
+                            "hsn_code": "54012000",
+                            "description": "SEWING THREAD OF MAN-MADE FILAMENTS, WHETHER OR NOT PUT UP FOR RETAIL SALE OF ARTIFICIAL FILAMENTS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5402",
+            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX – High tenacity yarn of nylon or other polyamides :",
+            "children": [
+                {
+                    "hsn_code": "540211",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Synthetic filament   yarn (other   than sewing thread), not put up for retail sale, including synthetic monofilament of less than 67 decitex~Of aramids",
+                    "children": [
+                        {
+                            "hsn_code": "54021100",
+                            "description": "Synthetic filament yarn (other than sewing thread), not put up for retail sale, including synthetic monofilament of less than 67 decitex – High tenacity yarn of nylon or other polyamides, whether or not textured: Of aramids",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54021110",
+                            "description": "HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540219",
+                    "description": "Other;",
+                    "children": [
+                        {
+                            "hsn_code": "54021910",
+                            "description": "OTHER HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54021920",
+                            "description": "Nylon 66 filament yarn confirming to IS 13464",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54021990",
+                            "description": "OTHER HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540220",
+                    "description": "High tenacity yarn of polyesters, whether or not textured",
+                    "children": [
+                        {
+                            "hsn_code": "54022010",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX HIGH TENACITY YARN OF POLYESTERS :OF TERYLENE DACRON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54022090",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX HIGH TENACITY YARN OF POLYESTERS :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540231",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Synthetic filament   yarn (other   than sewing thread), not put up for retail sale, including synthetic monofilament of less than 67 decitex~Of nylon or other polyamides, measuring per …",
+                    "children": [
+                        {
+                            "hsn_code": "54023100",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX TEXTURED YARN : OF NYLON OR OTHER POLYAMIDES, MEASURING PER SINGLE YARN NOT MORE THAN 50 TEX",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540232",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Synthetic filament   yarn (other   than sewing thread), not put up for retail sale, including synthetic monofilament of less than 67 decitex~Of nylon or other polyamides, measuring per …",
+                    "children": [
+                        {
+                            "hsn_code": "54023200",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX TEXTURED YARN :OF NYLON OR OTHER POLYAMIDES, MEASURING PER SINGLE YARN MORE THAN 50 TEX",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540233",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Synthetic filament   yarn (other   than sewing thread), not put up for retail sale, including synthetic monofilament of less than 67 decitex~Of polyesters",
+                    "children": [
+                        {
+                            "hsn_code": "54023300",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX TEXTURED YARN :OF POLYESTERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540234",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Synthetic filament   yarn (other   than sewing thread), not put up for retail sale, including synthetic monofilament of less than 67 decitex~Of polypropylene",
+                    "children": [
+                        {
+                            "hsn_code": "54023400",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX TEXTURED YARN :OF POLYPROPYLENE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540239",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "54023910",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX TEXTURED YARN :OTHER : POLYPROPYLENE FILAMENT YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54023920",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX TEXTURED YARN :OTHER :ACRYLIC FILAMENT YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54023990",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX TEXTURED YARN :OTHER :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540244",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Synthetic filament   yarn (other   than sewing thread), not put up for retail sale, including synthetic monofilament of less than 67 decitex~Elastomeric",
+                    "children": [
+                        {
+                            "hsn_code": "54024400",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX OTHER YARN, SINGLE, UNTWISTED OR WITH A TWIST NOT EXCEEDING 50 TURNS PER METRE : OF ELASTOMERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540245",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Synthetic filament   yarn (other   than sewing thread), not put up for retail sale, including synthetic monofilament of less than 67 decitex~Other, of nylon or other polyamides",
+                    "children": [
+                        {
+                            "hsn_code": "54024500",
+                            "description": "OTHER SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX OTHER YARN, SINGLE, UNTWISTED OR WITH A TWIST NOT EXCEEDING 50 TURNS PER METRE : OF NYLON OR OTHER POLYAMIDES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540246",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Synthetic filament   yarn (other   than sewing thread), not put up for retail sale, including synthetic monofilament of less than 67 decitex~Other, of polyesters, partially oriented",
+                    "children": [
+                        {
+                            "hsn_code": "54024600",
+                            "description": "OTHER SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX OTHER YARN, SINGLE, UNTWISTED OR WITH A TWIST NOT EXCEEDING 50 TURNS PER METRE : OF POLYESTERS, PARTIALLY ORIEN…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540247",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Synthetic filament   yarn (other   than sewing thread), not put up for retail sale, including synthetic monofilament of less than 67 decitex~Other, of polyesters",
+                    "children": [
+                        {
+                            "hsn_code": "54024700",
+                            "description": "OTHER SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX OTHER YARN, SINGLE, UNTWISTED OR WITH A TWIST NOT EXCEEDING 50 TURNS PER METRE : OF POLYESTERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540248",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Synthetic filament   yarn (other   than sewing thread), not put up for retail sale, including synthetic monofilament of less than 67 decitex~Other, of polypropylene",
+                    "children": [
+                        {
+                            "hsn_code": "54024800",
+                            "description": "OTHER SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX OTHER YARN, SINGLE, UNTWISTED OR WITH A TWIST NOT EXCEEDING 50 TURNS PER METRE : OF POLYPROPYLENE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540249",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Synthetic filament   yarn (other   than sewing thread), not put up for retail sale, including synthetic monofilament of less than 67 decitex~Other",
+                    "children": [
+                        {
+                            "hsn_code": "54024900",
+                            "description": "OTHER HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES, NOT ELSEWHERE SPECIFIED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540251",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Synthetic filament   yarn (other   than sewing thread), not put up for retail sale, including synthetic monofilament of less than 67 decitex~Of nylon or other polyamides",
+                    "children": [
+                        {
+                            "hsn_code": "54025100",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX OTHER YARN, SINGLE, WITH A TWIST EXCEEDING 50 TURNS PER METRE : OF NYLON OR OTHER POLYAMIDES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540252",
+                    "description": "Of polyesters:",
+                    "children": [
+                        {
+                            "hsn_code": "54025200",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX OTHER YARN, SINGLE, WITH A TWIST EXCEEDING 50 TURNS PER METRE : OF POLYESTERS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54025210",
+                            "description": "Polyester yarn-Anti Static Filament",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54025290",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540253",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Synthetic filament   yarn (other   than sewing thread), not put up for retail sale, including synthetic monofilament of less than 67 decitex~Of polypropylene",
+                    "children": [
+                        {
+                            "hsn_code": "54025300",
+                            "description": "Of polypropylene",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540259",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "54025900",
+                            "description": "Synthetic filament yarn (other than sewing thread), not put up for retail sale, including synthetic monofilament of less than 67 decitex-  Other yarn, single, with a twist exceeding 50 turns per metre: Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54025910",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX OTHER YARN, SINGLE, WITH A TWIST EXCEEDING 50 TURNS PER METRE : OTHER : POLYPROPYLENE FILAMENT YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54025990",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX OTHER YARN, SINGLE, WITH A TWIST EXCEEDING 50 TURNS PER METRE : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540261",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Synthetic filament   yarn (other   than sewing thread), not put up for retail sale, including synthetic monofilament of less than 67 decitex~Of nylon or other polyamides",
+                    "children": [
+                        {
+                            "hsn_code": "54026100",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED : OF NYLON OR OTHER POLYAMIDES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540262",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Synthetic filament   yarn (other   than sewing thread), not put up for retail sale, including synthetic monofilament of less than 67 decitex~Of polyesters",
+                    "children": [
+                        {
+                            "hsn_code": "54026200",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED :OF POLYESTERS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540263",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Synthetic filament   yarn (other   than sewing thread), not put up for retail sale, including synthetic monofilament of less than 67 decitex~Of polypropylene",
+                    "children": [
+                        {
+                            "hsn_code": "54026300",
+                            "description": "Of polypropylene",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540269",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "54026910",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED : OTHER : POLYVINYL ACETATE FILAMENT YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54026920",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED : OTHER : POLYVINYL CHLORIDE FILAMENT YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54026930",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED : OTHER :POLYPROPYLENE FILAMENT YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54026940",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED : OTHER :ACRYLIC FILAMENT YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54026950",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED : OTHER :POLYTETRAFLUOROETHYLENE YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54026960",
+                            "description": "Ultra high molecular weight poly ethylene filament yarn conforming to ASTM F2848",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54026990",
+                            "description": "SYNTHETIC FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT UP FOR RETAIL SALE, INCLUDING SYNTHETIC MONOFILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED : OTHER :OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5403",
+            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX",
+            "children": [
+                {
+                    "hsn_code": "540310",
+                    "description": "High tenacity yarn of viscose rayon",
+                    "children": [
+                        {
+                            "hsn_code": "54031010",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX HIGH TENACITY YARN OF VISCOSE RAYON : VISCOSE RAYON TYRE YARN  1,233 DECITEX",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54031020",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX HIGH TENACITY YARN OF VISCOSE RAYON : VISCOSE RAYON TYRE YARN  1,833 DECITEX",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54031090",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX HIGH TENACITY YARN OF VISCOSE RAYON : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540331",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Artificial filament yarn (other than sewing thread), not put for retail sale,",
+                    "children": [
+                        {
+                            "hsn_code": "54033100",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, SINGLE :OF VISCOSE RAYON, UNTWISTED OR WITH A TWIST NOT EXCEEDING 120 TURNS PER METRE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540332",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Artificial filament yarn (other than sewing thread), not put for retail sale,",
+                    "children": [
+                        {
+                            "hsn_code": "54033200",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, SINGLE :OF VISCOSE RAYON, WITH A TWIST EXCEEDING 120 TURNS PER METRE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540333",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Artificial filament yarn (other than sewing thread), not put for retail sale,",
+                    "children": [
+                        {
+                            "hsn_code": "54033300",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, SINGLE :OF CELLULOSE ACETATE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540339",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "54033910",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER : CUPRAMMONIUM RAYON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54033990",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540341",
+                    "description": "Of viscose rayon",
+                    "children": [
+                        {
+                            "hsn_code": "54034110",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED : OF VISCOSE RAYON : UP TO 67 DECITEX",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54034120",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED : OF VISCOSE RAYON : OF 83 DECITEX",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54034130",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED : OF VISCOSE RAYON : OF 111 DECITEX, BRIGHT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54034140",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED : OF VISCOSE RAYON : OF 111 DECITEX, DULL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54034150",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED : OF VISCOSE RAYON : OF 133 DECITEX, BRIGHT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54034160",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED : OF VISCOSE RAYON : OF 133 DECITEX, DULL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54034170",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED : OF VISCOSE RAYON : OF 167 DECITEX, BRIGHT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54034180",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED : OF VISCOSE RAYON : OF 167 DECITEX, DULL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54034190",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED : OF VISCOSE RAYON : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540342",
+                    "description": "Of cellulose acetate",
+                    "children": [
+                        {
+                            "hsn_code": "54034210",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED :OF CELLULOSE ACETATE :ACETATE RAYON FILAMENT YARN, 83 DECITEX",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54034220",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED :OF CELLULOSE ACETATE :ACETATE RAYON FILAMENT YARN, 111 DECITEX",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54034230",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED :OF CELLULOSE ACETATE :ACETATE RAYON FILAMENT YARN, 133 DECITEX",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54034240",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED :OF CELLULOSE ACETATE :ACETATE RAYON FILAMENT YARN, 167 DECITEX",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54034250",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED :OF CELLULOSE ACETATE :ACETATE RAYON FILAMENT YARN, 333 DECITEX",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54034290",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED :OF CELLULOSE ACETATE :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540349",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "54034911",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED :OTHER : CUPRAMMONIUM FILAMENT YARN : OF 33 DECITEX",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54034912",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED :OTHER : CUPRAMMONIUM FILAMENT YARN : OF 44 DECITEX",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54034913",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED :OTHER : CUPRAMMONIUM FILAMENT YARN : OF 67 DECITEX",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54034914",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED :OTHER : CUPRAMMONIUM FILAMENT YARN : OF 83 DECITEX",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54034915",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED :OTHER : CUPRAMMONIUM FILAMENT YARN : OF 89 DECITEX",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54034919",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED :OTHER : CUPRAMMONIUM FILAMENT YARN : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54034990",
+                            "description": "ARTIFICIAL FILAMENT YARN (OTHER THAN SEWING THREAD), NOT PUT FOR RETAIL SALE, INCLUDING ARTIFICIAL MONO FILAMENT OF LESS THAN 67 DECITEX OTHER YARN, MULTIPLE (FOLDED) OR CABLED :OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5404",
+            "description": "SYNTHETIC MONOFILAMENT OF 67 DECITEX OR MORE AND OF WHICH NO CROSSSECTIONAL DIMENSION EXCEEDS 1 MM; STRIP AND THE LIKE (FOR EXAMPLE, ARTIFICIAL STRAW) OF SYNTHETIC TEXTILE MATERIALS OF AN APPARENT WIDTH NOT EXCEEDING 5 MM – Monofilament",
+            "children": [
+                {
+                    "hsn_code": "540411",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Synthetic monofilament of 67 decitex or more and of which no cross- sectional dimension exceeds 1 mm; strip and the like (for example, artificial straw) of synthetictextile materials of…",
+                    "children": [
+                        {
+                            "hsn_code": "54041100",
+                            "description": "ELASTOMETIC MONOFILAMENT",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540412",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Synthetic monofilament of 67 decitex or more and of which no cross- sectional dimension exceeds 1 mm; strip and the like (for example, artificial straw) of synthetictextile materials of…",
+                    "children": [
+                        {
+                            "hsn_code": "54041200",
+                            "description": "OTHER MONOFILAMENT OF POLYPROPYLENE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540419",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "54041910",
+                            "description": "OTHER MONOFILAMENTS – CATGUT IMITATION OF NON-STERILE SYNTHETIC YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54041920",
+                            "description": "MONOFILAMENTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54041990",
+                            "description": "OTHER MONOFILAMENTS – NOT SPECIFIED ELSEWHERE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540490",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "54049010",
+                            "description": "SYNTHETIC MONOFILAMENT OF 67 DECITEX OR MORE AND OF WHICH NO CROSS-SECTIONAL DIMENSION EXCEEDS 1 MM; STRIP AND THE LIKE (FOR EXAMPLE, ARTIFICIAL STRAW) OF SYNTHETIC TEXTILE MATERIALS OF AN APPARENT WIDTH NOT EXCEEDING 5 MM OTHER : CATGUT IMITATION OF SYN…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54049020",
+                            "description": "SYNTHETIC MONOFILAMENT OF 67 DECITEX OR MORE AND OF WHICH NO CROSS-SECTIONAL DIMENSION EXCEEDS 1 MM; STRIP AND THE LIKE (FOR EXAMPLE, ARTIFICIAL STRAW) OF SYNTHETIC TEXTILE MATERIALS OF AN APPARENT WIDTH NOT EXCEEDING 5 MM OTHER : STRIP AND THE LIKE OF S…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54049090",
+                            "description": "SYNTHETIC MONOFILAMENT OF 67 DECITEX OR MORE AND OF WHICH NO CROSS-SECTIONAL DIMENSION EXCEEDS 1 MM; STRIP AND THE LIKE (FOR EXAMPLE, ARTIFICIAL STRAW) OF SYNTHETIC TEXTILE MATERIALS OF AN APPARENT WIDTH NOT EXCEEDING 5 MM OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5405",
+            "description": "ARTIFICIAL MONOFILAMENT OF 67 DECITEX OR MORE AND OF WHICH NO CROSS-SECTIONAL DIMENSION EXCEEDS 1 MM; STRIP AND THE LIKE (FOR EXAMPLE, ARTIFICIAL STRAW) OF ARTIFICIAL TEXTILE MATERIALS OF AN APPARENT WIDTH NOT EXCEEDING 5 MM",
+            "children": [
+                {
+                    "hsn_code": "540500",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Artificial monofilament of 67 decitex or more and of which no cross-sectional dimension exceeds 1 mm; strip and the like (for example, artificial straw) of artificial textile materials …",
+                    "children": [
+                        {
+                            "hsn_code": "54050000",
+                            "description": "ARTIFICIAL MONOFILAMENT OF 67 DECITEX OR MORE AND OF WHICH NO CROSS-SECTIONAL DIMENSION EXCEEDS 1 MM; STRIP AND THE LIKE (FOR EXAMPLE, ARTIFICIAL STRAW) OF ARTIFICIAL TEXTILE MATERIALS OF AN APPARENT WIDTH NOT EXCEEDING 5 MM",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5406",
+            "description": "MAN-MADE FILAMENT YARN (OTHER THAN SEWING THREAD), PUT UP FOR RETAIL SALE",
+            "children": [
+                {
+                    "hsn_code": "540600",
+                    "description": "Man-made filament yarn (other than sewing thread), put up for retail sale",
+                    "children": [
+                        {
+                            "hsn_code": "54060010",
+                            "description": "MAN-MADE FILAMENT YARN (OTHER THAN SEWING THREAD), PUT UP FOR RETAIL SALE, SYNTHETIC FILAMENT YARN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54060020",
+                            "description": "MAN-MADE FILAMENT YARN (OTHER THAN SEWING THREAD), PUT UP FOR RETAIL SALE, ARTIFICIAL FILAMENT YARN",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5407",
+            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404",
+            "children": [
+                {
+                    "hsn_code": "540710",
+                    "description": "Woven fabrics obtained from high tenacity yarn of nylon or other polyamides or of polyesters",
+                    "children": [
+                        {
+                            "hsn_code": "54071011",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : UNBLEACHED : PARACHUTE FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071012",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : UNBLEACHED : TENT FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071013",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : UNBLEACHED : NYLON FURNISHING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071014",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : UNBLEACHED : UMBRELLA CLOTH PANEL FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071015",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : UNBLEACHED : OTHER NYLON AND POLYAMIDE FABRICS (FILAM…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071016",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : UNBLEACHED : POLYESTER SUITINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071019",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : UNBLEACHED : OTHER POLYESTER FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071021",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : BLEACHED : PARACHUTE FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071022",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : BLEACHED : TENT FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071023",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : BLEACHED : NYLON FURNISHING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071024",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : BLEACHED : UMBRELLA CLOTH PANEL FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071025",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : BLEACHED : OTHER NYLON AND POLYAMIDE FABRICS OF FILAM…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071026",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : BLEACHED : POLYESTER SUITINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071029",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : BLEACHED : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071031",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : DYED :PARACHUTE FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071032",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : DYED :TENT FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071033",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : DYED :NYLON FURNISHING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071034",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : DYED :UMBRELLA CLOTH PANEL FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071035",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : DYED :OTHER NYLON AND POLYAMIDE FABRICS (FILAMENT)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071036",
+                            "description": "MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : DYED :POLYESTER SUITINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071039",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : DYED :OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071041",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : PRINTED : PARACHUTE FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071042",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : PRINTED :TENT FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071043",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : PRINTED :NYLON FURNISHING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071044",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : PRINTED :UMBRELLA CLOTH PANEL FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071045",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : PRINTED :OTHER NYLON AND POLYAMIDE FABRICS (FILAMENT)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071046",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : PRINTED :POLYESTER SUITINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071049",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : PRINTED :POLYESTER SUITINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071091",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : OTHER : PARACHUTE FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071092",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : OTHER :TENT FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071093",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : OTHER :NYLON FURNISHING FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071094",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : OTHER :UMBRELLA CLOTH PANEL FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071095",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : OTHER :OTHER NYLON AND POLYAMIDE FABRICS OF FILAMENT …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071096",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : OTHER :OTHER NYLON AND POLYAMIDE FABRICS OF FILAMENT …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54071099",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF NYLON OR OTHER POLYAMIDES OR OF POLYESTERS : OTHER :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540720",
+                    "description": "Woven fabrics obtained from strip or the like",
+                    "children": [
+                        {
+                            "hsn_code": "54072010",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM STRIP OR THE LIKE :UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54072020",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM STRIP OR THE LIKE : BLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54072030",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM STRIP OR THE LIKE :DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54072040",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM STRIP OR THE LIKE : PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54072090",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 WOVEN FABRICS OBTAINED FROM STRIP OR THE LIKE :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540730",
+                    "description": "Fabrics specified in Note 9 to Section XI",
+                    "children": [
+                        {
+                            "hsn_code": "54073010",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 FABRICS SPECIFIED IN NOTE 9 TO SECTION XI UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54073020",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 FABRICS SPECIFIED IN NOTE 9 TO SECTION XI BLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54073030",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 FABRICS SPECIFIED IN NOTE 9 TO SECTION XI DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54073040",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 FABRICS SPECIFIED IN NOTE 9 TO SECTION XI PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54073090",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 FABRICS SPECIFIED IN NOTE 9 TO SECTION XI OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540741",
+                    "description": "Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "54074111",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : UNBLEACHED OR BLEACHED : UNBLEACHED : NYLON…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54074112",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT  OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : UNBLEACHED OR BLEACHED : UNBLEACHED : NYLO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54074113",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85PERCENT OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : UNBLEACHED OR BLEACHED : UNBLEACHED : NYLON …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54074114",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : UNBLEACHED OR BLEACHED : UNBLEACHED : NYLON…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54074119",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : UNBLEACHED OR BLEACHED : UNBLEACHED : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54074121",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : UNBLEACHED OR BLEACHED : BLEACHED : NYLON B…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54074122",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : UNBLEACHED OR BLEACHED : BLEACHED : NYLON G…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54074123",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : UNBLEACHED OR BLEACHED : BLEACHED : NYLON T…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54074124",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : UNBLEACHED OR BLEACHED : BLEACHED : NYLON S…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54074129",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : UNBLEACHED OR BLEACHED : BLEACHED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540742",
+                    "description": "Dyed",
+                    "children": [
+                        {
+                            "hsn_code": "54074210",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : DYED : NYLON BRASSO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54074220",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : DYED :NYLON GEORGETTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54074230",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : DYED :NYLON TAFETTA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54074240",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : DYED :NYLON SAREES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54074290",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : DYED :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540743",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Woven fabrics of synthetic filament yarn, including woven fabrics obtained from materials of heading 5404~Of yarn of different colours",
+                    "children": [
+                        {
+                            "hsn_code": "54074300",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : DYED :OF YARN OF DIFFERENT COLOURS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540744",
+                    "description": "Printed",
+                    "children": [
+                        {
+                            "hsn_code": "54074410",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : PRINTED : NYLON BRASSO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54074420",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : PRINTED :NYLON GEORGETTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54074430",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : PRINTED :NYLON TAFETTA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54074440",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : PRINTED :NYLON SAREES,",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54074490",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF FILAMENTS OF NYLON OR OTHER POLYAMIDES : PRINTED :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540751",
+                    "description": "Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "54075111",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF TEXTURED POLYESTER FILAMENTS: UNBLEACHED OR BLEACHED : UNBLEACHED : POLYESTER SHIRTI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54075119",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF TEXTURED POLYESTER FILAMENTS: UNBLEACHED OR BLEACHED : UNBLEACHED : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54075121",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF TEXTURED POLYESTER FILAMENTS: UNBLEACHED OR BLEACHED : BLEACHED : POLYESTER SHIRTINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54075129",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF TEXTURED POLYESTER FILAMENTS: UNBLEACHED OR BLEACHED : BLEACHED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540752",
+                    "description": "Dyed",
+                    "children": [
+                        {
+                            "hsn_code": "54075210",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 ERCENT OR MORE BY WEIGHT OF TEXTURED POLYESTER FILAMENTS: DYED : POLYESTER SHIRTINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54075220",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF TEXTURED POLYESTER FILAMENTS: DYED :POLYESTER SUITINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54075230",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF TEXTURED POLYESTER FILAMENTS: DYED :TERYLENE AND DACRON SAREES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54075240",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT  OR MORE BY WEIGHT OF TEXTURED POLYESTER FILAMENTS: DYED :POLYESTER SAREES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54075290",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF TEXTURED POLYESTER FILAMENTS: DYED :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540753",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Woven fabrics of synthetic filament yarn, including woven fabrics obtained from materials of heading 5404~Of yarns of different colours",
+                    "children": [
+                        {
+                            "hsn_code": "54075300",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF TEXTURED POLYESTER FILAMENTS: DYED :OF YARNS OF DIFFERENT COLOURS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540754",
+                    "description": "Printed",
+                    "children": [
+                        {
+                            "hsn_code": "54075410",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF TEXTURED POLYESTER FILAMENTS: PRINTED : TERYLENE AND DACRON SAREES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54075420",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF TEXTURED POLYESTER FILAMENTS: PRINTED :POLYESTER SHIRTINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54075430",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF TEXTURED POLYESTER FILAMENTS: PRINTED :POLYESTER SAREES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54075490",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF TEXT…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540761",
+                    "description": "Containing 85% or more by weight of nontextured polyester filaments",
+                    "children": [
+                        {
+                            "hsn_code": "54076110",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF POLYESTER FILAMENTS : CONTAINING 85 PERCENT  OR MORE BY WEIGHT OF NONTEXTURED POLYES…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54076120",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF POLYESTER FILAMENTS : CONTAINING 85 PERCENT OR MORE BY WEIGHT OF NONTEXTURED POLYEST…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54076190",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT  OR MORE BY WEIGHT OF POLYESTER FILAMENTS : CONTAINING 85 PERCENT OR MORE BY WEIGHT OF NONTEXTURED POLYES…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540769",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Woven fabrics of synthetic filament yarn, including woven fabrics obtained from materials of heading 5404~Other",
+                    "children": [
+                        {
+                            "hsn_code": "54076900",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85 PERCENT OR MORE BY WEIGHT OF POLYESTER FILAMENTS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540771",
+                    "description": "Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "54077110",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC FILAMENTS : UNBLEACHED OR BLEACHED : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54077120",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC FILAMENTS : UNBLEACHED OR BLEACHED : BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540772",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Woven fabrics of synthetic filament yarn, including woven fabrics obtained from materials of heading 5404~Dyed",
+                    "children": [
+                        {
+                            "hsn_code": "54077200",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC FILAMENTS : DYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540773",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Woven fabrics of synthetic filament yarn, including woven fabrics obtained from materials of heading 5404~Of yarns of different colours",
+                    "children": [
+                        {
+                            "hsn_code": "54077300",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC FILAMENTS : OF YARNS OF DIFFERENT COLOURS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540774",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Woven fabrics of synthetic filament yarn, including woven fabrics obtained from materials of heading 5404~Printed",
+                    "children": [
+                        {
+                            "hsn_code": "54077400",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF SYNTHETIC FILAMENTS : PRINTED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540781",
+                    "description": "Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "54078111",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : UNBLEACHED OR BLEACHED :…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078112",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT  BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : UNBLEACHED OR BLEACHED …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078113",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : UNBLEACHED OR BLEACHED :…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078114",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078115",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : UNBLEACHED OR BLEACHED :…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078116",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : UNBLEACHED OR BLEACHED :…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078119",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85% BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : UNBLEACHED OR BLEACHED : UNBLEA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078121",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : UNBLEACHED OR BLEACHED :…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078122",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : UNBLEACHED OR BLEACHED :…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078123",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : UNBLEACHED OR BLEACHED :…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078124",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : UNBLEACHED OR BLEACHED :…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078125",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : UNBLEACHED OR BLEACHED :…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078126",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : UNBLEACHED OR BLEACHED :…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078129",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85% BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : UNBLEACHED OR BLEACHED : BLEACH…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540782",
+                    "description": "Dyed",
+                    "children": [
+                        {
+                            "hsn_code": "54078210",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : DYED : NYLON GEORGETTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078220",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : DYED :NYLON SAREES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078230",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : DYED :POLYESTER SHIRTINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078240",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : DYED :POLYESTER SUITINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078250",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : DYED :TERYLENE AND DACRO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078260",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : DYED :LUNGIES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078290",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85% BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : DYED :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540783",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Woven fabrics of synthetic filament yarn, including woven fabrics obtained from materials of heading 5404~Of yarns of different colours",
+                    "children": [
+                        {
+                            "hsn_code": "54078300",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85% BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : DYED :OF YARNS OF DIFFERENT COL…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540784",
+                    "description": "Printed",
+                    "children": [
+                        {
+                            "hsn_code": "54078410",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : PRINTED : NYLON GEORGETTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078420",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : PRINTED :NYLON SAREES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078430",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : PRINTED :POLYESTER SHIRT…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078440",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : PRINTED :POLYESTER SUITI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078450",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : PRINTED :TERYLENE AND DA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078460",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : PRINTED :LUNGIES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078470",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85 PERCENT BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : PRINTED :POLYESTER SAREES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54078490",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS, CONTAINING LESS THAN 85% BY WEIGHT OF SYNTHETIC FILAMENTS, MIXED MAINLY OR SOLELY WITH COTTON : PRINTED :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540791",
+                    "description": "Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "54079110",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS : UNBLEACHED OR BLEACHED : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54079120",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS : UNBLEACHED OR BLEACHED : BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540792",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Woven fabrics of synthetic filament yarn, including woven fabrics obtained from materials of heading 5404~Dyed",
+                    "children": [
+                        {
+                            "hsn_code": "54079200",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS : DYED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540793",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Woven fabrics of synthetic filament yarn, including woven fabrics obtained from materials of heading 5404~Of yarns of different colours",
+                    "children": [
+                        {
+                            "hsn_code": "54079300",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS : OF YARNS OF DIFFERENT COLOURS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540794",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Woven fabrics of synthetic filament yarn, including woven fabrics obtained from materials of heading 5404~Printed",
+                    "children": [
+                        {
+                            "hsn_code": "54079400",
+                            "description": "WOVEN FABRICS OF SYNTHETIC FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5404 OTHER WOVEN FABRICS : PRINTED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5408",
+            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN,INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405",
+            "children": [
+                {
+                    "hsn_code": "540810",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Woven fabrics of artificial filament",
+                    "children": [
+                        {
+                            "hsn_code": "54081000",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405WOVEN FABRICS OBTAINED FROM HIGH TENACITY YARN OF VISCOSE RAYON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540821",
+                    "description": "Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "54082110",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : UNBLEACHED OR BLEACHED : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082120",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : UNBLEACHED OR BLEACHED : BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540822",
+                    "description": "Dyed",
+                    "children": [
+                        {
+                            "hsn_code": "54082211",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : DYED : FABRICS OF RAYON : RAYON CREPE FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082212",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : DYED : FABRICS OF RAYON : RAYON JACQUARDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082213",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : DYED : FABRICS OF RAYON : RAYON BROCADES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082214",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : DYED : FABRICS OF RAYON : RAYON GEORGETTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082215",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : DYED : FABRICS OF RAYON : RAYON TAFETTA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082216",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : DYED : FABRICS OF RAYON : RAYON SUITINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082217",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : DYED : FABRICS OF RAYON : RAYON SHIRTINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082218",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : DYED : FABRICS OF RAYON : RAYON SAREES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082219",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : DYED : FABRICS OF RAYON : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082220",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : DYED : FABRICS OF CONTINUOUS FILAMENT, OTHER TH…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082290",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : DYED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540823",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Woven fabrics of artificial filament",
+                    "children": [
+                        {
+                            "hsn_code": "54082300",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : OF YARNS OF DIFFERENT COLOURS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540824",
+                    "description": "Printed",
+                    "children": [
+                        {
+                            "hsn_code": "54082411",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : PRINTED : OF RAYON : RAYON CREPE FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082412",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : PRINTED : OF RAYON : RAYON JACQUARDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082413",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : PRINTED : OF RAYON : RAYON BROCADES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082414",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : PRINTED : OF RAYON : RAYON GEORGETTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082415",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : PRINTED : OF RAYON : RAYON TAFETTA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082416",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : PRINTED : OF RAYON : RAYON SUITINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082417",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : PRINTED : OF RAYON : RAYON SHIRTINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082418",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : PRINTED : OF RAYON : RAYON SAREES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082419",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : PRINTED : OF RAYON : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54082490",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS, CONTAINING 85% OR MORE BY WEIGHT OF ARTIFICIAL FILAMENT OR STRIP OR THE LIKE : PRINTED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540831",
+                    "description": "Unbleached or bleached",
+                    "children": [
+                        {
+                            "hsn_code": "54083110",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : UNBLEACHED OR BLEACHED : UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54083120",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : UNBLEACHED OR BLEACHED : BLEACHED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540832",
+                    "description": "Dyed",
+                    "children": [
+                        {
+                            "hsn_code": "54083211",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : DYED : FABRICS OF RAYON : RAYON BROCADES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54083212",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : DYED : FABRICS OF RAYON : RAYON GEORGETTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54083213",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : DYED : FABRICS OF RAYON : RAYON TAFETTA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54083214",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : DYED : FABRICS OF RAYON : RAYON SUITINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54083215",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : DYED : FABRICS OF RAYON : RAYON SHIRTINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54083219",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : DYED : FABRICS OF RAYON : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54083290",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : DYED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540833",
+                    "description": "MAN-MADE FILAMENTS; STRIP AND THE LIKE OF MAN-MADE TEXTILE MATERIALS~Woven fabrics of artificial filament",
+                    "children": [
+                        {
+                            "hsn_code": "54083300",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : OF YARNS OF DIFFERENT COLOURS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "540834",
+                    "description": "Printed",
+                    "children": [
+                        {
+                            "hsn_code": "54083411",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : PRINTED : FABRIC OF RAYON : RAYON CREPE FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54083412",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : PRINTED : FABRIC OF RAYON : RAYON JACQUARDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54083413",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : PRINTED : FABRIC OF RAYON : RAYON BROCADES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54083414",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : PRINTED : FABRIC OF RAYON : RAYON GEORGETTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54083415",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : PRINTED : FABRIC OF RAYON : RAYON TAFETTA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54083416",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : PRINTED : FABRIC OF RAYON : RAYON SUITINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54083417",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : PRINTED : FABRIC OF RAYON : RAYON SHIRTINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54083418",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : PRINTED : FABRIC OF RAYON : RAYON SAREES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54083419",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : PRINTED : FABRIC OF RAYON : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54083420",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : PRINTED : FABRICS OF CONTINUOUS FILAMENT, OTHER THAN RAYON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "54083490",
+                            "description": "WOVEN FABRICS OF ARTIFICIAL FILAMENT YARN, INCLUDING WOVEN FABRICS OBTAINED FROM MATERIALS OF HEADING 5405 OTHER WOVEN FABRICS : PRINTED :OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,1700 @@
+{
+    "chapter": "61",
+    "chapter_name": "Articles of apparel and clothing accessories that are knitted or crocheted",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-61-articles-of-apparel-and-clothing-accessories-that-are-knitted-or-crocheted/",
+    "hsn_tree": [
+        {
+            "hsn_code": "6101",
+            "description": "MENS OR BOYS OVERCOATS, CARCOATS, CAPES, CLOAKS, ANORAKS (INCLUDING SKIJACKETS), WIND-CHEATERS, WINDJACKETS AND SIMILAR ARTICLES, KNITTED OR CROCHETED, OTHER THAN THOSE OF HEADING 6103",
+            "children": [
+                {
+                    "hsn_code": "610120",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Men’s or boys’ overcoats, carcoats, capes, cloaks, anoraks (including ski- jackets), wind-cheaters, wind- jackets and similar articles, knitted or crocheted, other than those of headi…",
+                    "children": [
+                        {
+                            "hsn_code": "61012000",
+                            "description": "MENS OR BOYS OVERCOATS, CARCOATS, CAPES, CLOAKS, ANORAKS (INCLUDING SKI-JACKETS), WIND-CHEATERS, WINDJACKETS AND SIMILAR ARTICLES, KNITTED OR CROCHETED, OTHER THAN THOSE OF HEADING 6103 – OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610130",
+                    "description": "Of man-made fibres",
+                    "children": [
+                        {
+                            "hsn_code": "61013010",
+                            "description": "MENS OR BOYS OVERCOATS, CARCOATS, CAPES, CLOAKS, ANORAKS (INCLUDING SKI-JACKETS), WIND-CHEATERS, WINDJACKETS AND SIMILAR ARTICLES, KNITTED OR CROCHETED, OTHER THAN THOSE OF HEADING 6103 – OF MAN-MADE FIBRES : OF SYNTHETIC FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61013020",
+                            "description": "MENS OR BOYS OVERCOATS, CARCOATS, CAPES, CLOAKS, ANORAKS (INCLUDING SKI-JACKETS), WIND-CHEATERS, WINDJACKETS AND SIMILAR ARTICLES, KNITTED OR CROCHETED, OTHER THAN THOSE OF HEADING 6103 – OF MAN-MADE FIBRES : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610190",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "61019010",
+                            "description": "MENS OR BOYS OVERCOATS, CARCOATS, CAPES, CLOAKS, ANORAKS (INCLUDING SKI-JACKETS), WIND-CHEATERS, WINDJACKETS AND SIMILAR ARTICLES, KNITTED OR CROCHETED, OTHER THAN THOSE OF HEADING 6103 – OTHER : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61019090",
+                            "description": "MENS OR BOYS OVERCOATS, CARCOATS, CAPES, CLOAKS, ANORAKS (INCLUDING SKI-JACKETS), WIND-CHEATERS, WINDJACKETS AND SIMILAR ARTICLES, KNITTED OR CROCHETED, OTHER THAN THOSE OF HEADING 6103 – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6102",
+            "description": "WOMENS OR GIRLS OVERCOATS, CAR-COATS, CAPES, CLOAKS, ANORAKS (INCLUDING SKIJACKETS), WIND-CHEATERS, WINDJACKETS AND SIMILAR ARTICLES, KNITTED OR CROCHETED, OTHER THAN THOSE OF HEADING 6104",
+            "children": [
+                {
+                    "hsn_code": "610210",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ overcoats, car-coats, capes, cloaks, anoraks (including ski- jackets), wind-cheaters, wind- jackets and similar articles, knitted or crocheted, other than those of h…",
+                    "children": [
+                        {
+                            "hsn_code": "61021000",
+                            "description": "WOMENS OR GIRLS OVERCOATS, CAR-COATS, CAPES, CLOAKS, ANORAKS (INCLUDING SKIJACKETS), WIND-CHEATERS, WIND-JACKETS AND SIMILAR ARTICLES, KNITTED OR CROCHETED, OTHER THAN THOSE OF HEADING 6104 – OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610220",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ overcoats, car-coats, capes, cloaks, anoraks (including ski- jackets), wind-cheaters, wind- jackets and similar articles, knitted or crocheted, other than those of h…",
+                    "children": [
+                        {
+                            "hsn_code": "61022000",
+                            "description": "WOMENS OR GIRLS OVERCOATS, CAR-COATS, CAPES, CLOAKS, ANORAKS (INCLUDING SKIJACKETS), WIND-CHEATERS, WIND-JACKETS AND SIMILAR ARTICLES, KNITTED OR CROCHETED, OTHER THAN THOSE OF HEADING 6104 – OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610230",
+                    "description": "Of man-made fibres",
+                    "children": [
+                        {
+                            "hsn_code": "61023010",
+                            "description": "WOMENS OR GIRLS OVERCOATS, CAR-COATS, CAPES, CLOAKS, ANORAKS (INCLUDING SKIJACKETS), WIND-CHEATERS, WIND-JACKETS AND SIMILAR ARTICLES, KNITTED OR CROCHETED, OTHER THAN THOSE OF HEADING 6104 – OF MAN-MADE FIBRES : OF SYNTHETIC FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61023020",
+                            "description": "WOMENS OR GIRLS OVERCOATS, CAR-COATS, CAPES, CLOAKS, ANORAKS (INCLUDING SKIJACKETS), WIND-CHEATERS, WIND-JACKETS AND SIMILAR ARTICLES, KNITTED OR CROCHETED, OTHER THAN THOSE OF HEADING 6104 – OF MAN-MADE FIBRES : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610290",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "61029010",
+                            "description": "WOMENS OR GIRLS OVERCOATS, CAR-COATS, CAPES, CLOAKS, ANORAKS (INCLUDING SKIJACKETS), WIND-CHEATERS, WIND-JACKETS AND SIMILAR ARTICLES, KNITTED OR CROCHETED, OTHER THAN THOSE OF HEADING 6104 – OTHER : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61029090",
+                            "description": "WOMENS OR GIRLS OVERCOATS, CAR-COATS, CAPES, CLOAKS, ANORAKS (INCLUDING SKIJACKETS), WIND-CHEATERS, WIND-JACKETS AND SIMILAR ARTICLES, KNITTED OR CROCHETED, OTHER THAN THOSE OF HEADING 6104 – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6103",
+            "description": "MENS OR BOYS SUITS, ENSEMBLES, JACKETS, BLAZERS, TROUSERS, BIBAND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED",
+            "children": [
+                {
+                    "hsn_code": "610310",
+                    "description": "Suits",
+                    "children": [
+                        {
+                            "hsn_code": "61031010",
+                            "description": "SUITS OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61031020",
+                            "description": "SUITS OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61031030",
+                            "description": "SUITS OF ARTIFICIAL FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61031090",
+                            "description": "OTHER SUITS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610322",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Men’s or boys’ suits, ensembles, jackets, blazers, trousers, biband brace overalls, breeches and shorts (other than swim wear), knitted or crocheted~Of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "61032200",
+                            "description": "MEN OR BOYS SUITS, ENSEMBLES, JACKETS, BLAZERS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – ENSEMBLES : OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610323",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Men’s or boys’ suits, ensembles, jackets, blazers, trousers, biband brace overalls, breeches and shorts (other than swim wear), knitted or crocheted~Of synthetic fibres",
+                    "children": [
+                        {
+                            "hsn_code": "61032300",
+                            "description": "MENS OR BOYS SUITS, ENSEMBLES, JACKETS, BLAZERS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – ENSEMBLES : OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610329",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61032910",
+                            "description": "MENS OR BOYS SUITS, ENSEMBLES, JACKETS, BLAZERS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – ENSEMBLES :OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61032920",
+                            "description": "MENS OR BOYS SUITS, ENSEMBLES, JACKETS, BLAZERS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – ENSEMBLES :OF OTHER TEXTILE MATERIALS : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61032990",
+                            "description": "MENS OR BOYS SUITS, ENSEMBLES, JACKETS, BLAZERS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – ENSEMBLES :OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610331",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Men’s or boys’ suits, ensembles, jackets, blazers, trousers, biband brace overalls, breeches and shorts (other than swim wear), knitted or crocheted~Of wool or fine animal hair",
+                    "children": [
+                        {
+                            "hsn_code": "61033100",
+                            "description": "MENS OR BOYS SUITS, ENSEMBLES, JACKETS, BLAZERS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – JACKETS AND BLAZERS : OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610332",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Men’s or boys’ suits, ensembles, jackets, blazers, trousers, biband brace overalls, breeches and shorts (other than swim wear), knitted or crocheted~Of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "61033200",
+                            "description": "MENS OR BOYS SUITS, ENSEMBLES, JACKETS, BLAZERS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – JACKETS AND BLAZERS : OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610333",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Men’s or boys’ suits, ensembles, jackets, blazers, trousers, biband brace overalls, breeches and shorts (other than swim wear), knitted or crocheted~Of synthetic fibres",
+                    "children": [
+                        {
+                            "hsn_code": "61033300",
+                            "description": "MENS OR BOYS SUITS, ENSEMBLES, JACKETS, BLAZERS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – JACKETS AND BLAZERS : OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610339",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61033910",
+                            "description": "MENS OR BOYS SUITS, ENSEMBLES, JACKETS, BLAZERS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – JACKETS AND BLAZERS :OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61033920",
+                            "description": "MENS OR BOYS SUITS, ENSEMBLES, JACKETS, BLAZERS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – JACKETS AND BLAZERS :OF OTHER TEXTILE MATERIALS : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61033990",
+                            "description": "MENS OR BOYS SUITS, ENSEMBLES, JACKETS, BLAZERS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – JACKETS AND BLAZERS :OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610341",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Men’s or boys’ suits, ensembles, jackets, blazers, trousers, biband brace overalls, breeches and shorts (other than swim wear), knitted or crocheted~Of wool or fine animal hair",
+                    "children": [
+                        {
+                            "hsn_code": "61034100",
+                            "description": "MENS OR BOYS SUITS, ENSEMBLES, JACKETS, BLAZERS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS : OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610342",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Men’s or boys’ suits, ensembles, jackets, blazers, trousers, biband brace overalls, breeches and shorts (other than swim wear), knitted or crocheted~Of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "61034200",
+                            "description": "MENS OR BOYS SUITS, ENSEMBLES, JACKETS, BLAZERS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS : OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610343",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Men’s or boys’ suits, ensembles, jackets, blazers, trousers, biband brace overalls, breeches and shorts (other than swim wear), knitted or crocheted~Of synthetic fibres",
+                    "children": [
+                        {
+                            "hsn_code": "61034300",
+                            "description": "MENS OR BOYS SUITS, ENSEMBLES, JACKETS, BLAZERS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS : OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610349",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61034910",
+                            "description": "MENS OR BOYS SUITS, ENSEMBLES, JACKETS, BLAZERS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS :OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61034920",
+                            "description": "MENS OR BOYS SUITS, ENSEMBLES, JACKETS, BLAZERS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS :OF OTHER TEXTILE MATERIALS : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61034990",
+                            "description": "MENS OR BOYS SUITS, ENSEMBLES, JACKETS, BLAZERS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS :OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6104",
+            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS,TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED —- Suits",
+            "children": [
+                {
+                    "hsn_code": "610413",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swim wear), knitted or crochet…",
+                    "children": [
+                        {
+                            "hsn_code": "61041300",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – SUITS : OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610419",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61041910",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – SUITS :OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61041920",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – SUITS :OF OTHER TEXTILE MATERIALS : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61041990",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – SUITS :OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610422",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swim wear), knitted or crochet…",
+                    "children": [
+                        {
+                            "hsn_code": "61042200",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – ENSEMBLES : OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610423",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swim wear), knitted or crochet…",
+                    "children": [
+                        {
+                            "hsn_code": "61042300",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – ENSEMBLES : OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610429",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61042910",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – ENSEMBLES :OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61042920",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – ENSEMBLES :OF OTHER TEXTILE MATERIALS : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61042990",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – ENSEMBLES :OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610431",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swim wear), knitted or crochet…",
+                    "children": [
+                        {
+                            "hsn_code": "61043100",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – JACKETS AND BLAZERS : OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610432",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swim wear), knitted or crochet…",
+                    "children": [
+                        {
+                            "hsn_code": "61043200",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – JACKETS AND BLAZERS : OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610433",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swim wear), knitted or crochet…",
+                    "children": [
+                        {
+                            "hsn_code": "61043300",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – JACKETS AND BLAZERS : OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610439",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61043910",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – JACKETS AND BLAZERS :OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61043920",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – JACKETS AND BLAZERS :OF OTHER TEXTILE MATERIALS : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61043990",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – JACKETS AND BLAZERS :OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610441",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swim wear), knitted or crochet…",
+                    "children": [
+                        {
+                            "hsn_code": "61044100",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – DRESSES : OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610442",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swim wear), knitted or crochet…",
+                    "children": [
+                        {
+                            "hsn_code": "61044200",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – DRESSES : OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610443",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swim wear), knitted or crochet…",
+                    "children": [
+                        {
+                            "hsn_code": "61044300",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – DRESSES : OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610444",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swim wear), knitted or crochet…",
+                    "children": [
+                        {
+                            "hsn_code": "61044400",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – DRESSES : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610449",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61044910",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – DRESSES :OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61044990",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – DRESSES :OF OTHER TEXTILE MATERIALS : OF OTHER FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610451",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swim wear), knitted or crochet…",
+                    "children": [
+                        {
+                            "hsn_code": "61045100",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – SKIRTS AND DIVIDED SKIRTS : OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610452",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swim wear), knitted or crochet…",
+                    "children": [
+                        {
+                            "hsn_code": "61045200",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – SKIRTS AND DIVIDED SKIRTS : OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610453",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swim wear), knitted or crochet…",
+                    "children": [
+                        {
+                            "hsn_code": "61045300",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – SKIRTS AND DIVIDED SKIRTS : OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610459",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61045910",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – SKIRTS AND DIVIDED SKIRTS :OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61045920",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – SKIRTS AND DIVIDED SKIRTS :OF OTHER TEXTILE MATERIALS : OF ARTIFICIA…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61045990",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – SKIRTS AND DIVIDED SKIRTS :OF OTHER TEXTILE MATERIALS : OF OTHER FIB…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610461",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swim wear), knitted or crochet…",
+                    "children": [
+                        {
+                            "hsn_code": "61046100",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS : OF WOOL OR F…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610462",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swim wear), knitted or crochet…",
+                    "children": [
+                        {
+                            "hsn_code": "61046200",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS : OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610463",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ suits, ensembles, jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swim wear), knitted or crochet…",
+                    "children": [
+                        {
+                            "hsn_code": "61046300",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS : OF SYNTHETIC…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610469",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61046910",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS :OF OTHER TEXT…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61046920",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS :OF OTHER TEXT…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61046990",
+                            "description": "WOMENS OR GIRLS SUITS, ENSEMBLES, JACKETS, BLAZERS, DRESSES, SKIRTS, DIVIDED SKIRTS, TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS (OTHER THAN SWIM WEAR), KNITTED OR CROCHETED – TROUSERS, BIB AND BRACE OVERALLS, BREECHES AND SHORTS :OF OTHER TEXT…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6105",
+            "description": "MENS OR BOYS SHIRTS, KNITTED OR CROCHETED",
+            "children": [
+                {
+                    "hsn_code": "610510",
+                    "description": "Of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "61051010",
+                            "description": "MENS OR BOYS SHIRTS, KNITTED OR CROCHETED – OF COTTON : SHIRTS, HAND CROCHETED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61051020",
+                            "description": "MENS OR BOYS SHIRTS, KNITTED OR CROCHETED – OF COTTON : KNIT SHIRTS (OTHER THAN T-SHIRTS) AND SWEAT SHIRTS, OTHER THAN HAND CROCHETED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61051090",
+                            "description": "MENS OR BOYS SHIRTS, KNITTED OR CROCHETED – OF COTTON : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610520",
+                    "description": "Of man-made fibres",
+                    "children": [
+                        {
+                            "hsn_code": "61052010",
+                            "description": "MENS OR BOYS SHIRTS, KNITTED OR CROCHETED – OF MAN-MADE FIBRES : OF SYNTHETIC FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61052020",
+                            "description": "MENS OR BOYS SHIRTS, KNITTED OR CROCHETED – OF MAN-MADE FIBRES : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610590",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61059010",
+                            "description": "MENS OR BOYS SHIRTS, KNITTED OR CROCHETED – OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61059090",
+                            "description": "MENS OR BOYS SHIRTS, KNITTED OR CROCHETED – OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6106",
+            "description": "WOMENS OR GIRLS BLOUSES, SHIRTS AND SHIRT-BLOUSES, KNITTED OR CROCHETED",
+            "children": [
+                {
+                    "hsn_code": "610610",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ blouses, shirts and shirt-blouses, knitted or crocheted~Of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "61061000",
+                            "description": "WOMENS OR GIRLS BLOUSES, SHIRTS AND SHIRT-BLOUSES, KNITTED OR CROCHETED – OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610620",
+                    "description": "Of man-made fibres",
+                    "children": [
+                        {
+                            "hsn_code": "61062010",
+                            "description": "WOMENS OR GIRLS BLOUSES, SHIRTS AND SHIRT-BLOUSES, KNITTED OR CROCHETED – OF MAN-MADE FIBRES : OF SYNTHETIC FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61062020",
+                            "description": "WOMENS OR GIRLS BLOUSES, SHIRTS AND SHIRT-BLOUSES, KNITTED OR CROCHETED – OF MAN-MADE FIBRES : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610690",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61069010",
+                            "description": "WOMENS OR GIRLS BLOUSES, SHIRTS AND SHIRT-BLOUSES, KNITTED OR CROCHETED – OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61069020",
+                            "description": "WOMENS OR GIRLS BLOUSES, SHIRTS AND SHIRT-BLOUSES, KNITTED OR CROCHETED – OF OTHER TEXTILE MATERIALS : OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61069090",
+                            "description": "WOMENS OR GIRLS BLOUSES, SHIRTS AND SHIRT-BLOUSES, KNITTED OR CROCHETED – OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6107",
+            "description": "MENS OR BOYS UNDERPANTS, BRIEFS, NIGHTSHIRTS, PYJAMAS, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED —- Underpants and briefs",
+            "children": [
+                {
+                    "hsn_code": "610711",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Men’s or boys’ underpants, briefs, nightshirts, pyjamas, bathrobes, dressing gowns and similar articles, knitted or",
+                    "children": [
+                        {
+                            "hsn_code": "61071100",
+                            "description": "MENS OR BOYS UNDERPANTS, BRIEFS, NIGHTSHIRTS, PYJAMAS, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – UNDERPANTS AND BRIEFS : OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610712",
+                    "description": "Of man-made fibres",
+                    "children": [
+                        {
+                            "hsn_code": "61071210",
+                            "description": "MENS OR BOYS UNDERPANTS, BRIEFS, NIGHTSHIRTS, PYJAMAS, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – UNDERPANTS AND BRIEFS : OF MAN-MADE FIBRES : OF SYNTHETIC FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61071220",
+                            "description": "MENS OR BOYS UNDERPANTS, BRIEFS, NIGHTSHIRTS, PYJAMAS, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – UNDERPANTS AND BRIEFS : OF MAN-MADE FIBRES : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610719",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61071910",
+                            "description": "MENS OR BOYS UNDERPANTS, BRIEFS, NIGHTSHIRTS, PYJAMAS, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – UNDERPANTS AND BRIEFS :OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61071990",
+                            "description": "MENS OR BOYS UNDERPANTS, BRIEFS, NIGHTSHIRTS, PYJAMAS, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – UNDERPANTS AND BRIEFS :OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610721",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Men’s or boys’ underpants, briefs, nightshirts, pyjamas, bathrobes, dressing gowns and similar articles, knitted or",
+                    "children": [
+                        {
+                            "hsn_code": "61072100",
+                            "description": "MENS OR BOYS UNDERPANTS, BRIEFS, NIGHTSHIRTS, PYJAMAS, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – NIGHT SHIRTS AND PYJAMAS : OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610722",
+                    "description": "Of man-made fibres",
+                    "children": [
+                        {
+                            "hsn_code": "61072210",
+                            "description": "MENS OR BOYS UNDERPANTS, BRIEFS, NIGHTSHIRTS, PYJAMAS, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – NIGHT SHIRTS AND PYJAMAS :OF MAN-MADE FIBRES : OF SYNTHETIC FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61072220",
+                            "description": "MENS OR BOYS UNDERPANTS, BRIEFS, NIGHTSHIRTS, PYJAMAS, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – NIGHT SHIRTS AND PYJAMAS :OF MAN-MADE FIBRES : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610729",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61072910",
+                            "description": "MENS OR BOYS UNDERPANTS, BRIEFS, NIGHTSHIRTS, PYJAMAS, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – NIGHT SHIRTS AND PYJAMAS :OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61072920",
+                            "description": "MENS OR BOYS UNDERPANTS, BRIEFS, NIGHTSHIRTS, PYJAMAS, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – NIGHT SHIRTS AND PYJAMAS :OF OTHER TEXTILE MATERIALS : OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61072990",
+                            "description": "MENS OR BOYS UNDERPANTS, BRIEFS, NIGHTSHIRTS, PYJAMAS, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – NIGHT SHIRTS AND PYJAMAS :OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610791",
+                    "description": "Of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "61079110",
+                            "description": "MENS OR BOYS UNDERPANTS, BRIEFS, NIGHTSHIRTS, PYJAMAS, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OTHER :OF COTTON : GENGIS (VESTS), OTHER THAN HAND CROCHETED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61079190",
+                            "description": "MENS OR BOYS UNDERPANTS, BRIEFS, NIGHTSHIRTS, PYJAMAS, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OTHER :OF COTTON : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610799",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61079910",
+                            "description": "MENS OR BOYS UNDERPANTS, BRIEFS, NIGHTSHIRTS, PYJAMAS, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OTHER :OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61079920",
+                            "description": "MENS OR BOYS UNDERPANTS, BRIEFS, NIGHTSHIRTS, PYJAMAS, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OTHER :OF OTHER TEXTILE MATERIALS : OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61079990",
+                            "description": "MENS OR BOYS UNDERPANTS, BRIEFS, NIGHTSHIRTS, PYJAMAS, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OTHER :OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6108",
+            "description": "WOMENS OR GIRLSSLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED —- Slips and petticoats",
+            "children": [
+                {
+                    "hsn_code": "610811",
+                    "description": "Of man-made fibres",
+                    "children": [
+                        {
+                            "hsn_code": "61081110",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – SLIPS AND PETTICOATS :OF MAN-MADE FIBRES : OF SYNTHETIC FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61081120",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – SLIPS AND PETTICOATS :OF MAN-MADE FIBRES : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610819",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61081910",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – SLIPS AND PETTICOATS :OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61081920",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – SLIPS AND PETTICOATS :OF OTHER TEXTILE MATERIALS : OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61081990",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – SLIPS AND PETTICOATS :OF OTHER TEXTILE MATERIALS : OF OTHER FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610821",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ slips, petticoats, briefs, panties, night dresses, pyjamas, negligees, bathrobes, dressing gowns and similar articles, knitted or crocheted~Of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "61082100",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – BRIEFS AND PANTIES : OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610822",
+                    "description": "Of man-made fibres",
+                    "children": [
+                        {
+                            "hsn_code": "61082210",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – BRIEFS AND PANTIES :OF MAN-MADE FIBRES : OF SYNTHETIC FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61082220",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – BRIEFS AND PANTIES :OF MAN-MADE FIBRES : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610829",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61082910",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – BRIEFS AND PANTIES :OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61082990",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – BRIEFS AND PANTIES :OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610831",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ slips, petticoats, briefs, panties, night dresses, pyjamas, negligees, bathrobes, dressing gowns and similar articles, knitted or crocheted~Of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "61083100",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – NIGHT DRESSES AND PYJAMAS : OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610832",
+                    "description": "Of man-made fibres",
+                    "children": [
+                        {
+                            "hsn_code": "61083210",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – NIGHT DRESSES AND PYJAMAS :OF MAN-MADE FIBRES : OF SYNTHETIC FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61083220",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – NIGHT DRESSES AND PYJAMAS :OF MAN-MADE FIBRES : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610839",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61083910",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – NIGHT DRESSES AND PYJAMAS :OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61083990",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – NIGHT DRESSES AND PYJAMAS :OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610891",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Women’s or girls’ slips, petticoats, briefs, panties, night dresses, pyjamas, negligees, bathrobes, dressing gowns and similar articles, knitted or crocheted~Of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "61089100",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OTHER : OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610892",
+                    "description": "Of man-made fibres",
+                    "children": [
+                        {
+                            "hsn_code": "61089210",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OTHER :OF MAN-MADE FIBRES : OF SYNTHETIC FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61089220",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OTHER :OF MAN-MADE FIBRES : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610899",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61089910",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OTHER :OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61089920",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OTHER :OF OTHER TEXTILE MATERIALS : OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61089990",
+                            "description": "WOMENS OR GIRLS SLIPS, PETTICOATS, BRIEFS, PANTIES, NIGHT DRESSES, PYJAMAS, NEGLIGEES, BATHROBES, DRESSING GOWNS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OTHER :OF OTHER TEXTILE MATERIALS : OF OTHER TEXTILE MATERIALS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6109",
+            "description": "T-SHIRTS, SINGLETS AND OTHER VESTS, KNITTED OR CROCHETED",
+            "children": [
+                {
+                    "hsn_code": "610910",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~T-shirts, singlets and other vests, knitted or crocheted~Of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "61091000",
+                            "description": "T-SHIRTS, SINGLETS AND OTHER VESTS, KNITTED OR CROCHETED – OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "610990",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61099010",
+                            "description": "T-SHIRTS, SINGLETS AND OTHER VESTS, KNITTED OR CROCHETED -OF OTHER TEXTILE MATERIALS : OF SYNTHETIC FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61099020",
+                            "description": "T-SHIRTS, SINGLETS AND OTHER VESTS, KNITTED OR CROCHETED -OF OTHER TEXTILE MATERIALS : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61099030",
+                            "description": "T-SHIRTS, SINGLETS AND OTHER VESTS, KNITTED OR CROCHETED -OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61099040",
+                            "description": "T-SHIRTS, SINGLETS AND OTHER VESTS, KNITTED OR CROCHETED -OF OTHER TEXTILE MATERIALS : OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61099090",
+                            "description": "T-SHIRTS, SINGLETS AND OTHER VESTS, KNITTED OR CROCHETED -OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6110",
+            "description": "JERSEYS, PULLOVERS, CARDIGANS, WAISTCOATS AND SIMILAR ARTICLES, KNITTED OR CROCHETED —- Of wool or fine animal hair",
+            "children": [
+                {
+                    "hsn_code": "611011",
+                    "description": "Of wool",
+                    "children": [
+                        {
+                            "hsn_code": "61101110",
+                            "description": "JERSEYS, PULLOVERS, CARDIGANS, WAISTCOATS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OF WOOL OR FINE ANIMAL HAIR :OF WOOL : JERSEYS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61101120",
+                            "description": "JERSEYS, PULLOVERS, CARDIGANS, WAISTCOATS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OF WOOL OR FINE ANIMAL HAIR :OF WOOL : SWEATERS AND CARDIGANS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61101190",
+                            "description": "JERSEYS, PULLOVERS, CARDIGANS, WAISTCOATS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OF WOOL OR FINE ANIMAL HAIR :OF WOOL : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611012",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Jerseys, pullovers, cardigans, waistcoats and similar articles, knitted or crocheted~Of Kashmir (cashmere) goats",
+                    "children": [
+                        {
+                            "hsn_code": "61101200",
+                            "description": "JERSEYS, PULLOVERS, CARDIGANS, WAISTCOATS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OF WOOL OR FINE ANIMAL HAIR : OF KASHMIR (CASHMERE) GOATS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611019",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Jerseys, pullovers, cardigans, waistcoats and similar articles, knitted or crocheted~Other",
+                    "children": [
+                        {
+                            "hsn_code": "61101900",
+                            "description": "JERSEYS, PULLOVERS, CARDIGANS, WAISTCOATS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OF WOOL OR FINE ANIMAL HAIR : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611020",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Jerseys, pullovers, cardigans, waistcoats and similar articles, knitted or crocheted~Of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "61102000",
+                            "description": "JERSEYS, PULLOVERS, CARDIGANS, WAISTCOATS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611030",
+                    "description": "Of man-made fibres",
+                    "children": [
+                        {
+                            "hsn_code": "61103010",
+                            "description": "JERSEYS, PULLOVERS, CARDIGANS, WAISTCOATS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OF MAN-MADE FIBRES : OF SYNTHETIC FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61103020",
+                            "description": "JERSEYS, PULLOVERS, CARDIGANS, WAISTCOATS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OF MAN-MADE FIBRES : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611090",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Jerseys, pullovers, cardigans, waistcoats and similar articles, knitted or crocheted~Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61109000",
+                            "description": "JERSEYS, PULLOVERS, CARDIGANS, WAISTCOATS AND SIMILAR ARTICLES, KNITTED OR CROCHETED – OF OTHER TEXTILE MATERIALS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6111",
+            "description": "BABIES GARMENTS AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED",
+            "children": [
+                {
+                    "hsn_code": "611120",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Babies’ garments and clothing accessories, knitted or crocheted~Of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "61112000",
+                            "description": "BABIES GARMENTS AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED – OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611130",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Babies’ garments and clothing accessories, knitted or crocheted~Of synthetic fibres",
+                    "children": [
+                        {
+                            "hsn_code": "61113000",
+                            "description": "BABIES GARMENTS AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED – OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611190",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61119010",
+                            "description": "BABIES GARMENTS AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED – OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61119020",
+                            "description": "BABIES GARMENTS AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED – OF OTHER TEXTILE MATERIALS : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61119090",
+                            "description": "BABIES GARMENTS AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED – OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6112",
+            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED —- Track suits",
+            "children": [
+                {
+                    "hsn_code": "611211",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Track suits, ski suits and swimwear, knitted or crocheted~Of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "61121100",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED – TRACK SUITS : OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611212",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Track suits, ski suits and swimwear, knitted or crocheted~Of synthetic fibres",
+                    "children": [
+                        {
+                            "hsn_code": "61121200",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED – TRACK SUITS : OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611219",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61121910",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED – TRACK SUITS :OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61121920",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED – TRACK SUITS :OF OTHER TEXTILE MATERIALS : OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61121930",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED – TRACK SUITS :OF OTHER TEXTILE MATERIALS : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61121990",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED – TRACK SUITS :OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611220",
+                    "description": "Ski suits",
+                    "children": [
+                        {
+                            "hsn_code": "61122010",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED – SKI SUITS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61122020",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED – SKI SUITS : OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61122030",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED – SKI SUITS : OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61122040",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED – SKI SUITS : OF SYNTHETIC FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61122050",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED – SKI SUITS : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61122090",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED – SKI SUITS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611231",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Track suits, ski suits and swimwear, knitted or crocheted~Of synthetic fibres",
+                    "children": [
+                        {
+                            "hsn_code": "61123100",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED – MENS OR BOYS SWIMWEAR : OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611239",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61123910",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED – MENS OR BOYS SWIMWEAR :OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61123920",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED – MENS OR BOYS SWIMWEAR :OF OTHER TEXTILE MATERIALS : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61123990",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED – MENS OR BOYS SWIMWEAR :OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611241",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Track suits, ski suits and swimwear, knitted or crocheted~Of synthetic fibre",
+                    "children": [
+                        {
+                            "hsn_code": "61124100",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED WOMENS OR GIRLS SWIMWEAR : OF SYNTHETIC FIBRE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611249",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61124910",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED WOMENS OR GIRLS SWIMWEAR :OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61124920",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED WOMENS OR GIRLS SWIMWEAR :OF OTHER TEXTILE MATERIALS : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61124990",
+                            "description": "TRACK SUITS, SKI SUITS AND SWIMWEAR, KNITTED OR CROCHETED WOMENS OR GIRLS SWIMWEAR :OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6113",
+            "description": "GARMENTS, MADE UP OF KNITTED OR CROCHETED FABRICS OF HEADING 5903, 5906 OR 5907",
+            "children": [
+                {
+                    "hsn_code": "611300",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Garments, made up of knitted or crocheted fabrics of heading 5903, 5906 or 5907~Garments, made up of knitted or crocheted fabrics of heading 5903, 5906 or 5907",
+                    "children": [
+                        {
+                            "hsn_code": "61130000",
+                            "description": "GARMENTS, MADE UP OF KNITTED OR CROCHETED FABRICS OF HEADING 5903, 5906 OR 5907",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6114",
+            "description": "OTHER GARMENTS, KNITTED OR CROCHETED",
+            "children": [
+                {
+                    "hsn_code": "611420",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Other garments, knitted or crocheted~Of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "61142000",
+                            "description": "OTHER GARMENTS, KNITTED OR CROCHETED – OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611430",
+                    "description": "Of man-made fibres",
+                    "children": [
+                        {
+                            "hsn_code": "61143010",
+                            "description": "OTHER GARMENTS, KNITTED OR CROCHETED – OF MAN-MADE FIBRES : OF SYNTHETIC FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61143020",
+                            "description": "OTHER GARMENTS, KNITTED OR CROCHETED – OF MAN-MADE FIBRES : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611490",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61149010",
+                            "description": "OTHER GARMENTS, KNITTED OR CROCHETED – OF OTHER TEXTILE MATERIALS : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61149090",
+                            "description": "OTHER GARMENTS, KNITTED OR CROCHETED – OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6115",
+            "description": "PANTYHOSE, TIGHTS, STOCKINGS, SOCKS AND OTHER HOSIERY, INCLUDING GRADUATED COMPRE SSION HOSIERY (FOR EXAMPLE, STOCKINGS FOR VARICOSE VEINS) AND FOOTWEAR WITHOUT APPLIED SOLES, KNITTED OR CROCHETED",
+            "children": [
+                {
+                    "hsn_code": "611510",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Pantyhose, tights, stockings, socks and other hosiery, including graduated compre ssion hosiery (for example, stockings for varicose veins) and footwear without applied soles, knitted or …",
+                    "children": [
+                        {
+                            "hsn_code": "61151000",
+                            "description": "GRADUATED COMPRESSION HOSIERY(EX.FOR VARICOSE VEINS)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611521",
+                    "description": "Other panty hose and tights",
+                    "children": [
+                        {
+                            "hsn_code": "61152100",
+                            "description": "OTHER PANTY HOSE AND TIGHTS, OF SYN. FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611522",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Pantyhose, tights, stockings, socks and other hosiery, including graduated compre ssion hosiery (for example, stockings for varicose veins) and footwear without applied soles, knitted or …",
+                    "children": [
+                        {
+                            "hsn_code": "61152200",
+                            "description": "OTHER PANTY HOSE AND TIGHTS, OF SYN. FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611529",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61152910",
+                            "description": "PANTY HOSE AND TIGHTS OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61152920",
+                            "description": "PANTYHOSE AND TIGHTS OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61152930",
+                            "description": "PANTY HOSE AND TIGHTS OF ARTIFICIAL FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61152990",
+                            "description": "PANTY HOSE AND TIGHTS- NOT SPECIFIED EARLIER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611530",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Pantyhose, tights, stockings, socks and other hosiery, including graduated compre ssion hosiery (for example, stockings for varicose veins) and footwear without applied soles, knitted or …",
+                    "children": [
+                        {
+                            "hsn_code": "61153000",
+                            "description": "OTHER WOMENS FULL OR KNEE LENGHT HOSIERY",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611594",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Pantyhose, tights, stockings, socks and other hosiery, including graduated compre ssion hosiery (for example, stockings for varicose veins) and footwear without applied soles, knitted or …",
+                    "children": [
+                        {
+                            "hsn_code": "61159400",
+                            "description": "PANTY HOSE, TIGHTS, STOCKINGS, SOCKS AND OTHER HOSIERY, INCLUDING STOCKINGS FOR VARICOSE VEINS AND FOOTWEAR WITHOUT APPLIED SOLES, KNITTED OR CROCHETED – OTHER :OF OTHER TEXTILE MATERIALS : OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611595",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Pantyhose, tights, stockings, socks and other hosiery, including graduated compre ssion hosiery (for example, stockings for varicose veins) and footwear without applied soles, knitted or …",
+                    "children": [
+                        {
+                            "hsn_code": "61159500",
+                            "description": "PANTY HOSE, TIGHTS, STOCKINGS, SOCKS AND OTHER HOSIERY, INCLUDING STOCKINGS FOR VARICOSE VEINS AND FOOTWEAR WITHOUT APPLIED SOLES, KNITTED OR CROCHETED – OTHER :OF OTHER TEXTILE MATERIALS : OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611596",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Pantyhose, tights, stockings, socks and other hosiery, including graduated compre ssion hosiery (for example, stockings for varicose veins) and footwear without applied soles, knitted or …",
+                    "children": [
+                        {
+                            "hsn_code": "61159600",
+                            "description": "PANTY HOSE, TIGHTS, STOCKINGS, SOCKS AND OTHER HOSIERY, INCLUDING STOCKINGS FOR VARICOSE VEINS AND FOOTWEAR WITHOUT APPLIED SOLES, KNITTED OR CROCHETED – OTHER :OF OTHER TEXTILE MATERIALS : OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611599",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61159910",
+                            "description": "PANTY HOSE, TIGHTS, STOCKINGS, SOCKS AND OTHER HOSIERY, INCLUDING STOCKINGS FOR VARICOSE VEINS AND FOOTWEAR WITHOUT APPLIED SOLES, KNITTED OR CROCHETED – OTHER :OF OTHER TEXTILE MATERIALS : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61159990",
+                            "description": "PANTY HOSE, TIGHTS, STOCKINGS, SOCKS AND OTHER HOSIERY, INCLUDING STOCKINGS FOR VARICOSE VEINS AND FOOTWEAR WITHOUT APPLIED SOLES, KNITTED OR CROCHETED – OTHER :OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6116",
+            "description": "GLOVES, MITTENS AND MITTS, KNITTED OR CROCHETED",
+            "children": [
+                {
+                    "hsn_code": "611610",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Gloves, mittens and mitts, knitted or crocheted~Impregnated, coated, covered or laminated  with plastics or rubber",
+                    "children": [
+                        {
+                            "hsn_code": "61161000",
+                            "description": "GLOVES, MITTENS AND MITTS, KNITTED OR CROCHETED-IMPREGNATED, COATED, COVERED OR LAMINATED WITH PLASTICS OR RUBBER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611691",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Gloves, mittens and mitts, knitted or crocheted~Of wool or fine animal hair",
+                    "children": [
+                        {
+                            "hsn_code": "61169100",
+                            "description": "GLOVES, MITTENS AND MITTS, KNITTED OR CROCHETED – OTHER : OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611692",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Gloves, mittens and mitts, knitted or crocheted~Of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "61169200",
+                            "description": "GLOVES, MITTENS AND MITTS, KNITTED  OR CROCHETED – OTHER : OF COTTON",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611693",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Gloves, mittens and mitts, knitted or crocheted~Of synthetic fibres",
+                    "children": [
+                        {
+                            "hsn_code": "61169300",
+                            "description": "GLOVES, MITTENS AND MITTS, KNITTED OR CROCHETED – OTHER : OF SYNTHETIC FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611699",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "61169910",
+                            "description": "GLOVES, MITTENS AND MITTS, KNITTED OR CROCHETED – OTHER :OF OTHER TEXTILE MATERIALS : OF ARTIFICIAL FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61169990",
+                            "description": "GLOVES, MITTENS AND MITTS, KNITTED OR CROCHETED – OTHER :OF OTHER TEXTILE MATERIALS : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "6117",
+            "description": "OTHER MADE UP CLOTHING ACCESSORIES, KNITTED OR CROCHETED; KNITTED OR CROCHETED PARTS OF GARMENTS OR OF CLOTHING ACCESSORIES",
+            "children": [
+                {
+                    "hsn_code": "611710",
+                    "description": "Shawls, scarves, mufflers, mantillas, veils and the like",
+                    "children": [
+                        {
+                            "hsn_code": "61171010",
+                            "description": "OTHER MADE UP CLOTHING ACCESSORIES, KNITTED OR CROCHETED; KNITTED OR CROCHETED PARTS OF GARMENTS OR OF CLOTHING ACCESSORIES – SHAWLS, SCARVES, MUFFLERS, MANTILLAS, VEILS AND THE LIKE : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61171020",
+                            "description": "OTHER MADE UP CLOTHING ACCESSORIES, KNITTED OR CROCHETED; KNITTED OR CROCHETED PARTS OF GARMENTS OR OF CLOTHING ACCESSORIES – SHAWLS, SCARVES, MUFFLERS, MANTILLAS, VEILS AND THE LIKE : OF WOOL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61171030",
+                            "description": "OTHER MADE UP CLOTHING ACCESSORIES, KNITTED OR CROCHETED; KNITTED OR CROCHETED PARTS OF GARMENTS OR OF CLOTHING ACCESSORIES – SHAWLS, SCARVES, MUFFLERS, MANTILLAS, VEILS AND THE LIKE : OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61171040",
+                            "description": "OTHER MADE UP CLOTHING ACCESSORIES, KNITTED OR CROCHETED; KNITTED OR CROCHETED PARTS OF GARMENTS OR OF CLOTHING ACCESSORIES – SHAWLS, SCARVES, MUFFLERS, MANTILLAS, VEILS AND THE LIKE : OF MAN-MADE FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61171090",
+                            "description": "OTHER MADE UP CLOTHING ACCESSORIES, KNITTED OR CROCHETED; KNITTED OR CROCHETED PARTS OF GARMENTS OR OF CLOTHING ACCESSORIES – SHAWLS, SCARVES, MUFFLERS, MANTILLAS, VEILS AND THE LIKE : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611780",
+                    "description": "Other accessories",
+                    "children": [
+                        {
+                            "hsn_code": "61178010",
+                            "description": "OTHER MADE UP CLOTHING ACCESSORIES, KNITTED OR CROCHETED; KNITTED OR CROCHETED PARTS OF GARMENTS OR OF CLOTHING ACCESSORIES – OTHER ACCESSORIES : OF SILK",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61178020",
+                            "description": "OTHER MADE UP CLOTHING ACCESSORIES, KNITTED OR CROCHETED; KNITTED OR CROCHETED PARTS OF GARMENTS OR OF CLOTHING ACCESSORIES – OTHER ACCESSORIES : OF WOOL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61178030",
+                            "description": "OTHER MADE UP CLOTHING ACCESSORIES, KNITTED OR CROCHETED; KNITTED OR CROCHETED PARTS OF GARMENTS OR OF CLOTHING ACCESSORIES – OTHER ACCESSORIES : OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61178040",
+                            "description": "OTHER MADE UP CLOTHING ACCESSORIES, KNITTED OR CROCHETED; KNITTED OR CROCHETED PARTS OF GARMENTS OR OF CLOTHING ACCESSORIES – OTHER ACCESSORIES : OF MAN-MADE FIBRES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "61178090",
+                            "description": "OTHER MADE UP CLOTHING ACCESSORIES, KNITTED OR CROCHETED; KNITTED OR CROCHETED PARTS OF GARMENTS OR OF CLOTHING ACCESSORIES – OTHER ACCESSORIES : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "611790",
+                    "description": "ARTICLES OF APPAREL AND CLOTHING ACCESSORIES, KNITTED OR CROCHETED~Other made up clothing accessories, knitted or crocheted; knitted or crocheted parts of garments or of clothing accessories~Parts",
+                    "children": [
+                        {
+                            "hsn_code": "61179000",
+                            "description": "OTHER MADE UP CLOTHING ACCESSORIES, KNITTED OR CROCHETED; KNITTED OR CROCHETED PARTS OF GARMENTS OR OF CLOTHING ACCESSORIES – PARTS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

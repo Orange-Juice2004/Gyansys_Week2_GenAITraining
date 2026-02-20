@@ -1,0 +1,788 @@
+{
+    "chapter": "20",
+    "chapter_name": "Preparations of Vegetables, Fruits, Nuts, or Plant Part",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-20-preparations-of-vegetables-fruits-nuts-or-plant-part/",
+    "hsn_tree": [
+        {
+            "hsn_code": "2001",
+            "description": "VEGETABLES, FRUIT, NUTS AND OTHER EDIBLE PARTS OF PLANTS, PREPARED OR PRESERVED BY VINEGAR OR ACETIC ACID",
+            "children": [
+                {
+                    "hsn_code": "200110",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Vegetables, fruit, nuts and other edible parts of plants, prepared or preserved by vinegar or acetic acid~Cucumbers and gherkins",
+                    "children": [
+                        {
+                            "hsn_code": "20011000",
+                            "description": "VEGETABLES, FRUIT, NUTS AND OTHER EDIBLEPARTS OF PLANTS, PREPARED OR PRESERVEDBY VINEGAR OR ACETIC ACID CUCUMBERS AND GHERKINS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200190",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Vegetables, fruit, nuts and other edible parts of plants, prepared or preserved by vinegar or acetic acid~Other",
+                    "children": [
+                        {
+                            "hsn_code": "20019000",
+                            "description": "VEGETABLES, FRUIT, NUTS AND OTHER EDIBLEPARTS OF PLANTS, PREPARED OR PRESERVEDBY VINEGAR OR ACETIC ACID OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2002",
+            "description": "TOMATOES PREPARED OR PRESERVED OTHERWISE THAN BY VINEGAR OR ACETIC ACID",
+            "children": [
+                {
+                    "hsn_code": "200210",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Tomatoes prepared or preserved otherwise",
+                    "children": [
+                        {
+                            "hsn_code": "20021000",
+                            "description": "TOMATOES PREPARED OR PRESERVED OTHERWISE THAN BY VINEGAR OR ACETIC ACID TOMATOES, WHOLE OR IN PIECES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200290",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Tomatoes prepared or preserved otherwise",
+                    "children": [
+                        {
+                            "hsn_code": "20029000",
+                            "description": "TOMATOES PREPARED OR PRESERVED OTHERWISETHAN BY VINEGAR OR ACETIC ACID OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2003",
+            "description": "ACETIC ACID",
+            "children": [
+                {
+                    "hsn_code": "200310",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Mushrooms and truffles, prepared or preserved otherwise than by vinegar or acetic acid~Mushrooms of the genus Agaricus",
+                    "children": [
+                        {
+                            "hsn_code": "20031000",
+                            "description": "MUSHROOMS AND TRUFFLES, PREPARED ORPRESERVED OTHERWISE THAN BY VINEGAR ORACETIC ACID MUSHROOMS OF THE GENUS AGARICUS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200390",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "20039010",
+                            "description": "MUSHROOMS AND TRUFFLES, PREPARED OR PRESERVED OTHERWISE THAN BY VINEGAR OR ACETIC ACID-OTHER—TRUFFLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20039090",
+                            "description": "MUSHROOMS AND TRUFFLES, PREPARED OR PRESERVED OTHERWISE THAN BY VINEGAR OR ACETIC ACID-OTHER—OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2004",
+            "description": "OTHER VEGETABLES PREPARED OR PRESERVED OTHERWISE THAN BY VINEGAR OR ACETIC ACID, FROZEN, OTHER THAN PRODUCTS OF HEADING 2006",
+            "children": [
+                {
+                    "hsn_code": "200410",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Other vegetables prepared or preserved otherwise than by vinegar or acetic acid, frozen, other than products of heading 2006~Potatoes",
+                    "children": [
+                        {
+                            "hsn_code": "20041000",
+                            "description": "OTHER VEGETABLES PREPARED OR PRESERVEDOTHERWISE THAN BY VINEGAR OR ACETIC ACID, FROZEN, OTHER THAN PRODUCTS OF HEADING 2006 POTATOES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200490",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Other vegetables prepared or preserved otherwise than by vinegar or acetic acid, frozen, other than products of heading 2006~Other vegetables and mixtures of vegetables",
+                    "children": [
+                        {
+                            "hsn_code": "20049000",
+                            "description": "OTHER VEGETABLES PREPARED OR PRESERVEDOTHERWISE THAN BY VINEGAR OR ACETIC ACID, FROZEN, OTHER THAN PRODUCTS OF HEADING 2006 OTHER VEGETABLES AND MIXTURES OF VEGETABLES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2005",
+            "description": "OTHER VEGETABLES PREPARED OR PRESERVED OTHERWISE THAN BY VINEGAR OR ACETIC ACID, NOT FROZEN, OTHER THAN PRODUCTS OF HEADING 2006",
+            "children": [
+                {
+                    "hsn_code": "200510",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Other vegetables prepared or preserved otherwise than by vinegar or acetic acid, not frozen, other than products of heading 2006~Homogenised vegetables",
+                    "children": [
+                        {
+                            "hsn_code": "20051000",
+                            "description": "OTHER VEGETABLES PREPARED OR PRESERVEDOTHERWISE THAN BY VINEGAR OR ACETIC ACID, NOT FROZEN, OTHER THAN PRODUCTS OF HEADING 2006 HOMOGENISED VEGETABLES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200520",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Other vegetables prepared or preserved otherwise than by vinegar or acetic acid, not frozen, other than products of heading 2006~Potatoes",
+                    "children": [
+                        {
+                            "hsn_code": "20052000",
+                            "description": "OTHER VEGETABLES PREPARED OR PRESERVEDOTHERWISE THAN BY VINEGAR OR ACETIC ACID, NOT FROZEN, OTHER THAN PRODUCTS OF HEADING 2006 POTATOES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200540",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Other vegetables prepared or preserved otherwise than by vinegar or acetic acid, not frozen, other than products of heading 2006~Peas (pisum, sativum)",
+                    "children": [
+                        {
+                            "hsn_code": "20054000",
+                            "description": "OTHER VEGETABLES PREPARED OR PRESERVEDOTHERWISE THAN BY VINEGAR OR ACETIC ACID, NOT FROZEN, OTHER THAN PRODUCTS OF HEADING 2006 PEAS (PISUM, SATIVUM)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200551",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Other vegetables prepared or preserved otherwise than by vinegar or acetic acid, not frozen, other than products of heading 2006~Beans, shelled",
+                    "children": [
+                        {
+                            "hsn_code": "20055100",
+                            "description": "OTHER VEGETABLES PREPARED OR PRESERVEDOTHERWISE THAN BY VINEGAR OR ACETIC ACID, NOT FROZEN, OTHER THAN PRODUCTS OF HEADING 2006 – BEANS (VIGNA SPP., PHASEOLUS SPP.) : BEANS, SHELLED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200559",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Other vegetables prepared or preserved otherwise than by vinegar or acetic acid, not frozen, other than products of heading 2006~Other",
+                    "children": [
+                        {
+                            "hsn_code": "20055900",
+                            "description": "OTHER VEGETABLES PREPARED OR PRESERVEDOTHERWISE THAN BY VINEGAR OR ACETIC ACID, NOT FROZEN, OTHER THAN PRODUCTS OF HEADING 2006 – BEANS (VIGNA SPP., PHASEOLUS SPP.) : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200560",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Other vegetables prepared or preserved otherwise than by vinegar or acetic acid, not frozen, other than products of heading 2006~Asparagus",
+                    "children": [
+                        {
+                            "hsn_code": "20056000",
+                            "description": "OTHER VEGETABLES PREPARED OR PRESERVEDOTHERWISE THAN BY VINEGAR OR ACETIC ACID, NOT FROZEN, OTHER THAN PRODUCTS OF HEADING 2006 ASPARAGUS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200570",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Other vegetables prepared or preserved otherwise than by vinegar or acetic acid, not frozen, other than products of heading 2006~Olives",
+                    "children": [
+                        {
+                            "hsn_code": "20057000",
+                            "description": "OTHER VEGETABLES PREPARED OR PRESERVEDOTHERWISE THAN BY VINEGAR OR ACETIC ACID, NOT FROZEN, OTHER THAN PRODUCTS OF HEADING 2006 OLIVES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200580",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Other vegetables prepared or preserved otherwise than by vinegar or acetic acid, not frozen, other than products of heading 2006~Sweet corn (Zea mays var. saccharata)",
+                    "children": [
+                        {
+                            "hsn_code": "20058000",
+                            "description": "OTHER VEGETABLES PREPARED OR PRESERVEDOTHERWISE THAN BY VINEGAR OR ACETIC ACID, NOT FROZEN, OTHER THAN PRODUCTS OF HEADING 2006 SWEET CORN (ZEA MAYS VAR. SACCHARATA)",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200591",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Other vegetables prepared or preserved otherwise than by vinegar or acetic acid, not frozen, other than products of heading 2006~Bamboo shoots",
+                    "children": [
+                        {
+                            "hsn_code": "20059100",
+                            "description": "OTHER VEGETABLES PREPARED OR PRESERVEDOTHERWISE THAN BY VINEGAR OR ACETIC ACID, NOT FROZEN, OTHER THAN PRODUCTS OF HEADING 2006 -OTHER VEGETABLES AND MIXTURES OF VEGETABLES: — BAMBOO SHOOTS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200599",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Other vegetables prepared or preserved otherwise than by vinegar or acetic acid, not frozen, other than products of heading 2006~Other",
+                    "children": [
+                        {
+                            "hsn_code": "20059900",
+                            "description": "OTHER VEGETABLES PREPARED OR PRESERVED OTHERWISE THAN BY VINEGAR OR ACETIC ACID, NOT FROZEN, OTHER THAN PRODUCTS OF HEADING 2006 -OTHER VEGETABLES AND MIXTURES OF VEGETABLES: — OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2006",
+            "description": "VEGETABLES, FRUITS, NUTS, FRUIT-PEEL AND OTHER PARTS OF PLANTS, PRESERVED BY SUGAR (DRAINED, GLACE OR CRYSTALLISED)",
+            "children": [
+                {
+                    "hsn_code": "200600",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Vegetables, fruits, nuts, fruit-peel and other parts of plants, preserved by sugar (drained, glace or crystallised)~Vegetables, fruits, nuts, fruit-peel and other parts of plants, preserved…",
+                    "children": [
+                        {
+                            "hsn_code": "20060000",
+                            "description": "VEGETABLES, FRUITS, NUTS, FRUIT-PEEL AND OTHER PARTS OF PLANTS, PRESERVED BY SUGAR (DRAINED, GLACE OR CRYSTALLISED)",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2007",
+            "description": "JAMS, FRUIT JELLIES, MARMALADES, FRUIT OR NUT PUREE AND FRUIT OR NUT PASTES, OBTAINED BY COOKING, WHETHER OR NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER",
+            "children": [
+                {
+                    "hsn_code": "200710",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Jams, fruit jellies, marmalades, fruit or nut puree and fruit or nut pastes, obtained by cooking, whether or not containing added sugar or other sweetening matter~Homogenised preparations",
+                    "children": [
+                        {
+                            "hsn_code": "20071000",
+                            "description": "JAMS, FRUIT JELLIES, MARMALADES, FRUIT ORNUT PUREE AND FRUIT OR NUT PASTES, OBTAINEDBY COOKING, WHETHER OR NOT CONTAININGADDED SUGAR OR OTHER SWEETENING MATTER HOMOGENISED PREPARATIONS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200791",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Jams, fruit jellies, marmalades, fruit or nut puree and fruit or nut pastes, obtained by cooking, whether or not containing added sugar or other sweetening matter~Citrus fruit",
+                    "children": [
+                        {
+                            "hsn_code": "20079100",
+                            "description": "JAMS, FRUIT JELLIES, MARMALADES, FRUIT ORNUT PUREE AND FRUIT OR NUT PASTES, OBTAINEDBY COOKING, WHETHER OR NOT CONTAININGADDED SUGAR OR OTHER SWEETENING MATTER – OTHER : CITRUS FRUIT",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200799",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "20079910",
+                            "description": "JAMS, FRUIT JELLIES, MARMALADES, FRUIT ORNUT PUREE AND FRUIT OR NUT PASTES, OBTAINEDBY COOKING, WHETHER OR NOT CONTAININGADDED SUGAR OR OTHER SWEETENING MATTER – OTHER : OTHER : MANGO",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20079920",
+                            "description": "JAMS, FRUIT JELLIES, MARMALADES, FRUIT ORNUT PUREE AND FRUIT OR NUT PASTES, OBTAINEDBY COOKING, WHETHER OR NOT CONTAININGADDED SUGAR OR OTHER SWEETENING MATTER – OTHER : OTHER : GUAVA",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20079930",
+                            "description": "JAMS, FRUIT JELLIES, MARMALADES, FRUIT ORNUT PUREE AND FRUIT OR NUT PASTES, OBTAINEDBY COOKING, WHETHER OR NOT CONTAININGADDED SUGAR OR OTHER SWEETENING MATTER – OTHER : OTHER : PINE APPLE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20079940",
+                            "description": "JAMS, FRUIT JELLIES, MARMALADES, FRUIT ORNUT PUREE AND FRUIT OR NUT PASTES, OBTAINEDBY COOKING, WHETHER OR NOT CONTAININGADDED SUGAR OR OTHER SWEETENING MATTER – OTHER : OTHER : APPLE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20079990",
+                            "description": "JAMS, FRUIT JELLIES, MARMALADES, FRUIT ORNUT PUREE AND FRUIT OR NUT PASTES, OBTAINEDBY COOKING, WHETHER OR NOT CONTAININGADDED SUGAR OR OTHER SWEETENING MATTER – OTHER : OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2008",
+            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OF PLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER OR SPIRIT, NOT ELSEWHERE SPECIFIED OR INCLUDED",
+            "children": [
+                {
+                    "hsn_code": "200811",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit, nuts and other edible parts of plants, otherwise prepared or preserved, whether or not containing added sugar or other sweetening matter or spirit, not elsewhere specified or include…",
+                    "children": [
+                        {
+                            "hsn_code": "20081100",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED – NUTS, GROUND – NUTS AND OTHER SEEDS, WHETHER OR NOT MIXED TOGETH…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200819",
+                    "description": "Other, including mixtures",
+                    "children": [
+                        {
+                            "hsn_code": "20081910",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED – NUTS, GROUND – NUTS AND OTHER SEEDS, WHETHER OR NOT MIXED TOGETH…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20081920",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED – NUTS, GROUND – NUTS AND OTHER SEEDS, WHETHER OR NOT MIXED TOGETH…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20081930",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED – NUTS, GROUND – NUTS AND OTHER SEEDS, WHETHER OR NOT MIXED TOGETH…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20081940",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED – NUTS, GROUND – NUTS AND OTHER SEEDS, WHETHER OR NOT MIXED TOGETH…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20081990",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED – NUTS, GROUND – NUTS AND OTHER SEEDS, WHETHER OR NOT MIXED TOGETH…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200820",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit, nuts and other edible parts of plants, otherwise prepared or preserved, whether or not containing added sugar or other sweetening matter or spirit, not elsewhere specified or include…",
+                    "children": [
+                        {
+                            "hsn_code": "20082000",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED PINEAPPLES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200830",
+                    "description": "Citrus fruit",
+                    "children": [
+                        {
+                            "hsn_code": "20083010",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED – CITRUS FRUIT : ORANGE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20083090",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED – CITRUS FRUIT : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200840",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit, nuts and other edible parts of plants, otherwise prepared or preserved, whether or not containing added sugar or other sweetening matter or spirit, not elsewhere specified or include…",
+                    "children": [
+                        {
+                            "hsn_code": "20084000",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED – PEARS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200850",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit, nuts and other edible parts of plants, otherwise prepared or preserved, whether or not containing added sugar or other sweetening matter or spirit, not elsewhere specified or include…",
+                    "children": [
+                        {
+                            "hsn_code": "20085000",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED – APRICOTS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200860",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit, nuts and other edible parts of plants, otherwise prepared or preserved, whether or not containing added sugar or other sweetening matter or spirit, not elsewhere specified or include…",
+                    "children": [
+                        {
+                            "hsn_code": "20086000",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED -CHERRIES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200870",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit, nuts and other edible parts of plants, otherwise prepared or preserved, whether or not containing added sugar or other sweetening matter or spirit, not elsewhere specified or include…",
+                    "children": [
+                        {
+                            "hsn_code": "20087000",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED – PEACHES, INCLUDING NECTARINES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200880",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit, nuts and other edible parts of plants, otherwise prepared or preserved, whether or not containing added sugar or other sweetening matter or spirit, not elsewhere specified or include…",
+                    "children": [
+                        {
+                            "hsn_code": "20088000",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED – STRAWBERRIES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200891",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit, nuts and other edible parts of plants, otherwise prepared or preserved, whether or not containing added sugar or other sweetening matter or spirit, not elsewhere specified or include…",
+                    "children": [
+                        {
+                            "hsn_code": "20089100",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED –  – OTHER, INCLUDING MIXTURES OTHER THAN THOSE OF SUB-HEADING 200…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200893",
+                    "description": "Cranberries",
+                    "children": [
+                        {
+                            "hsn_code": "20089300",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OF PLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER OR SPIRIT, NOT ELSEWHERE SPECIFIED OR INCLUDED-OTHER, INCLUDING MIXTURES OTHER THAN THOSE OF SUB-HEADING 2008 …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200897",
+                    "description": "Mixtures",
+                    "children": [
+                        {
+                            "hsn_code": "20089700",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OF PLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER OR SPIRIT, NOT ELSEWHERE SPECIFIED OR INCLUDED-Other, including mixtures other than those of sub-heading 2008 …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200899",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "20089911",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED –  – OTHER, INCLUDING MIXTURES OTHER THAN THOSE OF SUB-HEADING 200…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20089912",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED –  – OTHER, INCLUDING MIXTURES OTHER THAN THOSE OF SUB-HEADING 200…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20089913",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED –  – OTHER, INCLUDING MIXTURES OTHER THAN THOSE OF SUB-HEADING 200…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20089914",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED –  – OTHER, INCLUDING MIXTURES OTHER THAN THOSE OF SUB-HEADING 200…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20089919",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED — OTHER, INCLUDING MIXTURES OTHER THAN THOSE OF SUB-HEADIN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20089991",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED –  – OTHER, INCLUDING MIXTURES OTHER THAN THOSE OF SUB-HEADING 200…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20089992",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED –  – OTHER, INCLUDING MIXTURES OTHER THAN THOSE OF SUB-HEADING 200…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20089993",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED –  – OTHER, INCLUDING MIXTURES OTHER THAN THOSE OF SUB-HEADING 200…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20089994",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED –  – OTHER, INCLUDING MIXTURES OTHER THAN THOSE OF SUB-HEADING 200…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20089999",
+                            "description": "FRUIT, NUTS AND OTHER EDIBLE PARTS OFPLANTS, OTHERWISE PREPARED OR PRESERVED, WHETHER OR NOT CONTAINING ADDED SUGAR OROTHER SWEETENING MATTER OR SPIRIT, NOTELSEWHERE SPECIFIED OR INCLUDED — OTHER, INCLUDING MIXTURES OTHER THAN THOSE OF SUB-HEADIN",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2009",
+            "description": "FRUIT OR NUT JUICES (INCLUDING GRAPE MUST AND COCONUT WATER) AND VEGETABLE JUICES, UNFERMENTED AND NOT CONTAINING ADDED SPIRIT, WHETHER OR NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER",
+            "children": [
+                {
+                    "hsn_code": "200911",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit or nut juices (including grape must and coconut water) and vegetable juices, unfermented and not containing added spirit, whether or not containing added sugar or other sweetening mat…",
+                    "children": [
+                        {
+                            "hsn_code": "20091100",
+                            "description": "FRUIT JUICES (INCLUDING GRAPE MUST) ANDVEGETABLE JUICES, UNFERMENTED AND NOTCONTAINING ADDED SPIRIT, WHETHER OR NOTCONTAINING ADDED SUGAR OR OTHERSWEETENING MATTER – ORANGE JUICE : FROZEN",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200912",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit or nut juices (including grape must and coconut water) and vegetable juices, unfermented and not containing added spirit, whether or not containing added sugar or other sweetening mat…",
+                    "children": [
+                        {
+                            "hsn_code": "20091200",
+                            "description": "FRUIT JUICES (INCLUDING GRAPE MUST) ANDVEGETABLE JUICES, UNFERMENTED AND NOTCONTAINING ADDED SPIRIT, WHETHER OR NOTCONTAINING ADDED SUGAR OR OTHERSWEETENING MATTER  –  ORANGE JUICE  :  NOT FROZEN, OF A BRIX VALUE NOT EXCEEDING 20",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200919",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit or nut juices (including grape must and coconut water) and vegetable juices, unfermented and not containing added spirit, whether or not containing added sugar or other sweetening mat…",
+                    "children": [
+                        {
+                            "hsn_code": "20091900",
+                            "description": "FRUIT JUICES (INCLUDING GRAPE MUST) ANDVEGETABLE JUICES, UNFERMENTED AND NOTCONTAINING ADDED SPIRIT, WHETHER OR NOTCONTAINING ADDED SUGAR OR OTHERSWEETENING MATTER – ORANGE JUICE : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200921",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit or nut juices (including grape must and coconut water) and vegetable juices, unfermented and not containing added spirit, whether or not containing added sugar or other sweetening mat…",
+                    "children": [
+                        {
+                            "hsn_code": "20092100",
+                            "description": "FRUIT JUICES (INCLUDING GRAPE MUST) ANDVEGETABLE JUICES, UNFERMENTED AND NOTCONTAINING ADDED SPIRIT, WHETHER OR NOTCONTAINING ADDED SUGAR OR OTHERSWEETENING MATTER – GRAPEFRUIT (INCLUDING POMELO)JUICE :– OF A BRIX VALUE NOT EXCEEDING 20",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200929",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit or nut juices (including grape must and coconut water) and vegetable juices, unfermented and not containing added spirit, whether or not containing added sugar or other sweetening mat…",
+                    "children": [
+                        {
+                            "hsn_code": "20092900",
+                            "description": "FRUIT JUICES (INCLUDING GRAPE MUST) ANDVEGETABLE JUICES, UNFERMENTED AND NOTCONTAINING ADDED SPIRIT, WHETHER OR NOTCONTAINING ADDED SUGAR OR OTHERSWEETENING MATTER – GRAPEFRUIT (INCLUDING POMELO) JUICE : — OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200931",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit or nut juices (including grape must and coconut water) and vegetable juices, unfermented and not containing added spirit, whether or not containing added sugar or other sweetening mat…",
+                    "children": [
+                        {
+                            "hsn_code": "20093100",
+                            "description": "FRUIT JUICES (INCLUDING GRAPE MUST) ANDVEGETABLE JUICES, UNFERMENTED AND NOTCONTAINING ADDED SPIRIT, WHETHER OR NOTCONTAINING ADDED SUGAR OR OTHERSWEETENING MATTER – JUICE OF ANY OTHER SINGLE CITRUS FRUIT : OF A BRIX VALUE NOT EXCEEDING 20",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200939",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit or nut juices (including grape must and coconut water) and vegetable juices, unfermented and not containing added spirit, whether or not containing added sugar or other sweetening mat…",
+                    "children": [
+                        {
+                            "hsn_code": "20093900",
+                            "description": "FRUIT JUICES (INCLUDING GRAPE MUST) ANDVEGETABLE JUICES, UNFERMENTED AND NOTCONTAINING ADDED SPIRIT, WHETHER OR NOTCONTAINING ADDED SUGAR OR OTHERSWEETENING MATTER – JUICE OF ANY OTHER SINGLE CITRUS FRUIT : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200941",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit or nut juices (including grape must and coconut water) and vegetable juices, unfermented and not containing added spirit, whether or not containing added sugar or other sweetening mat…",
+                    "children": [
+                        {
+                            "hsn_code": "20094100",
+                            "description": "FRUIT JUICES (INCLUDING GRAPE MUST) ANDVEGETABLE JUICES, UNFERMENTED AND NOTCONTAINING ADDED SPIRIT, WHETHER OR NOTCONTAINING ADDED SUGAR OR OTHERSWEETENING MATTER – PINEAPPLE JUICE : OF A BRIX VALUE NOT EXCEEDING 20",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200949",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit or nut juices (including grape must and coconut water) and vegetable juices, unfermented and not containing added spirit, whether or not containing added sugar or other sweetening mat…",
+                    "children": [
+                        {
+                            "hsn_code": "20094900",
+                            "description": "FRUIT JUICES (INCLUDING GRAPE MUST) ANDVEGETABLE JUICES, UNFERMENTED AND NOTCONTAINING ADDED SPIRIT, WHETHER OR NOTCONTAINING ADDED SUGAR OR OTHERSWEETENING MATTER – PINEAPPLE JUICE : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200950",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit or nut juices (including grape must and coconut water) and vegetable juices, unfermented and not containing added spirit, whether or not containing added sugar or other sweetening mat…",
+                    "children": [
+                        {
+                            "hsn_code": "20095000",
+                            "description": "FRUIT JUICES (INCLUDING GRAPE MUST) ANDVEGETABLE JUICES, UNFERMENTED AND NOTCONTAINING ADDED SPIRIT, WHETHER OR NOTCONTAINING ADDED SUGAR OR OTHERSWEETENING MATTER TOMATO JUICE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200961",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit or nut juices (including grape must and coconut water) and vegetable juices, unfermented and not containing added spirit, whether or not containing added sugar or other sweetening mat…",
+                    "children": [
+                        {
+                            "hsn_code": "20096100",
+                            "description": "FRUIT JUICES (INCLUDING GRAPE MUST) ANDVEGETABLE JUICES, UNFERMENTED AND NOTCONTAINING ADDED SPIRIT, WHETHER OR NOTCONTAINING ADDED SUGAR OR OTHERSWEETENING MATTER – GRAPE JUICE (INCLUDING GRAPE MUST) : OF A BRIX VALUE NOT EXCEEDING 30",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200969",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit or nut juices (including grape must and coconut water) and vegetable juices, unfermented and not containing added spirit, whether or not containing added sugar or other sweetening mat…",
+                    "children": [
+                        {
+                            "hsn_code": "20096900",
+                            "description": "FRUIT JUICES (INCLUDING GRAPE MUST) ANDVEGETABLE JUICES, UNFERMENTED AND NOTCONTAINING ADDED SPIRIT, WHETHER OR NOTCONTAINING ADDED SUGAR OR OTHERSWEETENING MATTER – GRAPE JUICE (INCLUDING GRAPE MUST) : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200971",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit or nut juices (including grape must and coconut water) and vegetable juices, unfermented and not containing added spirit, whether or not containing added sugar or other sweetening mat…",
+                    "children": [
+                        {
+                            "hsn_code": "20097100",
+                            "description": "FRUIT JUICES (INCLUDING GRAPE MUST) ANDVEGETABLE JUICES, UNFERMENTED AND NOTCONTAINING ADDED SPIRIT, WHETHER OR NOTCONTAINING ADDED SUGAR OR OTHERSWEETENING MATTER – APPLE JUICE : OF A BRIX VALUE NOT EXCEEDING 20",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200979",
+                    "description": "PREPARATIONS OF VEGETABLES, FRUIT, NUTS OR OTHER PARTS OF PLANTS~Fruit or nut juices (including grape must and coconut water) and vegetable juices, unfermented and not containing added spirit, whether or not containing added sugar or other sweetening mat…",
+                    "children": [
+                        {
+                            "hsn_code": "20097900",
+                            "description": "FRUIT JUICES (INCLUDING GRAPE MUST) ANDVEGETABLE JUICES, UNFERMENTED AND NOTCONTAINING ADDED SPIRIT, WHETHER OR NOTCONTAINING ADDED SUGAR OR OTHERSWEETENING MATTER – APPLE JUICE : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200980",
+                    "description": "Juice of any other single fruit or vegetable",
+                    "children": []
+                },
+                {
+                    "hsn_code": "200981",
+                    "description": "Cranberry",
+                    "children": [
+                        {
+                            "hsn_code": "20098100",
+                            "description": "FRUIT OR NUT JUICES (INCLUDING GRAPE MUST AND COCONUT WATER) AND VEGETABLE JUICES, UNFERMENTED AND NOT CONTAINING ADDED SPIRIT, WHETHER OR NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER-JUICE OF ANY OTHER SINGLE FRUIT, NUT OR VEGETABLE–CRANBERRIE…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200989",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "20098910",
+                            "description": "FRUIT JUICES (INCLUDING GRAPE MUST) AND VEGETABLE JUICES, UNFERMENTED AND NOT CONTAINING ADDED SPIRIT, WHETHER OR NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER-JUICE OF ANY OTHER SINGLE FRUIT OR VEGETABLE–OTHER —MANGO JUICE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "20098990",
+                            "description": "FRUIT JUICES (INCLUDING GRAPE MUST) AND VEGETABLE JUICES, UNFERMENTED AND NOT CONTAINING ADDED SPIRIT, WHETHER OR NOT CONTAINING ADDED SUGAR OR OTHER SWEETENING MATTER-JUICE OF ANY OTHER SINGLE FRUIT OR VEGETABLE–OTHER —OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "200990",
+                    "description": "Mixtures of juices",
+                    "children": [
+                        {
+                            "hsn_code": "20099000",
+                            "description": "FRUIT JUICES (INCLUDING GRAPE MUST) AND VEGETABLE JUICES, UNFERMENTED AND NOTCONTAINING ADDED SPIRIT, WHETHER OR NOTCONTAINING ADDED SUGAR OR OTHERSWEETENING MATTER MIXTURES OF JUICES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2031",
+            "description": "Fresh or chilled",
+            "children": []
+        },
+        {
+            "hsn_code": "2032",
+            "description": "Frozen",
+            "children": []
+        },
+        {
+            "hsn_code": "2042",
+            "description": "Other meat of sheep,fresh or chilled",
+            "children": []
+        },
+        {
+            "hsn_code": "2044",
+            "description": "Other meat of sheep, frozen",
+            "children": []
+        },
+        {
+            "hsn_code": "2062",
+            "description": "Of bovine animals, frozen",
+            "children": []
+        },
+        {
+            "hsn_code": "2064",
+            "description": "Of swine,frozen",
+            "children": []
+        },
+        {
+            "hsn_code": "2071",
+            "description": "Of fowls of the species Gallus domesticus",
+            "children": []
+        },
+        {
+            "hsn_code": "2072",
+            "description": "Of turkeys",
+            "children": []
+        },
+        {
+            "hsn_code": "2073",
+            "description": "Of ducks, geese or guinea fowls",
+            "children": []
+        },
+        {
+            "hsn_code": "2075",
+            "description": "Of geese",
+            "children": []
+        }
+    ]
+}

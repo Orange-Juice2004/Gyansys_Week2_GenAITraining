@@ -1,0 +1,282 @@
+{
+    "chapter": "36",
+    "chapter_name": "Explosives, Pyrotechnic Products, Pyrophoric Alloys, Certain Combustible Preparations, and Matches",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-36-explosives-pyrotechnic-products-pyrophoric-alloys-certain-combustible-preparations-and-matches/",
+    "hsn_tree": [
+        {
+            "hsn_code": "3601",
+            "description": "PROPELLANT POWDERS",
+            "children": [
+                {
+                    "hsn_code": "360100",
+                    "description": "Propellant powders",
+                    "children": [
+                        {
+                            "hsn_code": "36010010",
+                            "description": "PROPELLANT POWDERS PROPELLANT POWDERS: BLASTING POWDER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "36010020",
+                            "description": "PROPELLANT POWDERS PROPELLANT POWDERS: GUN POWDER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "36010090",
+                            "description": "PROPELLANT POWDERS PROPELLANT POWDERS: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "3602",
+            "description": "PREPARED EXPLOSIVES, OTHER THAN PROPELLANT POWDERS",
+            "children": [
+                {
+                    "hsn_code": "360200",
+                    "description": "Prepared explosives, other than propellant powders",
+                    "children": [
+                        {
+                            "hsn_code": "36020010",
+                            "description": "PREPARED EXPLOSIVES, OTHER THAN PROPELLANT POWDERS PREPARED EXPLOSIVES, OTHER THAN PROPELLANT POWDERS: INDUSTRIAL EXPLOSIVES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "36020090",
+                            "description": "PREPARED EXPLOSIVES, OTHER THAN PROPELLANT POWDERS PREPARED EXPLOSIVES, OTHER THAN PROPELLANT POWDERS: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "3603",
+            "description": "SAFETY FUSES; DETONATING CORDS; PERCUSSION OR DETONATING CAPS; IGNITERS; ELECTRIC DETONATORS",
+            "children": [
+                {
+                    "hsn_code": "360300",
+                    "description": "Safety fuses; detonating fuses; percussion or detonating caps; igniters; electric detonators",
+                    "children": [
+                        {
+                            "hsn_code": "36030011",
+                            "description": "SAFETY FUSES; DETONATING FUSES; PERCUSSION OR DETONATING CAPS; IGNITERS; ELECTRIC DETONATORS SAFETY FUSES; DETONATING FUSES; PERCUSSION OR DETONATING CAPS; IGNITERS; ELECTRIC DETONATORS: SAFETY FUSES: FOR MINE BLASTING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "36030019",
+                            "description": "SAFETY FUSES; DETONATING FUSES; PERCUSSION OR DETONATING CAPS; IGNITERS; ELECTRIC DETONATORS SAFETY FUSES; DETONATING FUSES; PERCUSSION OR DETONATING CAPS; IGNITERS; ELECTRIC DETONATORS: OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "36030020",
+                            "description": "SAFETY FUSES; DETONATING FUSES; PERCUSSION OR DETONATING CAPS; IGNITERS; ELECTRIC DETONATORS SAFETY FUSES; DETONATING FUSES; PERCUSSION OR DETONATING CAPS; IGNITERS; ELECTRIC DETONATORS: DETONATING FUSES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "36030031",
+                            "description": "SAFETY FUSES; DETONATING FUSES; PERCUSSION OR DETONATING CAPS; IGNITERS; ELECTRIC DETONATORS SAFETY FUSES; DETONATING FUSES; PERCUSSION OR DETONATING CAPS; IGNITERS; ELECTRIC DETONATORS: PERCUSSION AND DETONATING CAPS: NONORDNANCE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "36030039",
+                            "description": "SAFETY FUSES; DETONATING FUSES; PERCUSSION OR DETONATING CAPS; IGNITERS; ELECTRIC DETONATORS SAFETY FUSES; DETONATING FUSES; PERCUSSION OR DETONATING CAPS; IGNITERS; ELECTRIC DETONATORS: PERCUSSION AND DETONATING CAPS: OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "36030041",
+                            "description": "SAFETY FUSES; DETONATING FUSES; PERCUSSION OR DETONATING CAPS; IGNITERS; ELECTRIC DETONATORS SAFETY FUSES; DETONATING FUSES; PERCUSSION OR DETONATING CAPS; IGNITERS; ELECTRIC DETONATORS: IGNITERS: NONORDNANCE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "36030049",
+                            "description": "SAFETY FUSES; DETONATING FUSES; PERCUSSION OR DETONATING CAPS; IGNITERS; ELECTRIC DETONATORS SAFETY FUSES; DETONATING FUSES; PERCUSSION OR DETONATING CAPS; IGNITERS; ELECTRIC DETONATORS: IGNITERS: OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "36030051",
+                            "description": "SAFETY FUSES; DETONATING FUSES; PERCUSSION OR DETONATING CAPS; IGNITERS; ELECTRIC DETONATORS SAFETY FUSES; DETONATING FUSES; PERCUSSION OR DETONATING CAPS; IGNITERS; ELECTRIC DETONATORS: ELECTRIC DETONATORS: CONTAINING EXPLOSIVES ELECTRICALLY IGNITED, NO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "36030059",
+                            "description": "SAFETY FUSES; DETONATING FUSES; PERCUSSION OR DETONATING CAPS; IGNITERS; ELECTRIC DETONATORS SAFETY FUSES; DETONATING FUSES; PERCUSSION OR DETONATING CAPS; IGNITERS; ELECTRIC DETONATORS: ELECTRIC DETONATORS: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "360310",
+                    "description": "EXPLOSIVES; PYROTECHNIC PRODUCTS; MATCHES; PYROPHORIC ALLOYS; CERTAIN COMBUSTIBLE PREPARATIONS~Safety fuses; detonating cords; percussion or detonating caps; igniters; electric detonators~Safety fuses",
+                    "children": [
+                        {
+                            "hsn_code": "36031000",
+                            "description": "EXPLOSIVES; PYROTECHNIC PRODUCTS; MATCHES; PYROPHORIC ALLOYS; CERTAIN COMBUSTIBLE PREPARATIONS~Safety fuses; detonating cords; percussion or detonating caps; igniters; electric detonators~Safety fuses~Safety fuses",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "360320",
+                    "description": "EXPLOSIVES; PYROTECHNIC PRODUCTS; MATCHES; PYROPHORIC ALLOYS; CERTAIN COMBUSTIBLE PREPARATIONS~Safety fuses; detonating cords; percussion or detonating caps; igniters; electric detonators~Detonating cords",
+                    "children": [
+                        {
+                            "hsn_code": "36032000",
+                            "description": "EXPLOSIVES; PYROTECHNIC PRODUCTS; MATCHES; PYROPHORIC ALLOYS; CERTAIN COMBUSTIBLE PREPARATIONS~Safety fuses; detonating cords; percussion or detonating caps; igniters; electric detonators~Detonating cords~Detonating cords",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "360330",
+                    "description": "EXPLOSIVES; PYROTECHNIC PRODUCTS; MATCHES; PYROPHORIC ALLOYS; CERTAIN COMBUSTIBLE PREPARATIONS~Safety fuses; detonating cords; percussion or detonating caps; igniters; electric detonators~Percussion caps",
+                    "children": [
+                        {
+                            "hsn_code": "36033000",
+                            "description": "EXPLOSIVES; PYROTECHNIC PRODUCTS; MATCHES; PYROPHORIC ALLOYS; CERTAIN COMBUSTIBLE PREPARATIONS~Safety fuses; detonating cords; percussion or detonating caps; igniters; electric detonators~Percussion caps~Percussion caps",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "360340",
+                    "description": "EXPLOSIVES; PYROTECHNIC PRODUCTS; MATCHES; PYROPHORIC ALLOYS; CERTAIN COMBUSTIBLE PREPARATIONS~Safety fuses; detonating cords; percussion or detonating caps; igniters; electric detonators~Detonating caps",
+                    "children": [
+                        {
+                            "hsn_code": "36034000",
+                            "description": "EXPLOSIVES; PYROTECHNIC PRODUCTS; MATCHES; PYROPHORIC ALLOYS; CERTAIN COMBUSTIBLE PREPARATIONS~Safety fuses; detonating cords; percussion or detonating caps; igniters; electric detonators~Detonating caps~Detonating caps",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "360350",
+                    "description": "EXPLOSIVES; PYROTECHNIC PRODUCTS; MATCHES; PYROPHORIC ALLOYS; CERTAIN COMBUSTIBLE PREPARATIONS~Safety fuses; detonating cords; percussion or detonating caps; igniters; electric detonators~Igniters",
+                    "children": [
+                        {
+                            "hsn_code": "36035000",
+                            "description": "EXPLOSIVES; PYROTECHNIC PRODUCTS; MATCHES; PYROPHORIC ALLOYS; CERTAIN COMBUSTIBLE PREPARATIONS~Safety fuses; detonating cords; percussion or detonating caps; igniters; electric detonators~Igniters~Igniters",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "360360",
+                    "description": "EXPLOSIVES; PYROTECHNIC PRODUCTS; MATCHES; PYROPHORIC ALLOYS; CERTAIN COMBUSTIBLE PREPARATIONS~Safety fuses; detonating cords; percussion or detonating caps; igniters; electric detonators~Electric detonators",
+                    "children": [
+                        {
+                            "hsn_code": "36036000",
+                            "description": "EXPLOSIVES; PYROTECHNIC PRODUCTS; MATCHES; PYROPHORIC ALLOYS; CERTAIN COMBUSTIBLE PREPARATIONS~Safety fuses; detonating cords; percussion or detonating caps; igniters; electric detonators~Electric detonators~Electric detonators",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "3604",
+            "description": "FIREWORKS, SIGNALLING FLARES, RAIN ROCKETS, FOG SIGNALS AND OTHER PYROTECHNIC ARTICLES",
+            "children": [
+                {
+                    "hsn_code": "360410",
+                    "description": "EXPLOSIVES; PYROTECHNIC PRODUCTS; MATCHES; PYROPHORIC ALLOYS; CERTAIN COMBUSTIBLE PREPARATIONS~Fireworks, signalling flares, rain rock- ets, fog signals and other pyrotechnic articles~Fireworks",
+                    "children": [
+                        {
+                            "hsn_code": "36041000",
+                            "description": "FIREWORKS, SIGNALLING FLARES, RAIN ROCKETS, FOG SIGNALS AND OTHER PYROTECHNIC ARTICLES FIREWORKS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "360490",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "36049010",
+                            "description": "FIREWORKS, SIGNALLING FLARES, RAIN ROCKETS, FOG SIGNALS AND OTHER PYROTECHNIC ARTICLES OTHER: SHIP SIGNALS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "36049090",
+                            "description": "FIREWORKS, SIGNALLING FLARES, RAIN ROCKETS, FOG SIGNALS AND OTHER PYROTECHNIC ARTICLES OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "3605",
+            "description": "MATCHES, OTHER THAN PYROTECHNIC ARTICLES OF HEADING 3604",
+            "children": [
+                {
+                    "hsn_code": "360500",
+                    "description": "Matches, other than pyrotechnic articles of heading 3604",
+                    "children": [
+                        {
+                            "hsn_code": "36050010",
+                            "description": "MATCHES, OTHER THAN PYROTECHNIC ARTICLES OF HEADING 3604 MATCHES, OTHER THAN PYROTECHNIC ARTICLES OF HEADING 3604: SAFETY MATCHES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "36050090",
+                            "description": "MATCHES, OTHER THAN PYROTECHNIC ARTICLES OF HEADING 3604 MATCHES, OTHER THAN PYROTECHNIC ARTICLES OF HEADING 3604: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "3606",
+            "description": "FERRO-CERIUM AND OTHER PYROPHORIC ALLOYS IN ALL FORMS; ARTICLES OF COMBUSTIBLE MATERIALS AS SPECIFIED IN NOTE 2 TO THIS CHAPTER",
+            "children": [
+                {
+                    "hsn_code": "360610",
+                    "description": "EXPLOSIVES; PYROTECHNIC PRODUCTS; MATCHES; PYROPHORIC ALLOYS; CERTAIN COMBUSTIBLE PREPARATIONS~Ferro-cerium and other pyrophoric alloys in all forms; articles of",
+                    "children": [
+                        {
+                            "hsn_code": "36061000",
+                            "description": "FERRO-CERIUM AND OTHER PYROPHORIC ALLOYS IN ALL FORMS; ARTICLES OF COMBUSTIBLE MATERIALS AS SPECIFIED IN NOTE 2 TO THIS CHAPTER LIQUID OR LIQUEFIED GAS FUELS IN CONTAINERS OF A KIND USED FOR FILLING OR REFILLING CIGARETTE OR SIMILAR LIGHTERS AND OF A CAP…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "360690",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "36069010",
+                            "description": "FERRO-CERIUM AND OTHER PYROPHORIC ALLOYS IN ALL FORMS; ARTICLES OF COMBUSTIBLE MATERIALS AS SPECIFIED IN NOTE 2 TO THIS CHAPTER OTHER: COMBUSTIBLE PREPARATIONS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "36069091",
+                            "description": "FERRO-CERIUM AND OTHER PYROPHORIC ALLOYS IN ALL FORMS; ARTICLES OF COMBUSTIBLE MATERIALS AS SPECIFIED IN NOTE 2 TO THIS CHAPTER OTHER: OTHER: FERROCERIUM, IN ALL FORMS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "36069092",
+                            "description": "FERRO-CERIUM AND OTHER PYROPHORIC ALLOYS IN ALL FORMS; ARTICLES OF COMBUSTIBLE MATERIALS AS SPECIFIED IN NOTE 2 TO THIS CHAPTER OTHER: OTHER: PYROPHORIC ALLOYS, IN ALL FORMS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "36069093",
+                            "description": "FERRO-CERIUM AND OTHER PYROPHORIC ALLOYS IN ALL FORMS; ARTICLES OF COMBUSTIBLE MATERIALS AS SPECIFIED IN NOTE 2 TO THIS CHAPTER OTHER: OTHER: DNPT (DINITROSO PENTA METHYLENE TETRAMINE)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "36069099",
+                            "description": "FERRO-CERIUM AND OTHER PYROPHORIC ALLOYS IN ALL FORMS; ARTICLES OF COMBUSTIBLE MATERIALS AS SPECIFIED IN NOTE 2 TO THIS CHAPTER OTHER: OTHER: OTHERS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

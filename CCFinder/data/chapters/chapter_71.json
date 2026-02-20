@@ -1,0 +1,1281 @@
+{
+    "chapter": "71",
+    "chapter_name": "Natural or Cultured Pearls, Precious Metals, Metal Clad with Precious Metals, Precious or Semi-Precious Stones, Imitation Jewellery, and Coins",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-71-natural-or-cultured-pearls-precious-metals-metal-clad-with-precious-metals-precious-or-semi-precious-stones-imitation-jewellery-and-coins/",
+    "hsn_tree": [
+        {
+            "hsn_code": "7101",
+            "description": "PEARLS, NATURAL OR CULTURED, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; PEARLS, NATURAL OR CULTURED, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT",
+            "children": [
+                {
+                    "hsn_code": "710110",
+                    "description": "Natural pearls",
+                    "children": [
+                        {
+                            "hsn_code": "71011010",
+                            "description": "PEARLS, NATURAL OR CULTURED, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; PEARLS, NATURAL OR CULTURED, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – NATURAL PEARLS: UNWORKED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71011020",
+                            "description": "PEARLS, NATURAL OR CULTURED, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; PEARLS, NATURAL OR CULTURED, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – NATURAL PEARLS: WORKED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "710121",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Pearls, natural or cultured, whether or not worked or graded but not strung, mounted or set; p…",
+                    "children": [
+                        {
+                            "hsn_code": "71012100",
+                            "description": "PEARLS, NATURAL OR CULTURED, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; PEARLS, NATURAL OR CULTURED, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – CULTURED PEARLS: UNWORKED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "710122",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Pearls, natural or cultured, whether or not worked or graded but not strung, mounted or set; p…",
+                    "children": [
+                        {
+                            "hsn_code": "71012200",
+                            "description": "PEARLS, NATURAL OR CULTURED, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; PEARLS, NATURAL OR CULTURED, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – CULTURED PEARLS: WORKED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7102",
+            "description": "DIAMONDS, WHETHER OR NOT WORKED, BUT NOT MOUNTED OR SET",
+            "children": [
+                {
+                    "hsn_code": "710210",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Diamonds, whether or not worked, but not mounted or set~Unsorted",
+                    "children": [
+                        {
+                            "hsn_code": "71021000",
+                            "description": "DIAMONDS, WHETHER OR NOT WORKED, BUT NOT MOUNTED OR SET – UNSORTED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "710221",
+                    "description": "Unworked or simply sawn, cleaved or bruted",
+                    "children": [
+                        {
+                            "hsn_code": "71022110",
+                            "description": "21 DIAMONDS, WHETHER OR NOT WORKED, BUT NOT MOUNTED OR SET – INDUSTRIAL : UNWORKED OR SIMPLY SAWN, CLEAVED OR BRUTED: SORTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71022120",
+                            "description": "21 DIAMONDS, WHETHER OR NOT WORKED, BUT NOT MOUNTED OR SET – INDUSTRIAL : UNWORKED OR SIMPLY SAWN, CLEAVED OR BRUTED: UNSORTED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "710229",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "71022910",
+                            "description": "DIAMONDS, WHETHER OR NOT WORKED, BUT NOT MOUNTED OR SET – INDUSTRIAL : OTHER: CRUSHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71022990",
+                            "description": "DIAMONDS, WHETHER OR NOT WORKED, BUT NOT MOUNTED OR SET – INDUSTRIAL : OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "710231",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Diamonds, whether or not worked, but not mounted or set~Unworked or simply sawn, cleaved or br…",
+                    "children": [
+                        {
+                            "hsn_code": "71023100",
+                            "description": "DIAMONDS, WHETHER OR NOT WORKED, BUT NOT MOUNTED OR SET – NON-INDUSTRIAL: UNWORKED OR SIMPLY SAWN, CLEAVED OR BRUTED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "710239",
+                    "description": "Others",
+                    "children": [
+                        {
+                            "hsn_code": "71023910",
+                            "description": "DIAMONDS, WHETHER OR NOT WORKED, BUT NOT MOUNTED OR SET – NON-INDUSTRIAL: OTHERS: DIAMOND, CUT OR OTHERWISE WORKED BUT NOT MOUNTED OR SET",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71023990",
+                            "description": "DIAMONDS, WHETHER OR NOT WORKED, BUT NOT MOUNTED OR SET – NON-INDUSTRIAL: OTHERS: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7103",
+            "description": "PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMI-PRECIOUS STONES, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; UNGRADED PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMI-PRECIOUS STONES, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT",
+            "children": [
+                {
+                    "hsn_code": "710310",
+                    "description": "Unworked or simply sawn or roughly shaped",
+                    "children": [
+                        {
+                            "hsn_code": "71031011",
+                            "description": "PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMIPRECIOUS STONES, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; UNGRADED PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMI-PRECIOUS STONES, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – UNWO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031012",
+                            "description": "PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMIPRECIOUS STONES, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; UNGRADED PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMI-PRECIOUS STONES, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – UNWO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031019",
+                            "description": "PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMIPRECIOUS STONES, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; UNGRADED PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMI-PRECIOUS STONES, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – UNWO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031021",
+                            "description": "PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMIPRECIOUS STONES, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; UNGRADED PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMI-PRECIOUS STONES, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – UNWO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031022",
+                            "description": "PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMIPRECIOUS STONES, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; UNGRADED PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMI-PRECIOUS STONES, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – UNWO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031023",
+                            "description": "PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMIPRECIOUS STONES, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; UNGRADED PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMI-PRECIOUS STONES, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – UNWO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031024",
+                            "description": "PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMIPRECIOUS STONES, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; UNGRADED PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMI-PRECIOUS STONES, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – UNWO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031029",
+                            "description": "PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMIPRECIOUS STONES, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; UNGRADED PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMI-PRECIOUS STONES, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – UNWO…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031031",
+                            "description": "Emerald",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031032",
+                            "description": "Yellow/golden/pink/red/green beryl",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031033",
+                            "description": "Chrysoberyl (including chrysoberyl cats eye)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031034",
+                            "description": "Alexandrite (including alexandrite cats eye)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031039",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031041",
+                            "description": "Ruby",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031042",
+                            "description": "Sapphire",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031043",
+                            "description": "Moonstone",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031049",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031051",
+                            "description": "Garnet",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031052",
+                            "description": "Lapis-lazuli",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031059",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031061",
+                            "description": "Prehnite",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031062",
+                            "description": "Agate",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031063",
+                            "description": "Aventurine",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031064",
+                            "description": "Chalcedony",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031069",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031071",
+                            "description": "Tourmaline",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031072",
+                            "description": "Tanzanite",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031079",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71031090",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "710391",
+                    "description": "Ruby, sapphire and emeralds",
+                    "children": [
+                        {
+                            "hsn_code": "71039100",
+                            "description": "PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMIPRECIOUS STONES, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; UNGRADED PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMI-PRECIOUS STONES, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – OTHE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039110",
+                            "description": "Ruby",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039120",
+                            "description": "Sapphire",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039130",
+                            "description": "Emeralds",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "710399",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "71039910",
+                            "description": "PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMIPRECIOUS STONES, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; UNGRADED PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMI-PRECIOUS STONES, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – OTHE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039911",
+                            "description": "Yellow/golden/pink/red/green beryl",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039912",
+                            "description": "Chrysoberyl (including chrysoberyl cats eye)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039913",
+                            "description": "Alexandrite (including alexandrite cats eye)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039919",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039920",
+                            "description": "PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMIPRECIOUS STONES, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; UNGRADED PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMI-PRECIOUS STONES, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – OTHE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039921",
+                            "description": "Moonstone",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039929",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039930",
+                            "description": "PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMIPRECIOUS STONES, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; UNGRADED PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMI-PRECIOUS STONES, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – OTHE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039931",
+                            "description": "Garnet",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039932",
+                            "description": "Lapis-lazuli",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039939",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039940",
+                            "description": "PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMIPRECIOUS STONES, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; UNGRADED PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMI-PRECIOUS STONES, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – OTHE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039941",
+                            "description": "Prehnite",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039942",
+                            "description": "Agate",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039943",
+                            "description": "Aventurine",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039944",
+                            "description": "Chalcedony",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039949",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039951",
+                            "description": "Tourmaline",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039952",
+                            "description": "Tanzanite",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039959",
+                            "description": "Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71039990",
+                            "description": "PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMIPRECIOUS STONES, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; UNGRADED PRECIOUS STONES (OTHER THAN DIAMONDS) AND SEMI-PRECIOUS STONES, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – OTHE…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7104",
+            "description": "SYNTHETIC OR RECONSTRUCTED PRECIOUS OR SEMIPRECIOUS STONES, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; UNGRADED SYNTHETIC OR RECONSTRUCTED PRECIOUS OR SEMI-PRECIOUS STONES, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT",
+            "children": [
+                {
+                    "hsn_code": "710410",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Synthetic or reconstructed precious or semi-precious stones, whether or not   worked or graded…",
+                    "children": [
+                        {
+                            "hsn_code": "71041000",
+                            "description": "SYNTHETIC OR RECONSTRUCTED PRECIOUS OR SEMIPRECIOUS STONES, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; UNGRADED SYNTHETIC OR RECONSTRUCTED PRECIOUS OR SEMI-PRECIOUS STONES, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – PIEZO-ELEC…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "710420",
+                    "description": "Other, unworked or simply sawn or roughly shaped",
+                    "children": [
+                        {
+                            "hsn_code": "71042000",
+                            "description": "SYNTHETIC OR RECONSTRUCTED PRECIOUS OR SEMIPRECIOUS STONES, WHETHER OR NOT WORKED OR GRADED BUT NOT STRUNG, MOUNTED OR SET; UNGRADED SYNTHETIC OR RECONSTRUCTED PRECIOUS OR SEMI-PRECIOUS STONES, TEMPORARILY STRUNG FOR CONVENIENCE OF TRANSPORT – OTHER, UNW…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71042010",
+                            "description": "Laboratory-created or laboratory grown or manmade or cultured or synthetic diamonds",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71042090",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "710421",
+                    "description": "Synthetic or reconstructed precious or semi-precious stones, whether or not worked or graded but not strung, mounted or set; ungraded synthetic or reconstructed precious or semi-precious stones, temporarily strung for convenience of transport -Other, unworked or simply sawn or roughly shaped: Diamonds",
+                    "children": [
+                        {
+                            "hsn_code": "71042100",
+                            "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Synthetic or reconstructed precious or semi-precious stones, whether or not   worked or graded…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71042110",
+                            "description": "Synthetic or reconstructed precious or semi-precious stones, whether or not worked or graded but not strung, mounted or set; ungraded synthetic or reconstructed precious or semi-precious stones, temporarily strung for convenience of transport -Other, unworked or simply sawn or roughly shaped: Diamonds:Industrial",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71042120",
+                            "description": "Synthetic or reconstructed precious or semi-precious stones, whether or not worked or graded but not strung, mounted or set; ungraded synthetic or reconstructed precious or semi-precious stones, temporarily strung for convenience of transport -Other, unworked or simply sawn or roughly shaped: Diamonds:Non-Industrial",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "710429",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Synthetic or reconstructed precious or semi-precious stones, whether or not   worked or graded…",
+                    "children": [
+                        {
+                            "hsn_code": "71042900",
+                            "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Synthetic or reconstructed precious or semi-precious stones, whether or not   worked or graded…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "710491",
+                    "description": "Synthetic or reconstructed precious or semi-precious stones, whether or not worked or graded but not strung, mounted or set; ungraded synthetic or reconstructed precious or semi-precious stones, temporarily strung for convenience of transport – Other: Diamonds",
+                    "children": [
+                        {
+                            "hsn_code": "71049100",
+                            "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Synthetic or reconstructed precious or semi-precious stones, whether or not   worked or graded…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71049110",
+                            "description": "Synthetic or reconstructed precious or semi-precious stones, whether or not worked or graded but not strung, mounted or set; ungraded synthetic or reconstructed precious or semi-precious stones, temporarily strung for convenience of transport – Other: Diamonds:Industrial",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71049120",
+                            "description": "Synthetic or reconstructed precious or semi-precious stones, whether or not worked or graded but not strung, mounted or set; ungraded synthetic or reconstructed precious or semi-precious stones, temporarily strung for convenience of transport – Other: Diamonds-Non-indusctrial",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "710499",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Synthetic or reconstructed precious or semi-precious stones, whether or not   worked or graded…",
+                    "children": [
+                        {
+                            "hsn_code": "71049900",
+                            "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Synthetic or reconstructed precious or semi-precious stones, whether or not   worked or graded…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7105",
+            "description": "DUST AND POWDER OF NATURAL OR SYNTHETIC PRECIOUS OR SEMI-PRECIOUS STONES",
+            "children": [
+                {
+                    "hsn_code": "710510",
+                    "description": "Dust and powder of natural or synthetic precious or semi-precious stones – Of diamond",
+                    "children": [
+                        {
+                            "hsn_code": "71051000",
+                            "description": "DUST AND POWDER OF NATURAL OR SYNTHETIC PRECIOUS OR SEMI-PRECIOUS STONES – OF DIAMOND",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71051010",
+                            "description": "Dust and powder of natural or synthetic precious or semi-precious stones – Of diamond:of heading 7102",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71051020",
+                            "description": "Dust and powder of natural or synthetic precious or semi-precious stones – Of diamond: of heading 7104",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "710590",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Dust and powder of natural or synthetic precious or semi-precious stones~Other",
+                    "children": [
+                        {
+                            "hsn_code": "71059000",
+                            "description": "DUST AND POWDER OF NATURAL OR SYNTHETIC PRECIOUS OR SEMI-PRECIOUS STONES – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7106",
+            "description": "SILVER (INCLUDING SILVER PLATED WITH GOLD OR PLATINUM), UNWROUGHT OR IN SEMIMANUFACTURED FORMS, OR IN POWDER FORM",
+            "children": [
+                {
+                    "hsn_code": "710610",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Silver (including silver plated with gold or platinum), unwrought or in semi-manufactured form…",
+                    "children": [
+                        {
+                            "hsn_code": "71061000",
+                            "description": "SILVER (INCLUDING SILVER PLATED WITH GOLD OR PLATINUM), UNWROUGHT OR IN SEMI-MANUFACTURED FORMS, OR IN POWDER FORM – POWDER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "710691",
+                    "description": "Unwrought",
+                    "children": [
+                        {
+                            "hsn_code": "71069100",
+                            "description": "SILVER (INCLUDING SILVER PLATED WITH GOLD OR PLATINUM), UNWROUGHT OR IN SEMI-MANUFACTURED FORMS, OR IN POWDER FORM – OTHER : UNWROUGHT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71069110",
+                            "description": "Grains",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71069190",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "710692",
+                    "description": "Semi-manufactured",
+                    "children": [
+                        {
+                            "hsn_code": "71069210",
+                            "description": "SILVER (INCLUDING SILVER PLATED WITH GOLD OR PLATINUM), UNWROUGHT OR IN SEMI-MANUFACTURED FORMS, OR IN POWDER FORM SEMI-MANUFACTURED : SHEETS, PLATES, STRIPS, TUBES AND PIPES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71069220",
+                            "description": "Bar",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71069290",
+                            "description": "SILVER (INCLUDING SILVER PLATED WITH GOLD OR PLATINUM), UNWROUGHT OR IN SEMI-MANUFACTURED FORMS, OR IN POWDER FORM SEMI-MANUFACTURED : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7107",
+            "description": "BASE METALS CLAD WITH SILVER, NOT FURTHER WORKED THAN SEMI-MANUFACTURED",
+            "children": [
+                {
+                    "hsn_code": "710700",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Base metals clad with silver, not further worked than semi-manufactured~Base metals clad with …",
+                    "children": [
+                        {
+                            "hsn_code": "71070000",
+                            "description": "BASE METALS CLAD WITH SILVER, NOT FURTHER WORKED THAN SEMI-MANUFACTURED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7108",
+            "description": "GOLD (INCLUDING GOLD PLATED WITH PLATINUM) UNWROUGHT OR IN SEMI-MANUFACTURED FORMS, OR IN POWDER FORM – Non-monetary",
+            "children": [
+                {
+                    "hsn_code": "710811",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Gold (including gold plated with platinum) unwrought or in semi-manufactured forms, or in powd…",
+                    "children": [
+                        {
+                            "hsn_code": "71081100",
+                            "description": "GOLD (INCLUDING GOLD PLATED WITH PLATINUM) UNWROUGHT OR IN SEMI-MANUFACTURED FORMS, OR IN POWDER FORM – NON-MONETARY : POWDER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "710812",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Gold (including gold plated with platinum) unwrought or in semi-manufactured forms, or in powd…",
+                    "children": [
+                        {
+                            "hsn_code": "71081200",
+                            "description": "GOLD (INCLUDING GOLD PLATED WITH PLATINUM) UNWROUGHT OR IN SEMI-MANUFACTURED FORMS, OR IN POWDER FORM – NON-MONETARY : OTHER UNWROUGHT FORMS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "710813",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Gold (including gold plated with platinum) unwrought or in semi-manufactured forms, or in powd…",
+                    "children": [
+                        {
+                            "hsn_code": "71081300",
+                            "description": "GOLD (INCLUDING GOLD PLATED WITH PLATINUM) UNWROUGHT OR IN SEMI-MANUFACTURED FORMS, OR IN POWDER FORM – NON-MONETARY : OTHER SEMI-MANUFACTURED FORMS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "710820",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Gold (including gold plated with platinum) unwrought or in semi-manufactured forms, or in powd…",
+                    "children": [
+                        {
+                            "hsn_code": "71082000",
+                            "description": "GOLD (INCLUDING GOLD PLATED WITH PLATINUM) UNWROUGHT OR IN SEMI-MANUFACTURED FORMS, OR IN POWDER FORM MONETARY",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7109",
+            "description": "BASE METALS OR SILVER, CLAD WITH GOLD, NOT FURTHER WORKED THAN SEMI-MANUFACTURED",
+            "children": [
+                {
+                    "hsn_code": "710900",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Base metals or silver, clad with gold, not further worked than semi-manufactured~Base metals o…",
+                    "children": [
+                        {
+                            "hsn_code": "71090000",
+                            "description": "BASE METALS OR SILVER, CLAD WITH GOLD, NOT FURTHER WORKED THAN SEMI-MANUFACTURED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7110",
+            "description": "PLATINUM, UNWROUGHT OR IN SEMI-MANUFACTURED FORM, OR IN POWDER FORM – Platinum",
+            "children": [
+                {
+                    "hsn_code": "711011",
+                    "description": "Unwrought or in powder form",
+                    "children": [
+                        {
+                            "hsn_code": "71101110",
+                            "description": "PLATINUM, UNWROUGHT OR IN SEMI-MANUFACTURED FORM, OR IN POWDER FORM – PLATINUM : UNWROUGHT OR IN POWDER FORM: UNWROUGHT FORM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71101120",
+                            "description": "PLATINUM, UNWROUGHT OR IN SEMI-MANUFACTURED FORM, OR IN POWDER FORM – PLATINUM : UNWROUGHT OR IN POWDER FORM: IN POWDER FORM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "711019",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Platinum, unwrought or in semi-manufactured form, or in powder form~Other",
+                    "children": [
+                        {
+                            "hsn_code": "71101900",
+                            "description": "PLATINUM, UNWROUGHT OR IN SEMI-MANUFACTURED FORM, OR IN POWDER FORM – PLATINUM : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "711021",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Platinum, unwrought or in semi-manufactured form, or in powder form~Unwrought or in powder form",
+                    "children": [
+                        {
+                            "hsn_code": "71102100",
+                            "description": "PLATINUM, UNWROUGHT OR IN SEMI-MANUFACTURED FORM, OR IN POWDER FORM – PALLADIUM: UNWROUGHT OR IN POWDER FORM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "711029",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Platinum, unwrought or in semi-manufactured form, or in powder form~Other",
+                    "children": [
+                        {
+                            "hsn_code": "71102900",
+                            "description": "PLATINUM, UNWROUGHT OR IN SEMI-MANUFACTURED FORM, OR IN POWDER FORM – PALLADIUM: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "711031",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Platinum, unwrought or in semi-manufactured form, or in powder form~Unwrought or in powder from",
+                    "children": [
+                        {
+                            "hsn_code": "71103100",
+                            "description": "PLATINUM, UNWROUGHT OR IN SEMI-MANUFACTURED FORM, OR IN POWDER FORM – RHODIUM: UNWROUGHT OR IN POWDER FROM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "711039",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Platinum, unwrought or in semi-manufactured form, or in powder form~Other",
+                    "children": [
+                        {
+                            "hsn_code": "71103900",
+                            "description": "PLATINUM, UNWROUGHT OR IN SEMI-MANUFACTURED FORM, OR IN POWDER FORM – RHODIUM: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "711041",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Platinum, unwrought or in semi-manufactured form, or in powder form~Unwrought or in powder from",
+                    "children": [
+                        {
+                            "hsn_code": "71104100",
+                            "description": "PLATINUM, UNWROUGHT OR IN SEMI-MANUFACTURED FORM, OR IN POWDER FORM – IRIDIUM, OSMIUM AND RUTHENIUM: UNWROUGHT OR IN POWDER FROM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "711049",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Platinum, unwrought or in semi-manufactured form, or in powder form~Other",
+                    "children": [
+                        {
+                            "hsn_code": "71104900",
+                            "description": "PLATINUM, UNWROUGHT OR IN SEMI-MANUFACTURED FORM, OR IN POWDER FORM – IRIDIUM, OSMIUM AND RUTHENIUM: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7111",
+            "description": "BASE METALS, SILVER OR GOLD, CLAD WITH PLATINUM, NOT FURTHER WORKED THAN SEMIMANUFACTURED",
+            "children": [
+                {
+                    "hsn_code": "711100",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Base metals, silver or gold, clad with platinum, not further worked than semi- manufactured~Ba…",
+                    "children": [
+                        {
+                            "hsn_code": "71110000",
+                            "description": "BASE METALS, SILVER OR GOLD, CLAD WITH PLATINUM, NOT FURTHER WORKED THAN SEMIMANUFACTURED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7112",
+            "description": "WASTE AND SCRAP OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL; OTHER WASTE AND SCRAP CONTAINING PRECIOUS METAL OR PRECIOUS METAL COMPOUNDS, OF A KIND USED PRINCIPALLY FOR THE RECOVERY OF PRECIOUS METAL OTHER THAN GOODS OF HEADING 8549",
+            "children": [
+                {
+                    "hsn_code": "711230",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Waste and scrap of precious metal or of metal clad with precious metal; other waste and scrap …",
+                    "children": [
+                        {
+                            "hsn_code": "71123000",
+                            "description": "WASTE AND SCRAP OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL; OTHER WASTE AND SCRAP CONTAINING PRECIOUS METAL OR PRECIOUS METAL COMPOUNDS, OF A KIND USED PRINCIPALLY FOR THE RECOVERY OF PRECIOUS METAL – ASH CONTAINING PRECIOUS METAL OR PRECIOUS…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "711291",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Waste and scrap of precious metal or of metal clad with precious metal; other waste and scrap …",
+                    "children": [
+                        {
+                            "hsn_code": "71129100",
+                            "description": "WASTE AND SCRAP OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL; OTHER WASTE AND SCRAP CONTAINING PRECIOUS METAL OR PRECIOUS METAL COMPOUNDS, OF A KIND USED PRINCIPALLY FOR THE RECOVERY OF PRECIOUS METAL – OTHER : OF GOLD, INCLUDING METAL CLAD WIT…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "711292",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Waste and scrap of precious metal or of metal clad with precious metal; other waste and scrap …",
+                    "children": [
+                        {
+                            "hsn_code": "71129200",
+                            "description": "WASTE AND SCRAP OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL; OTHER WASTE AND SCRAP CONTAINING PRECIOUS METAL OR PRECIOUS METAL COMPOUNDS, OF A KIND USED PRINCIPALLY FOR THE RECOVERY OF PRECIOUS METAL – OTHER : OF PLATINUM, INCLUDING METAL CLAD…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "711299",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "71129910",
+                            "description": "WASTE AND SCRAP OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL; OTHER WASTE AND SCRAP CONTAINING PRECIOUS METAL OR PRECIOUS METAL COMPOUNDS, OF A KIND USED PRINCIPALLY FOR THE RECOVERY OF PRECIOUS METAL – OTHER : OTHER: OF SILVER, INCLUDING METAL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71129920",
+                            "description": "WASTE AND SCRAP OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL; OTHER WASTE AND SCRAP CONTAINING PRECIOUS METAL OR PRECIOUS METAL COMPOUNDS, OF A KIND USED PRINCIPALLY FOR THE RECOVERY OF PRECIOUS METAL – OTHER : OTHER: SWEEPINGS CONTAINING GOLD …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71129990",
+                            "description": "WASTE AND SCRAP OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL; OTHER WASTE AND SCRAP CONTAINING PRECIOUS METAL OR PRECIOUS METAL COMPOUNDS, OF A KIND USED PRINCIPALLY FOR THE RECOVERY OF PRECIOUS METAL – OTHER : OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7113",
+            "description": "ARTICLES OF JEWELLERY AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – Of precious metal whether or not plated or clad with precious metal:",
+            "children": [
+                {
+                    "hsn_code": "711311",
+                    "description": "Of silver, whether or not plated or clad with other precious metal",
+                    "children": [
+                        {
+                            "hsn_code": "71131110",
+                            "description": "ARTICLES OF JEWELLERY AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF PRECIOUS METAL WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL – OF SILVER, WHETHER OR NOT PLATED OR CLAD WITH OTHER PRECIOUS METAL: JEWELLERY WITH FIL…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131120",
+                            "description": "ARTICLES OF JEWELLERY AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF PRECIOUS METAL WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL – OF SILVER, WHETHER OR NOT PLATED OR CLAD WITH OTHER PRECIOUS METAL: JEWELLERY STUDDED …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131130",
+                            "description": "ARTICLES OF JEWELLERY AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF PRECIOUS METAL WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL – OF SILVER, WHETHER OR NOT PLATED OR CLAD WITH OTHER PRECIOUS METAL: OTHER ARTICLES OF …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131141",
+                            "description": "Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal-  Of precious metal whether or not plated or clad with precious metal: Of silver, whether or not plated or clad with other precious metal: Other Jewellery: Unstudded",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131142",
+                            "description": "Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal-  Of precious metal whether or not plated or clad with precious metal: Of silver, whether or not plated or clad with other precious metal: Other Jewellery: studded with pearls",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131143",
+                            "description": "Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal-  Of precious metal whether or not plated or clad with precious metal: Of silver, whether or not plated or clad with other precious metal: Other Jewellery: studded with diamonds of heading 7102",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131144",
+                            "description": "Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal-  Of precious metal whether or not plated or clad with precious metal: Of silver, whether or not plated or clad with other precious metal: Other Jewellery: studded with diamonds of heading 7104",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131145",
+                            "description": "Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal-  Of precious metal whether or not plated or clad with precious metal: Of silver, whether or not plated or clad with other precious metal: Other Jewellery: studded with other precious and semi-precious stones",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131149",
+                            "description": "Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal-  Of precious metal whether or not plated or clad with precious metal: Of silver, whether or not plated or clad with other precious metal: Other Jewellery: Other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131190",
+                            "description": "ARTICLES OF JEWELLERY AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF PRECIOUS METAL WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL – OF SILVER, WHETHER OR NOT PLATED OR CLAD WITH OTHER PRECIOUS METAL: PARTS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "711319",
+                    "description": "Of other precious metal, whether or not plated",
+                    "children": [
+                        {
+                            "hsn_code": "71131910",
+                            "description": "ARTICLES OF JEWELLERY AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF PRECIOUS METAL WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL – OF OTHER PRECIOUS METAL, WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL: OF GOLD, U…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131911",
+                            "description": "Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal – Of precious metal whether or not plated or clad with precious metal: Of other precious metal, whether or not plated or clad with precious metal: Of gold: unstudded",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131912",
+                            "description": "Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal – Of precious metal whether or not plated or clad with precious metal: Of other precious metal, whether or not plated or clad with precious metal: Of gold: studded with pearls",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131913",
+                            "description": "Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal – Of precious metal whether or not plated or clad with precious metal: Of other precious metal, whether or not plated or clad with precious metal: Of gold: studded with diamonds of heading 7102",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131914",
+                            "description": "Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal – Of precious metal whether or not plated or clad with precious metal: Of other precious metal, whether or not plated or clad with precious metal: Of gold: studded with diamonds of heading 7104",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131915",
+                            "description": "Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal – Of precious metal whether or not plated or clad with precious metal: Of other precious metal, whether or not plated or clad with precious metal: Of gold: studded with other precious and semi-precious stones",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131919",
+                            "description": "Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal – Of precious metal whether or not plated or clad with precious metal: Of other precious metal, whether or not plated or clad with precious metal: Of gold: other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131920",
+                            "description": "ARTICLES OF JEWELLERY AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF PRECIOUS METAL WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL – OF OTHER PRECIOUS METAL, WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL: OF GOLD, S…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131921",
+                            "description": "Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal – Of precious metal whether or not plated or clad with precious metal: Of other precious metal, whether or not plated or clad with precious metal: Of platinum: unstudded",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131922",
+                            "description": "Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal – Of precious metal whether or not plated or clad with precious metal: Of other precious metal, whether or not plated or clad with precious metal: Of platinum: studded with pearls",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131923",
+                            "description": "Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal – Of precious metal whether or not plated or clad with precious metal: Of other precious metal, whether or not plated or clad with precious metal: Of platinum: studded with diamonds of heading 7102",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131924",
+                            "description": "Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal – Of precious metal whether or not plated or clad with precious metal: Of other precious metal, whether or not plated or clad with precious metal: Of platinum: studded with diamonds of heading 7104",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131925",
+                            "description": "Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal – Of precious metal whether or not plated or clad with precious metal: Of other precious metal, whether or not plated or clad with precious metal: Of platinum: studded with other precious and semi-precious stones",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131929",
+                            "description": "Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal – Of precious metal whether or not plated or clad with precious metal: Of other precious metal, whether or not plated or clad with precious metal: Of platinum: other",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131930",
+                            "description": "ARTICLES OF JEWELLERY AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF PRECIOUS METAL WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL – OF OTHER PRECIOUS METAL, WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL: OF GOLD, S…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131940",
+                            "description": "ARTICLES OF JEWELLERY AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF PRECIOUS METAL WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL – OF OTHER PRECIOUS METAL, WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL: OF GOLD, S…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131950",
+                            "description": "ARTICLES OF JEWELLERY AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF PRECIOUS METAL WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL – OF OTHER PRECIOUS METAL, WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL: OF PLATINU…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131960",
+                            "description": "ARTICLES OF JEWELLERY AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF PRECIOUS METAL WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL – OF OTHER PRECIOUS METAL, WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL: PARTS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71131990",
+                            "description": "ARTICLES OF JEWELLERY AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF PRECIOUS METAL WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL – OF OTHER PRECIOUS METAL, WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "711320",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Articles of jewellery and parts thereof, of",
+                    "children": [
+                        {
+                            "hsn_code": "71132000",
+                            "description": "ARTICLES OF JEWELLERY AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF BASE METAL CLAD WITH PRECIOUS METAL",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7114",
+            "description": "ARTICLES OF GOLDSMITHS OR SILVERSMITHS WARES AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – Of precious metal, whether or not plated or clad with precious metal",
+            "children": [
+                {
+                    "hsn_code": "711411",
+                    "description": "Of silver, whether or not plated or clad with precious metal",
+                    "children": [
+                        {
+                            "hsn_code": "71141110",
+                            "description": "ARTICLES OF GOLDSMITHS OR SILVERSMITHS WARES AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF PRECIOUS METAL, WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL: OF SILVER, WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL:AR…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71141120",
+                            "description": "ARTICLES OF GOLDSMITHS OR SILVERSMITHS WARES AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF PRECIOUS METAL, WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL: OF SILVER, WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL:PA…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "711419",
+                    "description": "Of other precious metal, whether or not plated or clad with precious metal",
+                    "children": [
+                        {
+                            "hsn_code": "71141910",
+                            "description": "ARTICLES OF GOLDSMITHS OR SILVERSMITHS WARES AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF PRECIOUS METAL, WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL: OF OTHER PRECIOUS METAL, WHETHER OR NOT PLATED OR CLAD WITH PRE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71141920",
+                            "description": "ARTICLES OF GOLDSMITHS OR SILVERSMITHS WARES AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF PRECIOUS METAL, WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL: OF OTHER PRECIOUS METAL, WHETHER OR NOT PLATED OR CLAD WITH PRE…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71141930",
+                            "description": "ARTICLES OF GOLDSMITHS OR SILVERSMITHS WARES AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF PRECIOUS METAL, WHETHER OR NOT PLATED OR CLAD WITH PRECIOUS METAL: OF OTHER PRECIOUS METAL, WHETHER OR NOT PLATED OR CLAD WITH PRE…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "711420",
+                    "description": "Of base metal clad with precious metal",
+                    "children": [
+                        {
+                            "hsn_code": "71142010",
+                            "description": "ARTICLES OF GOLDSMITHS OR SILVERSMITHS WARES AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF BASE METAL CLAD WITH PRECIOUS METAL : ARTICLES CLAD WITH GOLD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71142020",
+                            "description": "ARTICLES OF GOLDSMITHS OR SILVERSMITHS WARES AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF BASE METAL CLAD WITH PRECIOUS METAL : OTHER ARTICLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71142030",
+                            "description": "ARTICLES OF GOLDSMITHS OR SILVERSMITHS WARES AND PARTS THEREOF, OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OF BASE METAL CLAD WITH PRECIOUS METAL : PARTS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7115",
+            "description": "OTHER ARTICLES OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL",
+            "children": [
+                {
+                    "hsn_code": "711510",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Other articles of precious metal or of",
+                    "children": [
+                        {
+                            "hsn_code": "71151000",
+                            "description": "OTHER ARTICLES OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – CATALYSTS IN THE FROM OF WIRE CLOTH OR GRILL, OF PLATINUM",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "711590",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "71159010",
+                            "description": "OTHER ARTICLES OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OTHER: LABORATORY AND INDUSTRIAL ARTICLES OF PRECIOUS METAL",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71159020",
+                            "description": "OTHER ARTICLES OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OTHER: SPINNERETS MADE MAINLY OF GOLD",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71159090",
+                            "description": "OTHER ARTICLES OF PRECIOUS METAL OR OF METAL CLAD WITH PRECIOUS METAL – OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7116",
+            "description": "ARTICLES OF NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES(NATURAL, SYNTHETIC OR RECONSTRUCTED)",
+            "children": [
+                {
+                    "hsn_code": "711610",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Articles of natural or cultured pearls,",
+                    "children": [
+                        {
+                            "hsn_code": "71161000",
+                            "description": "ARTICLES OF NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES(NATURAL, SYNTHETIC OR RECONSTRUCTED) – OF NATURAL OR CULTURED PEARLS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "711620",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Articles of natural or cultured pearls,",
+                    "children": [
+                        {
+                            "hsn_code": "71162000",
+                            "description": "ARTICLES OF NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES(NATURAL, SYNTHETIC OR RECONSTRUCTED) – OF PRECIOUS OR SEMI-PRECIOUS STONES (NATURAL, SYNTHETIC OR RECONSTRUCTED)",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7117",
+            "description": "IMITATION JEWELLERY",
+            "children": [
+                {
+                    "hsn_code": "711711",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Imitation jewellery~Cuff-links and studs",
+                    "children": [
+                        {
+                            "hsn_code": "71171100",
+                            "description": "IMITATION JEWELLERY – OF BASE METAL, WHETHER OR NOT PLATED WITH PRECIOUS METAL : CUFF-LINKS AND STUDS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "711719",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "71171910",
+                            "description": "IMITATION JEWELLERY – OF BASE METAL, WHETHER OR NOT PLATED WITH PRECIOUS METAL : OTHER: BANGLES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71171920",
+                            "description": "IMITATION JEWELLERY – OF BASE METAL, WHETHER OR NOT PLATED WITH PRECIOUS METAL : OTHER: GERMAN SILVER JEWELLERY",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71171990",
+                            "description": "IMITATION JEWELLERY – OF BASE METAL, WHETHER OR NOT PLATED WITH PRECIOUS METAL : OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "711790",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "71179010",
+                            "description": "IMITATION JEWELLERY – OTHER: JEWELLERY STUDDED WITH IMITATION PEARLS OR IMITATION OR SYNTHETIC STONES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "71179090",
+                            "description": "IMITATION JEWELLERY – OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7118",
+            "description": "COIN",
+            "children": [
+                {
+                    "hsn_code": "711810",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Coin~Coin (other than gold coin), not being legal tender",
+                    "children": [
+                        {
+                            "hsn_code": "71181000",
+                            "description": "COIN – COIN (OTHER THAN GOLD COIN), NOT BEING LEGAL TENDER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "711890",
+                    "description": "NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN~Coin~Other",
+                    "children": [
+                        {
+                            "hsn_code": "71189000",
+                            "description": "COIN – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "7123",
+            "description": "Mushrooms, wood ears (Auricularia spp.), jelly fungi (Tremella spp.) and truffles",
+            "children": []
+        },
+        {
+            "hsn_code": "7133",
+            "description": "Beans (Vigna spp., Phaseolus spp.)",
+            "children": []
+        }
+    ]
+}

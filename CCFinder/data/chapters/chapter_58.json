@@ -1,0 +1,771 @@
+{
+    "chapter": "58",
+    "chapter_name": "Special Woven Fabrics, Lace Tapestries, Tufted Textile Fabrics, Trimmings, and Embroidery",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-58-special-woven-fabrics-lace-tapestries-tufted-textile-fabrics-trimmings-and-embroidery/",
+    "hsn_tree": [
+        {
+            "hsn_code": "5801",
+            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806",
+            "children": [
+                {
+                    "hsn_code": "580110",
+                    "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Woven pile fabrics and chenille fabrics, other than fabrics of heading 5802 or 5806~Of wool or fine animal hair",
+                    "children": [
+                        {
+                            "hsn_code": "58011000",
+                            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806 – OF WOOL OR FINE ANIMAL HAIR",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580121",
+                    "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Woven pile fabrics and chenille fabrics, other than fabrics of heading 5802 or 5806~Uncut weft pile fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "58012100",
+                            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806 – OF COTTON:UNCUT WEFT PILE FABRICS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580122",
+                    "description": "Cut corduroy",
+                    "children": [
+                        {
+                            "hsn_code": "58012210",
+                            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806 –  OF COTTON:-  CUT CORDUROY: SOLELY OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58012290",
+                            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806 – OF COTTON:- CUT CORDUROY:OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580123",
+                    "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Woven pile fabrics and chenille fabrics, other than fabrics of heading 5802 or 5806~Other weft pile fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "58012300",
+                            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806 – OF COTTON:OTHER WEFT PILE FABRICS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580126",
+                    "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Woven pile fabrics and chenille fabrics, other than fabrics of heading 5802 or 5806~Chenille fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "58012600",
+                            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806 – OF COTTON:CHENILLE FABRICS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580127",
+                    "description": "Warp pile fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "58012710",
+                            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806 – OF COTTON–WARP PILE FABRICS—WARP PILE FABRICS,”EPINGLE”(UNCUT)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58012720",
+                            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806 – OF COTTON–WARP PILE FABRICS—WARP PILE FABRICS,CUT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58012790",
+                            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806 – OF COTTON–WARP PILE FABRICS—OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580131",
+                    "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Woven pile fabrics and chenille fabrics, other than fabrics of heading 5802 or 5806~Uncut weft pile fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "58013100",
+                            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806 – OF MAN-MADE FIBRES: UNCUT WEFT PILE FABRICS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580132",
+                    "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Woven pile fabrics and chenille fabrics, other than fabrics of heading 5802 or 5806~Cut corduroy",
+                    "children": [
+                        {
+                            "hsn_code": "58013200",
+                            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806 – OF MAN-MADE FIBRES: CUT CORDUROY",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580133",
+                    "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Woven pile fabrics and chenille fabrics, other than fabrics of heading 5802 or 5806~Other weft pile fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "58013300",
+                            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806 – OF MAN-MADE FIBRES: OTHER WEFT PILE FABRICS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580134",
+                    "description": "Warp pile fabrics, epingle (uncut)",
+                    "children": []
+                },
+                {
+                    "hsn_code": "580136",
+                    "description": "Chenille fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "58013610",
+                            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806 – OF MAN-MADE FIBRES: – CHENILLE FABRICS:CARDUROYS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58013690",
+                            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806 – OF MAN-MADE FIBRES: – CHENILLE FABRICS:OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580137",
+                    "description": "Warp pile fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "58013710",
+                            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806-WARP PILE FABRICS–WARP PILE FABRICS, UNCUT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58013720",
+                            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806 – OF COTTON–WARP PILE FABRICS—WARP PILE FABRICS,CUT",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58013790",
+                            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806 – OF COTTON–WARP PILE FABRICS—OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580190",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "58019010",
+                            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806- OF OTHER TEXTILE MATERIALS:PILE FABRICS AND CHENILLE FABRICS OF SILK CONTAINING MORE THAN 50% BY WEIGHT OF SILK, BUT NOT CONTAINING WOOL OR HAIR",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58019090",
+                            "description": "WOVEN PILE FABRICS AND CHENILLE FABRICS, OTHER THAN FABRICS OF HEADING 5802 OR 5806- OF OTHER TEXTILE MATERIALS:PILE FABRICS AND CHENILLE FABRICS NOT ELSEWHERE SPECIFIED OR INCLUDED",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5802",
+            "description": "TERRY TOWELLING AND SIMILAR WOVEN TERRY FABRICS, OTHER THAN ARROW FABRICS OF HEADING 5806 TUFTED TEXTILE FABRICS, OTHER THAN PRODUCTS OF HEADING 5703",
+            "children": [
+                {
+                    "hsn_code": "580210",
+                    "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Terry towelling and similar woven terry fabrics, other than arrow fabrics of heading 5806 tufted textile  fabrics, other than products of heading 5703~Terry towelling …",
+                    "children": [
+                        {
+                            "hsn_code": "58021010",
+                            "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Terry towelling and similar woven terry fabrics, other than arrow fabrics of heading 5806 tufted textile  fabrics, other than products of heading 5703~Terry towelling …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58021020",
+                            "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Terry towelling and similar woven terry fabrics, other than arrow fabrics of heading 5806 tufted textile  fabrics, other than products of heading 5703~Terry towelling …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58021030",
+                            "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Terry towelling and similar woven terry fabrics, other than arrow fabrics of heading 5806 tufted textile  fabrics, other than products of heading 5703~Terry towelling …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58021040",
+                            "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Terry towelling and similar woven terry fabrics, other than arrow fabrics of heading 5806 tufted textile  fabrics, other than products of heading 5703~Terry towelling …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58021050",
+                            "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Terry towelling and similar woven terry fabrics, other than arrow fabrics of heading 5806 tufted textile  fabrics, other than products of heading 5703~Terry towelling …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58021060",
+                            "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Terry towelling and similar woven terry fabrics, other than arrow fabrics of heading 5806 tufted textile  fabrics, other than products of heading 5703~Terry towelling …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58021090",
+                            "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Terry towelling and similar woven terry fabrics, other than arrow fabrics of heading 5806 tufted textile  fabrics, other than products of heading 5703~Terry towelling …",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580219",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "58021910",
+                            "description": "TERRY TOWELLING AND SIMILAR WOVEN TERRY FABRICS, OTHER THAN NARROW FABRICS OF HEADING 5806; TUFTED TEXTILE FABRICS, OTHER THAN PRODUCTS OF HEADING 5703 – TERRY TOWELLING AND SIMILAR WOVEN TERRY FABRICS, OF COTTON: – OTHER:BLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58021920",
+                            "description": "TERRY TOWELLING AND SIMILAR WOVEN TERRY FABRICS, OTHER THAN NARROW FABRICS OF HEADING 5806; TUFTED TEXTILE FABRICS, OTHER THAN PRODUCTS OF HEADING 5703 – TERRY TOWELLING AND SIMILAR WOVEN TERRY FABRICS, OF COTTON: – OTHER:PIECE DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58021930",
+                            "description": "TERRY TOWELLING AND SIMILAR WOVEN TERRY FABRICS, OTHER THAN NARROW FABRICS OF HEADING 5806; TUFTED TEXTILE FABRICS, OTHER THAN PRODUCTS OF HEADING 5703 – TERRY TOWELLING AND SIMILAR WOVEN TERRY FABRICS, OF COTTON: – OTHER:YARN DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58021940",
+                            "description": "TERRY TOWELLING AND SIMILAR WOVEN TERRY FABRICS, OTHER THAN NARROW FABRICS OF HEADING 5806; TUFTED TEXTILE FABRICS, OTHER THAN PRODUCTS OF HEADING 5703 – TERRY TOWELLING AND SIMILAR WOVEN TERRY FABRICS, OF COTTON: – OTHER:PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58021950",
+                            "description": "TERRY TOWELLING AND SIMILAR WOVEN TERRY FABRICS, OF COTTON – OF HANDLOOM",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58021990",
+                            "description": "TERRY TOWELLING AND SIMILAR WOVEN TERRY FABRICS, OTHER THAN NARROW FABRICS OF HEADING 5806; TUFTED TEXTILE FABRICS, OTHER THAN PRODUCTS OF HEADING 5703 – TERRY TOWELLING AND SIMILAR WOVEN TERRY FABRICS, OF COTTON: – OTHER:OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580220",
+                    "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Terry towelling and similar woven terry fabrics, other than arrow fabrics of heading 5806 tufted textile  fabrics, other than products of heading 5703~Terry towelling …",
+                    "children": [
+                        {
+                            "hsn_code": "58022000",
+                            "description": "TERRY TOWELLING AND SIMILAR WOVEN TERRY FABRICS, OTHER THAN NARROW FABRICS OF HEADING 5806; TUFTED TEXTILE FABRICS, OTHER THAN PRODUCTS OF HEADING 5703 – TERRY TOWELLING AND SIMILAR WOVEN TERRY FABRICS, OF OTHER TEXTILE MATERIALS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580230",
+                    "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Terry towelling and similar woven terry fabrics, other than arrow fabrics of heading 5806 tufted textile  fabrics, other than products of heading 5703~Tufted textile f…",
+                    "children": [
+                        {
+                            "hsn_code": "58023000",
+                            "description": "TERRY TOWELLING AND SIMILAR WOVEN TERRY FABRICS, OTHER THAN NARROW FABRICS OF HEADING 5806; TUFTED TEXTILE FABRICS, OTHER THAN PRODUCTS OF HEADING 5703 – TUFTED TEXTILE FABRICS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5803",
+            "description": "GAUZE, OTHER THAN NARROW FABRICS OF HEADING 5806",
+            "children": [
+                {
+                    "hsn_code": "580300",
+                    "description": "GAUZE, OTHER THAN NARROW FABRICS OF HEADING 5806",
+                    "children": [
+                        {
+                            "hsn_code": "58030011",
+                            "description": "GAUZE,OTHER THAN NARROW FABRICS OF HEADING 5806 – GAUZE, OTHER THAN NARROW FABRICS OF HEADING 5806 — OF COTTON:—- UNBLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58030012",
+                            "description": "GAUZE,OTHER THAN NARROW FABRICS OF HEADING 5806 – GAUZE, OTHER THAN NARROW FABRICS OF HEADING 5806 — OF COTTON: —- BLEACHED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58030013",
+                            "description": "GAUZE,OTHER THAN NARROW FABRICS OF HEADING 5806 – GAUZE, OTHER THAN NARROW FABRICS OF HEADING 5806 — OF COTTON: —- PIECE DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58030014",
+                            "description": "GAUZE,OTHER THAN NARROW FABRICS OF HEADING 5806 – GAUZE, OTHER THAN NARROW FABRICS OF HEADING 5806 — OF COTTON: —- YARN DYED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58030015",
+                            "description": "GAUZE,OTHER THAN NARROW FABRICS OF HEADING 5806 – GAUZE, OTHER THAN NARROW FABRICS OF HEADING 5806 — OF COTTON: —- PRINTED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58030019",
+                            "description": "GAUZE,OTHER THAN NARROW FABRICS OF HEADING 5806 – GAUZE, OTHER THAN NARROW FABRICS OF HEADING 5806 — OF COTTON: —- OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58030091",
+                            "description": "GAUZE,OTHER THAN NARROW FABRICS OF HEADING 5806 – GAUZE, OTHER THAN NARROW FABRICS OF HEADING 5806 — OF OTHER TEXTILE MATERIALS: —- OF SILK OR SILK WASTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58030092",
+                            "description": "GAUZE,OTHER THAN NARROW FABRICS OF HEADING 5806 – GAUZE, OTHER THAN NARROW FABRICS OF HEADING 5806 — OF OTHER TEXTILE MATERIALS :—- OF SYNTHETIC FIBRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58030093",
+                            "description": "GAUZE,OTHER THAN NARROW FABRICS OF HEADING 5806 – GAUZE, OTHER THAN NARROW FABRICS OF HEADING 5806 — OF OTHER TEXTILE MATERIALS: —-OF ARTIFICIAL FIBRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58030099",
+                            "description": "GAUZE,OTHER THAN NARROW FABRICS OF HEADING 5806 – GAUZE, OTHER THAN NARROW FABRICS OF HEADING 5806 — OF OTHER TEXTILE MATERIALS : —- OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5804",
+            "description": "TULLES AND OTHER NET FABRICS, NOT INCLUDING WOVEN, KNITTED OR CROCHETED FABRICS; LACE IN THE PIECE, IN STRIPS OR IN MOTIFS, OTHER THAN FABRICS OF HEADINGS 6002 TO 6006",
+            "children": [
+                {
+                    "hsn_code": "580410",
+                    "description": "Tulles and other net fabrics",
+                    "children": [
+                        {
+                            "hsn_code": "58041010",
+                            "description": "TULLES AND OTHER NET FABRICS, NOT INCLUDING WOVEN, KNITTED OR CROCHETED FABRICS; LACE IN THE PIECE, IN STRIPS OR IN MOTIFS, OTHER THAN FABRICS OF HEADINGS 6002 TO 6006TULLES AND OTHER NET FABRICS:OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58041090",
+                            "description": "TULLES AND OTHER NET FABRICS, NOT INCLUDING WOVEN, KNITTED OR CROCHETED FABRICS; LACE IN THE PIECE, IN STRIPS OR IN MOTIFS, OTHER THAN FABRICS OF HEADINGS 6002 TO 6006TULLES AND OTHER NET FABRICS:OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580421",
+                    "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Tulles and other net fabrics, not including woven, knitted or crocheted fabrics; lace in the piece, in strips or in motifs, other than fabrics of headings 6002 to 6006…",
+                    "children": [
+                        {
+                            "hsn_code": "58042100",
+                            "description": "TULLES AND OTHER NET FABRICS, NOT INCLUDING WOVEN, KNITTED OR CROCHETED FABRICS; LACE IN THE PIECE, IN STRIPS OR IN MOTIFS, OTHER THAN FABRICS OF HEADINGS 6002 TO 6006- MECHANICALLY MADE LACE: OF MAN-MADE FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580429",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "58042910",
+                            "description": "TULLES AND OTHER NET FABRICS, NOT INCLUDING WOVEN, KNITTED OR CROCHETED FABRICS; LACE IN THE PIECE, IN STRIPS OR IN MOTIFS, OTHER THAN FABRICS OF HEADINGS 6002 TO 6006- MECHANICALLY MADE LACE:- OF OTHER TEXTILE MATERIALS:OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58042990",
+                            "description": "TULLES AND OTHER NET FABRICS, NOT INCLUDING WOVEN, KNITTED OR CROCHETED FABRICS; LACE IN THE PIECE, IN STRIPS OR IN MOTIFS, OTHER THAN FABRICS OF HEADINGS 6002 TO 6006- MECHANICALLY MADE LACE:- OF OTHER TEXTILE MATERIALS:OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580430",
+                    "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Tulles and other net fabrics, not including woven, knitted or crocheted fabrics; lace in the piece, in strips or in motifs, other than fabrics of headings 6002 to 6006…",
+                    "children": [
+                        {
+                            "hsn_code": "58043000",
+                            "description": "TULLES AND OTHER NET FABRICS, NOT INCLUDING WOVEN, KNITTED OR CROCHETED FABRICS; LACE IN THE PIECE, IN STRIPS OR IN MOTIFS, OTHER THAN FABRICS OF HEADINGS 6002 TO 6006 – HAND-MADE LACE",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5805",
+            "description": "HAND-WOVEN TAPESTRIES OF THE TYPE GOBELINS, FLANDERS, AUBUSSON, BEAUVAIS AND THE LIKE, AND NEEDLE-WORKED TAPESTRIES (FOR EXAMPLE, PETIT POINT, CROSS STITCH), WHETHER OR NOT MADE UP",
+            "children": [
+                {
+                    "hsn_code": "580500",
+                    "description": "Hand-woven tapestries of the type gobelins, flanders, aubusson, beauvais and the like, and needle-worked tapestries (for example, petit point, cross stitch), whether or not made up",
+                    "children": [
+                        {
+                            "hsn_code": "58050010",
+                            "description": "HAND – WOVEN TAPESTRIES OF THE TYPE GOBELINS, FLANDERS, AUBUSSON, BEAUVAIS AND THE LIKE, AND NEEDLE – WORKED TAPESTRIES (FOR EXAMPLE, PETIT POINT, CROSS STITCH), WHETHER OR NOT MADE UP 5805 00 – HAND – WOVEN TAPESTRIES OF THE TYPE GOBELINS, FLANDERS, AUB…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58050020",
+                            "description": "HAND – WOVEN TAPESTRIES OF THE TYPE GOBELINS, FLANDERS, AUBUSSON, BEAUVAIS AND THE LIKE, AND NEEDLE – WORKED TAPESTRIES (FOR EXAMPLE, PETIT POINT, CROSS STITCH), WHETHER OR NOT MADE UP 5805 00 – HAND – WOVEN TAPESTRIES OF THE TYPE GOBELINS, FLANDERS, AUB…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58050090",
+                            "description": "HAND – WOVEN TAPESTRIES OF THE TYPE GOBELINS, FLANDERS, AUBUSSON, BEAUVAIS AND THE LIKE, AND NEEDLE – WORKED TAPESTRIES (FOR EXAMPLE, PETIT POINT, CROSS STITCH), WHETHER OR NOT MADE UP 5805 00 – HAND – WOVEN TAPESTRIES OF THE TYPE GOBELINS, FLANDERS, AUB…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5806",
+            "description": "NARROW WOVEN FABRICS OTHER THAN GOODS OF HEADING 5807; NARROW FABRICS CONSISTING OF WARP WITHOUT WEFT ASSEMBLED BY MEANS OF AN ADHESIVE (BOLDUCS)",
+            "children": [
+                {
+                    "hsn_code": "580610",
+                    "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Narrow woven fabrics other than goods of heading 5807; narrow fabrics consisting  of warp without  weft assembled  by means of an adhesive (bolducs)~Woven pile fabrics…",
+                    "children": [
+                        {
+                            "hsn_code": "58061000",
+                            "description": "NARROW WOVEN FABRICS OTHER THAN GOODS OF HEADING 5807; NARROW FABRICS CONSISTING OF WARP WITHOUT WEFT ASSEMBLED BY MEANS OF AN ADHESIVE (BOLDUCS) – WOVEN PILE FABRICS (INCLUDING TERRY TOWELLING AND SIMILAR TERRY FABRICS) AND CHENILLE FABRICS",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580620",
+                    "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Narrow woven fabrics other than goods of heading 5807; narrow fabrics consisting  of warp without  weft assembled  by means of an adhesive (bolducs)~Other woven fabric…",
+                    "children": [
+                        {
+                            "hsn_code": "58062000",
+                            "description": "NARROW WOVEN FABRICS OTHER THAN GOODS OF HEADING 5807; NARROW FABRICS CONSISTING OF WARP WITHOUT WEFT ASSEMBLED BY MEANS OF AN ADHESIVE (BOLDUCS) – OTHER WOVEN FABRICS, CONTAINING BY WEIGHT 5% OR MORE OF ELASTOMERIC YARN OR RUBBER THREAD",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580631",
+                    "description": "Of cotton",
+                    "children": [
+                        {
+                            "hsn_code": "58063110",
+                            "description": "NARROW WOVEN FABRICS OTHER THAN GOODS OF HEADING 5807; NARROW FABRICS CONSISTING OF WARP WITHOUT WEFT ASSEMBLED BY MEANS OF AN ADHESIVE (BOLDUCS)- OTHER WOVEN FABRICS: – OF COTTON:TYPEWRITER RIBBON CLOTH",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58063120",
+                            "description": "NARROW WOVEN FABRICS OTHER THAN GOODS OF HEADING 5807; NARROW FABRICS CONSISTING OF WARP WITHOUT WEFT ASSEMBLED BY MEANS OF AN ADHESIVE (BOLDUCS)- OTHER WOVEN FABRICS: – OF COTTON:NEWAR COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58063190",
+                            "description": "NARROW WOVEN FABRICS OTHER THAN GOODS OF HEADING 5807; NARROW FABRICS CONSISTING OF WARP WITHOUT WEFT ASSEMBLED BY MEANS OF AN ADHESIVE (BOLDUCS)- OTHER WOVEN FABRICS: – OF COTTON:OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580632",
+                    "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Narrow woven fabrics other than goods of heading 5807; narrow fabrics consisting  of warp without  weft assembled  by means of an adhesive (bolducs)~Of man-made fibres",
+                    "children": [
+                        {
+                            "hsn_code": "58063200",
+                            "description": "NARROW WOVEN FABRICS OTHER THAN GOODS OF HEADING 5807; NARROW FABRICS CONSISTING OF WARP WITHOUT WEFT ASSEMBLED BY MEANS OF AN ADHESIVE (BOLDUCS)- OTHER WOVEN FABRICS: OF MAN-MADE FIBRES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580639",
+                    "description": "Of other textile materials",
+                    "children": [
+                        {
+                            "hsn_code": "58063910",
+                            "description": "NARROW WOVEN FABRICS OTHER THAN GOODS OF HEADING 5807; NARROW FABRICS CONSISTING OF WARP WITHOUT WEFT ASSEMBLED BY MEANS OF AN ADHESIVE (BOLDUCS)- OTHER WOVEN FABRICS: – OF OTHER TEXTILE MATERIALS:GOAT HAIR PUTTIS TAPE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58063920",
+                            "description": "NARROW WOVEN FABRICS OTHER THAN GOODS OF HEADING 5807; NARROW FABRICS CONSISTING OF WARP WITHOUT WEFT ASSEMBLED BY MEANS OF AN ADHESIVE (BOLDUCS)- OTHER WOVEN FABRICS: – OF OTHER TEXTILE MATERIALS: JUTE WEBBING",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58063930",
+                            "description": "NARROW WOVEN FABRICS OTHER THAN GOODS OF HEADING 5807; NARROW FABRICS CONSISTING OF WARP WITHOUT WEFT ASSEMBLED BY MEANS OF AN ADHESIVE (BOLDUCS)- OTHER WOVEN FABRICS: – OF OTHER TEXTILE MATERIALS: OTHER NARROW FABRICS OF JUTE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58063990",
+                            "description": "NARROW WOVEN FABRICS OTHER THAN GOODS OF HEADING 5807; NARROW FABRICS CONSISTING OF WARP WITHOUT WEFT ASSEMBLED BY MEANS OF AN ADHESIVE (BOLDUCS)- OTHER WOVEN FABRICS: – OF OTHER TEXTILE MATERIALS:OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580640",
+                    "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Narrow woven fabrics other than goods of heading 5807; narrow fabrics consisting  of warp without  weft assembled  by means of an adhesive (bolducs)~Fabrics consisting…",
+                    "children": [
+                        {
+                            "hsn_code": "58064000",
+                            "description": "NARROW WOVEN FABRICS OTHER THAN GOODS OF HEADING 5807; NARROW FABRICS CONSISTING OF WARP WITHOUT WEFT ASSEMBLED BY MEANS OF AN ADHESIVE (BOLDUCS) – FABRICS CONSISTING OF WARP WITHOUT WEFT ASSEMBLED BY MEANS OF AN ADHESIVE (BOLDUCS)",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5807",
+            "description": "LABELS, BADGES AND SIMILAR ARTICLES OF TEXTILE MATERIALS, IN THE PIECE, IN STRIPS OR CUT TO SHAPE OR SIZE, NOT EMBROIDERED",
+            "children": [
+                {
+                    "hsn_code": "580710",
+                    "description": "Woven",
+                    "children": [
+                        {
+                            "hsn_code": "58071010",
+                            "description": "LABELS, BADGES AND SIMILAR ARTICLES OF TEXTILE MATERIALS, IN THE PIECE, IN STRIPS OR CUT TO SHAPE OR SIZE, NOT EMBROIDERED – WOVEN:OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58071020",
+                            "description": "LABELS, BADGES AND SIMILAR ARTICLES OF TEXTILE MATERIALS, IN THE PIECE, IN STRIPS OR CUT TO SHAPE OR SIZE, NOT EMBROIDERED – WOVEN:OF MAN-MADE FIBRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58071090",
+                            "description": "LABELS, BADGES AND SIMILAR ARTICLES OF TEXTILE MATERIALS, IN THE PIECE, IN STRIPS OR CUT TO SHAPE OR SIZE, NOT EMBROIDERED – WOVEN:OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580790",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "58079010",
+                            "description": "LABELS, BADGES AND SIMILAR ARTICLES OF TEXTILE MATERIALS, IN THE PIECE, IN STRIPS OR CUT TO SHAPE OR SIZE, NOT EMBROIDERED – OTHER:FELT OR NON-WOVEN",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58079090",
+                            "description": "LABELS, BADGES AND SIMILAR ARTICLES OF TEXTILE MATERIALS, IN THE PIECE, IN STRIPS OR CUT TO SHAPE OR SIZE, NOT EMBROIDERED – OTHER:OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5808",
+            "description": "BRAIDS IN THE PIECE; ORNAMENTAL TRIMMINGS IN THE PIECE, WITHOUT EMBROIDERY, OTHER THAN KNITTED OR CROCHETED; TASSELS, POMPONS AND SIMILAR ARTICLES",
+            "children": [
+                {
+                    "hsn_code": "580810",
+                    "description": "Braids, in the piece",
+                    "children": [
+                        {
+                            "hsn_code": "58081010",
+                            "description": "BRAIDS IN THE PIECE; ORNAMENTAL TRIMMINGS IN THE PIECE, WITHOUT EMBROIDERY, OTHER THAN KNITTED OR CROCHETED; TASSELS, POMPONS AND SIMILAR ARTICLES – BRAIDS, IN THE PIECE:OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58081090",
+                            "description": "BRAIDS IN THE PIECE; ORNAMENTAL TRIMMINGS IN THE PIECE, WITHOUT EMBROIDERY, OTHER THAN KNITTED OR CROCHETED; TASSELS, POMPONS AND SIMILAR ARTICLES – BRAIDS, IN THE PIECE:OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "580890",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "58089010",
+                            "description": "BRAIDS IN THE PIECE; ORNAMENTAL TRIMMINGS IN THE PIECE, WITHOUT EMBROIDERY, OTHER THAN KNITTED OR CROCHETED; TASSELS, POMPONS AND SIMILAR ARTICLES – OTHER:TAPES, ORNAMENTAL OR COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58089020",
+                            "description": "BRAIDS IN THE PIECE; ORNAMENTAL TRIMMINGS IN THE PIECE, WITHOUT EMBROIDERY, OTHER THAN KNITTED OR CROCHETED; TASSELS, POMPONS AND SIMILAR ARTICLES – OTHER:HAIR BAND OF NARROW FABRICS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58089030",
+                            "description": "BRAIDS IN THE PIECE; ORNAMENTAL TRIMMINGS IN THE PIECE, WITHOUT EMBROIDERY, OTHER THAN KNITTED OR CROCHETED; TASSELS, POMPONS AND SIMILAR ARTICLES – OTHER:OTHER BRAIDS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58089040",
+                            "description": "BRAIDS IN THE PIECE; ORNAMENTAL TRIMMINGS IN THE PIECE, WITHOUT EMBROIDERY, OTHER THAN KNITTED OR CROCHETED; TASSELS, POMPONS AND SIMILAR ARTICLES – OTHER:RIBBONS OF RAYON WITH ORNAMENTAL TRIMMINGS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58089050",
+                            "description": "BRAIDS IN THE PIECE; ORNAMENTAL TRIMMINGS IN THE PIECE, WITHOUT EMBROIDERY, OTHER THAN KNITTED OR CROCHETED; TASSELS, POMPONS AND SIMILAR ARTICLES – OTHER:SAREE FALLS, BORDERS (OTHER THAN ZARI), FRINGS OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58089060",
+                            "description": "BRAIDS IN THE PIECE; ORNAMENTAL TRIMMINGS IN THE PIECE, WITHOUT EMBROIDERY, OTHER THAN KNITTED OR CROCHETED; TASSELS, POMPONS AND SIMILAR ARTICLES – OTHER: SAREE FALLS, BORDERS (OTHER THAN ZARI), FRINGS OF MAN-MADE FIBRE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58089090",
+                            "description": "BRAIDS IN THE PIECE; ORNAMENTAL TRIMMINGS IN THE PIECE, WITHOUT EMBROIDERY, OTHER THAN KNITTED OR CROCHETED; TASSELS, POMPONS AND SIMILAR ARTICLES – OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5809",
+            "description": "WOVEN FABRICS OF METAL THREAD AND WOVEN FABRICS OF METALLISED YARN OF HEADING 5605, OF A KIND USED IN APPAREL, AS FURNISHING FABRICS OR FOR SIMILAR PURPOSES, NOT ELSEWHERE SPECIFIED OR INCLUDED",
+            "children": [
+                {
+                    "hsn_code": "580900",
+                    "description": "Woven fabrics of metal thread and woven fabrics of metallised yarn of heading 5605, of a kind used in apparel, as furnishing fabrics or for similar purposes, not elsewhere specified or included",
+                    "children": [
+                        {
+                            "hsn_code": "58090010",
+                            "description": "WOVEN FABRICS OF METAL THREAD AND WOVEN FABRICS OF METALLISED YARN OF HEADING 5605, OF A KIND USED IN APPAREL, AS FURNISHING FABRICS OR FOR SIMILAR PURPOSES, NOT ELSEWHERE SPECIFIED OR INCLUDED – WOVEN FABRICS OF METAL THREAD AND WOVEN FABRICS OF METALLI…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58090090",
+                            "description": "WOVEN FABRICS OF METAL THREAD AND WOVEN FABRICS OF METALLISED YARN OF HEADING 5605, OF A KIND USED IN APPAREL, AS FURNISHING FABRICS OR FOR SIMILAR PURPOSES, NOT ELSEWHERE SPECIFIED OR INCLUDED – WOVEN FABRICS OF METAL THREAD AND WOVEN FABRICS OF METALLI…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5810",
+            "description": "EMBROIDERY IN THE PIECE, IN STRIPS OR IN MOTIFS",
+            "children": [
+                {
+                    "hsn_code": "581010",
+                    "description": "SPECIAL WOVEN FABRICS; TUFTED TEXTILE FABRICS; LACE; TAPESTRIES; TRIMMINGS; EMBROIDERY~Embroidery in the piece, in strips or in motifs~Embroidery without visible ground",
+                    "children": [
+                        {
+                            "hsn_code": "58101000",
+                            "description": "EMBROIDERY IN THE PIECE, IN STRIPS OR IN MOTIFS – EMBROIDERY WITHOUT VISIBLE GROUND",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "581091",
+                    "description": "Of cotton:",
+                    "children": [
+                        {
+                            "hsn_code": "58109100",
+                            "description": "EMBROIDERY IN THE PIECE, IN STRIPS OR IN MOTIFS – OTHER EMBROIDERY: OF COTTON",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58109110",
+                            "description": "Embroidered with Lucknow Chikan Craft",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58109190",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "581092",
+                    "description": "Of man-made fibres :",
+                    "children": [
+                        {
+                            "hsn_code": "58109210",
+                            "description": "EMBROIDERY IN THE PIECE, IN STRIPS OR IN MOTIFS – OTHER EMBROIDERY: – OF MAN-MADE FIBRES :EMBROIDERED BADGES, MOTIFS AND THE LIKE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58109220",
+                            "description": "Embroidered with Lucknow Chikan Craft",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58109290",
+                            "description": "EMBROIDERY IN THE PIECE, IN STRIPS OR IN MOTIFS – OTHER EMBROIDERY: – OF MAN-MADE FIBRES :OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "581099",
+                    "description": "Of other textile materials:",
+                    "children": [
+                        {
+                            "hsn_code": "58109900",
+                            "description": "EMBROIDERY IN THE PIECE, IN STRIPS OR IN MOTIFS – OTHER EMBROIDERY: OF OTHER TEXTILE MATERIALS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58109910",
+                            "description": "Embroidered with Lucknow Chikan Craft",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58109990",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "5811",
+            "description": "QUILTED TEXTILE PRODUCTS IN THE PIECE, COMPOSED OF ONE OR MORE LAYERS OF TEXTILE MATERIALS ASSEMBLED WITH PADDING BY STITCHING OR OTHERWISE, OTHER THAN EMBROIDERY OF HEADING 5810",
+            "children": [
+                {
+                    "hsn_code": "581100",
+                    "description": "Quilted textile products in the piece, composed of one or more layers of textile materials assembled with padding by stitching or otherwise, other than embroidery of heading 5810",
+                    "children": [
+                        {
+                            "hsn_code": "58110010",
+                            "description": "QUILTED TEXTILE PRODUCTS IN THE PIECE, COMPOSED OF ONE OR MORE LAYERS OF TEXTILE MATERIALS ASSEMBLED WITH PADDING BY STITCHING OR OTHERWISE, OTHER THAN EMBROIDERY OF HEADING 5810 – QUILTED TEXTILE PRODUCTS IN THE PIECE, COMPOSED OF ONE OR MORE LAYERS OF …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58110020",
+                            "description": "QUILTED TEXTILE PRODUCTS IN THE PIECE, COMPOSED OF ONE OR MORE LAYERS OF TEXTILE MATERIALS ASSEMBLED WITH PADDING BY STITCHING OR OTHERWISE, OTHER THAN EMBROIDERY OF HEADING 5810 – QUILTED TEXTILE PRODUCTS IN THE PIECE, COMPOSED OF ONE OR MORE LAYERS OF …",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "58110090",
+                            "description": "QUILTED TEXTILE PRODUCTS IN THE PIECE, COMPOSED OF ONE OR MORE LAYERS OF TEXTILE MATERIALS ASSEMBLED WITH PADDING BY STITCHING OR OTHERWISE, OTHER THAN EMBROIDERY OF HEADING 5810  –  QUILTED TEXTILE PRODUCTS IN THE PIECE, COMPOSED OF ONE OR MORE LAYERS O…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,740 @@
+{
+    "chapter": "26",
+    "chapter_name": "Ores, Slag, and Ashes",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-26-ores-slag-and-ashes/",
+    "hsn_tree": [
+        {
+            "hsn_code": "2601",
+            "description": "Iron ores and concentrates, INCLUDING ROASTED IRON PYRITES – Iron ores and concentrates, other than roasted iron pyrites :",
+            "children": [
+                {
+                    "hsn_code": "260111",
+                    "description": "Non-agglomerated",
+                    "children": [
+                        {
+                            "hsn_code": "26011111",
+                            "description": "Iron ore lumps (60% Fe or more)—60% Fe or more but below 62% Fe",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26011112",
+                            "description": "Iron ore lumps (60% Fe or more)—62% Fe or more but below 62% Fe",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26011119",
+                            "description": "Iron ore lumps (60% Fe or more)— above 65% Fe",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26011121",
+                            "description": "Iron ore lumps (60% Fe or more)— below 55% Fe",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26011122",
+                            "description": "Iron ore lumps (60% Fe or more)— 55% Fe or more but below 58% Fe",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26011129",
+                            "description": "Iron ore lumps (60% Fe or more)— 58% Fe or more but below 60% Fe",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26011131",
+                            "description": "Iron ore lumps (60% Fe or more)— 62% Fe or more but below 65% Fe",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26011139",
+                            "description": "Iron ore lumps (60% Fe or more)— above 65% Fe",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26011141",
+                            "description": "Iron ore lumps (60% Fe or more)— below 55% Fe",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26011142",
+                            "description": "Iron ore lumps (60% Fe or more)— 55% Fe or more but below 58% Fe",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26011143",
+                            "description": "Iron ore lumps (60% Fe or more)— 58% Fe or more but below 60% Fe",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26011149",
+                            "description": "Iron ore lumps (60% Fe or more)— 58% Fe or more but below 62% Fe",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26011150",
+                            "description": "IRON ORES AND CONCENTRATES, INCLUDING ROASTED IRON PYRITES – IRON ORES AND CONCENTRATES, OTHER THAN ROASTED IRON PYRITES : NON-AGGLOMERATED : IRON ORE CONCENTRATES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26011190",
+                            "description": "IRON ORES AND CONCENTRATES, INCLUDING ROASTED IRON PYRITES – IRON ORES AND CONCENTRATES, OTHER THAN ROASTED IRON PYRITES : NON-AGGLOMERATED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "260112",
+                    "description": "Agglomerated",
+                    "children": [
+                        {
+                            "hsn_code": "26011210",
+                            "description": "IRON ORES AND CONCENTRATES, INCLUDING ROASTED IRON PYRITES – IRON ORES AND CONCENTRATES, OTHER THAN ROASTED IRON PYRITES : AGGLOMERATED : IRON ORE PELLETS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26011290",
+                            "description": "IRON ORES AND CONCENTRATES, INCLUDING ROASTED IRON PYRITES – IRON ORES AND CONCENTRATES, OTHER THAN ROASTED IRON PYRITES : AGGLOMERATED : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "260120",
+                    "description": "ORES, SLAG AND ASH~Iron ores and concentrates, including roasted iron pyrites~Roasted iron pyrites",
+                    "children": [
+                        {
+                            "hsn_code": "26012000",
+                            "description": "IRON ORES AND CONCENTRATES, INCLUDING ROASTED IRON PYRITES ROASTED IRON PYRITES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2602",
+            "description": "MANGANESE ORES AND CONCENTRATES, INCLUDING FERRUGINOUS MANGANESE ORES AND CONCENTRATES WITH A MANGANESE CONTENT OF 20% OR MORE, CALCULATED ON THE DRY WEIGHT",
+            "children": [
+                {
+                    "hsn_code": "260200",
+                    "description": "Manganese ores and concentrates, including ferruginous manganese ores and concentrates with a manganese content of 20% or more, calculated on the dry weight",
+                    "children": [
+                        {
+                            "hsn_code": "26020010",
+                            "description": "MANGANESE ORES AND CONCENTRATES, INCLUDING FERRUGINOUS MANGANESE ORES AND CONCENTRATES WITH A MANGANESE CONTENT OF 20% OR MORE, CALCULATED ON THE DRY WEIGHT – MANGANESE ORES AND CONCENTRATES, INCLUDING FERRUGINOUS MANGANESE ORES AND CONCENTRATES WITH A M…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26020020",
+                            "description": "MANGANESE ORES AND CONCENTRATES, INCLUDING FERRUGINOUS MANGANESE ORES AND CONCENTRATES WITH A MANGANESE CONTENT OF 20% OR MORE, CALCULATED ON THE DRY WEIGHT – MANGANESE ORES AND CONCENTRATES, INCLUDING FERRUGINOUS MANGANESE ORES AND CONCENTRATES WITH A M…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26020030",
+                            "description": "MANGANESE ORES AND CONCENTRATES, INCLUDING FERRUGINOUS MANGANESE ORES AND CONCENTRATES WITH A MANGANESE CONTENT OF 20% OR MORE, CALCULATED ON THE DRY WEIGHT – MANGANESE ORES AND CONCENTRATES, INCLUDING FERRUGINOUS MANGANESE ORES AND CONCENTRATES WITH A M…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26020040",
+                            "description": "MANGANESE ORES AND CONCENTRATES, INCLUDING FERRUGINOUS MANGANESE ORES AND CONCENTRATES WITH A MANGANESE CONTENT OF 20% OR MORE, CALCULATED ON THE DRY WEIGHT – MANGANESE ORES AND CONCENTRATES, INCLUDING FERRUGINOUS MANGANESE ORES AND CONCENTRATES WITH A M…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26020050",
+                            "description": "MANGANESE ORES AND CONCENTRATES, INCLUDING FERRUGINOUS MANGANESE ORES AND CONCENTRATES WITH A MANGANESE CONTENT OF 20% OR MORE, CALCULATED ON THE DRY WEIGHT – MANGANESE ORES AND CONCENTRATES, INCLUDING FERRUGINOUS MANGANESE ORES AND CONCENTRATES WITH A M…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26020060",
+                            "description": "MANGANESE ORES AND CONCENTRATES, INCLUDING FERRUGINOUS MANGANESE ORES AND CONCENTRATES WITH A MANGANESE CONTENT OF 20% OR MORE, CALCULATED ON THE DRY WEIGHT – MANGANESE ORES AND CONCENTRATES, INCLUDING FERRUGINOUS MANGANESE ORES AND CONCENTRATES WITH A M…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26020070",
+                            "description": "MANGANESE ORES AND CONCENTRATES, INCLUDING FERRUGINOUS MANGANESE ORES AND CONCENTRATES WITH A MANGANESE CONTENT OF 20% OR MORE, CALCULATED ON THE DRY WEIGHT – MANGANESE ORES AND CONCENTRATES, INCLUDING FERRUGINOUS MANGANESE ORES AND CONCENTRATES WITH A M…",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26020090",
+                            "description": "MANGANESE ORES AND CONCENTRATES, INCLUDING FERRUGINOUS MANGANESE ORES AND CONCENTRATES WITH A MANGANESE CONTENT OF 20% OR MORE, CALCULATED ON THE DRY WEIGHT – MANGANESE ORES AND CONCENTRATES, INCLUDING FERRUGINOUS MANGANESE ORES AND CONCENTRATES WITH A M…",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2603",
+            "description": "COPPER ORES AND CONCENTRATES",
+            "children": [
+                {
+                    "hsn_code": "260300",
+                    "description": "ORES, SLAG AND ASH~Copper ores and concertrates~Copper ores and concertrates",
+                    "children": [
+                        {
+                            "hsn_code": "26030000",
+                            "description": "COPPER ORES AND CONCENTRATES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2604",
+            "description": "NICKEL ORES AND CONCENTRATES",
+            "children": [
+                {
+                    "hsn_code": "260400",
+                    "description": "ORES, SLAG AND ASH~Nickel ores and concentrates~Nickel ores and concentrates",
+                    "children": [
+                        {
+                            "hsn_code": "26040000",
+                            "description": "NICKEL ORES AND CONCENTRATES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2605",
+            "description": "COBALT ORES AND CONCENTRATES",
+            "children": [
+                {
+                    "hsn_code": "260500",
+                    "description": "ORES, SLAG AND ASH~Cobalt ores and concentrates~Cobalt ores and concentrates",
+                    "children": [
+                        {
+                            "hsn_code": "26050000",
+                            "description": "COBALT ORES AND CONCENTRATES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2606",
+            "description": "ALUMINIUM ORES AND CONCENTRATES",
+            "children": [
+                {
+                    "hsn_code": "260600",
+                    "description": "Aluminium ores and concentrates",
+                    "children": [
+                        {
+                            "hsn_code": "26060010",
+                            "description": "ALUMINIUM ORES AND CONCENTRATES – ALUMINIUM ORES AND CONCENTRATES: BAUXITE (NATURAL), NOT CALCINED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26060020",
+                            "description": "ALUMINIUM ORES AND CONCENTRATES – ALUMINIUM ORES AND CONCENTRATES: BAUXITE (NATURAL), CALCINED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26060090",
+                            "description": "ALUMINIUM ORES AND CONCENTRATES – ALUMINIUM ORES AND CONCENTRATES: OTHER ALUMINIUM ORES AND CONCENTRATES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2607",
+            "description": "LEAD ORES AND CONCENTRATES",
+            "children": [
+                {
+                    "hsn_code": "260700",
+                    "description": "ORES, SLAG AND ASH~Lead ores and concentrates~Lead ores and concentrates",
+                    "children": [
+                        {
+                            "hsn_code": "26070000",
+                            "description": "LEAD ORES AND CONCENTRATES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2608",
+            "description": "ZINC ORES AND CONCENTRATES",
+            "children": [
+                {
+                    "hsn_code": "260800",
+                    "description": "ORES, SLAG AND ASH~Zinc ores and concentrates~Zinc ores and concentrates",
+                    "children": [
+                        {
+                            "hsn_code": "26080000",
+                            "description": "ZINC ORES AND CONCENTRATES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2609",
+            "description": "TIN ORES AND CONCENTRATES",
+            "children": [
+                {
+                    "hsn_code": "260900",
+                    "description": "ORES, SLAG AND ASH~Tin ores and concentrates~Tin ores and concentrates",
+                    "children": [
+                        {
+                            "hsn_code": "26090000",
+                            "description": "TIN ORES AND CONCENTRATES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2610",
+            "description": "CHROMIUM ORES AND CONCENTRATES",
+            "children": [
+                {
+                    "hsn_code": "261000",
+                    "description": "Chromium ores and concentrates",
+                    "children": [
+                        {
+                            "hsn_code": "26100010",
+                            "description": "CHROMIUM ORES AND CONCENTRATES – CHROMIUM ORES AND CONCENTRATES: CHROME ORE LUMPS, CONTAINING 47% CR2O3 AND ABOVE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26100020",
+                            "description": "CHROMIUM ORES AND CONCENTRATES – CHROMIUM ORES AND CONCENTRATES: CHROME ORE LUMPS, CONTAINING 40% OR MORE BUT LESS THAN 47% CR2O3",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26100030",
+                            "description": "CHROMIUM ORES AND CONCENTRATES – CHROMIUM ORES AND CONCENTRATES: CHROME ORE LUMPS BELOW 40% CR2O3",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26100040",
+                            "description": "CHROMIUM ORES AND CONCENTRATES – CHROMIUM ORES AND CONCENTRATES: CHROME ORE FRIABLE AND CONCENTRATES FIXES CONTAINING 47% CR2O3 AND ABOVE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26100090",
+                            "description": "CHROMIUM ORES AND CONCENTRATES – CHROMIUM ORES AND CONCENTRATES: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2611",
+            "description": "TUNGSTEN ORES AND CONCENTRATES",
+            "children": [
+                {
+                    "hsn_code": "261100",
+                    "description": "ORES, SLAG AND ASH~Tungsten ores and concentrates~Tungsten ores and concentrates",
+                    "children": [
+                        {
+                            "hsn_code": "26110000",
+                            "description": "TUNGSTEN ORES AND CONCENTRATES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2612",
+            "description": "URANIUM OR THORIUM ORES AND CONCENTRATES",
+            "children": [
+                {
+                    "hsn_code": "261210",
+                    "description": "ORES, SLAG AND ASH~Uranium or thorium ores and concentrates~Uranium ores and concentrates",
+                    "children": [
+                        {
+                            "hsn_code": "26121000",
+                            "description": "URANIUM OR THORIUM ORES AND CONCENTRATES – URANIUM ORES AND CONCENTRATES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "261220",
+                    "description": "ORES, SLAG AND ASH~Uranium or thorium ores and concentrates~Thorium ores and concentrates",
+                    "children": [
+                        {
+                            "hsn_code": "26122000",
+                            "description": "URANIUM OR THORIUM ORES AND CONCENTRATES – THORIUM ORES AND CONCENTRATES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2613",
+            "description": "MOLYBDENUM ORES AND CONCENTRATES",
+            "children": [
+                {
+                    "hsn_code": "261310",
+                    "description": "ORES, SLAG AND ASH~Molybdenum ores and concentrates~Roasted",
+                    "children": [
+                        {
+                            "hsn_code": "26131000",
+                            "description": "MOLYBDENUM ORES AND CONCENTRATES – ROASTED",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "261390",
+                    "description": "ORES, SLAG AND ASH~Molybdenum ores and concentrates~Other",
+                    "children": [
+                        {
+                            "hsn_code": "26139000",
+                            "description": "MOLYBDENUM ORES AND CONCENTRATES – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2614",
+            "description": "TITANIUM ORES AND CONCENTRATES",
+            "children": [
+                {
+                    "hsn_code": "261400",
+                    "description": "Titanium ores and concentrates",
+                    "children": [
+                        {
+                            "hsn_code": "26140010",
+                            "description": "TITANIUM ORES AND CONCEN TRATES – TITANIUM ORES AND CONCENTRATES: LIMENITE, UNPROCESSED",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26140020",
+                            "description": "TITANIUM ORES AND CONCEN TRATES – TITANIUM ORES AND CONCENTRATES: LIMENITE, UPGRADED (BENEFICIATED LIMENITE INCLUDING LIMENITE GROUND)",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26140031",
+                            "description": "TITANIUM ORES AND CONCEN TRATES – TITANIUM ORES AND CONCENTRATES: RUTILE : RARE EARTH OXIDES INCLUDING RUTILE SAND",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26140039",
+                            "description": "TITANIUM ORES AND CONCEN TRATES – TITANIUM ORES AND CONCENTRATES: RUTILE : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26140090",
+                            "description": "TITANIUM ORES AND CONCEN TRATES – TITANIUM ORES AND CONCENTRATES: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2615",
+            "description": "NIOBIUM, TANTALUM, VANADIUM OR ZIRCONIUM ORES AND CONCENTRATE",
+            "children": [
+                {
+                    "hsn_code": "261510",
+                    "description": "ORES, SLAG AND ASH~Niobium, tantalum, vanadium or zirconium ores and concentrates~Zirconium ores and concentrates",
+                    "children": [
+                        {
+                            "hsn_code": "26151000",
+                            "description": "NIOBIUM, TANTALUM, VANADIUM OR ZIRCONIUM ORES AND CONCENTRATES ZIRCONIUM ORES AND CONCENTRATES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "261590",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "26159010",
+                            "description": "NIOBIUM, TANTALUM, VANADIUM OR ZIRCONIUM ORES AND CONCENTRATES – OTHER : VANADIUM ORES AND CONCENTRATES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26159020",
+                            "description": "NIOBIUM, TANTALUM, VANADIUM OR ZIRCONIUM ORES AND CONCENTRATES – OTHER : NIOBIUM OR TANTALUM ORES AND CONCENTRATES",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2616",
+            "description": "PRECIOUS METAL ORES AND CONCENTRATES",
+            "children": [
+                {
+                    "hsn_code": "261610",
+                    "description": "ORES, SLAG AND ASH~Precious metal ores and concentrates~Silver ores and concentrates",
+                    "children": [
+                        {
+                            "hsn_code": "26161000",
+                            "description": "PRECIOUS METAL ORES AND CONCENTRATES SILVER ORES AND CONCENTRATES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "261690",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "26169010",
+                            "description": "PRECIOUS METAL ORES AND CONCENTRATES – OTHER : GOLD ORES AND CONCENTRATES",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26169090",
+                            "description": "PRECIOUS METAL ORES AND CONCENTRATES – OTHER : OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2617",
+            "description": "OTHER ORES AND CONCENTRATES",
+            "children": [
+                {
+                    "hsn_code": "261710",
+                    "description": "ORES, SLAG AND ASH~Other ores and concentrates~Antimony ores and concentrates",
+                    "children": [
+                        {
+                            "hsn_code": "26171000",
+                            "description": "OTHER ORES AND CONCENTRATES – ANTIMONY ORES AND CONCENTRATES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "261790",
+                    "description": "ORES, SLAG AND ASH~Other ores and concentrates~Other",
+                    "children": [
+                        {
+                            "hsn_code": "26179000",
+                            "description": "OTHER ORES AND CONCENTRATES – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2618",
+            "description": "GRANULATED SLAG (SLAG SAND) FROM THE MANUFACTURE OF IRON OR STEEL",
+            "children": [
+                {
+                    "hsn_code": "261800",
+                    "description": "ORES, SLAG AND ASH~Granulated slag (slag sand) from the manufacture of iron or steel~Granulated slag (slag sand) from the manufacture of iron or steel",
+                    "children": [
+                        {
+                            "hsn_code": "26180000",
+                            "description": "GRANULATED SLAG (SLAG SAND) FROM THE MANUFACTURE OF IRON OR STEEL",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2619",
+            "description": "SLAG, DROSS (OTHER THAN GRANULATED SLAG), SCALINGS AND OTHER WASTE FROM THE MANUFACTURE OF IRON OR STEEL",
+            "children": [
+                {
+                    "hsn_code": "261900",
+                    "description": "Slag, dross (other than granulated slag), scalings and other waste from the manufacture of iron or steel",
+                    "children": [
+                        {
+                            "hsn_code": "26190010",
+                            "description": "SLAG, DROSS (OTHER THAN GRANULATED SLAG), SCALINGS AND OTHER WASTE FROM THE MANUFACTURE OF IRON OR STEEL – SLAG, DROSS (OTHER THAN GRANULATED SLAG), SCALINGS AND OTHER WASTE FROM THE MANUFACTURE OF IRON OR STEEL: CONVERTED SLAG (SCULL) OF BLAST FURNACE",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26190090",
+                            "description": "SLAG, DROSS (OTHER THAN GRANULATED SLAG), SCALINGS AND OTHER WASTE FROM THE MANUFACTURE OF IRON OR STEEL – SLAG, DROSS (OTHER THAN GRANULATED SLAG), SCALINGS AND OTHER WASTE FROM THE MANUFACTURE OF IRON OR STEEL: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2620",
+            "description": "SLAG, ASH AND RESIDUES (OTHER THAN FROM THE MANUFACTURE OF IRON OR STEEL), CONTAINING ARSENIC, METALS OR THEIR COMPOUNDS",
+            "children": [
+                {
+                    "hsn_code": "262011",
+                    "description": "ORES, SLAG AND ASH~Slag, ash and residues (other than from the manufacture of iron or steel), containing arsenic, metals or their compounds~Hard zinc spelter",
+                    "children": [
+                        {
+                            "hsn_code": "26201100",
+                            "description": "SLAG, ASH AND RESIDUES (OTHER THAN FROM THE MANUFACTURE OF IRON OR STEEL), CONTAINING ARSENIC, METALS OR THEIR COMPOUNDS – CONTAINING MAINLY ZINC : HARD ZINC SPELTER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "262019",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "26201900",
+                            "description": "SLAG, ASH AND RESIDUES (OTHER THAN FROM THE MANUFACTURE OF IRON OR STEEL), CONTAINING ARSENIC, METALS OR THEIR COMPOUNDS – CONTAINING MAINLY ZINC : OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26201910",
+                            "description": "zinc dross",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26201990",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "262021",
+                    "description": "ORES, SLAG AND ASH~Slag, ash and residues (other than from the manufacture of iron or steel), containing arsenic, metals or their compounds~Leaded gasoline sludges and leaded anti-knock compound sludges",
+                    "children": [
+                        {
+                            "hsn_code": "26202100",
+                            "description": "SLAG, ASH AND RESIDUES (OTHER THAN FROM THE MANUFACTURE OF IRON OR STEEL), CONTAINING ARSENIC, METALS OR THEIR COMPOUNDS – CONTAINING MAINLY LEAD: LEADED GASOLINE SLUDGES AND LEADED ANTI-KNOCK COMPOUND SLUDGES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "262029",
+                    "description": "Other",
+                    "children": [
+                        {
+                            "hsn_code": "26202900",
+                            "description": "SLAG, ASH AND RESIDUES (OTHER THAN FROM THE MANUFACTURE OF IRON OR STEEL), CONTAINING ARSENIC, METALS OR THEIR COMPOUNDS – CONTAINING MAINLY LEAD: OTHER",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26202910",
+                            "description": "Lead dross",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26202990",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "262030",
+                    "description": "Containing mainly copper",
+                    "children": [
+                        {
+                            "hsn_code": "26203010",
+                            "description": "SLAG, ASH AND RESIDUES (OTHER THAN FROM THE MANUFACTURE OF IRON OR STEEL), CONTAINING ARSENIC, METALS OR THEIR COMPOUNDS – CONTAINING MAINLY COPPER : BRASS DROSS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26203090",
+                            "description": "SLAG, ASH AND RESIDUES (OTHER THAN FROM THE MANUFACTURE OF IRON OR STEEL), CONTAINING ARSENIC, METALS OR THEIR COMPOUNDS – CONTAINING MAINLY COPPER : OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "262040",
+                    "description": "Containing mainly aluminium",
+                    "children": [
+                        {
+                            "hsn_code": "26204010",
+                            "description": "SLAG, ASH AND RESIDUES (OTHER THAN FROM THE MANUFACTURE OF IRON OR STEEL), CONTAINING ARSENIC, METALS OR THEIR COMPOUNDS – CONTAINING MAINLY ALUMINIUM: ALUMINIUM DROSS",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "26204090",
+                            "description": "SLAG, ASH AND RESIDUES (OTHER THAN FROM THE MANUFACTURE OF IRON OR STEEL), CONTAINING ARSENIC, METALS OR THEIR COMPOUNDS – CONTAINING MAINLY ALUMINIUM: OTHER",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "262060",
+                    "description": "ORES, SLAG AND ASH~Slag, ash and residues (other than from the manufacture of iron or steel), containing arsenic, metals or their compounds~Containing arsenic, mercury, thallium or their mixtures, of a kind used for the extraction of arsenic or those met…",
+                    "children": [
+                        {
+                            "hsn_code": "26206000",
+                            "description": "SLAG, ASH AND RESIDUES (OTHER THAN FROM THE MANUFACTURE OF IRON OR STEEL), CONTAINING ARSENIC, METALS OR THEIR COMPOUNDS -CONTAINING ARSENIC, MERCURY, THALLIUM OR THEIR MIXTURES, OF A KIND USED FOR THE EXTRACTION OF ARSENIC OR THOSE METALS OR FOR THE MAN…",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "262091",
+                    "description": "ORES, SLAG AND ASH~Slag, ash and residues (other than from the manufacture of iron or steel), containing arsenic, metals or their compounds~Containing antimony , beryllium, cadmium, chromium or their mixtures",
+                    "children": [
+                        {
+                            "hsn_code": "26209100",
+                            "description": "SLAG, ASH AND RESIDUES (OTHER THAN FROM THE MANUFACTURE OF IRON OR STEEL), CONTAINING ARSENIC, METALS OR THEIR COMPOUNDS – OTHER: CONTAINING ANTIMONY , BERYLLIUM, CADMIUM, CHROMIUM OR THEIR MIXTURES",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "262099",
+                    "description": "ORES, SLAG AND ASH~Slag, ash and residues (other than from the manufacture of iron or steel), containing arsenic, metals or their compounds~Other",
+                    "children": [
+                        {
+                            "hsn_code": "26209900",
+                            "description": "SLAG, ASH AND RESIDUES (OTHER THAN FROM THE MANUFACTURE OF IRON OR STEEL), CONTAINING ARSENIC, METALS OR THEIR COMPOUNDS – OTHER: OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "2621",
+            "description": "OTHER SLAG AND ASH, INLCUDING SEAWEED ASH (KELP); ASH AND RESIDUES FROM THE INCINERATION OF MUNICIPAL WASTE",
+            "children": [
+                {
+                    "hsn_code": "262110",
+                    "description": "ORES, SLAG AND ASH~Other slag and ash, inlcuding seaweed ash (kelp); ash and residues from the",
+                    "children": [
+                        {
+                            "hsn_code": "26211000",
+                            "description": "OTHER SLAG AND ASH, INLCUDING SEAWEED ASH (KELP); ASH AND RESIDUES FROM THE INCINERATION OF MUNICIPAL WASTE – ASH AND RESIDUES FROM THE INCINERATION OF MUNICIPAL WASTE",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "262190",
+                    "description": "ORES, SLAG AND ASH~Other slag and ash, inlcuding seaweed ash (kelp); ash and residues from the",
+                    "children": [
+                        {
+                            "hsn_code": "26219000",
+                            "description": "OTHER SLAG AND ASH, INLCUDING SEAWEED ASH (KELP); ASH AND RESIDUES FROM THE INCINERATION OF MUNICIPAL WASTE – OTHER",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

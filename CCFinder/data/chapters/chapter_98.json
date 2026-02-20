@@ -1,0 +1,166 @@
+{
+    "chapter": "98",
+    "chapter_name": "Project Imports, Laboratory Chemicals, Personal Imports by Air or Post, Passenger’s Baggage, Ship Stores",
+    "url": "https://hsncodes.thealig.com/hsn-code-chapter-98-project-imports-laboratory-chemicals-personal-imports-by-air-or-post-passengers-baggage-ship-stores/",
+    "hsn_tree": [
+        {
+            "hsn_code": "9801",
+            "description": "ALL ITEMS OF MACHINERY INCLUDING PRIME MOVERS, INSTRUMENTS, APPARATUS AND APPLIANCES, CONTROL GEAR AND TRANSMISSION EQUIPMENT, AUXILIARY EQUIPMENT (INCLUDING THOSE REQUIRED FOR RESEARCH AND DEVELOPMENT PURPOSES, TESTING AND QUALITY CONTROL), AS WELL AS A…",
+            "children": [
+                {
+                    "hsn_code": "980100",
+                    "description": "All items of machinery including prime movers, instruments, apparatus and appliances, control gear and transmission equipment, auxiliary equipment (including those required for research and development purposes, testing and quality control), as well as a…",
+                    "children": [
+                        {
+                            "hsn_code": "98010011",
+                            "description": "For industrial plant project",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "98010012",
+                            "description": "For irrigation plant",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "98010013",
+                            "description": "For power project",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "98010014",
+                            "description": "For mining project",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "98010015",
+                            "description": "Project for exploration of oil or other minerals",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "98010019",
+                            "description": "For other projects",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "98010020",
+                            "description": "Components (whether or not finished or not) or raw materials for the manufacture of aforesaid items required for the initial setting up of a unit or the substantial expansion of a unit",
+                            "children": []
+                        },
+                        {
+                            "hsn_code": "98010030",
+                            "description": "Spare parts and other raw materials (including semi-finished materials or consumable stores for the maintenance of plant or project",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "9802",
+            "description": "LABORATORY CHEMICALS",
+            "children": [
+                {
+                    "hsn_code": "980200",
+                    "description": "PROJECT IMPORTS; LABORATORY CHEMICALS; PASSENGERS’ BAGGAGE, PERSONAL IMPORTATIONS BY AIR OR POST; SHIP STORES~Laboratory chemicals~Laboratory chemicals",
+                    "children": [
+                        {
+                            "hsn_code": "98020000",
+                            "description": "LABORATORY CHEMICALS",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "9803",
+            "description": "ALL DUTIABLE ARTICLES, IMPORTED BY A PASSENGER OR A MEMBER OF A CREW IN HIS BAGGAGE",
+            "children": [
+                {
+                    "hsn_code": "980300",
+                    "description": "PROJECT IMPORTS; LABORATORY CHEMICALS; PASSENGERS’ BAGGAGE, PERSONAL IMPORTATIONS BY AIR OR POST; SHIP STORES~All dutiable articles, imported by a  passenger or a member of a crew in his baggage~All dutiable articles, imported by a  passenger or a member…",
+                    "children": [
+                        {
+                            "hsn_code": "98030000",
+                            "description": "ALL DUTIABLE ARTICLES, IMPORTED BY A PASSENGER OR MEMBER OF A CREW IN HIS BAGGAGE",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "9804",
+            "description": "ALL DUTIABLE ARTICLES, INTENDED FOR PERSONAL USE, IMPORTED BY POST OR AIR",
+            "children": [
+                {
+                    "hsn_code": "980410",
+                    "description": "PROJECT IMPORTS; LABORATORY CHEMICALS; PASSENGERS’ BAGGAGE, PERSONAL IMPORTATIONS BY AIR OR POST; SHIP STORES~All dutiable   goods imported for personal use~ Drugs and medicines",
+                    "children": [
+                        {
+                            "hsn_code": "98041000",
+                            "description": "Drugs and medicines",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "980490",
+                    "description": "PROJECT IMPORTS; LABORATORY CHEMICALS; PASSENGERS’ BAGGAGE, PERSONAL IMPORTATIONS BY AIR OR POST; SHIP STORES~All dutiable   goods imported for personal use~ Other",
+                    "children": [
+                        {
+                            "hsn_code": "98049000",
+                            "description": "Other",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "9805",
+            "description": "THE FOLLOWING ARTICLES OF STORES ON BOARD OF A VESSEL OR AIRCRAFT ON WHICH DUTY IS LEVIABLE UNDER THE CUSTOMS ACT, 1962 (52 OF 1962), NAMELY",
+            "children": [
+                {
+                    "hsn_code": "980510",
+                    "description": "PROJECT IMPORTS; LABORATORY CHEMICALS; PASSENGERS’ BAGGAGE, PERSONAL IMPORTATIONS BY AIR OR POST; SHIP STORES~The following articles of stores on board of a vessel or aircraft on which duty is leviable under the customs act, 1962 (52 of 1962), namely:~Pr…",
+                    "children": [
+                        {
+                            "hsn_code": "98051000",
+                            "description": "Prepared or preserved meat, fish and vegetables; dairy products; soup; lard; fresh fruits",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "hsn_code": "980590",
+                    "description": "PROJECT IMPORTS; LABORATORY CHEMICALS; PASSENGERS’ BAGGAGE, PERSONAL IMPORTATIONS BY AIR OR POST; SHIP STORES~The following articles of stores on board of a vessel or aircraft on which duty is leviable under the customs act, 1962 (52 of 1962), namely:~Al…",
+                    "children": [
+                        {
+                            "hsn_code": "98059000",
+                            "description": "All other consumable stores excluding fuel, lubricating oil, alcoholic drinks and tobacco products",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "hsn_code": "9806",
+            "description": "PROJECT IMPORTS; LABORATORY CHEMICALS; PASSENGERS’ BAGGAGE, PERSONAL IMPORTATIONS BY AIR OR POST; SHIP STORES~All goods originating in or exported from the islamic republic of pakistan",
+            "children": [
+                {
+                    "hsn_code": "980600",
+                    "description": "PROJECT IMPORTS; LABORATORY CHEMICALS; PASSENGERS’ BAGGAGE, PERSONAL IMPORTATIONS BY AIR OR POST; SHIP STORES~All goods originating in or exported from the islamic republic of pakistan~All goods originating in or exported from the islamic republic of pak…",
+                    "children": [
+                        {
+                            "hsn_code": "98060000",
+                            "description": "All goods originating in or exported from the Islamic republic of Pakistan",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
